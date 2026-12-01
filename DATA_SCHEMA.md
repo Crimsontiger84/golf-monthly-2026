@@ -43,6 +43,32 @@
 }
 ```
 
+## data/2026/MM.articles.json — 그 달 호의 기사 (매거진 본문)
+```json
+{"year": 2026, "month": 4, "articles": [{
+  "id": "2026-04-cover",                     // 고유, URL: #/2026-04/article/<id>
+  "section": "cover",                        // editor | cover | tour | industry | player | numbers
+  "order": 1,                                // 목차 순서
+  "tour": "PGA",                             // (선택) tour 리포트·관련 투어. 리그 필터에 사용
+  "title": {"ko": "", "en": ""},
+  "dek":   {"ko": "부제 1~2문장", "en": ""},
+  "byline": {"ko": "페어웨이 편집부 · AI 작성", "en": "Fairway Editors · AI-written"},
+  "date": "2026-04-30",
+  "read_min": 6,                             // 읽는 시간(분, ko 기준 약 500자/분)
+  "hero": {"src": "assets/img/2026-04/cover.png", "alt": {"ko": "", "en": ""},
+           "credit": {"ko": "AI 생성 일러스트", "en": "AI-generated illustration"}},
+  "body": {"ko": "마크다운 본문 (## 소제목, 문단, - 목록)", "en": "Markdown body"},
+  "pull_quote": {"ko": "", "en": "", "by": {"ko": "", "en": ""}},   // (선택) 선수 발언은 출처 있는 한 문장 이내
+  "event_ids": ["pga-2026-masters"],         // 결과 박스로 붙일 대회 (MM.json의 events id)
+  "player_ids": ["rory-mcilroy"],            // 본문 관련 선수 (선수 페이지에 기사 노출)
+  "charts": [{"type": "bar|line", "title": {"ko": "", "en": ""}, "unit": {"ko": "", "en": ""},
+              "labels": ["R1", "R2"], "series": [{"name": {"ko": "", "en": ""}, "values": [1, 2]}]}],
+  "stats": [{"value": "13", "label": {"ko": "", "en": ""}}],         // numbers 섹션용 (선택)
+  "sources": [{"outlet": "AP", "title": "기사 제목", "date": "2026-04-13", "url": "https://..."}]   // 2개 이상
+}]}
+```
+이미지는 `assets/img/2026-MM/<id>.png` (16:9, 글자 없음, 실존 인물 얼굴 사실 묘사 금지). 언론사 기사 화면·보도사진·선수 사진 사용 금지.
+
 ## data/players.json — 선수 사전
 ```json
 [{"id": "player-slug", "name": {"ko": "", "en": ""}, "country": "KOR", "tours": ["KLPGA"], "aliases": ["별칭", "다른 표기"]}]

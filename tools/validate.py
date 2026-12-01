@@ -123,6 +123,56 @@ for m in index["months"]:
             err(wi, "출처 없음")
         urls += it.get("sources", [])
 
+    # ---- 기사 (MM.articles.json)
+    af = f.with_name(f"{m['month']:02d}.articles.json")
+    if not af.exists():
+        warn(af.name, "기사 파일 없음")
+        continue
+    arts = json.loads(af.read_text(encoding="utf-8")).get("articles", [])
+    MINLEN = {"editor": 200, "cover": 1500, "tour": 800, "industry": 600, "player": 700, "numbers": 100}
+    evmap = {e["id"]: e for e in evs}
+    pname = {p["id"]: p for p in players}
+    seen = set()
+    for a in arts:
+        wa = f"{af.name}:{a.get('id')}"
+        if a.get("id") in seen:
+            err(wa, "중복 기사 id")
+        seen.add(a.get("id"))
+        sec = a.get("section")
+        if sec not in MINLEN:
+            err(wa, f"section 오류 {sec}")
+        for k in ("title", "dek", "byline", "body"):
+            i18n(f"{wa}.{k}", a.get(k))
+        body = (a.get("body") or {}).get("ko", "")
+        if sec in MINLEN and len(body) < MINLEN[sec]:
+            warn(wa, f"한국어 본문 {len(body)}자 (권장 {MINLEN[sec]}자 이상)")
+        if len((a.get("body") or {}).get("en", "")) < len(body) * 0.8:
+            warn(wa, "영어 본문이 한국어보다 많이 짧음")
+        d(wa, a.get("date"))
+        if not str((a.get("hero") or {}).get("src", "")).startswith("assets/img/"):
+            err(wa, "hero.src 경로 오류")
+        for eid in a.get("event_ids", []):
+            if eid not in evmap:
+                err(wa, f"event_id {eid} 없음")
+            else:
+                win = pname.get(evmap[eid]["winner_id"], {}).get("name", {}).get("ko", "")
+                if sec == "tour" and win and win.split()[-1] not in body and win not in body:
+                    warn(wa, f"본문에 우승자 '{win}' 언급 없음")
+        for pid in a.get("player_ids", []):
+            if pid not in pids:
+                err(wa, f"player_id {pid} 없음")
+        srcs = a.get("sources", [])
+        if len(srcs) < 2:
+            err(wa, f"출처 {len(srcs)}개 (2개 이상 필요)")
+        for s in srcs:
+            if not (s.get("outlet") and s.get("url", "").startswith("http")):
+                err(wa, f"출처 형식 오류 {s}")
+            urls.append(s.get("url", ""))
+        for c in a.get("charts", []):
+            if any(len(s.get("values", [])) != len(c.get("labels", [])) for s in c.get("series", [])):
+                err(wa, "차트 값 개수와 라벨 개수 불일치")
+    print(f"{af.name}: 기사 {len(arts)}편, 한국어 본문 총 {sum(len(a['body']['ko']) for a in arts if a.get('body'))}자")
+
 for p in pids - used_players:
     warn("players.json", f"{p}: 우승 기록 없는 선수")
 

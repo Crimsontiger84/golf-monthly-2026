@@ -1,0 +1,1010 @@
+{
+ "year": 2026,
+ "month": 4,
+ "articles": [
+  {
+   "id": "2026-04-editor",
+   "section": "editor",
+   "order": 1,
+   "title": {
+    "ko": "에디터 노트: 봄의 그린 위에 새겨진 열세 개의 이름",
+    "en": "Editor's Note: Thirteen Names Written Across Spring's Greens"
+   },
+   "dek": {
+    "ko": "4대 투어 13개 대회가 한꺼번에 쏟아진 2026년 4월, 페어웨이 2026 창간 시범호가 개막의 순간을 기록합니다.",
+    "en": "Across thirteen April tournaments on four major tours, our pilot issue captures golf's spring awakening."
+   },
+   "byline": {
+    "ko": "페어웨이 편집부 · AI 작성",
+    "en": "Fairway Editors · AI-written"
+   },
+   "date": "2026-04-30",
+   "read_min": 1,
+   "hero": {
+    "src": "assets/img/2026-04/2026-04-editor.png",
+    "alt": {
+     "ko": "아침 안개가 걷히는 봄 골프 코스의 18번 홀 그린과 황금빛 깃대를 그린 미니멀 에디토리얼 일러스트",
+     "en": "Minimal editorial illustration of a spring golf course 18th green at dawn with morning mist lifting around a golden flagstick"
+    },
+    "credit": {
+     "ko": "AI 생성 일러스트",
+     "en": "AI-generated illustration"
+    }
+   },
+   "body": {
+    "ko": "4월은 골프 달력에서 가장 숨 가쁜 장이다. 오거스타의 진달래가 피어오르며 남녀 시즌 첫 메이저가 잇달아 막을 올렸고, 한국 남녀 정규투어 역시 일제히 2026시즌의 티샷을 날렸다.\n\n페어웨이 2026 4월호는 PGA·LPGA·KPGA·KLPGA 4대 투어에서 열린 13개 정규 대회를 한 권에 묶었다. 표지 스토리에서는 로리 매킬로이의 마스터스 2연패 드라마를 따라가고, 각 투어 리포트에서는 맷 피츠패트릭 형제의 연승 행진, 넬리 코르다의 셰브론 완승, 국내 투어 봄의 승자들을 짚었다. 마스터스 중계 신기록부터 캘러웨이 미니 드라이버, KPGA 2부 후원 협약, 골프존의 NFL 진출까지 산업 뉴스 4편과 이달의 선수, 숫자로 보는 4월까지 함께 담았다.",
+    "en": "April is the most breathless chapter on the golf calendar. As azaleas bloomed in Augusta and Houston hosted the women's opening major, Korea's men's and women's tours launched their 2026 seasons in earnest.\n\nThis April issue of Fairway 2026 brings together all thirteen verified tournaments across the PGA, LPGA, KPGA, and KLPGA Tours. Our cover story traces Rory McIlroy's dramatic Masters defense, followed by four tour reports chronicling Matt Fitzpatrick's golden fortnight, Nelly Korda's wire-to-wire Chevron triumph, and Korea's spring breakout champions. Rounding out the edition are four industry briefs—spanning record Masters broadcasts, Callaway's mini driver push, KPGA's new developmental title sponsor, and Golfzon's NFL partnership—plus Player of the Month and April by the Numbers."
+   },
+   "event_ids": [
+    "pga-2026-masters",
+    "lpga-2026-chevron-championship"
+   ],
+   "player_ids": [
+    "rory-mcilroy",
+    "nelly-korda",
+    "matt-fitzpatrick"
+   ],
+   "charts": [],
+   "sources": [
+    {
+     "outlet": "PGA TOUR",
+     "title": "2026 Masters Tournament Purse, Payouts and Final Results",
+     "date": "2026-04-12",
+     "url": "https://www.pgatour.com/article/news/betting-dfs/2026/04/12/prize-money-purse-payouts-breakdown-fund-masters-2026-augusta-national-rory-mcilroy-scottie-scheffler"
+    },
+    {
+     "outlet": "LPGA",
+     "title": "Nelly Korda Wins Second Chevron Championship With Dominant 18-Under Performance in Houston",
+     "date": "2026-04-26",
+     "url": "https://www.lpga.com/news/2026/nelly-korda-wins-second-chevron-championship-with-dominant-18-under-performance-in-houston"
+    }
+   ]
+  },
+  {
+   "id": "2026-04-cover",
+   "section": "cover",
+   "order": 2,
+   "tour": "PGA",
+   "title": {
+    "ko": "두 번째 그린 재킷: 로리 매킬로이, 벼랑 끝에서 지켜낸 마스터스 2연패",
+    "en": "Back-to-Back in Green: How Rory McIlroy Held Off Augusta's Sunday Storm"
+   },
+   "dek": {
+    "ko": "36홀 6타 차 독주가 한 타 차 승부로 좁혀진 일요일 오후. 로리 매킬로이는 아멘 코너의 결정타와 18번 홀 탈출 샷으로 마스터스 역사상 네 번째 2연패의 주인공이 됐다.",
+    "en": "After nearly watching a commanding 36-hole lead evaporate under Scottie Scheffler's weekend charge, Rory McIlroy answered at Amen Corner and escaped trouble on the 18th to become just the fourth repeat Masters champion."
+   },
+   "byline": {
+    "ko": "페어웨이 편집부 · AI 작성",
+    "en": "Fairway Editors · AI-written"
+   },
+   "date": "2026-04-30",
+   "read_min": 5,
+   "hero": {
+    "src": "assets/img/2026-04/2026-04-cover.png",
+    "alt": {
+     "ko": "오거스타의 소나무 숲과 연못 너머 그린 위 깃대를 향해 날아가는 골프공 궤적을 그린 에디토리얼 일러스트",
+     "en": "Editorial illustration of a golf ball arcing over tall pines and a tranquil creek toward a sunlit green with a yellow flag"
+    },
+    "credit": {
+     "ko": "AI 생성 일러스트",
+     "en": "AI-generated illustration"
+    }
+   },
+   "body": {
+    "ko": "4월 12일 오후, 오거스타 내셔널 골프 클럽 18번 홀 티잉 구역에 선 로리 매킬로이의 리드는 단 한 타였다. 불과 이틀 전 36홀을 마쳤을 때만 해도 누구도 이토록 숨 막히는 결말을 예상하지 못했다. 1라운드 67타, 2라운드 65타로 중간합계 12언더파를 몰아치며 6타 차 단독 선두로 치고 나갔던 디펜딩 챔피언은 토요일 73타로 흔들리며 추격자들에게 문을 열어주고 말았다.\n\n## 아멘 코너에서 되찾은 챔피언의 얼굴\n\n최종 라운드 초반까지 흐름은 팽팽한 긴장 속에 요동쳤다. 그러나 마스터스의 승부는 언제나 일요일 오후 백나인, 그중에서도 아멘 코너에서 갈린다. 12번 홀(파3·골든벨)에서 매킬로이는 레이스 크릭을 넘기는 정교한 아이언 샷을 핀 약 7피트 거리에 붙여 귀중한 버디를 낚아챘다. 이어진 13번 홀(파5·아젤리아)에서는 350야드짜리 호쾌한 드라이버 티샷으로 투온 기회를 만들며 연속 버디를 보탰다.\n\n그 두 홀에서 중간합계 13언더파로 치솟은 순간, 흔들리던 챔피언의 눈빛은 다시 단단해졌다. 압박감이 가장 극심한 구간에서 수비 대신 공격을 선택한 과감함이 우승의 결정적 분수령이었다. 지난해 17년의 기다림 끝에 첫 그린 재킷과 커리어 그랜드슬램을 완성하며 오거스타의 무게를 내려놓은 경험이, 가장 결정적인 순간에 침착한 클럽 선택으로 이어졌다.\n\n## 6타 차의 흔들림과 셰플러의 매서운 추격\n\n일요일의 긴장감을 최고조로 끌어올린 주인공은 세계 랭킹 1위 스코티 셰플러였다. 1라운드 70타, 2라운드 74타로 이븐파에 머물며 선두 매킬로이와 무려 12타 차까지 벌어졌던 셰플러는 주말 이틀 동안 완전히 다른 경기를 펼쳤다. 무빙데이 3라운드에서 7언더파 65타를 몰아치며 순식간에 우승 경쟁권으로 복귀했고, 최종 라운드에서도 4언더파 68타의 깔끔한 스코어카드를 적어냈다.\n\n보기 없는 탄탄한 아이언 샷으로 끝까지 리더보드를 압박한 셰플러는 최종합계 11언더파 277타로 클럽하우스에서 선두를 기다렸다. 36홀 종료 시점 6타 차 여유가 사실상 사라진 상황에서 매킬로이에게 허락된 실수는 단 한 번뿐이었다. 두 거물이 주말 내내 주고받은 타수 공방은 CBS 최종 라운드 평균 시청자 약 1,400만 명, 순간 최고 2,005만 명이라는 11년 만의 중계 흥행으로도 고스란히 증명됐다.\n\n## 18번 홀의 탈출극, 그리고 역대 네 번째 2연패\n\n마지막 18번 홀(파4)에서도 드라마는 끝나지 않았다. 한 타 차 리드를 안고 날린 매킬로이의 티샷이 오른쪽으로 크게 감기며 10번 홀 페어웨이 부근 깊은 곳으로 향한 것이다. 평범한 레이업마저 까다로워 보였던 절체절명의 순간, 매킬로이는 8번 아이언을 꺼내 들어 나무 위로 공을 띄워 올렸다. 탄도를 그린 공은 18번 홀 그린 앞 벙커에 안착했고, 그는 벙커 샷을 안전하게 그린에 올린 뒤 침착하게 보기로 마무리했다.\n\n최종합계 12언더파 276타(67-65-73-71). 셰플러를 한 타 차로 따돌린 매킬로이는 18번 그린에서 2년 연속 딸 포피를 품에 안으며 감격을 나눴다. 이로써 매킬로이는 잭 니클라우스(1965~1966), 닉 팔도(1989~1990), 타이거 우즈(2001~2002)에 이어 마스터스 역사상 네 번째로 2년 연속 우승을 차지한 선수가 됐다. 우즈 이후 24년 만에 나온 백투백 그린 재킷이자, 개인 통산 6번째 메이저 트로피였다.\n\n## 숫자 너머, 오거스타가 남긴 의미\n\n이번 우승은 단순한 타이틀 방어를 넘어 2026년 남자 골프 판도의 중심축을 선명하게 보여줬다. 총상금 2,250만 달러, 우승 상금 450만 달러 규모로 커진 오거스타의 무대에서 매킬로이는 '한 번의 정상 등정'이 아니라 '지속적인 지배력'을 증명했다. 셰플러의 주말 65-68타 추격을 버텨낸 승부 근성은 다가올 여름 메이저 시리즈에서 두 선수의 라이벌 구도가 한층 뜨거워질 것임을 예고한다.\n\n17년을 기다려 첫 재킷을 입었던 선수가 불과 1년 만에 두 번째 재킷의 소매에 팔을 꿰었다. 가장 거센 추격을 정면으로 견뎌낸 오거스타의 일요일 오후는 2026년 골프 시즌 전체를 상징하는 첫 장면으로 남았다.",
+    "en": "Standing on the 18th tee at Augusta National on Sunday afternoon, April 12, Rory McIlroy held the slimmest possible margin: a single stroke. Forty-eight hours earlier, nobody would have scripted such a breathless finish. Rounds of 67 and 65 had vaulted the defending champion to 12-under par and a six-shot 36-hole cushion, only for a turbulent Saturday 73 to throw the tournament wide open again.\n\n## Reclaiming Control at Amen Corner\n\nSunday's front nine tested every ounce of McIlroy's nerve, yet Masters championships are still decided on the back nine in April. At the par-3 12th, Golden Bell, McIlroy struck the defining iron of his week, carrying Rae's Creek and stopping his ball seven feet from the cup for a pivotal birdie. Minutes later on the par-5 13th, Azalea, he unleashed a 350-yard drive to set up a second straight birdie and climb back to 13-under par.\n\nIn the span of two iconic holes, the tension gave way to conviction. Rather than guarding a shrinking lead, McIlroy leaned into aggression when the pressure peaked. Having finally conquered his 17-year Augusta quest and completed the career Grand Slam in 2025, he looked unburdened at the exact moment the tournament demanded courage.\n\n## A Vanishing Lead and Scheffler's Relentless Charge\n\nDriving the Sunday drama was World No. 1 Scottie Scheffler, who refused to let a sluggish start end his week. After opening 70-74 to sit even par and twelve strokes behind McIlroy at the halfway mark, Scheffler flipped the script with a dazzling Saturday 65 followed by a clinical Sunday 68. Fueled by a long bogey-free ball-striking stretch, he posted 11-under 277 in the clubhouse and left McIlroy virtually zero margin for error.\n\nWith a six-shot halfway lead whittled down to one, every swing down the stretch carried championship weight. The duel between golf's two biggest stars gripped audiences worldwide, powering CBS's final-round broadcast to nearly 14 million average viewers and a peak above 20 million—the tournament's biggest Sunday television audience in eleven years.\n\n## Escape on the 18th and History's Fourth Repeat\n\nEven the 72nd hole refused to go quietly. Clinging to a one-shot advantage, McIlroy pulled his tee shot badly right near the 10th fairway, staring down a treacherous tree-lined recovery. Choosing audacity over panic, he lofted an 8-iron high over the Georgia pines into the front greenside bunker, splashed safely onto the putting surface, and calmly tapped in for bogey.\n\nThat final 71 completed a 12-under 276 (67-65-73-71), one stroke clear of Scheffler, before McIlroy embraced his daughter Poppy on the 18th green for the second consecutive April. He joined Jack Nicklaus (1965–66), Nick Faldo (1989–90), and Tiger Woods (2001–02) as only the fourth back-to-back winner in Masters history—the first repeat champion in 24 years and McIlroy's sixth major championship overall.\n\n## What Back-to-Back Green Jackets Mean\n\nOn a stage elevated to a $22.5 million purse and a $4.5 million winner's check, McIlroy's defense signaled more than relief; it announced sustained authority. Weathering Scheffler's ferocious 65-68 weekend surge sets up an electric rivalry heading into the summer majors.\n\nAfter waiting seventeen years to slip on his first Green Jacket, Rory McIlroy needed just twelve months to earn a second. His nerve through Augusta's final hour delivered the defining opening chapter of the 2026 golf season."
+   },
+   "pull_quote": {
+    "ko": "첫 그린 재킷을 입기까지 17년을 기다렸는데, 2년 연속으로 받게 되다니 믿기지 않는다.",
+    "en": "I just can't believe I waited 17 years to get one green jacket and you know I get two in a row.",
+    "by": {
+     "ko": "로리 매킬로이, 2026 마스터스 우승 직후",
+     "en": "Rory McIlroy, after winning the 2026 Masters"
+    }
+   },
+   "event_ids": [
+    "pga-2026-masters"
+   ],
+   "player_ids": [
+    "rory-mcilroy"
+   ],
+   "charts": [
+    {
+     "type": "line",
+     "title": {
+      "ko": "2026 마스터스 라운드별 누적 스코어 추이 (파72 기준)",
+      "en": "2026 Masters Cumulative Score to Par by Round (Par 72)"
+     },
+     "unit": {
+      "ko": "언더파",
+      "en": "To Par"
+     },
+     "labels": [
+      "R1",
+      "R2",
+      "R3",
+      "R4"
+     ],
+     "series": [
+      {
+       "name": {
+        "ko": "로리 매킬로이 (67-65-73-71)",
+        "en": "Rory McIlroy (67-65-73-71)"
+       },
+       "values": [
+        -5,
+        -12,
+        -11,
+        -12
+       ]
+      },
+      {
+       "name": {
+        "ko": "스코티 셰플러 (70-74-65-68)",
+        "en": "Scottie Scheffler (70-74-65-68)"
+       },
+       "values": [
+        -2,
+        0,
+        -7,
+        -11
+       ]
+      }
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "outlet": "PGA TOUR",
+     "title": "Prize Money, Purse, Payouts Breakdown: 2026 Masters Tournament",
+     "date": "2026-04-12",
+     "url": "https://www.pgatour.com/article/news/betting-dfs/2026/04/12/prize-money-purse-payouts-breakdown-fund-masters-2026-augusta-national-rory-mcilroy-scottie-scheffler"
+    },
+    {
+     "outlet": "CBS Sports",
+     "title": "2026 Masters Tournament Leaderboard & Round Scores",
+     "date": "2026-04-12",
+     "url": "https://www.cbssports.com/golf/leaderboard/pga-tour/31000086/masters-tournament/"
+    },
+    {
+     "outlet": "Flashscore",
+     "title": "The Masters Day Four Report: Rory McIlroy Defends Green Jacket",
+     "date": "2026-04-13",
+     "url": "https://www.flashscore.com/news/the-masters-day-four-report-rose-mcilroy-young/hK6BgBrC/"
+    },
+    {
+     "outlet": "Al Jazeera",
+     "title": "Rory McIlroy Wins Masters to Become Fourth Back-to-Back Champion",
+     "date": "2026-04-13",
+     "url": "https://www.aljazeera.com/sports/2026/4/13/rory-mcilroy-wins-masters-to-become-fourth-back-to-back-champion"
+    }
+   ]
+  },
+  {
+   "id": "2026-04-tour-pga",
+   "section": "tour",
+   "order": 3,
+   "tour": "PGA",
+   "title": {
+    "ko": "PGA 4월: 피츠패트릭의 달",
+    "en": "PGA in April: The Month of Fitzpatrick"
+   },
+   "dek": {
+    "ko": "발레로에서 출발해 오거스타를 거쳐 힐턴 헤드와 뉴올리언스로 이어진 4월 PGA 투어. 두 주 연속 트로피를 들어 올린 맷 피츠패트릭이 가장 환하게 빛났다.",
+    "en": "From San Antonio through Augusta to Hilton Head and New Orleans, April belonged to Matt Fitzpatrick, who capped a sizzling fortnight with back-to-back titles alongside his brother."
+   },
+   "byline": {
+    "ko": "페어웨이 편집부 · AI 작성",
+    "en": "Fairway Editors · AI-written"
+   },
+   "date": "2026-04-30",
+   "read_min": 3,
+   "hero": {
+    "src": "assets/img/2026-04/2026-04-tour-pga.png",
+    "alt": {
+     "ko": "해안 링크스 코스의 등대와 붉은 줄무늬 깃발이 바람에 휘날리는 봄철 PGA 투어 풍경 일러스트",
+     "en": "Minimal editorial illustration of a coastal links fairway with a red-and-white striped lighthouse under bright April skies"
+    },
+    "credit": {
+     "ko": "AI 생성 일러스트",
+     "en": "AI-generated illustration"
+    }
+   },
+   "body": {
+    "ko": "4월 PGA 투어의 네 주간은 한 편의 드라마처럼 촘촘히 이어졌다. 로리 매킬로이가 마스터스 2연패로 정점을 찍은 가운데, 4월의 실질적인 최대 수혜자는 두 주 연속 우승컵을 품에 안은 잉글랜드의 맷 피츠패트릭이었다.\n\n## 샌안토니오의 역전극과 오거스타의 2연패\n\n4월의 포문은 텍사스에서 열렸다. 발레로 텍사스 오픈에서 J.J. 스폰은 비로 지연된 최종 라운드 막판에 승부를 뒤집었다. 16번 홀(파3) 버디에 이어 17번 홀(파4)에서 티샷을 핀 10피트 이내에 붙이는 극적인 이글을 낚아채며 67타를 적어냈고, 최종합계 17언더파 271타로 공동 2위 그룹을 1타 차로 제치며 대회 통산 두 번째 정상에 섰다.\n\n둘째 주 오거스타 내셔널에서는 로리 매킬로이가 12언더파 276타로 스코티 셰플러의 추격을 1타 차로 뿌리치며 마스터스 2연패를 완성했다. 총상금 2,250만 달러 무대에서 매킬로이는 12·13번 홀 연속 버디와 18번 홀 극적인 벙커 세이브로 역대 네 번째 백투백 챔피언에 등극했다.\n\n## 하버 타운의 4번 아이언, 셰플러를 넘다\n\n마스터스 직후 힐턴 헤드 아일랜드에서 열린 총상금 2,000만 달러 시그니처 이벤트 RBC 헤리티지에서는 또 한 번 셰플러와의 치열한 결승전이 펼쳐졌다. 맷 피츠패트릭은 최종 라운드 18번 홀 보기로 셰플러와 18언더파 266타 동타를 허용하며 연장전에 끌려갔다.\n\n그러나 다시 맞은 18번 홀 연장 1차전이 승부처였다. 강한 바람을 뚫고 205야드 거리에서 날린 4번 아이언 샷을 홀 13피트에 붙인 피츠패트릭은 차분하게 버디 퍼트를 성공시키며 우승 상금 360만 달러와 함께 2023년에 이어 두 번째 타탄 재킷을 차지했다.\n\n## 취리히에서 완성한 형제의 역사\n\n피츠패트릭의 기세는 일주일 뒤 루이지애나에서도 멈추지 않았다. 유일한 공식 2인 팀 대회인 취리히 클래식 오브 뉴올리언스에 동생 알렉스 피츠패트릭과 호흡을 맞춰 출전한 그는 토요일 포볼에서 대회 기록인 15언더파 57타를 합작했다.\n\n일요일 포섬 72번 홀에서 맷이 35야드 벙커 샷을 핀 1피트 안쪽에 붙였고, 알렉스가 탭인 버디로 최종합계 31언더파 257타 1타 차 우승을 확정 지었다. 형제 팀 최초의 취리히 클래식 우승이자, 동생 알렉스에게 정규 PGA 투어 시드를 안겨준 뜻깊은 4월의 피날레였다.",
+    "en": "Across four electric weeks in April, the PGA TOUR delivered comeback drama, major history, and a sibling milestone. While Rory McIlroy commanded Augusta, England's Matt Fitzpatrick emerged as the month's undeniable headliner with consecutive victories in Hilton Head and New Orleans.\n\n## Spaun's Texas Surge and Augusta's Repeat\n\nApril began in wet conditions at the Valero Texas Open, where J.J. Spaun seized the trophy with a fearless closing stretch. After birdieing the par-3 16th, Spaun drove the par-4 17th green to within ten feet for an eagle, carding a Sunday 67 to finish at 17-under 271 and beat three runners-up by a stroke for his second Valero title.\n\nA week later at Augusta National, Rory McIlroy survived a fierce weekend charge from Scottie Scheffler to capture back-to-back Green Jackets at 12-under 276. Consecutive birdies at Amen Corner and an audacious 18th-hole escape sealed his sixth major and a $4.5 million payday.\n\n## A Clutch 4-Iron at Harbour Town\n\nAttention then shifted to the $20 million Signature Event at Harbour Town Golf Links. Matt Fitzpatrick looked poised to win the RBC Heritage in regulation before a 72nd-hole bogey dropped him into a tie with Scheffler at 18-under 266.\n\nReturning to the 18th for sudden death, Fitzpatrick produced the shot of the tournament—a towering 205-yard 4-iron into a stiff breeze that settled 13 feet from the pin. He drained the birdie putt to claim his second tartan jacket and $3.6 million, ending Scheffler's second straight near-miss.\n\n## Brotherly History in New Orleans\n\nSeven days later at TPC Louisiana, Matt teamed with younger brother Alex Fitzpatrick at the Zurich Classic of New Orleans. A tournament-record 57 in Saturday's four-ball gave them the lead before Sunday's foursomes tightened down the stretch.\n\nOn the par-5 72nd hole, Matt splashed a 35-yard bunker shot within a foot for Alex to tap in for birdie, sealing a one-shot victory at 31-under 257. The historic win made them the first brothers to capture the Zurich Classic, splitting a $2,745,500 team share while earning Alex full PGA TOUR membership."
+   },
+   "event_ids": [
+    "pga-2026-valero-texas-open",
+    "pga-2026-masters",
+    "pga-2026-rbc-heritage",
+    "pga-2026-zurich-classic"
+   ],
+   "player_ids": [
+    "jj-spaun",
+    "rory-mcilroy",
+    "matt-fitzpatrick",
+    "alex-fitzpatrick"
+   ],
+   "charts": [
+    {
+     "type": "bar",
+     "title": {
+      "ko": "2026년 4월 PGA 투어 우승 스코어 비교",
+      "en": "April 2026 PGA TOUR Winning Scores"
+     },
+     "unit": {
+      "ko": "언더파",
+      "en": "Under Par"
+     },
+     "labels": [
+      "발레로 텍사스",
+      "마스터스",
+      "RBC 헤리티지",
+      "취리히 클래식"
+     ],
+     "series": [
+      {
+       "name": {
+        "ko": "우승 스코어",
+        "en": "Winning Score"
+       },
+       "values": [
+        -17,
+        -12,
+        -18,
+        -31
+       ]
+      }
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "outlet": "PGA TOUR",
+     "title": "Valero Texas Open 2026 Tournament Overview",
+     "date": "2026-04-05",
+     "url": "https://www.pgatour.com/tournaments/2026/valero-texas-open/R2026041/overview"
+    },
+    {
+     "outlet": "The Guardian",
+     "title": "Matt Fitzpatrick Wins RBC Heritage in Playoff Over Scottie Scheffler",
+     "date": "2026-04-20",
+     "url": "https://www.theguardian.com/sport/2026/apr/20/matt-fitzpatrick-wins-rbc-heritage-scottie-scheffler-golf"
+    },
+    {
+     "outlet": "FOX Sports",
+     "title": "Brotherly Boost: A Dramatic Zurich Classic Win by the Fitzpatricks Puts Alex on the PGA Tour",
+     "date": "2026-04-26",
+     "url": "https://www.foxsports.com/articles/golf/brotherly-boost-a-dramatic-zurich-classic-win-by-the-fitzpatricks-puts-alex-on-the-pga-tour"
+    }
+   ]
+  },
+  {
+   "id": "2026-04-tour-lpga",
+   "section": "tour",
+   "order": 4,
+   "tour": "LPGA",
+   "title": {
+    "ko": "LPGA 4월: 코다의 귀환",
+    "en": "LPGA in April: The Return of Korda"
+   },
+   "dek": {
+    "ko": "라스베이거스 사막과 로스앤젤레스 연장전을 지나 휴스턴 메모리얼 파크에 닿은 4월 LPGA. 넬리 코르다가 5타 차 와이어 투 와이어 메이저 우승으로 세계 1위 자리를 되찾았다.",
+    "en": "From Las Vegas and a dramatic Los Angeles playoff to Houston's Memorial Park, April on the LPGA Tour culminated with Nelly Korda reclaiming World No. 1 in commanding major style."
+   },
+   "byline": {
+    "ko": "페어웨이 편집부 · AI 작성",
+    "en": "Fairway Editors · AI-written"
+   },
+   "date": "2026-04-30",
+   "read_min": 3,
+   "hero": {
+    "src": "assets/img/2026-04/2026-04-tour-lpga.png",
+    "alt": {
+     "ko": "휴스턴의 푸른 페어웨이와 물결이 일렁이는 18번 홀 그린 주변을 따뜻한 색감으로 그린 에디토리얼 일러스트",
+     "en": "Minimal editorial illustration of a sunlit Houston golf course 18th green bordered by shimmering blue water"
+    },
+    "credit": {
+     "ko": "AI 생성 일러스트",
+     "en": "AI-generated illustration"
+    }
+   },
+   "body": {
+    "ko": "4월 LPGA 투어는 세 개 대회 모두 뚜렷한 색깔을 남겼다. 사막 코스의 정교한 코스 매니지먼트, 로스앤젤레스에서의 대역전 연장전, 그리고 휴스턴에서 펼쳐진 여제의 압도적인 메이저 완승이 4월의 서사를 완성했다.\n\n## 섀도우 크릭의 완승과 LA의 6타 차 대역전\n\n첫 주 라스베이거스 섀도우 크릭 골프 코스에서 유럽여자프로골프투어(LET)와 공동 주관으로 열린 아람코 챔피언십은 로렌 코글린의 독무대였다. 총상금 400만 달러 규모의 까다로운 코스 세팅 속에서 67-69-73-72타를 적어낸 코글린은 최종합계 7언더파 281타로 넬리 코르다와 리오나 매과이어를 5타 차로 따돌리며 와이어 투 와이어 우승과 상금 60만 달러를 거머쥐었다.\n\n한 주 휴식 뒤 재개된 총상금 475만 달러의 JM 이글 LA 챔피언십에서는 극적인 반전이 일어났다. 호주의 한나 그린은 엘 카바예로 컨트리클럽 최종 라운드 8개 홀을 남기고 6타 차로 뒤져 있었지만 매서운 후반 버디 행진으로 최종합계 17언더파 271타(67-69-67-68)를 만들며 김세영·임진희와 3인 연장전에 돌입했다. 18번 홀 연장 1차전에서 12피트 버디 퍼트를 꽂아 넣은 그린은 최근 4년 사이 이 대회 세 번째 우승 트로피와 71만 2,500달러를 품에 안았다.\n\n## 휴스턴에서 다시 증명한 세계 1위의 품격\n\n4월의 하이라이트는 총상금 900만 달러가 걸린 시즌 첫 메이저 셰브론 챔피언십이었다. 휴스턴 메모리얼 파크 골프 코스로 무대를 옮긴 이번 대회에서 넬리 코르다는 1·2라운드 연속 65타로 36홀 합계 130타를 기록하며 초반부터 경쟁자들을 압도했다.\n\n주말 이틀간 70-70타로 흔들림 없이 선두를 지킨 코르다는 최종합계 18언더파 270타로 5타 차 와이어 투 와이어 우승을 완성했다. 개인 통산 세 번째 메이저 타이틀이자 우승 상금 135만 달러, 그리고 무엇보다 세계 랭킹 1위 복귀를 알리는 선언이었다. 자연 연못이 없는 코스 여건 탓에 18번 홀 옆에 마련된 임시 풀장에 기꺼이 몸을 던지며 우승자 세리머니 전통을 이어간 장면은 4월 여자 골프 최고의 명장면으로 남았다.",
+    "en": "Every stop on the LPGA Tour's April slate carried a distinct signature: desert precision in Nevada, a roaring comeback in Los Angeles, and an emphatic return to the summit in Houston.\n\n## Desert Control and an LA Escape\n\nOpening the month at Las Vegas's demanding Shadow Creek Golf Course, Lauren Coughlin controlled the LET co-sanctioned Aramco Championship from the first tee shot. Posting 67-69-73-72 for a 7-under 281, she cruised to a five-stroke wire-to-wire win over Nelly Korda and Leona Maguire, banking $600,000.\n\nFollowing an open week, the tour arrived at El Caballero Country Club for the JM Eagle LA Championship, where Australia's Hannah Green authored a stunning Sunday rally. Trailing by six strokes with eight holes to play, Green stormed back to finish at 17-under 271 and force a three-way playoff with Sei Young Kim and Jin Hee Im. A curling 12-foot birdie putt on the first extra hole sealed her third LA Championship victory in four years and a $712,500 winner's check.\n\n## Korda Reclaims the Crown in Houston\n\nEverything built toward The Chevron Championship, the season's opening major with a $9 million purse at Houston's Memorial Park Golf Course. Nelly Korda wasted no time asserting command, firing back-to-back 65s for a blistering 130 halfway total that put the field on its heels.\n\nSteady weekend rounds of 70-70 carried Korda to an 18-under 270 and a five-stroke wire-to-wire triumph worth $1.35 million—her third career major title and the victory that returned her to World No. 1. Even without a natural pond beside the 18th green, Korda happily leaped into the temporary pool built for the occasion, keeping one of women's golf's cherished major traditions alive."
+   },
+   "pull_quote": {
+    "ko": "전통을 끊어 버리면 그것은 영영 사라지고 만다고 생각한다.",
+    "en": "My opinion is if you kill a tradition, it's going to be gone forever.",
+    "by": {
+     "ko": "넬리 코르다, 2026 셰브론 챔피언십 우승 세리머니 후",
+     "en": "Nelly Korda, after her 2026 Chevron Championship leap"
+    }
+   },
+   "event_ids": [
+    "lpga-2026-aramco-championship",
+    "lpga-2026-jm-eagle-la-championship",
+    "lpga-2026-chevron-championship"
+   ],
+   "player_ids": [
+    "lauren-coughlin",
+    "hannah-green",
+    "nelly-korda"
+   ],
+   "charts": [
+    {
+     "type": "bar",
+     "title": {
+      "ko": "2026년 4월 LPGA 투어 우승 스코어 비교",
+      "en": "April 2026 LPGA Tour Winning Scores"
+     },
+     "unit": {
+      "ko": "언더파",
+      "en": "Under Par"
+     },
+     "labels": [
+      "아람코 챔피언십",
+      "JM 이글 LA",
+      "셰브론 챔피언십"
+     ],
+     "series": [
+      {
+       "name": {
+        "ko": "우승 스코어",
+        "en": "Winning Score"
+       },
+       "values": [
+        -7,
+        -17,
+        -18
+       ]
+      }
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "outlet": "LPGA",
+     "title": "ICYMI: 2026 Aramco Championship",
+     "date": "2026-04-05",
+     "url": "https://www.lpga.com/news/2026/icymi-2026-aramco-championship"
+    },
+    {
+     "outlet": "LPGA",
+     "title": "Hannah Green Rallies to Win the JM Eagle LA Championship for the 3rd Time in 4 Years",
+     "date": "2026-04-19",
+     "url": "https://www.lpga.com/news/2026/hannah-green-rallies-to-win-the-jm-eagle-la-championship-for-the-3rd-time-in-4-years"
+    },
+    {
+     "outlet": "NBC Sports",
+     "title": "Nelly Korda Wins 2026 Chevron Championship, Preserves Victory Leap Tradition",
+     "date": "2026-04-26",
+     "url": "https://www.nbcsports.com/golf/news/nelly-korda-wins-2026-chevron-championship-victory-jump"
+    }
+   ]
+  },
+  {
+   "id": "2026-04-tour-kpga",
+   "section": "tour",
+   "order": 5,
+   "tour": "KPGA",
+   "title": {
+    "ko": "KPGA 4월: 시즌의 막이 오르다",
+    "en": "KPGA in April: The New Season Opens"
+   },
+   "dek": {
+    "ko": "춘천에서 터진 10년 만의 감격 우승과 파주에서 탄생한 생애 첫 챔피언. 2026 KPGA 투어는 두 개의 굵직한 드라마로 새 시즌의 문을 열었다.",
+    "en": "A decade-long wait ended in Chuncheon and a first-time champion broke through in Paju as the 2026 KPGA Tour opened with back-to-back stories of perseverance."
+   },
+   "byline": {
+    "ko": "페어웨이 편집부 · AI 작성",
+    "en": "Fairway Editors · AI-written"
+   },
+   "date": "2026-04-30",
+   "read_min": 2,
+   "hero": {
+    "src": "assets/img/2026-04/2026-04-tour-kpga.png",
+    "alt": {
+     "ko": "한국의 봄 산악 지형과 초록빛 페어웨이가 어우러진 KPGA 개막전 코스 풍경 일러스트",
+     "en": "Minimal editorial illustration of a Korean mountain golf course in spring bloom with lush emerald fairways"
+    },
+    "credit": {
+     "ko": "AI 생성 일러스트",
+     "en": "AI-generated illustration"
+    }
+   },
+   "body": {
+    "ko": "겨울잠을 마친 한국 남자 프로골프가 4월 중순 기지개를 켰다. 2026 KPGA 투어의 초반 두 대회는 오래 기다려온 베테랑의 부활과 새 얼굴의 도약이라는 극명한 대비를 그리며 팬들의 시선을 단숨에 사로잡았다.\n\n## 춘천에서 쓴 6연속 버디와 10년 만의 귀환\n\n4월 16일부터 19일까지 강원도 춘천 라비에벨 골프앤리조트 올드코스에서 열린 개막전 '제21회 DB손해보험 프로미 오픈'(총상금 10억 원)의 주인공은 이상엽이었다. 최종 라운드 1번 홀부터 6번 홀까지 거침없는 6연속 버디를 몰아친 이상엽은 나흘 내내 60대 타수(67-66-66-66)를 유지하며 최종합계 23언더파 265타를 기록했다.\n\n2위 옥태훈을 2타 차로 따돌린 이 스코어는 대회 최다 언더파·최저타 신기록이었다. 2016년 첫 승 이후 군 복무와 슬럼프를 거치며 무려 10년 가까이 우승과 인연이 없었던 이상엽에게 우승 상금 2억 원 이상의 값진 반등이었고, 개막전부터 투어에 강렬한 울림을 남겼다.\n\n## 파주의 새 챔피언 최찬, 제네시스 포인트 1위로\n\n일주일 뒤 경기 파주 서원밸리 컨트리클럽(밸리·서원 코스)에서 열린 '우리금융 챔피언십'(총상금 15억 원)에서는 새로운 스타가 탄생했다. 개막전 1라운드 공동 선두로 산뜻하게 출발했다가 최종 공동 34위로 아쉬움을 삼켰던 최찬이 일주일 만에 완전히 달라진 마무리를 선보였다.\n\n2라운드부터 선두권으로 올라선 최찬은 최종 라운드에서도 버디 5개, 보기 1개로 4언더파 67타를 작성하며 최종합계 13언더파 271타를 기록했다. 공동 2위 장유빈·정태양을 3타 차로 여유 있게 따돌린 데뷔 32개 대회 만의 생애 첫 우승이었다. 우승 상금 3억 원과 2년 투어 시드, 그리고 1,000포인트를 보탠 최찬은 단숨에 제네시스 포인트 1위로 뛰어오르며 5월 이어질 대형 대회들의 중심 인물로 떠올랐다.\n\n두 대회 모두 4라운드 내내 공격적인 버디 경쟁과 탄탄한 코스 공략이 맞물리며 흥행 기대감을 높였다. 베테랑의 복귀와 신예의 첫 승이 나란히 펼쳐진 4월은 2026 KPGA 투어 판도가 어느 때보다 치열할 것임을 예고했다.",
+    "en": "Korean men's professional golf roared back to life in mid-April, delivering a compelling contrast across its opening two stops: a veteran's long-awaited redemption and a young challenger's breakout triumph.\n\n## Six Straight Birdies and a Decade-Long Wait Ended\n\nThe 2026 KPGA Tour teed off April 16–19 at Lavieestbelle Golf & Resort's Old Course in Chuncheon with the 21st DB Insurance Promy Open (KRW 1 billion purse). Sangyeop Lee ignited Sunday's final round with six consecutive birdies from holes one through six, completing four straight sub-68 rounds (67-66-66-66) to post a tournament-record 23-under 265.\n\nFinishing two shots clear of Taehoon Ok, Lee captured KRW 200 million and his second career title nearly ten years after his maiden victory in 2016. Having weathered military service and prolonged slumps, his commanding opener instantly set an emotional tone for the new campaign.\n\n## Chan Choi's Maiden Breakthrough in Paju\n\nSeven days later at Seowon Valley Country Club in Paju, the KRW 1.5 billion Woori Financial Group Championship crowned a first-time winner. After sharing the first-round lead at the opener before fading to a tie for 34th, Chan Choi stayed composed all weekend.\n\nClosing with five birdies against a single bogey for a Sunday 67, Choi finished at 13-under 271—three strokes ahead of runners-up Yubin Jang and Taeyang Jung—for his first KPGA Tour victory in his 32nd start. The KRW 300 million payday and 1,000 Genesis Points vaulted him straight to No. 1 in the season standings heading into May's major stretch."
+   },
+   "event_ids": [
+    "kpga-2026-db-promy-open",
+    "kpga-2026-woori-financial-championship"
+   ],
+   "player_ids": [
+    "sangyeop-lee",
+    "chan-choi"
+   ],
+   "charts": [
+    {
+     "type": "bar",
+     "title": {
+      "ko": "2026년 4월 KPGA 투어 우승 스코어 비교",
+      "en": "April 2026 KPGA Tour Winning Scores"
+     },
+     "unit": {
+      "ko": "언더파",
+      "en": "Under Par"
+     },
+     "labels": [
+      "DB손해보험 프로미",
+      "우리금융 챔피언십"
+     ],
+     "series": [
+      {
+       "name": {
+        "ko": "우승 스코어",
+        "en": "Winning Score"
+       },
+       "values": [
+        -23,
+        -13
+       ]
+      }
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "outlet": "조선일보",
+     "title": "이상엽, 10년 만에 감격의 통산 2승… DB손해보험 프로미 오픈 우승",
+     "date": "2026-04-19",
+     "url": "https://www.chosun.com/sports/sports_general/2026/04/19/GAYDIZRYGY3GEMRTMIYDINRVGM/"
+    },
+    {
+     "outlet": "경기일보",
+     "title": "최찬, 2026 우리금융 챔피언십 생애 첫 우승",
+     "date": "2026-04-26",
+     "url": "https://www.kyeonggi.com/article/20260426580346"
+    },
+    {
+     "outlet": "SBS골프",
+     "title": "최찬, 우리금융 챔피언십 우승으로 제네시스 포인트 1위 도약",
+     "date": "2026-04-26",
+     "url": "https://programs.sbs.co.kr/sbsgolf/golfnews/article/78652/G20000002340"
+    }
+   ]
+  },
+  {
+   "id": "2026-04-tour-klpga",
+   "section": "tour",
+   "order": 6,
+   "tour": "KLPGA",
+   "title": {
+    "ko": "KLPGA 4월: 봄의 여왕들",
+    "en": "KLPGA in April: Queens of Spring"
+   },
+   "dek": {
+    "ko": "여주·구미·김해·충주를 거친 4월 KLPGA 4연전. 세 차례 와이어 투 와이어 우승이 쏟아진 끝에 이예원이 통산 10승 이정표를 세우며 4월을 닫았다.",
+    "en": "Across four April stops in Yeoju, Gumi, Gimhae, and Chungju, three wire-to-wire victories gave way to Yewon Lee reaching the milestone of ten career KLPGA titles."
+   },
+   "byline": {
+    "ko": "페어웨이 편집부 · AI 작성",
+    "en": "Fairway Editors · AI-written"
+   },
+   "date": "2026-04-30",
+   "read_min": 3,
+   "hero": {
+    "src": "assets/img/2026-04/2026-04-tour-klpga.png",
+    "alt": {
+     "ko": "벚꽃 잎이 흩날리는 봄날 한국 골프장의 완만한 그린과 깃발을 그린 밝은 에디토리얼 일러스트",
+     "en": "Minimal editorial illustration of a serene Korean golf green framed by drifting spring cherry blossom petals"
+    },
+    "credit": {
+     "ko": "AI 생성 일러스트",
+     "en": "AI-generated illustration"
+    }
+   },
+   "body": {
+    "ko": "2026년 4월 KLPGA 투어의 키워드는 단연 '흔들리지 않는 선두'와 '이정표'였다. 매주 총상금 10억 원, 우승 상금 1억 8,000만 원이 걸린 4개 대회가 여주·구미·김해·충주를 돌며 이어진 가운데, 세 개 대회에서 와이어 투 와이어 우승자가 쏟아지며 투어 초반 판도를 뜨겁게 달궜다.\n\n## 개막 2연전, 고지원과 김민솔의 와이어 투 와이어\n\n4월 2일부터 5일까지 열린 국내 개막전 '더 시에나 오픈 2026'(여주 더 시에나 벨루토 컨트리클럽)에서는 고지원이 첫날부터 마지막 날까지 선두를 한 번도 내주지 않으며 13언더파 275타(67-68-67-73)로 정상에 올랐다. 위기마다 정확한 퍼팅으로 타수를 지킨 침착한 경기 운영이 돋보였다.\n\n이어진 'iM금융오픈 2026'(구미 골프존카운티 선산)에서도 같은 흐름이 이어졌다. 김민솔이 1라운드 66타로 기선을 제압한 뒤 최종합계 11언더파 277타(66-71-69-71)로 와이어 투 와이어 우승을 완성하며 통산 3승 고지를 밟았다.\n\n## 김민선7, 역대 세 번째 54홀 노보기 완벽 우승\n\n셋째 주 김해 가야 컨트리클럽에서 열린 3라운드 대회 '넥센·세인트나인 Masters 2026'에서는 진기록이 작성됐다. 김민선7은 사흘 동안 단 하나의 보기도 범하지 않는 완벽한 플레이로 16언더파 200타를 몰아치며 KLPGA 투어 역대 세 번째 '54홀 노보기 와이어 투 와이어 우승'을 달성했다. 장타와 정교한 숏게임이 완벽히 맞물린 4월 최고 수준의 경기력이었다.\n\n## '봄의 여왕' 이예원, 역대 16번째 통산 10승\n\n4월의 마침표는 이예원이 찍었다. 충주 킹스데일 골프클럽에서 열린 3라운드 대회 '제2회 덕신EPC 챔피언십' 최종 라운드에서 이예원은 4타를 줄이며 최종합계 12언더파 204타로 2위 박현경을 3타 차로 제쳤다.\n\n시즌 첫 승이자 KLPGA 투어 역대 16번째 통산 10승 달성. 초반 수비적인 운영에서 버디를 계기로 공격 모드로 전환한 노련함이 빛났고, 이 우승으로 상금랭킹과 대상 포인트 선두로 올라서며 '봄의 여왕'다운 존재감을 다시 각인시켰다.",
+    "en": "Dominance from the opening bell and a landmark career milestone defined April on the KLPGA Tour. Across four consecutive KRW 1 billion tournaments—each awarding KRW 180 million to the champion—three players captured wire-to-wire crowns before Yewon Lee capped the month in style.\n\n## Back-to-Back Wire-to-Wire Openers\n\nAt the domestic season opener, The Siena Open 2026 in Yeoju, Jiwon Ko led after every round to finish at 13-under 275 (67-68-67-73), leaning on clutch par saves whenever challengers closed in.\n\nA week later at Golfzon County Seonsan in Gumi, Minsol Kim followed the exact same blueprint at the iM Financial Open 2026. Opening with a 66, she never relinquished top spot, posting 11-under 277 (66-71-69-71) for a wire-to-wire triumph and her third career title.\n\n## Min Sun7 Kim's Bogey-Free Masterclass\n\nHistory arrived in week three at Gaya Country Club in Gimhae during the 54-hole Nexen Saintnine Masters 2026. Combining towering length off the tee with surgical precision around the greens, Min Sun7 Kim marched to 16-under 200 without recording a single bogey all week—becoming just the third player in KLPGA history to achieve a 54-hole bogey-free wire-to-wire victory.\n\n## Yewon Lee Reaches Ten Career Titles\n\nApril closed in Chungju at the 2nd Deokshin EPC Championship, where Yewon Lee fired a final-round 4-under to finish at 12-under 204, three strokes clear of Hyunkyung Park.\n\nThe victory gave Lee her first title of 2026 and made her only the 16th player in KLPGA Tour history to reach ten career wins. Moving atop both the money list and Player of the Year standings, she once again confirmed why spring belongs to her."
+   },
+   "pull_quote": {
+    "ko": "빠르게 통산 10승을 달성하게 돼 기쁘다.",
+    "en": "I'm thrilled to reach ten career wins so quickly.",
+    "by": {
+     "ko": "이예원, 제2회 덕신EPC 챔피언십 우승 직후",
+     "en": "Yewon Lee, after winning the 2nd Deokshin EPC Championship"
+    }
+   },
+   "event_ids": [
+    "klpga-2026-the-siena-open",
+    "klpga-2026-im-financial-open",
+    "klpga-2026-nexen-saintnine-masters",
+    "klpga-2026-deokshin-epc-championship"
+   ],
+   "player_ids": [
+    "jiwon-ko",
+    "minsol-kim",
+    "min-sun-kim-7",
+    "yewon-lee"
+   ],
+   "charts": [
+    {
+     "type": "bar",
+     "title": {
+      "ko": "2026년 4월 KLPGA 투어 우승 스코어 비교",
+      "en": "April 2026 KLPGA Tour Winning Scores"
+     },
+     "unit": {
+      "ko": "언더파",
+      "en": "Under Par"
+     },
+     "labels": [
+      "더 시에나 오픈",
+      "iM금융오픈",
+      "넥센·세인트나인",
+      "덕신EPC"
+     ],
+     "series": [
+      {
+       "name": {
+        "ko": "우승 스코어",
+        "en": "Winning Score"
+       },
+       "values": [
+        -13,
+        -11,
+        -16,
+        -12
+       ]
+      }
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "outlet": "조선일보",
+     "title": "고지원, 더 시에나 오픈 2026 와이어 투 와이어 우승",
+     "date": "2026-04-06",
+     "url": "https://www.chosun.com/sports/golf/2026/04/06/RQVER7CLPRDQXIXOSYRCUFX32A/"
+    },
+    {
+     "outlet": "MHN스포츠",
+     "title": "김민솔, iM금융오픈 2026 우승",
+     "date": "2026-04-12",
+     "url": "https://mhnse.com/news/articleView.html?idxno=527571"
+    },
+    {
+     "outlet": "중앙일보",
+     "title": "김민선7, 넥센·세인트나인 마스터즈 2026 노보기 와이어 투 와이어 우승",
+     "date": "2026-04-19",
+     "url": "https://www.joongang.co.kr/article/25421400"
+    },
+    {
+     "outlet": "SBS뉴스",
+     "title": "이예원, 덕신EPC 챔피언십 우승으로 KLPGA 통산 10승 달성",
+     "date": "2026-04-26",
+     "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008533478"
+    }
+   ]
+  },
+  {
+   "id": "2026-04-industry-media",
+   "section": "industry",
+   "order": 7,
+   "tour": "PGA",
+   "title": {
+    "ko": "1,400만 명의 일요일: 마스터스 중계 시청률 11년 만의 반등이 던진 메시지",
+    "en": "Fourteen Million on Sunday: What the Masters' 11-Year Ratings Surge Tells Golf Media"
+   },
+   "dek": {
+    "ko": "로리 매킬로이와 스코티 셰플러의 오거스타 대결이 CBS 11년 최고 시청률과 파라마운트+ 역대 최고 스트리밍 기록을 동시에 끌어올렸다.",
+    "en": "Rory McIlroy's Sunday duel with Scottie Scheffler propelled CBS to its largest Masters audience since 2015 and delivered Paramount+ its biggest golf streaming day ever."
+   },
+   "byline": {
+    "ko": "페어웨이 편집부 · AI 작성",
+    "en": "Fairway Editors · AI-written"
+   },
+   "date": "2026-04-30",
+   "read_min": 2,
+   "hero": {
+    "src": "assets/img/2026-04/2026-04-industry-media.png",
+    "alt": {
+     "ko": "골프 코스 전경 위로 빛나는 방송 신호 파형과 중계 스크린을 형상화한 에디토리얼 일러스트",
+     "en": "Minimal editorial illustration of glowing broadcast signal waves sweeping across a green golf landscape"
+    },
+    "credit": {
+     "ko": "AI 생성 일러스트",
+     "en": "AI-generated illustration"
+    }
+   },
+   "body": {
+    "ko": "일요일 오후 오거스타 18번 홀을 향한 샷 하나에 미국 전역 2,005만 명의 시선이 꽂혔다. 2026 마스터스 최종 라운드 CBS 중계는 평균 시청자 1,399만 5,000명(약 1,400만 명)을 기록하며 전년 대비 8% 상승했고, 2015년 이후 11년 만에 최고치를 새로 썼다.\n\n## 전통 방송과 OTT의 동반 흥행\n\n반등은 일요일 하루에 그치지 않았다. 토요일 3라운드 CBS 시청자는 평균 811만 명으로 2019년 이후 최고 기록을 세웠고, 목·금요일 초반 라운드를 담당한 ESPN 역시 평균 310만 명을 모으며 전년보다 16% 증가했다. 수요일 파3 콘테스트마저 평균 95만 6,000명으로 전년 대비 52% 급증하며 주간 전체가 흥행했다.\n\n디지털 지표의 약진도 두드러졌다. 파라마운트+는 4월 12일 역대 단일일 최고 골프 스트리밍 시청 기록을 경신했다. 닐슨이 2026년부터 빅데이터와 패널을 결합한 새 측정 방식을 전면 적용한 구조적 요인이 일부 반영됐지만, 전년 대비 상승폭 자체가 뚜렷해 골프 콘텐츠의 흡인력을 입증하기에 충분했다.\n\n## 스타 서사가 중계권 시장의 해답이다\n\n이번 시청률 급등은 스포츠 미디어 업계에 분명한 시사점을 남겼다. 지난 몇 년간 투어 분열과 팬 피로감이 겹치며 골프 중계의 성장 정체가 우려됐으나, 세계 1위 스코티 셰플러와 디펜딩 챔피언 로리 매킬로이가 정면으로 부딪치는 '최고의 서사'가 만들어지자 전통 TV와 OTT 시청자가 동시에 응답했다.\n\n향후 2030년 이후 차기 중계권 협상을 바라보는 투어와 방송사들에게 4월 오거스타의 성적표는 강력한 근거 자료가 됐다. 라이브 스포츠 중계와 멀티뷰·스트리밍 결합이 만들어내는 프리미엄 광고 가치가 여전히 살아 있음을 2026년 4월이 숫자로 증명했다.",
+    "en": "When Rory McIlroy stepped onto Augusta's 18th fairway on Sunday afternoon, more than 20 million viewers were watching across the United States. CBS's final-round telecast of the 2026 Masters averaged 13.995 million viewers—an 8% year-over-year gain and the tournament's largest Sunday audience in eleven years.\n\n## Linear Television and Streaming Rise Together\n\nThe momentum ran all week. Saturday's third round on CBS averaged 8.11 million viewers, the highest since 2019, while ESPN's Thursday and Friday coverage climbed 16% to 3.1 million average viewers, its best Masters start since 2022. Even Wednesday's Par-3 Contest jumped 52% to 956,000 viewers.\n\nDigital platforms matched the linear surge. Paramount+ recorded its biggest single day of golf streaming in platform history on final-round Sunday. Although Nielsen's full adoption of its Big Data + Panel methodology provided a structural lift across live sports, the steep year-over-year gains underscored genuine audience demand.\n\n## Star Rivalries Remain Golf's Ultimate Broadcast Engine\n\nFor sports media executives who worried that tour fragmentation might permanently dampen ratings, April delivered a clear rebuttal. Put two generational stars—World No. 1 Scottie Scheffler and defending champion Rory McIlroy—into a tight back-nine duel, and both traditional television and streaming audiences show up in force.\n\nAs tours and networks look ahead toward the next decade of media rights negotiations, the 2026 Masters proved that marquee golf still commands appointment-viewing power and premium advertising reach across every screen."
+   },
+   "event_ids": [
+    "pga-2026-masters"
+   ],
+   "player_ids": [
+    "rory-mcilroy"
+   ],
+   "charts": [],
+   "sources": [
+    {
+     "outlet": "SportsPro",
+     "title": "The Masters 2026 CBS and ESPN Viewership Hits Multi-Year Highs",
+     "date": "2026-04-14",
+     "url": "https://www.sportspro.com/news/broadcast-ott/the-masters-rory-mcilroy-cbs-espn-viewership-april-2026/"
+    },
+    {
+     "outlet": "ESPN Press Room",
+     "title": "ESPN's Masters Tournament Coverage Averages 3.1 Million Viewers, Most-Watched Since 2022",
+     "date": "2026-04-13",
+     "url": "https://espnpressroom.com/press-release/espns-masters-tournament-coverage-averages-3-1-million-viewers-most-watched-since-2022/"
+    },
+    {
+     "outlet": "Front Office Sports",
+     "title": "Rory McIlroy Masters Repeat Powers Biggest CBS Sunday Audience Since 2015",
+     "date": "2026-04-14",
+     "url": "https://frontofficesports.com/rory-mcilroy-wins-cbs-masters-tiger-woods/"
+    }
+   ]
+  },
+  {
+   "id": "2026-04-industry-equipment",
+   "section": "industry",
+   "order": 8,
+   "title": {
+    "ko": "340cc의 역습: 캘러웨이 '퀀텀 미니 드라이버'가 보여준 2026 용품 시장의 변화",
+    "en": "The Rise of 340cc: Callaway's Quantum Mini Driver Signals a Shift in Top-of-the-Bag Strategy"
+   },
+   "dek": {
+    "ko": "4월 공개된 캘러웨이 퀀텀 미니 드라이버와 티타늄 페어웨이 우드. 투어 선수들의 실전 채택이 틈새 클럽을 주류 카테고리로 끌어올렸다.",
+    "en": "Unveiled in April with a multi-material Tri-Force Face and Step Sole, Callaway's Quantum Mini Driver reflects how tour adoption is turning a niche club into a mainstream staple."
+   },
+   "byline": {
+    "ko": "페어웨이 편집부 · AI 작성",
+    "en": "Fairway Editors · AI-written"
+   },
+   "date": "2026-04-30",
+   "read_min": 2,
+   "hero": {
+    "src": "assets/img/2026-04/2026-04-industry-equipment.png",
+    "alt": {
+     "ko": "다층 복합 소재 페이스 구조를 기하학적 선으로 표현한 현대적 골프 클럽 디자인 일러스트",
+     "en": "Minimal editorial illustration of a sleek modern golf clubhead silhouette with geometric layered material contours"
+    },
+    "credit": {
+     "ko": "AI 생성 일러스트",
+     "en": "AI-generated illustration"
+    }
+   },
+   "body": {
+    "ko": "460cc 드라이버와 3번 우드 사이의 빈틈이 2026년 봄 골프용품 시장에서 가장 뜨거운 격전지로 떠올랐다. 캘러웨이골프는 4월 15일 '퀀텀 미니 드라이버'와 '퀀텀 Ti 페어웨이 우드'를 공식 발표하고 4월 말 글로벌 판매에 돌입하며 미니 드라이버 경쟁에 본격 가세했다.\n\n## 복합 페이스와 스텝 솔, 티샷과 페어웨이를 동시에\n\n퀀텀 미니 드라이버의 헤드 체적은 340cc로, 주요 제조사 미니 드라이버 가운데서도 넉넉한 관용성을 지향한다. 핵심은 초박형 티타늄·폴리메시·카본파이버를 겹쳐 설계한 '트라이포스 페이스(Tri-Force Face)'다. AI 페이스 설계와 결합해 중심을 벗어난 타격에서도 볼 스피드와 스핀 편차를 줄이는 데 초점을 맞췄다.\n\n바닥면에는 페어웨이 우드 라인에서 검증된 '스텝 솔(Step Sole)'을 적용해 지면 마찰 면적을 줄였다. 티샷 전용에 가까웠던 기존 미니 드라이버의 한계를 넘어 페어웨이 위에서도 부담 없이 공을 띄울 수 있게 한 설계다. 11.5도와 13.5도 두 가지 로프트에 전후 무게추 조절과 옵티핏 호젤을 갖췄고, 북미 기준 권장 소비자가는 549.99달러로 책정됐다.\n\n## 틈새 장비에서 실전 전략 클럽으로\n\n이 제품이 주목받는 배경에는 투어 현장의 변화가 자리한다. 저스틴 로즈와 이민우 등 정상급 선수들이 좁은 페어웨이나 맞바람 홀에서 정확도와 탄도 제어를 위해 미니 드라이버를 적극 기용하면서, 아마추어 골퍼 사이에서도 '티샷 안정성을 높이는 두 번째 드라이버' 수요가 커졌다.\n\n단순한 최대 비거리 경쟁을 넘어 코스 공략과 관용성, 정교한 클럽 구성(갭핑)을 중시하는 흐름 속에서 4월 캘러웨이의 신제품 출시는 미니 드라이버가 일시적 유행이 아닌 정규 클럽 카테고리로 정착했음을 보여줬다.",
+    "en": "The gap between a 460cc driver and a traditional 3-wood has become one of golf equipment's most contested spaces. On April 15, Callaway Golf stepped firmly into that battleground by unveiling its Quantum Mini Driver and Quantum Ti Fairway Woods ahead of a late-April retail launch.\n\n## Built for Both the Tee Box and the Fairway\n\nAt 340cc, the Quantum Mini Driver sits among the largest, most forgiving compact drivers from a major manufacturer. Its centerpiece is Callaway's Tri-Force Face, layering ultra-thin titanium, poly mesh, and carbon fiber with AI-tuned geometry to preserve ball speed and consistent spin on off-center strikes.\n\nEqually notable is the Step Sole borrowed from Callaway's fairway wood lineup, which trims turf contact so players can comfortably hit the club off the deck rather than treating it solely as a tee-only weapon. Offered in 11.5° and 13.5° lofts with front-to-back movable weighting and an OptiFit hosel, it enters retail at $549.99.\n\n## From Niche Experiment to Strategic Mainstay\n\nThe product's buzz reflects shifting habits at the highest levels of the game. With tour stars such as Justin Rose and Min Woo Lee gaming compact drivers through demanding spring venues to control flight and find tight fairways, amateur golfers have increasingly embraced the idea of a higher-accuracy tee alternative.\n\nAs the 2026 equipment market prioritizes real-world forgiveness and smarter top-of-the-bag gapping over sheer distance claims, Callaway's April rollout confirms that the mini driver has graduated from novelty into a permanent gear category."
+   },
+   "event_ids": [],
+   "player_ids": [],
+   "charts": [],
+   "sources": [
+    {
+     "outlet": "Callaway Golf",
+     "title": "Callaway Golf Announces Quantum Mini Driver and Ti Fairway Woods",
+     "date": "2026-04-15",
+     "url": "https://www.callawaygolf.com/press/callaway-golf-announces-quantum-mini-driver-and-ti-fairway-woods"
+    },
+    {
+     "outlet": "Golfalot",
+     "title": "Callaway Add Mini Driver to Quantum Lineup",
+     "date": "2026-04-15",
+     "url": "https://golfalot.com/brand/callaway/callaway-add-mini-driver-to-quantum-lineup"
+    },
+    {
+     "outlet": "MyGolfSpy",
+     "title": "Is the Callaway Quantum Mini Driver the One You've Been Waiting For?",
+     "date": "2026-04-15",
+     "url": "https://mygolfspy.com/news-opinion/is-the-callaway-quantum-mini-driver-the-one-youve-been-waiting-for/"
+    }
+   ]
+  },
+  {
+   "id": "2026-04-industry-sponsorship",
+   "section": "industry",
+   "order": 9,
+   "tour": "KPGA",
+   "title": {
+    "ko": "빈자리 채운 새 동행: KPGA 2부 투어, '데이비드골프 투어'로 새 출발",
+    "en": "Filling a Vital Gap: David Golf Steps In as Title Sponsor of KPGA's Second-Tier Tour"
+   },
+   "dek": {
+    "ko": "한국프로골프투어(KPGT)와 데이비드골프가 4월 21일 타이틀 스폰서 협약을 체결하며 남자 골프 육성 무대의 상업적 기반을 보강했다.",
+    "en": "KPGT and club maker David Golf signed a title sponsorship deal on April 21, renaming Korea's developmental men's circuit and shoring up its commercial foundation."
+   },
+   "byline": {
+    "ko": "페어웨이 편집부 · AI 작성",
+    "en": "Fairway Editors · AI-written"
+   },
+   "date": "2026-04-30",
+   "read_min": 2,
+   "hero": {
+    "src": "assets/img/2026-04/2026-04-industry-sponsorship.png",
+    "alt": {
+     "ko": "두 개의 기하학적 골프 페어웨이 선이 하나의 트로피 실루엣으로 합쳐지는 파트너십 상징 일러스트",
+     "en": "Minimal editorial illustration of two intersecting emerald fairway ribbons forming an abstract trophy silhouette"
+    },
+    "credit": {
+     "ko": "AI 생성 일러스트",
+     "en": "AI-generated illustration"
+    }
+   },
+   "body": {
+    "ko": "정규 투어가 개막 열기로 달아오르던 4월 21일, 경기도 성남시 KPGA 빌딩에서는 한국 남자 골프의 허리를 떠받치는 중요한 협약이 성사됐다. 한국프로골프투어(KPGT)와 국내 하이브리드 클럽 전문 브랜드 데이비드골프가 KPGA 2부 투어 타이틀 스폰서 조인식을 열고 새 파트너십을 공식 발표한 것이다.\n\n## 공석이던 2부 투어 타이틀 스폰서 확정\n\n이번 계약에 따라 기존 'KPGA 챌린지투어'로 불리던 2부 투어는 2026시즌 공식 명칭을 '2026 KPGA 데이비드골프 투어'로 새롭게 달고 운영된다. 새 타이틀은 5월 김천포도CC에서 열리는 6회 대회부터 현장에 적용될 예정이다.\n\n경기 침체와 마케팅 예산 축소 분위기 속에서 2부 투어의 타이틀 스폰서 자리는 그동안 공석으로 남아 있었다. 정규 투어(1부)에 비해 중계 노출이 제한적인 육성 투어 특성상 후원사 유치가 쉽지 않은 현실에서, 국내 골프용품 전문 기업이 시즌 도중 직접 타이틀 파트너로 나섰다는 점은 업계 안팎에서 반가운 신호로 받아들여졌다.\n\n## 남자 골프 화수분 지키는 스폰서십의 가치\n\n2부 투어는 신예 선수들이 1부 정규 투어 시드를 향해 경쟁하고, 부상이나 슬럼프를 겪은 선수들이 재기를 준비하는 필수 무대다. 4월 우리금융 챔피언십에서 생애 첫 승을 거둔 최찬처럼 하부 투어와 1부를 오가며 성장하는 선수층이 두터워야 정규 투어의 흥행도 지속될 수 있다.\n\n데이비드골프는 투어 전체 네이밍 노출을 통해 실전 지향적 브랜드 신뢰도를 높이고, KPGT는 안정적인 대회 운영 동력을 확보하는 상생 구조를 마련했다. 외형 확장보다 내실과 생태계 안정에 무게를 둔 2026 KPGA의 기조를 잘 보여주는 4월의 비즈니스 성과다.",
+    "en": "Even as Korea's flagship men's tour opened in mid-April, an equally consequential business milestone unfolded at the KPGA Building in Seongnam on April 21. Korea Professional Golf Tour (KPGT) and domestic club brand David Golf formally signed a title sponsorship agreement for KPGA's second-tier developmental circuit.\n\n## Ending a Title Sponsor Vacancy\n\nUnder the agreement, the former KPGA Challenge Tour takes on a new identity as the 2026 KPGA David Golf Tour, with the branding debuting at its sixth event in May. Filling a title slot that had remained vacant amid tighter corporate marketing budgets represents a welcome commercial boost for Korean men's golf.\n\nSecuring naming sponsors for developmental circuits is notoriously difficult because broadcast reach trails the top flight. Having a specialized domestic equipment brand step forward mid-season sends an encouraging signal about grassroots investment in the sport.\n\n## Sustaining the Pipeline to the Main Tour\n\nA healthy second-tier tour is the lifeblood of any national golf ecosystem, providing both an proving ground for rising rookies and a comeback path for veterans rebuilding form. Without stable developmental tournaments, the depth powering 1st-tier breakthroughs—like Chan Choi's April win—quickly erodes.\n\nFor David Golf, tour-wide naming rights build authentic performance credibility among serious players; for KPGT, the partnership reinforces its 2026 priority of structural stability over unchecked expansion."
+   },
+   "event_ids": [
+    "kpga-2026-woori-financial-championship"
+   ],
+   "player_ids": [
+    "chan-choi"
+   ],
+   "charts": [],
+   "sources": [
+    {
+     "outlet": "헤럴드경제",
+     "title": "KPGT·데이비드골프, 2026 KPGA 데이비드골프 투어 타이틀 스폰서 조인식",
+     "date": "2026-04-21",
+     "url": "https://biz.heraldcorp.com/article/10722196"
+    },
+    {
+     "outlet": "더골프타임즈",
+     "title": "KPGA 2부투어, '2026 KPGA 데이비드골프 투어'로 새 출발",
+     "date": "2026-04-21",
+     "url": "https://www.thegolftimes.co.kr/news/articleView.html?idxno=80896"
+    }
+   ]
+  },
+  {
+   "id": "2026-04-industry-screen",
+   "section": "industry",
+   "order": 10,
+   "title": {
+    "ko": "NFL 스타디움에 들어선 K-스크린골프: 골프존, 마이애미 돌핀스와 손잡다",
+    "en": "K-Screen Golf Enters an NFL Stadium: Golfzon Partners With the Miami Dolphins"
+   },
+   "dek": {
+    "ko": "골프존이 4월 23일 NFL 마이애미 돌핀스 공식 골프 시뮬레이터 파트너십을 체결하고 하드록 스타디움에 투비전NX 체험 공간을 구축한다.",
+    "en": "Announced April 23, Golfzon's multi-year agreement with the Miami Dolphins puts TwoVisionNX simulators inside Hard Rock Stadium, accelerating Korean golf tech's U.S. push."
+   },
+   "byline": {
+    "ko": "페어웨이 편집부 · AI 작성",
+    "en": "Fairway Editors · AI-written"
+   },
+   "date": "2026-04-30",
+   "read_min": 2,
+   "hero": {
+    "src": "assets/img/2026-04/2026-04-industry-screen.png",
+    "alt": {
+     "ko": "대형 스포츠 스타디움 아치 아래 빛나는 실내 골프 시뮬레이터 스크린과 스윙 궤적을 그린 에디토리얼 일러스트",
+     "en": "Minimal editorial illustration of an illuminated indoor golf simulator bay nestled beneath a stylized modern stadium arch"
+    },
+    "credit": {
+     "ko": "AI 생성 일러스트",
+     "en": "AI-generated illustration"
+    }
+   },
+   "body": {
+    "ko": "미식축구 팬들이 경기 전후로 열광하는 플로리다 하드록 스타디움 한복판에 한국산 스크린골프 시뮬레이터가 들어선다. 골프존은 4월 23일 미국 프로풋볼(NFL) 명문 구단 마이애미 돌핀스와 다년 전략적 파트너십을 체결하고 구단의 '공식 골프 시뮬레이터(Official Golf Simulator)'로 선정됐다고 발표했다.\n\n## 하드록 스타디움에 구축되는 투비전NX 체험 공간\n\n이번 계약은 단순한 경기장 광고판 노출을 넘어 현장 체험형 스포츠 엔터테인먼트로 설계됐다. 마이애미 돌핀스 홈경기마다 팬들이 경기 전후로 직접 스윙을 즐길 수 있는 전용 '골프존 쇼룸(GOLFZON Showroom)'이 운영되며, 최신 시뮬레이터 시스템인 '투비전NX(TwoVisionNX)'와 대형 비디오 디스플레이가 설치된다.\n\n이와 별도로 스타디움 내 프리미엄 호스피탈리티 구역인 '렉서스 사이드라인 클럽(Lexus Sideline Club)'에도 전용 시뮬레이터 체험 공간이 마련되고, 홈경기 전광판 광고와 구단 공동 프로모션이 연중 이어진다. NFL 관중이라는 거대한 주류 스포츠 팬층을 상대로 실내 골프의 진입 장벽을 자연스럽게 낮추는 접점을 확보한 셈이다.\n\n## 국내 정체 넘어 북미 오프코스 시장 정조준\n\n이번 파트너십은 한국 스크린골프 산업의 방향 전환을 상징한다. 국내 시장이 코로나19 특수 이후 성숙기에 접어들며 성장 속도가 완만해진 가운데, 미국에서는 실내 시뮬레이터·엔터테인먼트 중심의 '오프코스(Off-course) 골프' 인구가 빠르게 늘고 있다.\n\n프로 스포츠 구단의 홈구장과 결합해 브랜드 인지도와 B2B·B2C 체험 수요를 동시에 끌어올리는 전략은 한국 골프 테크 기업이 글로벌 주류 스포츠 시장으로 영토를 넓히는 대표적 사례로 주목된다.",
+    "en": "Inside Florida's Hard Rock Stadium—better known for Sunday football roars—South Korean golf technology is claiming prime gameday real estate. On April 23, Golfzon announced a multi-year strategic partnership making it the Official Golf Simulator of the NFL's Miami Dolphins.\n\n## Bringing TwoVisionNX to NFL Gamedays\n\nRather than stopping at static stadium signage, the partnership centers on hands-on fan engagement. At Dolphins home games, supporters will be able to visit a dedicated pregame and postgame Golfzon Showroom equipped with TwoVisionNX simulators and large-format video screens.\n\nA second activation inside the stadium's upscale Lexus Sideline Club targets premium hospitality guests, complemented by pregame videoboard commercials and year-round brand promotions. By meeting mainstream football fans where they already gather, Golfzon turns an NFL venue into a high-visibility showcase for indoor golf.\n\n## Targeting North America's Off-Course Boom\n\nThe deal highlights a broader strategic pivot for Korea's screen-golf pioneers. While domestic room counts have matured following the post-pandemic surge, off-course golf participation and simulator lounges continue to expand rapidly across North America.\n\nAligning directly with an iconic NFL franchise allows Golfzon to build consumer familiarity and commercial credibility simultaneously—marking one of April's clearest examples of Korean sports tech moving into the U.S. mainstream."
+   },
+   "event_ids": [],
+   "player_ids": [],
+   "charts": [],
+   "sources": [
+    {
+     "outlet": "Business Wire",
+     "title": "GOLFZON Forms New Strategic Partnership with the Miami Dolphins",
+     "date": "2026-04-23",
+     "url": "https://www.businesswire.com/news/home/20260423143864/en/GOLFZON-Forms-New-Strategic-Partnership-with-the-Miami-Dolphins"
+    },
+    {
+     "outlet": "GOLFZON",
+     "title": "GOLFZON Forms New Strategic Partnership With the Miami Dolphins",
+     "date": "2026-04-23",
+     "url": "https://www.golfzongolf.com/news/golfzon-forms-new-strategic-partnership-miami-dolphins"
+    }
+   ]
+  },
+  {
+   "id": "2026-04-player",
+   "section": "player",
+   "order": 11,
+   "tour": "PGA",
+   "title": {
+    "ko": "이달의 선수: 맷 피츠패트릭, 2주 연속 정상과 형제의 꿈을 이루다",
+    "en": "Player of the Month: Matt Fitzpatrick's Unforgettable April Double"
+   },
+   "dek": {
+    "ko": "RBC 헤리티지 연장전에서 세계 1위 셰플러를 꺾고 커리어 최고 세계 3위에 오른 데 이어, 일주일 뒤 동생 알렉스와 취리히 클래식 우승까지 합작했다.",
+    "en": "Fresh off beating World No. 1 Scottie Scheffler in a playoff at Harbour Town to reach a career-high No. 3 ranking, Matt Fitzpatrick teamed with younger brother Alex to win in New Orleans."
+   },
+   "byline": {
+    "ko": "페어웨이 편집부 · AI 작성",
+    "en": "Fairway Editors · AI-written"
+   },
+   "date": "2026-04-30",
+   "read_min": 2,
+   "hero": {
+    "src": "assets/img/2026-04/2026-04-player.png",
+    "alt": {
+     "ko": "해안 바람을 가르는 아이언 샷 궤적과 두 개의 황금 트로피 실루엣을 표현한 에디토리얼 일러스트",
+     "en": "Minimal editorial illustration of a crisp iron shot cutting through coastal wind above two stylized golden trophy silhouettes"
+    },
+    "credit": {
+     "ko": "AI 생성 일러스트",
+     "en": "AI-generated illustration"
+    }
+   },
+   "body": {
+    "ko": "2026년 4월 세계 골프계에서 가장 뜨거운 2주를 보낸 선수를 꼽으라면 이견이 없다. 잉글랜드의 맷 피츠패트릭은 개인전과 팀전을 연달아 제패하며 4월 한 달 동안 두 개의 PGA 투어 우승 트로피를 수집한 유일한 선수가 됐다.\n\n## 세계 1위를 꺾은 205야드 4번 아이언\n\n시작은 4월 19일 사우스캐롤라이나 하버 타운 골프 링크스였다. RBC 헤리티지 최종 라운드 18번 홀에서 보기를 범하며 스코티 셰플러와 18언더파 266타 동타를 허용했을 때만 해도 분위기는 추격자에게 기우는 듯했다.\n\n그러나 18번 홀에서 치러진 연장 1차전에서 피츠패트릭은 흔들리지 않았다. 강한 해풍이 부는 가운데 205야드 거리에서 날린 4번 아이언 샷을 핀 13피트에 정확히 떨어뜨린 뒤 버디 퍼트를 집어넣으며 승부를 끝냈다. 시그니처 이벤트 우승 상금 360만 달러와 함께 공식 세계 골프 랭킹(OWGR) 개인 최고 순위인 3위로 올라선 순간이었다.\n\n## 동생에게 PGA 투어 시드를 선물한 72번 홀 벙커 샷\n\n일주일 뒤 뉴올리언스에서 열린 취리히 클래식에서는 개인의 영광을 넘어 가족의 드라마를 썼다. 동생 알렉스 피츠패트릭과 한 팀을 이룬 맷은 3라운드 포볼에서 대회 신기록인 15언더파 57타를 몰아치며 선두로 치고 나갔다.\n\n일요일 포섬 최종 72번 홀에서 맷은 35야드 벙커 샷을 홀 1피트 옆에 붙였고, 동생 알렉스가 침착하게 버디 퍼트를 마무리하며 최종합계 31언더파 257타 1타 차 우승을 완성했다. 취리히 클래식 사상 첫 형제 우승이자, 동생 알렉스에게 2년 PGA 투어 풀 시드를 안겨준 인생의 장면이었다. 두 주 동안 개인전 승부욕과 형제애를 모두 증명한 맷 피츠패트릭은 2026년 4월의 얼굴로 손색이 없었다.",
+    "en": "In a month packed with major champions, nobody owned April quite like Matt Fitzpatrick. Across two unforgettable weeks in South Carolina and Louisiana, the Englishman became the only player on golf's major tours to collect back-to-back titles—one in solo sudden death, the other beside his younger brother.\n\n## A Statement Iron Against the World No. 1\n\nThe run began on April 19 at Harbour Town Golf Links. After a costly bogey on the 72nd hole pulled Scottie Scheffler level at 18-under 266 in the RBC Heritage, momentum seemed to favor the surging World No. 1.\n\nFitzpatrick answered immediately on the first playoff hole. Facing 205 yards into a stiff coastal breeze on the 18th, he flushed a 4-iron to 13 feet and rolled in the winning birdie putt. The $3.6 million Signature Event victory delivered his second tartan jacket and vaulted him to a career-high No. 3 in the Official World Golf Ranking.\n\n## The Bunker Shot That Changed a Brother's Career\n\nSeven days later at TPC Louisiana, Fitzpatrick turned personal form into family history. Teaming with younger brother Alex at the Zurich Classic of New Orleans, the pair blazed a tournament-record 57 in Saturday's four-ball before digging deep during Sunday's alternate-shot finale.\n\nOn the par-5 72nd hole, Matt splashed a sublime 35-yard bunker shot to within a foot, setting up Alex for a walk-in birdie at 31-under 257. Becoming the first brothers ever to win the event, they split $2,745,500—and secured Alex a life-changing two-year PGA TOUR exemption. For sheer nerve and heart, Matt Fitzpatrick stood tall as April's defining player."
+   },
+   "pull_quote": {
+    "ko": "동생과 함께 PGA 투어 팀 대회에서 우승하다니, 이보다 더 좋은 순간이 있을지 모르겠다.",
+    "en": "To win a team event on the PGA Tour with my brother — I don't know if it gets better than that.",
+    "by": {
+     "ko": "맷 피츠패트릭, 2026 취리히 클래식 우승 직후",
+     "en": "Matt Fitzpatrick, after winning the 2026 Zurich Classic"
+    }
+   },
+   "event_ids": [
+    "pga-2026-rbc-heritage",
+    "pga-2026-zurich-classic"
+   ],
+   "player_ids": [
+    "matt-fitzpatrick",
+    "alex-fitzpatrick"
+   ],
+   "charts": [],
+   "sources": [
+    {
+     "outlet": "DP World Tour",
+     "title": "Matt Fitzpatrick Takes Down Scottie Scheffler for RBC Heritage Win",
+     "date": "2026-04-20",
+     "url": "https://www.europeantour.com/dpworld-tour/news/articles/detail/matt-fitzpatrick-takes-down-scottie-scheffler-for-rbc-heritage-win/"
+    },
+    {
+     "outlet": "FOX Sports Australia",
+     "title": "World No. 3 Matt Fitzpatrick Gives Brother Life-Changing Victory in Emotional Zurich Classic",
+     "date": "2026-04-27",
+     "url": "https://www.foxsports.com.au/en-AU/news/golf/as-good-as-it-gets-world-no3-gives-brother-life-changing-victory-in-emotional-pga-scenes/cwq1fz8s923pv4rlacej5cn9v"
+    },
+    {
+     "outlet": "NBC Sports",
+     "title": "2026 RBC Heritage Payout, Prize Money Breakdown and Full Earnings Table",
+     "date": "2026-04-19",
+     "url": "https://www.nbcsports.com/golf/news/2026-rbc-heritage-payout-prize-money-breakdown-and-full-earnings-table-scottie-scheffler-matt-fitzpatrick"
+    }
+   ]
+  },
+  {
+   "id": "2026-04-numbers",
+   "section": "numbers",
+   "order": 12,
+   "title": {
+    "ko": "숫자로 보는 4월",
+    "en": "April by the Numbers"
+   },
+   "dek": {
+    "ko": "4개 정규 투어 13개 대회가 남긴 상금, 스코어, 연장전, 와이어 투 와이어 기록을 핵심 수치 7개로 압축했다.",
+    "en": "Seven verified figures that sum up thirteen April tournaments across the PGA, LPGA, KPGA, and KLPGA Tours."
+   },
+   "byline": {
+    "ko": "페어웨이 편집부 · AI 작성",
+    "en": "Fairway Editors · AI-written"
+   },
+   "date": "2026-04-30",
+   "read_min": 1,
+   "hero": {
+    "src": "assets/img/2026-04/2026-04-numbers.png",
+    "alt": {
+     "ko": "스코어보드 격자와 상승하는 미니멀 그래프 곡선을 에메랄드와 골드 톤으로 구성한 데이터 일러스트",
+     "en": "Minimal data-inspired editorial illustration featuring geometric scoreboard lines and rising emerald-and-gold arcs"
+    },
+    "credit": {
+     "ko": "AI 생성 일러스트",
+     "en": "AI-generated illustration"
+    }
+   },
+   "body": {
+    "ko": "2026년 4월 한 달간 PGA·LPGA·KPGA·KLPGA 네 개 투어에서는 총 13개 정규 대회가 열려 13명의 우승자(팀 대회 공동 우승 포함)가 탄생했다. 미국 투어 7개 대회 총상금은 7,955만 달러, 한국 투어 6개 대회 총상금은 65억 원에 달했다.\n\n남녀 메이저 2개 대회를 포함해 5차례 와이어 투 와이어 우승이 팬들을 사로잡았다. 개인전 최저 언더파는 KPGA 개막전 이상엽의 23언더파 265타, 4월 최다승은 2주 연속 우승을 차지한 맷 피츠패트릭이었다.",
+    "en": "Across April 2026, thirteen verified regular-tour events unfolded across the PGA, LPGA, KPGA, and KLPGA Tours, crowning thirteen champions including co-winners at New Orleans. Combined purses reached $79.55 million across seven U.S. tour events and KRW 6.5 billion across six Korean tournaments.\n\nAlongside two major championships, fans witnessed five wire-to-wire victories. Sangyeop Lee posted the month's lowest individual winning score at 23-under 265, while Matt Fitzpatrick paced all players with two victories in back-to-back weeks."
+   },
+   "event_ids": [
+    "pga-2026-masters",
+    "lpga-2026-chevron-championship",
+    "kpga-2026-db-promy-open",
+    "pga-2026-zurich-classic"
+   ],
+   "player_ids": [
+    "rory-mcilroy",
+    "nelly-korda",
+    "matt-fitzpatrick",
+    "sangyeop-lee"
+   ],
+   "charts": [],
+   "stats": [
+    {
+     "value": "13",
+     "label": {
+      "ko": "4월 4대 투어 정규 대회 (PGA 4 · LPGA 3 · KPGA 2 · KLPGA 4)",
+      "en": "Verified April Events (PGA 4 · LPGA 3 · KPGA 2 · KLPGA 4)"
+     }
+    },
+    {
+     "value": "2",
+     "label": {
+      "ko": "남녀 시즌 첫 메이저 (마스터스 · 셰브론 챔피언십)",
+      "en": "Opening Majors (The Masters & Chevron Championship)"
+     }
+    },
+    {
+     "value": "$79.55M",
+     "label": {
+      "ko": "PGA·LPGA 4월 7개 대회 총상금 합계",
+      "en": "Combined April Purse Across 7 PGA & LPGA Events"
+     }
+    },
+    {
+     "value": "65억 원",
+     "label": {
+      "ko": "KPGA·KLPGA 4월 6개 대회 총상금 합계",
+      "en": "Combined April Purse Across 6 KPGA & KLPGA Events (KRW 6.5B)"
+     }
+    },
+    {
+     "value": "-23 (265)",
+     "label": {
+      "ko": "개인전 최저 스코어 (이상엽, DB손해보험 프로미 오픈)",
+      "en": "Lowest Individual Winning Score (Sangyeop Lee, KPGA)"
+     }
+    },
+    {
+     "value": "5회",
+     "label": {
+      "ko": "와이어 투 와이어 우승 (LPGA 2 · KLPGA 3)",
+      "en": "Wire-to-Wire Victories (2 LPGA · 3 KLPGA)"
+     }
+    },
+    {
+     "value": "2승",
+     "label": {
+      "ko": "4월 최다승 (맷 피츠패트릭, RBC 헤리티지 · 취리히 클래식)",
+      "en": "Most April Wins (Matt Fitzpatrick — 2 in Back-to-Back Weeks)"
+     }
+    }
+   ],
+   "sources": [
+    {
+     "outlet": "PGA TOUR",
+     "title": "2026 Masters Tournament Purse & Payouts Breakdown",
+     "date": "2026-04-12",
+     "url": "https://www.pgatour.com/article/news/betting-dfs/2026/04/12/prize-money-purse-payouts-breakdown-fund-masters-2026-augusta-national-rory-mcilroy-scottie-scheffler"
+    },
+    {
+     "outlet": "LPGA",
+     "title": "Nelly Korda Wins Second Chevron Championship With Dominant 18-Under Performance",
+     "date": "2026-04-26",
+     "url": "https://www.lpga.com/news/2026/nelly-korda-wins-second-chevron-championship-with-dominant-18-under-performance-in-houston"
+    },
+    {
+     "outlet": "조선일보",
+     "title": "이상엽, 제21회 DB손해보험 프로미 오픈 우승",
+     "date": "2026-04-19",
+     "url": "https://www.chosun.com/sports/sports_general/2026/04/19/GAYDIZRYGY3GEMRTMIYDINRVGM/"
+    }
+   ]
+  }
+ ]
+}

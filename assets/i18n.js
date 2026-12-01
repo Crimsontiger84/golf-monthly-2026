@@ -4,6 +4,9 @@
 (function (global) {
   'use strict';
 
+  const MONTH_SHORT_EN = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'];
+  const MONTH_LONG_EN = ['January', 'February', 'March', 'April', 'May', 'June', 'July', 'August', 'September', 'October', 'November', 'December'];
+
   const STRINGS = {
     ko: {
       pageTitle: '페어웨이 2026 — 골프 월간 웹진',
@@ -19,12 +22,17 @@
       allTours: '전체',
       inProgress: '진행 중',
       plannedTooltip: '발행 예정',
-      coverKicker: '이달의 표지 스토리',
+      coverKicker: '커버 스토리',
       majorBadge: '메이저',
       eventsTitle: '이달의 대회 및 우승자',
+      resultsTitle: '이달의 결과',
+      resultsExpand: '펼쳐 보기',
+      resultsCollapse: '접기',
       issuesTitle: '이달의 골프 산업 이슈',
+      tocTitle: '이번 호 목차',
       noEvents: '선택한 투어에 해당하는 검증된 대회가 없습니다.',
       noIssues: '등록된 산업 이슈가 없습니다.',
+      noArticlesFilter: '선택한 투어 조건에 해당하는 목차 기사가 없습니다.',
       scoreLabel: '우승 스코어',
       purseLabel: '총상금',
       prizeLabel: '우승 상금',
@@ -32,12 +40,26 @@
       sourceLabel: '출처',
       sourcesPrefix: '출처',
       eventsCount: (n) => `${n}개 대회`,
+      articlesCount: (n) => `${n}편`,
+      readMin: (n) => `${n}분 읽기`,
+      readStoryCta: '커버 스토리 읽기 →',
       monthIssue: (y, m) => `${y}년 ${m}월호`,
       monthChip: (m) => `${m}월`,
       backBtn: '← 뒤로가기',
+      backToIssue: (y, m) => `← ${y}년 ${m}월호 목차`,
+      articleNotFound: '해당 기사를 찾을 수 없습니다.',
+      resultsBoxTitle: '관련 대회 결과',
+      relatedPlayersTitle: '기사 속 주요 선수',
+      sourcesCardTitle: '참고 기사 및 공식 출처',
+      moreArticlesTitle: '이번 호 다른 기사',
+      prevArticle: '이전 기사',
+      nextArticle: '다음 기사',
+      statsSectionTitle: '이달의 핵심 숫자',
       playerNotFound: '해당 선수 정보를 찾을 수 없습니다.',
       playerWinsTitle: '2026 시즌 우승 기록',
       playerNoWins: '공개된 2026년 월간호 기준 우승 기록이 없습니다.',
+      playerRelatedArticles: '관련 기사',
+      playerNoArticles: '연결된 매거진 기사가 아직 없습니다.',
       playerToursLabel: '활동 투어',
       playerCountryLabel: '국적',
       playerAliasesLabel: '다른 표기',
@@ -47,6 +69,18 @@
       coWinTag: '팀 공동 우승',
       footer: '비공식 팬 웹진 · 기록 출처는 각 카드의 링크 참조 · 선수 사진·투어 로고 미사용',
       loadError: '데이터를 불러오는 중 오류가 발생했습니다.',
+      sections: {
+        cover: '커버 스토리',
+        editor: '에디터 노트',
+        tour: '투어 리포트',
+        industry: '인더스트리',
+        player: '이달의 선수',
+        numbers: '숫자로 보는 이달',
+      },
+      sectionGroupTitle: (sec, month) => {
+        if (sec === 'numbers') return `숫자로 보는 ${month}월`;
+        return STRINGS.ko.sections[sec] || sec;
+      },
       categories: {
         equipment: '용품',
         media: '중계',
@@ -91,12 +125,17 @@
       allTours: 'All',
       inProgress: 'In Progress',
       plannedTooltip: 'Planned',
-      coverKicker: 'Cover Story of the Month',
+      coverKicker: 'Cover Story',
       majorBadge: 'MAJOR',
       eventsTitle: 'Tournaments & Winners',
+      resultsTitle: 'Monthly Results',
+      resultsExpand: 'Show Results',
+      resultsCollapse: 'Hide',
       issuesTitle: 'Golf Industry Issues',
+      tocTitle: 'In This Issue',
       noEvents: 'No verified tournaments match the selected tour.',
       noIssues: 'No industry issues published for this month.',
+      noArticlesFilter: 'No stories in the table of contents match this tour filter.',
       scoreLabel: 'Score',
       purseLabel: 'Purse',
       prizeLabel: 'Winner Prize',
@@ -104,12 +143,26 @@
       sourceLabel: 'Source',
       sourcesPrefix: 'Source',
       eventsCount: (n) => `${n} Event${n === 1 ? '' : 's'}`,
+      articlesCount: (n) => `${n} Stor${n === 1 ? 'y' : 'ies'}`,
+      readMin: (n) => `${n} min read`,
+      readStoryCta: 'Read Cover Story →',
       monthIssue: (y, m) => `${MONTH_LONG_EN[m - 1]} ${y}`,
       monthChip: (m) => MONTH_SHORT_EN[m - 1],
       backBtn: '← Back',
+      backToIssue: (y, m) => `← ${MONTH_LONG_EN[m - 1]} ${y} Issue`,
+      articleNotFound: 'Article not found.',
+      resultsBoxTitle: 'Tournament Results',
+      relatedPlayersTitle: 'Featured Players',
+      sourcesCardTitle: 'Reference Articles & Official Sources',
+      moreArticlesTitle: 'More in This Issue',
+      prevArticle: 'Previous Story',
+      nextArticle: 'Next Story',
+      statsSectionTitle: 'Key Figures of the Month',
       playerNotFound: 'Player profile not found.',
       playerWinsTitle: '2026 Season Wins',
       playerNoWins: 'No wins recorded in published 2026 issues yet.',
+      playerRelatedArticles: 'Related Articles',
+      playerNoArticles: 'No linked magazine articles yet.',
       playerToursLabel: 'Tours',
       playerCountryLabel: 'Country',
       playerAliasesLabel: 'Also listed as',
@@ -119,6 +172,18 @@
       coWinTag: 'Team Co-Win',
       footer: 'Unofficial fan webzine · See card links for official record sources · No player photos or tour logos used',
       loadError: 'Failed to load webzine data.',
+      sections: {
+        cover: 'Cover Story',
+        editor: "Editor's Note",
+        tour: 'Tour Reports',
+        industry: 'Industry',
+        player: 'Player of the Month',
+        numbers: 'By the Numbers',
+      },
+      sectionGroupTitle: (sec, month) => {
+        if (sec === 'numbers') return `${MONTH_LONG_EN[month - 1] || 'Month'} by the Numbers`;
+        return STRINGS.en.sections[sec] || sec;
+      },
       categories: {
         equipment: 'Equipment',
         media: 'Broadcast',
@@ -150,9 +215,6 @@
       },
     },
   };
-
-  const MONTH_SHORT_EN = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'];
-  const MONTH_LONG_EN = ['January', 'February', 'March', 'April', 'May', 'June', 'July', 'August', 'September', 'October', 'November', 'December'];
 
   function pickText(obj, lang) {
     if (!obj) return '';
@@ -187,7 +249,6 @@
         }
         return `${amount.toLocaleString('ko-KR')}원`;
       }
-      // EN: ₩360M style per REV-007 spec
       if (amount >= 1_000_000) {
         const val = +(amount / 1_000_000).toFixed(1);
         return `₩${val.toLocaleString('en-US')}M`;
@@ -216,6 +277,17 @@
     return `${smName} ${sd} – ${emName} ${ed}, ${ey}`;
   }
 
+  function formatSingleDate(dateStr, lang) {
+    if (!dateStr) return '';
+    const parts = String(dateStr).split('-').map(Number);
+    if (parts.length !== 3 || parts.some(Number.isNaN)) return dateStr;
+    const [y, m, d] = parts;
+    if (lang === 'ko') {
+      return `${y}.${String(m).padStart(2, '0')}.${String(d).padStart(2, '0')}`;
+    }
+    return `${MONTH_SHORT_EN[m - 1] || ''} ${d}, ${y}`;
+  }
+
   function formatCountry(code, lang) {
     if (!code) return '—';
     const name = STRINGS[lang].countries[code];
@@ -235,6 +307,7 @@
     pickText,
     formatMoney,
     formatDateRange,
+    formatSingleDate,
     formatCountry,
     hostLabel,
   };
