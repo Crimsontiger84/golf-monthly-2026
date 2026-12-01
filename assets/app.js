@@ -862,7 +862,7 @@
   }
 
   function renderEventCardHtml(ev, opts = {}) {
-    const { showPhoto = false } = opts;
+    const { showPhoto = false, showVideo = false, seenVideoIds = null } = opts;
     const title = pickText(ev.name, state.lang);
     const venue = pickText(ev.venue, state.lang);
     const loc = pickText(ev.location, state.lang);
@@ -895,6 +895,8 @@
       `
       : '';
 
+    const eventVideoHtml = showVideo ? renderEventVideoHtml(ev, seenVideoIds) : '';
+
     return `
       <article class="event-card" id="event-${escapeHtml(ev.id)}" data-tour="${escapeHtml(ev.tour)}">
         ${eventPhotoHtml}
@@ -925,12 +927,145 @@
           <span class="money-pair">${escapeHtml(t('prizeLabel'))} <strong>${escapeHtml(prizeText)}</strong></span>
         </div>
 
+        ${eventVideoHtml}
+
         <div class="card-sources">
           <span style="color:var(--ink-muted);font-weight:600;">${escapeHtml(t('sourcesPrefix'))}</span>
           ${renderSourcesHtml(ev.sources)}
         </div>
       </article>
     `;
+  }
+
+  // =========================================================================
+  // 유튜브 공식 하이라이트 라이트 임베드(facade) — 기사 페이지 결과 박스 전용 (REV-014)
+  // =========================================================================
+  function getValidVideo(videoObj) {
+    if (!videoObj || typeof videoObj.youtube_id !== 'string') return null;
+    const vid = videoObj.youtube_id.trim();
+    if (!/^[A-Za-z0-9_-]{11}$/.test(vid)) return null;
+    return {
+      youtube_id: vid,
+      title: typeof videoObj.title === 'string' ? videoObj.title.trim() : '',
+      channel: typeof videoObj.channel === 'string' && videoObj.channel.trim() ? videoObj.channel.trim() : 'YouTube',
+      kind: typeof videoObj.kind === 'string' ? videoObj.kind.trim() : '',
+      url: typeof videoObj.url === 'string' ? videoObj.url.trim() : `https://www.youtube.com/watch?v=${vid}`,
+    };
+  }
+
+  function renderYtFacadeInnerHtml(video) {
+    const labelText = video.title || video.channel;
+    return `
+      <button
+        type="button"
+        class="yt-lite-btn"
+        aria-label="${escapeHtml(t('videoPlayLabel')(labelText))}"
+      >
+        <img
+          class="yt-lite-thumb"
+          src="https://i.ytimg.com/vi/${escapeHtml(video.youtube_id)}/hqdefault.jpg"
+          alt="${escapeHtml(labelText)}"
+          loading="lazy"
+          decoding="async"
+        />
+        <span class="yt-lite-scrim" aria-hidden="true"></span>
+        <span class="yt-lite-play" aria-hidden="true">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor">
+            <path d="M8 5.14v13.72a1 1 0 0 0 1.52.85l10.86-6.86a1 1 0 0 0 0-1.7L9.52 4.29A1 1 0 0 0 8 5.14z" />
+          </svg>
+        </span>
+      </button>
+    `;
+  }
+
+  function renderEventVideoHtml(ev, seenVideoIds) {
+    const valid = getValidVideo(ev.video);
+    if (!valid) return '';
+    if (seenVideoIds) {
+      if (seenVideoIds.has(valid.youtube_id)) return '';
+      seenVideoIds.add(valid.youtube_id);
+    }
+
+    return `
+      <div class="event-video-wrap">
+        <div class="event-video-head">
+          <span class="event-video-label">${escapeHtml(t('videoHeader')(valid.channel))}</span>
+        </div>
+        <div
+          class="yt-lite-player"
+          data-yt-id="${escapeHtml(valid.youtube_id)}"
+          data-yt-title="${escapeHtml(valid.title || valid.channel)}"
+          data-yt-channel="${escapeHtml(valid.channel)}"
+        >
+          ${renderYtFacadeInnerHtml(valid)}
+        </div>
+        ${valid.title ? `<div class="event-video-title" title="${escapeHtml(valid.title)}">${escapeHtml(valid.title)}</div>` : ''}
+      </div>
+    `;
+  }
+
+  function bindYtThumbFallback(playerEl) {
+    if (!playerEl) return;
+    const img = playerEl.querySelector('img.yt-lite-thumb');
+    if (!img) return;
+    const onThumbErr = () => {
+      playerEl.classList.add('is-thumb-error');
+      img.remove();
+    };
+    img.addEventListener('error', onThumbErr, { once: true });
+    if (img.complete && img.naturalWidth === 0) {
+      onThumbErr();
+    }
+  }
+
+  function restoreYtPlayerFacade(playerEl) {
+    if (!playerEl) return;
+    const vid = playerEl.dataset.ytId || '';
+    const vTitle = playerEl.dataset.ytTitle || '';
+    const vChannel = playerEl.dataset.ytChannel || 'YouTube';
+    if (!/^[A-Za-z0-9_-]{11}$/.test(vid)) return;
+    playerEl.classList.remove('is-playing', 'is-thumb-error');
+    playerEl.innerHTML = renderYtFacadeInnerHtml({
+      youtube_id: vid,
+      title: vTitle,
+      channel: vChannel,
+    });
+    bindYtThumbFallback(playerEl);
+  }
+
+  function bindYoutubePlayers(root) {
+    if (!root) return;
+    root.querySelectorAll('.yt-lite-player').forEach((playerEl) => {
+      bindYtThumbFallback(playerEl);
+      playerEl.addEventListener('click', (e) => {
+        const btn = e.target.closest('.yt-lite-btn');
+        if (!btn || playerEl.classList.contains('is-playing')) return;
+
+        const vid = playerEl.dataset.ytId || '';
+        if (!/^[A-Za-z0-9_-]{11}$/.test(vid)) return;
+        const vTitle = playerEl.dataset.ytTitle || 'YouTube Highlights';
+
+        // 동시에 두 영상이 재생되지 않도록 기존 재생 중인 iframe을 썸네일 상태로 복원
+        document.querySelectorAll('.yt-lite-player.is-playing').forEach((other) => {
+          if (other !== playerEl) {
+            restoreYtPlayerFacade(other);
+          }
+        });
+
+        playerEl.classList.add('is-playing');
+        playerEl.classList.remove('is-thumb-error');
+        playerEl.innerHTML = `
+          <iframe
+            class="yt-lite-iframe"
+            src="https://www.youtube-nocookie.com/embed/${encodeURIComponent(vid)}?autoplay=1&rel=0&playsinline=1"
+            title="${escapeHtml(vTitle)}"
+            frameborder="0"
+            allow="autoplay; encrypted-media; picture-in-picture; fullscreen"
+            allowfullscreen
+          ></iframe>
+        `;
+      });
+    });
   }
 
   function getSectionBadgeText(section, month) {
@@ -1375,12 +1510,13 @@
     const linkedEvents = (Array.isArray(article.event_ids) ? article.event_ids : [])
       .map((eid) => verifiedMap[eid])
       .filter(Boolean);
+    const seenVideoIds = new Set();
     const resultsBoxHtml = linkedEvents.length
       ? `
         <section class="article-subblock" aria-label="${escapeHtml(t('resultsBoxTitle'))}">
           <h2 class="article-subblock-title">${escapeHtml(t('resultsBoxTitle'))}</h2>
           <div class="article-results-grid ${linkedEvents.length === 1 ? 'single' : ''}">
-            ${linkedEvents.map((ev) => renderEventCardHtml(ev, { showPhoto: true })).join('')}
+            ${linkedEvents.map((ev) => renderEventCardHtml(ev, { showPhoto: true, showVideo: true, seenVideoIds })).join('')}
           </div>
         </section>
       `
@@ -1575,6 +1711,7 @@
     });
 
     bindMediaFallbacks(root);
+    bindYoutubePlayers(root);
     setReadProgressVisible(true);
   }
 
