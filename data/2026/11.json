@@ -1,0 +1,602 @@
+{
+ "year": 2026,
+ "month": 11,
+ "status": "published",
+ "summary": {
+  "ko": "시즌 피날레의 달 — 지노 티띠꾼 CME 3연패, 19세 블레이즈 브라운 95년 만의 최연소 우승, 이예원 통산 11승",
+  "en": "Finale month — Jeeno Thitikul's CME three-peat, 19-year-old Blades Brown becomes the youngest PGA Tour winner in 95 years, Lee Ye-won's 11th KLPGA title"
+ },
+ "cover": {
+  "event_id": "lpga-2026-cme-group-tour-championship",
+  "story": {
+   "ko": "지노 티띠꾼이 24언더파 264타로 CME 그룹 투어 챔피언십 3연패를 달성했다. 우승 상금 400만 달러를 더해 아니카 소렌스탐을 넘어 LPGA 통산 상금 1위에 올랐다.",
+   "en": "Jeeno Thitikul won the CME Group Tour Championship for a third straight year at 24-under 264. The $4 million winner's check carried her past Annika Sorenstam atop the LPGA's career money list."
+  }
+ },
+ "events": [
+  {
+   "id": "klpga-2026-s-oil-championship",
+   "tour": "KLPGA",
+   "name": {
+    "ko": "제20회 S-OIL 챔피언십",
+    "en": "20th S-OIL Championship"
+   },
+   "start": "2026-10-29",
+   "end": "2026-11-01",
+   "venue": {
+    "ko": "엘리시안 제주 CC",
+    "en": "Elysian Jeju CC"
+   },
+   "location": {
+    "ko": "대한민국 제주시",
+    "en": "Jeju, South Korea"
+   },
+   "major": false,
+   "winner_id": "yewon-lee",
+   "score": "-12 (276)",
+   "purse": {
+    "amount": 1000000000,
+    "currency": "KRW"
+   },
+   "winner_prize": {
+    "amount": 180000000,
+    "currency": "KRW"
+   },
+   "sources": [
+    "https://klpga.co.kr/web/media/newsDetail?sn=132127",
+    "https://www.news1.kr/sports/golf/6339036",
+    "https://www.seoul.co.kr/news/newsView.php?id=20261102035002"
+   ],
+   "verified": true,
+   "notes": {
+    "ko": "최종일 2위 문정민을 3타 차로 따돌리고 역전 우승하며 시즌 2승·KLPGA 정규투어 통산 11승 달성.",
+    "en": "Rallied on Sunday to beat runner-up Jungmin Moon by three strokes for her second win of 2026 and 11th career KLPGA Tour victory."
+   },
+   "photo": {
+    "src": "https://i3n.news1.kr/system/photos/2026/10/29/8186806/high.jpg",
+    "outlet": "news1.kr",
+    "url": "https://www.news1.kr/sports/golf/6339036"
+   }
+  },
+  {
+   "id": "kpga-2026-lexus-masters",
+   "tour": "KPGA",
+   "name": {
+    "ko": "2026 렉서스 마스터즈",
+    "en": "2026 Lexus Masters"
+   },
+   "start": "2026-10-29",
+   "end": "2026-11-01",
+   "venue": {
+    "ko": "클럽72 CC (오션코스)",
+    "en": "Club72 CC (Ocean Course)"
+   },
+   "location": {
+    "ko": "대한민국 인천 영종도",
+    "en": "Incheon, South Korea"
+   },
+   "major": false,
+   "winner_id": "yongjun-bae",
+   "score": "-12 (272)",
+   "purse": {
+    "amount": 1000000000,
+    "currency": "KRW"
+   },
+   "winner_prize": {
+    "amount": 200000000,
+    "currency": "KRW"
+   },
+   "sources": [
+    "https://mobile.newsis.com/view/NISX20261101_0003849931",
+    "https://isplus.com/article/view/isp202611010137"
+   ],
+   "verified": true,
+   "notes": {
+    "ko": "장유빈·정재현과 3인 연장전(연장 2차 홀 버디) 끝에 KPGA 투어 통산 3승이자 스트로크 플레이 방식 첫 우승 달성.",
+    "en": "Won a three-way playoff on the second extra hole against Yubin Jang and Jaehyun Jung for his third KPGA Tour title and first in stroke-play format."
+   },
+   "photo": {
+    "src": "https://img1.newsis.com/2026/11/01/NISI20261101_0002279753_web.jpg",
+    "outlet": "mobile.newsis.com",
+    "url": "https://mobile.newsis.com/view/NISX20261101_0003849931"
+   }
+  },
+  {
+   "id": "lpga-2026-maybank-championship",
+   "tour": "LPGA",
+   "name": {
+    "ko": "메이뱅크 챔피언십",
+    "en": "Maybank Championship"
+   },
+   "start": "2026-10-29",
+   "end": "2026-11-01",
+   "venue": {
+    "ko": "쿠알라룸푸르 골프 & 컨트리클럽",
+    "en": "Kuala Lumpur Golf & Country Club"
+   },
+   "location": {
+    "ko": "말레이시아 쿠알라룸푸르",
+    "en": "Kuala Lumpur, Malaysia"
+   },
+   "major": false,
+   "winner_id": "miyu-yamashita",
+   "score": "-22 (266)",
+   "purse": {
+    "amount": 3000000,
+    "currency": "USD"
+   },
+   "winner_prize": {
+    "amount": 450000,
+    "currency": "USD"
+   },
+   "sources": [
+    "https://www.lpga.com/news/2026/miyu-yamashita-holds-off-yan-liu-to-defend-her-lpga-maybank-championship-title",
+    "https://www.golfdigest.com/story/here-is-the-prize-money-payout-for-each-golfer-at-the-2026-lpga-maybank-championship",
+    "https://www.news4jax.com/sports/2026/11/01/miyu-yamashita-holds-off-yan-liu-to-defend-her-lpga-maybank-championship-title/"
+   ],
+   "verified": true,
+   "notes": {
+    "ko": "나흘 연속 60대 타수(65-66-67-68)로 류옌을 2타 차로 따돌리고 대회 2연패 달성.",
+    "en": "Posted four rounds in the 60s (65-66-67-68) to defeat Yan Liu by two strokes and successfully defend her title."
+   },
+   "photo": {
+    "src": "https://www.lpga.com/-/media/images/lpga/tournaments/maybank-championship/2026/rd4/yamashitam_2302947562_2000x1125.jpg",
+    "outlet": "lpga.com",
+    "url": "https://www.lpga.com/news/2026/miyu-yamashita-holds-off-yan-liu-to-defend-her-lpga-maybank-championship-title"
+   }
+  },
+  {
+   "id": "pga-2026-vidantaworld-mexico-open",
+   "tour": "PGA",
+   "name": {
+    "ko": "비단타월드 멕시코 오픈",
+    "en": "VidantaWorld Mexico Open"
+   },
+   "start": "2026-10-29",
+   "end": "2026-11-01",
+   "venue": {
+    "ko": "비단타 바야르타",
+    "en": "Vidanta Vallarta"
+   },
+   "location": {
+    "ko": "멕시코 바야르타",
+    "en": "Vallarta, Mexico"
+   },
+   "major": false,
+   "winner_id": "andrew-novak",
+   "score": "-25 (259)",
+   "purse": {
+    "amount": 6000000,
+    "currency": "USD"
+   },
+   "winner_prize": {
+    "amount": 1080000,
+    "currency": "USD"
+   },
+   "sources": [
+    "https://www.pgatour.com/article/news/daily-wrapup/2026/11/01/round-4-recap-vidantaworld-mexico-open-vidanta-vallarta-scores-leaderboard-results-tom-kim-blades-brown-ben-griffin",
+    "https://www.golfdigest.com/story/here-is-the-prize-money-payout-for-each-golfer-2026-vidantaworld-mexico-open",
+    "https://www.thescore.com/pga/news/3641936"
+   ],
+   "verified": true,
+   "notes": {
+    "ko": "페덱스컵 가을 시리즈 대회. 2·3라운드 61-62타 맹타로 5타 차 완승을 거두며 생애 첫 개인전 PGA 투어 우승(통산 2승) 달성.",
+    "en": "FedExCup Fall event. Carded middle rounds of 61-62 to win by five strokes for his first individual PGA TOUR title (second career win)."
+   },
+   "photo": {
+    "src": "https://res.cloudinary.com/pgatour-prod/w_1200,h_628,c_fill,f_auto,q_auto/pgatour/news/editorial/2026/11/01/Novak_wrap.jpg",
+    "outlet": "pgatour.com",
+    "url": "https://www.pgatour.com/article/news/daily-wrapup/2026/11/01/round-4-recap-vidantaworld-mexico-open-vidanta-vallarta-scores-leaderboard-results-tom-kim-blades-brown-ben-griffin"
+   }
+  },
+  {
+   "id": "klpga-2026-daebo-hausd-championship",
+   "tour": "KLPGA",
+   "name": {
+    "ko": "대보 하우스디 챔피언십",
+    "en": "Daebo hausD Championship"
+   },
+   "start": "2026-11-06",
+   "end": "2026-11-08",
+   "venue": {
+    "ko": "서원힐스 CC",
+    "en": "Seowon Hills CC"
+   },
+   "location": {
+    "ko": "대한민국 경기 파주시",
+    "en": "Paju, Gyeonggi, South Korea"
+   },
+   "major": false,
+   "winner_id": "hyunjo-yoo",
+   "score": "-14 (202)",
+   "purse": {
+    "amount": 1200000000,
+    "currency": "KRW"
+   },
+   "winner_prize": {
+    "amount": 300000000,
+    "currency": "KRW"
+   },
+   "sources": [
+    "https://klpga.co.kr/web/media/newsDetail?sn=132192",
+    "https://www.chosun.com/sports/sports_general/2026/11/08/MY2DKZJZGQZTMMRUMFTDSZLFHA/"
+   ],
+   "verified": true,
+   "notes": {
+    "ko": "2026 KLPGA 정규투어 시즌 최종전(54홀). 18번 홀 버디로 이예원을 1타 차 제치고 시즌 3승·통산 5승 달성. 이 대회 종료로 김민솔이 신인 최초로 대상·상금왕(16억 원 돌파)·신인상 3관왕 최종 확정.",
+    "en": "2026 KLPGA Tour season finale (54 holes). Birdied the 18th hole to edge Yewon Lee by one stroke for her third win of 2026 and fifth career title. Finalized 2026 season honors as Minsol Kim became the first rookie to sweep Player of the Year, Money Leader (over KRW 1.6B), and Rookie of the Year."
+   },
+   "photo": {
+    "src": "https://www.chosun.com/resizer/v2/GYYGIOBTGVQWKZJSGMZTAMZTHA.jpg?auth=a42c64224b6fc9a9a89c00acbbed41c243c46aecfae3e04151637b2e7102c905&width=530&height=278&smart=true",
+    "outlet": "chosun.com",
+    "url": "https://www.chosun.com/sports/sports_general/2026/11/08/MY2DKZJZGQZTMMRUMFTDSZLFHA/"
+   }
+  },
+  {
+   "id": "kpga-2026-tour-championship",
+   "tour": "KPGA",
+   "name": {
+    "ko": "KPGA 투어챔피언십 in Jeju",
+    "en": "KPGA Tour Championship in Jeju"
+   },
+   "start": "2026-11-05",
+   "end": "2026-11-08",
+   "venue": {
+    "ko": "테디밸리 골프앤리조트",
+    "en": "Teddy Valley Golf & Resort"
+   },
+   "location": {
+    "ko": "대한민국 제주 서귀포시",
+    "en": "Seogwipo, Jeju, South Korea"
+   },
+   "major": false,
+   "winner_id": "jaehyun-jung",
+   "score": "-13 (275)",
+   "purse": {
+    "amount": 1100000000,
+    "currency": "KRW"
+   },
+   "winner_prize": {
+    "amount": 220000000,
+    "currency": "KRW"
+   },
+   "sources": [
+    "https://www.kpga.co.kr/tours/schedule/schedule/?tourId=all",
+    "https://www.thegolftimes.co.kr/news/articleView.html?idxno=82289"
+   ],
+   "verified": true,
+   "notes": {
+    "ko": "2026 KPGA 투어 시즌 최종전. 최종 라운드 보기 없이 버디 8개(64타)로 3타 차 역전 생애 첫 승. 이 대회 종료로 2026 시즌 제네시스 대상 신상훈, 상금왕 장유빈(약 7억 9,719만 원), 명출상(신인상) 왕정훈 최종 확정.",
+    "en": "2026 KPGA Tour season finale. Fired a bogey-free 64 with eight birdies to win by three strokes for his maiden tour title. Finalized 2026 season honors: Sanghoon Shin (Genesis Player of the Year), Yubin Jang (Money Leader, ~KRW 797.19M), and Jeunghun Wang (Rookie of the Year)."
+   },
+   "photo": {
+    "src": "https://cdn.thegolftimes.co.kr/news/photo/202611/82289_92990_4129.jpg",
+    "outlet": "thegolftimes.co.kr",
+    "url": "https://www.thegolftimes.co.kr/news/articleView.html?idxno=82289"
+   }
+  },
+  {
+   "id": "lpga-2026-toto-japan-classic",
+   "tour": "LPGA",
+   "name": {
+    "ko": "토토 재팬 클래식",
+    "en": "TOTO Japan Classic"
+   },
+   "start": "2026-11-05",
+   "end": "2026-11-08",
+   "venue": {
+    "ko": "타이헤이요 클럽 미노리 코스",
+    "en": "Taiheiyo Club Minori Course"
+   },
+   "location": {
+    "ko": "일본 이바라키현 오미타마",
+    "en": "Omitama, Ibaraki, Japan"
+   },
+   "major": false,
+   "winner_id": "shuri-sakuma",
+   "score": "-20 (268)",
+   "purse": {
+    "amount": 2100000,
+    "currency": "USD"
+   },
+   "winner_prize": {
+    "amount": 315000,
+    "currency": "USD"
+   },
+   "sources": [
+    "https://www.lpga.com/news/2026/shuri-sakuma-picks-up-her-first-lpga-tour-title-with-an-8-under-64-to-take-toto-japan-classic",
+    "https://www.golfdigest.com/story/heres-prize-money-payout-for-each-golfer-at-lpga-2026-toto-japan-classic",
+    "https://www.golfchannel.com/lpga/news/shuri-sakuma-picks-up-her-first-lpga-tour-title-with-an-8-under-64-to-take-toto-japan-classic"
+   ],
+   "verified": true,
+   "notes": {
+    "ko": "LPGA·JLPGA 공동 주관 대회. 최종 라운드 보기 없이 8언더파 64타를 몰아쳐 이와이 아키를 4타 차로 제치고 LPGA 투어 첫 우승(2026 JLPGA 시즌 5승째) 달성.",
+    "en": "Co-sanctioned by LPGA and JLPGA. Closed with a bogey-free 8-under 64 to beat Aki Iwai by four strokes for her first LPGA Tour title."
+   },
+   "photo": {
+    "src": "https://www.lpga.com/-/media/images/lpga/tournaments/japan-tournament/2026/rd4/sakumas-2304072531-2000x1125.png",
+    "outlet": "lpga.com",
+    "url": "https://www.lpga.com/news/2026/shuri-sakuma-picks-up-her-first-lpga-tour-title-with-an-8-under-64-to-take-toto-japan-classic"
+   }
+  },
+  {
+   "id": "pga-2026-world-wide-technology-championship",
+   "tour": "PGA",
+   "name": {
+    "ko": "월드와이드 테크놀로지 챔피언십",
+    "en": "World Wide Technology Championship"
+   },
+   "start": "2026-11-05",
+   "end": "2026-11-08",
+   "venue": {
+    "ko": "엘 카르도날 앳 디아만테",
+    "en": "El Cardonal at Diamante"
+   },
+   "location": {
+    "ko": "멕시코 로스카보스",
+    "en": "Los Cabos, Mexico"
+   },
+   "major": false,
+   "winner_id": "blades-brown",
+   "score": "-23 (265)",
+   "purse": {
+    "amount": 6000000,
+    "currency": "USD"
+   },
+   "winner_prize": {
+    "amount": 1080000,
+    "currency": "USD"
+   },
+   "sources": [
+    "https://www.pgatour.com/tournaments/2026/world-wide-technology-championship/R2026457/fedexfall-standings",
+    "https://www.golfdigest.com/story/the-clubs-blades-brown-used-to-win-2026-world-wide-technology-championship",
+    "https://www.ksat.com/sports/2026/11/09/teenager-blades-brown-wins-in-mexico-to-become-youngest-pga-tour-winner-in-95-years/"
+   ],
+   "verified": true,
+   "notes": {
+    "ko": "페덱스컵 가을 시리즈 대회. 최종 라운드 9언더파 63타로 7타 차를 뒤집고 벤 제임스와의 연장전(연장) 끝에 19세 나이로 1931년 이후 95년 만의 최연소 PGA 투어 첫 우승 달성.",
+    "en": "FedExCup Fall event. Fired a final-round 9-under 63 to erase a seven-shot deficit and beat Ben James in a playoff, becoming the youngest PGA TOUR winner since 1931 at age 19."
+   },
+   "photo": {
+    "src": "https://bc.gmg.io/image/upload/c_thumb,q_auto,w_700,f_jpg/media/gmg/3HWCVJHK7RHJBO6CBXVY2ANGY4.jpg?api_key=ksat_9a37fc89631abedf",
+    "outlet": "ksat.com",
+    "url": "https://www.ksat.com/sports/2026/11/09/teenager-blades-brown-wins-in-mexico-to-become-youngest-pga-tour-winner-in-95-years/"
+   }
+  },
+  {
+   "id": "lpga-2026-the-annika",
+   "tour": "LPGA",
+   "name": {
+    "ko": "더 안니카 드리븐 바이 게인브리지 앳 펠리컨",
+    "en": "The ANNIKA driven by Gainbridge at Pelican"
+   },
+   "start": "2026-11-12",
+   "end": "2026-11-15",
+   "venue": {
+    "ko": "펠리컨 골프 클럽",
+    "en": "Pelican Golf Club"
+   },
+   "location": {
+    "ko": "미국 플로리다주 벨에어",
+    "en": "Belleair, FL, USA"
+   },
+   "major": false,
+   "winner_id": "lindy-duncan",
+   "score": "-16 (264)",
+   "purse": {
+    "amount": 3250000,
+    "currency": "USD"
+   },
+   "winner_prize": {
+    "amount": 487500,
+    "currency": "USD"
+   },
+   "sources": [
+    "https://www.lpga.com/news/2026/lindy-duncan-gets-long-awaited-first-victory-at-the-annika",
+    "https://www.golfdigest.com/story/at-35-lindy-duncan-annika-sorenstam-2026-oldest-first-time-winner-lpga-18-years",
+    "https://thegolfnewsnet.com/golfnewsnetteam/2026/11/15/2026-the-annika-driven-by-gainbridge-at-pelican-final-results-prize-money-payout-lpga-tour-leaderboard-and-how-much-each-golfer-won-145591/"
+   ],
+   "verified": true,
+   "notes": {
+    "ko": "1라운드 홀인원 포함 62타로 출발해 최혜진을 2타 차로 제치고 222번째 출전·35세에 생애 첫 LPGA 투어 우승(18년 만의 최고령 첫 승) 및 CME 최종전 60인 출전권 확보.",
+    "en": "Opened with a 62 featuring an ace and held off Hye-Jin Choi by two strokes to earn her first LPGA victory in her 222nd start at age 35, clinching a spot in the 60-player CME finale."
+   },
+   "photo": {
+    "src": "https://www.lpga.com/-/media/images/lpga/tournaments/annika-championship/2026/rd4/duncanl_2305270644_2000x1125.jpg",
+    "outlet": "lpga.com",
+    "url": "https://www.lpga.com/news/2026/lindy-duncan-gets-long-awaited-first-victory-at-the-annika"
+   }
+  },
+  {
+   "id": "pga-2026-austin-championship",
+   "tour": "PGA",
+   "name": {
+    "ko": "오스틴 챔피언십",
+    "en": "Austin Championship presented by Compliance Solutions"
+   },
+   "start": "2026-11-12",
+   "end": "2026-11-16",
+   "venue": {
+    "ko": "옴니 바턴 크릭 리조트 파지오 캐니언스 코스",
+    "en": "Omni Barton Creek Resort & Spa (Fazio Canyons Course)"
+   },
+   "location": {
+    "ko": "미국 텍사스주 오스틴",
+    "en": "Austin, TX, USA"
+   },
+   "major": false,
+   "winner_id": "chad-ramey",
+   "score": "-20 (268)",
+   "purse": {
+    "amount": 6000000,
+    "currency": "USD"
+   },
+   "winner_prize": {
+    "amount": 1080000,
+    "currency": "USD"
+   },
+   "sources": [
+    "https://www.pgatour.com/tournaments/2026/austin-championship-presented-by-compliance-solutions/R2026558/overview",
+    "https://www.golfdigest.com/story/heres-the-prize-money-payout-for-each-golfer-at-2026-austin-championship",
+    "https://www.newstribune.com/news/2026/nov/17/ramey-wins-austin-championship-with-final-round-65/"
+   ],
+   "verified": true,
+   "notes": {
+    "ko": "페덱스컵 가을 시리즈 신설 대회(우천으로 11월 16일 월요일 순연 종료). 최종일 보기 없는 65타로 2타 차 우승을 거두며 PGA 투어 통산 2승과 2027 시즌 풀 시드 확보.",
+    "en": "Inaugural FedExCup Fall event (rain-delayed Monday finish on Nov. 16). Closed with a bogey-free 65 to win by two strokes for his second PGA TOUR title and full 2027 card."
+   },
+   "photo": {
+    "src": "https://faughnmedia.media.clients.ellingtoncms.com/img/photos/2026/11/16/golfwinner_t1200.jpg?57a0c2296240c280e9492005c3cad63e7cbe80f4",
+    "outlet": "newstribune.com",
+    "url": "https://www.newstribune.com/news/2026/nov/17/ramey-wins-austin-championship-with-final-round-65/"
+   }
+  },
+  {
+   "id": "lpga-2026-cme-group-tour-championship",
+   "tour": "LPGA",
+   "name": {
+    "ko": "CME 그룹 투어 챔피언십",
+    "en": "CME Group Tour Championship"
+   },
+   "start": "2026-11-19",
+   "end": "2026-11-22",
+   "venue": {
+    "ko": "티뷰론 골프 클럽 (골드 코스)",
+    "en": "Tiburón Golf Club (Gold Course)"
+   },
+   "location": {
+    "ko": "미국 플로리다주 네이플스",
+    "en": "Naples, FL, USA"
+   },
+   "major": false,
+   "winner_id": "jeeno-thitikul",
+   "score": "-24 (264)",
+   "purse": {
+    "amount": 11000000,
+    "currency": "USD"
+   },
+   "winner_prize": {
+    "amount": 4000000,
+    "currency": "USD"
+   },
+   "sources": [
+    "https://www.lpga.com/news/2026/icymi-2026-cme-group-tour-championship",
+    "https://www.golfdigest.com/story/heres-the-prize-money-payout-for-each-golfer-at-the-lpga-2026-cme-group-tour-championship",
+    "https://www.nbcsports.com/golf/news/jeeno-thitikul-wins-2026-cme-group-tour-championship-three-peat"
+   ],
+   "verified": true,
+   "notes": {
+    "ko": "2026 LPGA 시즌 최종전. 대회 3연패(2024~2026)·시즌 5승 및 LPGA 역대 통산 상금 1위 경신. 시즌 타이틀: 베어 트로피(최저타수상) 야마시타 미유(69.453) 이 대회로 최종 확정, 롤렉스 올해의 선수 넬리 코르다·신인상 하라 에리카 최종 수상.",
+    "en": "2026 LPGA Tour season finale. Captured a historic three-peat (2024–2026) and fifth win of 2026 to surpass Annika Sörenstam as LPGA all-time career money leader. Season honors finalized: Miyu Yamashita won the Vare Trophy (69.453), with Nelly Korda taking Rolex Player of the Year and Erika Hara named Rookie of the Year."
+   },
+   "photo": {
+    "src": "https://www.lpga.com/-/media/images/lpga/tournaments/cme-group-tour-championship/2026/rd4/thitikulj_2306394267_2000x1125.jpg",
+    "outlet": "lpga.com",
+    "url": "https://www.lpga.com/news/2026/icymi-2026-cme-group-tour-championship"
+   }
+  },
+  {
+   "id": "pga-2026-rsm-classic",
+   "tour": "PGA",
+   "name": {
+    "ko": "더 RSM 클래식",
+    "en": "The RSM Classic"
+   },
+   "start": "2026-11-19",
+   "end": "2026-11-23",
+   "venue": {
+    "ko": "시 아일랜드 골프 클럽 (시사이드·플랜테이션 코스)",
+    "en": "Sea Island Golf Club (Seaside & Plantation Courses)"
+   },
+   "location": {
+    "ko": "미국 조지아주 세인트사이먼스 아일랜드",
+    "en": "St. Simons Island, GA, USA"
+   },
+   "major": false,
+   "winner_id": "marco-penge",
+   "score": "-16 (266)",
+   "purse": {
+    "amount": 7400000,
+    "currency": "USD"
+   },
+   "winner_prize": {
+    "amount": 1332000,
+    "currency": "USD"
+   },
+   "sources": [
+    "https://www.pgatour.com/video/competition/6408778987112/marco-penge-birdies-first-playoff-hole-to-win-the-rsm-classic",
+    "https://www.golfdigest.com/story/heres-prize-money-payout-each-golfer-at-2026-rsm-classic"
+   ],
+   "verified": true,
+   "notes": {
+    "ko": "2026 PGA 투어 페덱스컵 가을 시리즈 최종전(11월 23일 월요일 종료). 마이클 토르비요른센·리하오퉁·맥스 그레이서먼과 4인 연장전(연장) 1차 홀 버디로 생애 첫 PGA 투어 우승. 이 대회로 2027 시즌 페덱스컵 톱100 풀 시드 및 에이온 넥스트 10(51~60위) 최종 확정.",
+    "en": "2026 PGA TOUR FedExCup Fall finale (Monday finish on Nov. 23). Birdied the first hole of a four-way playoff over Michael Thorbjornsen, Haotong Li, and Max Greyserman for his maiden PGA TOUR win; finalized the Top 100 full cards and Aon Next 10 for 2027."
+   },
+   "photo": {
+    "src": "https://res.cloudinary.com/pgatour-prod/https://cf-images.us-east-1.prod.boltdns.net/v1/static/6082840763001/118e8d97-6504-4b84-bb29-7e82eaca3c93/aaf36192-7a05-4b6a-a53e-517553ece26d/1200x628/match/image.jpg.jpg",
+    "outlet": "pgatour.com",
+    "url": "https://www.pgatour.com/video/competition/6408778987112/marco-penge-birdies-first-playoff-hole-to-win-the-rsm-classic"
+   }
+  }
+ ],
+ "issues": [
+  {
+   "id": "2026-11-issue-1",
+   "category": "screen_tech",
+   "tours": [
+    "LPGA"
+   ],
+   "title": {
+    "ko": "여자 실내 스크린골프 리그 'WTGL' 공식 개막… ESPN·스카이스포츠 글로벌 생중계",
+    "en": "Women's Indoor Tech League WTGL Launches on Nov. 8 With ESPN and Sky Sports Coverage"
+   },
+   "summary": {
+    "ko": "TMRW 스포츠와 LPGA가 공동 출범한 여자 실내 팀 골프 리그 WTGL이 11월 8일 미국 플로리다 소파이 센터에서 역사적인 첫 시즌의 막을 올렸다. 리디아 고·로즈 장·미셸 위 웨스트 등 정상급 여자 선수 25명이 5개 팀으로 나뉘어 대형 시뮬레이터와 가변형 쇼트게임 구역에서 2시간 압축 팀 매치플레이를 펼친다. 미국 내 ESPN·ION 중계에 더해 스카이스포츠가 영국·아일랜드 독점 중계권을 확보하며 여자 골프의 테크·프라임타임 확장을 가속했다.",
+    "en": "WTGL, the tech-infused indoor team golf league created by TMRW Sports and the LPGA, officially debuted on November 8 at Florida's SoFi Center. Twenty-five top LPGA stars compete across five franchises in two-hour match-play clashes blending giant simulator screens with a transforming short-game arena. Alongside domestic coverage on ESPN and ION, Sky Sports secured exclusive UK and Ireland broadcast rights, widening women's golf's prime-time footprint."
+   },
+   "date": "2026-11-08",
+   "sources": [
+    "https://www.lpga.com/news/2026/espn-and-ion-to-bring-wtgl-the-new-womens-team-golf-league-from-tmrw-sports-and-lpga-to-fans-across-the-us",
+    "https://ministryofsport.com/sky-sports-secures-exclusive-uk-and-ireland-broadcast-rights-for-inaugural-womens-tgl-wtgl/"
+   ]
+  },
+  {
+   "id": "2026-11-issue-2",
+   "category": "sponsorship",
+   "tours": [
+    "PGA"
+   ],
+   "title": {
+    "ko": "컴플라이언스 솔루션스, PGA 투어 신설 '오스틴 챔피언십' 프레젠팅 스폰서 합류",
+    "en": "Compliance Solutions Joins PGA TOUR's Inaugural Austin Championship as Presenting Sponsor"
+   },
+   "summary": {
+    "ko": "PGA 투어가 11월 2일 페덱스컵 가을 시리즈 신설 대회인 오스틴 챔피언십의 공식 프레젠팅 스폰서로 미국 통신·세무 규제 전문 기업 컴플라이언스 솔루션스(Compliance Solutions)의 합류를 발표했다. 당초 크리에이터 브랜드가 타이틀 스폰서로 예고됐던 대회가 파트너십 변경을 거쳐 총상금 600만 달러 규모의 '오스틴 챔피언십 프레젠티드 바이 컴플라이언스 솔루션스'로 재편됐다. 콘페리 투어 후원으로 접점을 넓혀온 기업이 정규 투어 가을 시리즈로 후원 외연을 확장한 사례다.",
+    "en": "On November 2, the PGA TOUR announced Compliance Solutions, Inc. as the presenting sponsor of its inaugural FedExCup Fall stop in Texas, rebranding the $6 million event as the Austin Championship presented by Compliance Solutions. The agreement stabilized the tournament's commercial structure following a late shift away from its originally announced creator-brand title partner. Having previously backed a Korn Ferry Tour event, the firm expanded its golf marketing portfolio onto the main PGA TOUR stage."
+   },
+   "date": "2026-11-02",
+   "sources": [
+    "https://www.pgatour.com/article/news/latest/2026/11/02/compliance-solutions-joins-as-presenting-sponsor-for-austin-championship-fedexcup-fall",
+    "https://www.lpga.com/news/2026/the-standard-extends-title-sponsorship-of-the-standard-portland-classic-through-2030"
+   ]
+  },
+  {
+   "id": "2026-11-issue-3",
+   "category": "equipment",
+   "tours": [],
+   "title": {
+    "ko": "한국미즈노, 나노알로이 페이스 'JPX ONE MAX' 드라이버 출시",
+    "en": "Mizuno Korea launches the NanoAlloy-faced JPX ONE MAX driver"
+   },
+   "summary": {
+    "ko": "한국미즈노가 11월 18일 페이스에 나노알로이 소재를 적용한 460cc 'JPX ONE MAX' 드라이버를 출시했다. 고관용성(높은 관성모멘트)과 넓은 반발 영역을 내세워 연말 드라이버 시장 경쟁에 뛰어들었다.",
+    "en": "Mizuno Korea released the 460cc JPX ONE MAX driver on Nov. 18, featuring a NanoAlloy face. The launch pitches high forgiveness and a wider fast-face area as the year-end driver race heats up."
+   },
+   "date": "2026-11-18",
+   "sources": [
+    "https://mbiz.heraldcorp.com/article/10941666",
+    "https://mygolfspy.com/news-opinion/new-gts-hybrids-mizuno-max-and-srixon-blade-what-the-usga-list-just-revealed/"
+   ]
+  }
+ ]
+}

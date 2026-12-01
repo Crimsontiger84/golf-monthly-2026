@@ -192,5 +192,172 @@
    "Ye Won Lee",
    "Lee Ye-won"
   ]
+ },
+ {
+  "id": "andrew-novak",
+  "name": {
+   "ko": "앤드루 노박",
+   "en": "Andrew Novak"
+  },
+  "country": "USA",
+  "tours": [
+   "PGA"
+  ],
+  "aliases": [
+   "앤드류 노박",
+   "Andrew Novak"
+  ]
+ },
+ {
+  "id": "blades-brown",
+  "name": {
+   "ko": "블레이즈 브라운",
+   "en": "Blades Brown"
+  },
+  "country": "USA",
+  "tours": [
+   "PGA"
+  ],
+  "aliases": [
+   "블레이드 브라운",
+   "Blades Brown"
+  ]
+ },
+ {
+  "id": "chad-ramey",
+  "name": {
+   "ko": "채드 레이미",
+   "en": "Chad Ramey"
+  },
+  "country": "USA",
+  "tours": [
+   "PGA"
+  ],
+  "aliases": [
+   "차드 레이미",
+   "Chad Ramey"
+  ]
+ },
+ {
+  "id": "marco-penge",
+  "name": {
+   "ko": "마르코 펜지",
+   "en": "Marco Penge"
+  },
+  "country": "GBR",
+  "tours": [
+   "PGA"
+  ],
+  "aliases": [
+   "마르코 펭게",
+   "Marco Penge (ENG)"
+  ]
+ },
+ {
+  "id": "miyu-yamashita",
+  "name": {
+   "ko": "야마시타 미유",
+   "en": "Miyu Yamashita"
+  },
+  "country": "JPN",
+  "tours": [
+   "LPGA"
+  ],
+  "aliases": [
+   "미유 야마시타",
+   "山下美夢有"
+  ]
+ },
+ {
+  "id": "shuri-sakuma",
+  "name": {
+   "ko": "사쿠마 슈리",
+   "en": "Shuri Sakuma"
+  },
+  "country": "JPN",
+  "tours": [
+   "LPGA"
+  ],
+  "aliases": [
+   "슈리 사쿠마",
+   "佐久間朱莉"
+  ]
+ },
+ {
+  "id": "lindy-duncan",
+  "name": {
+   "ko": "린디 던컨",
+   "en": "Lindy Duncan"
+  },
+  "country": "USA",
+  "tours": [
+   "LPGA"
+  ],
+  "aliases": [
+   "린디 덩컨",
+   "Lindy Duncan"
+  ]
+ },
+ {
+  "id": "jeeno-thitikul",
+  "name": {
+   "ko": "지노 티띠꾼",
+   "en": "Jeeno Thitikul"
+  },
+  "country": "THA",
+  "tours": [
+   "LPGA"
+  ],
+  "aliases": [
+   "아타야 티띠꾼",
+   "지노 티티쿨",
+   "Atthaya Thitikul"
+  ]
+ },
+ {
+  "id": "yongjun-bae",
+  "name": {
+   "ko": "배용준",
+   "en": "Yongjun Bae"
+  },
+  "country": "KOR",
+  "tours": [
+   "KPGA"
+  ],
+  "aliases": [
+   "Bae Yong-jun",
+   "Yongjun BAE"
+  ]
+ },
+ {
+  "id": "jaehyun-jung",
+  "name": {
+   "ko": "정재현",
+   "en": "Jaehyun Jung"
+  },
+  "country": "KOR",
+  "tours": [
+   "KPGA"
+  ],
+  "aliases": [
+   "정재현2575",
+   "Jung Jae-hyun",
+   "Jaehyun JUNG"
+  ]
+ },
+ {
+  "id": "hyunjo-yoo",
+  "name": {
+   "ko": "유현조",
+   "en": "Hyunjo Yoo"
+  },
+  "country": "KOR",
+  "tours": [
+   "KLPGA"
+  ],
+  "aliases": [
+   "Yoo Hyun-jo",
+   "Hyunjo YOO"
+  ]
  }
 ]
