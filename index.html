@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <title>페어웨이 2026 · Fairway 2026 — 골프 월간 웹진</title>
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Crect width='24' height='24' rx='6' fill='%231b4332'/%3E%3Cpath d='M9 18V6l8 3.5L9 13' stroke='%23e9d8a6' stroke-width='2.1' fill='none' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Serif+KR:wght@600;700;900&family=Playfair+Display:wght@600;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css" />
+  <link rel="stylesheet" href="./assets/style.css" />
+  <script src="./assets/i18n.js" defer></script>
+  <script src="./assets/app.js" defer></script>
+</head>
+<body>
+  <div id="sample-banner" class="sample-banner hidden" role="note">
+    <span class="sample-pill">SAMPLE</span>
+    <span id="sample-banner-text"></span>
+  </div>
+
+  <!-- 상단 고정 헤더 -->
+  <header class="site-header" role="banner">
+    <div class="header-inner">
+      <a href="#/" id="brand-link" class="brand" aria-label="페어웨이 2026 홈">
+        <span class="brand-emblem" aria-hidden="true">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none">
+            <path d="M8 19V5l9 4-9 4" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" />
+          </svg>
+        </span>
+        <span class="brand-text-wrap">
+          <span class="brand-title" id="brand-title">페어웨이 2026</span>
+          <span class="brand-sub" id="brand-sub">월간 골프 웹진</span>
+        </span>
+      </a>
+
+      <div class="header-actions">
+        <button
+          type="button"
+          id="open-search-btn"
+          class="icon-action-btn"
+          aria-label="선수 검색 열기"
+          title="선수 검색"
+        >
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="11" cy="11" r="7" />
+            <line x1="20" y1="20" x2="16.65" y2="16.65" />
+          </svg>
+          <span class="search-btn-label" id="search-btn-label">선수 검색</span>
+        </button>
+
+        <button
+          type="button"
+          id="lang-toggle-btn"
+          class="lang-pill-btn"
+          aria-label="언어 전환 (KO/EN)"
+        >
+          EN
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- 메인 앱 컨테이너 -->
+  <main id="app-root" class="app-main" role="main">
+    <div class="loading-state" id="loading-state">데이터를 불러오는 중...</div>
+  </main>
+
+  <!-- 푸터 -->
+  <footer class="site-footer" role="contentinfo">
+    <div class="footer-inner">
+      <p id="footer-disclaimer">비공식 팬 웹진 · 기록 출처는 각 카드의 링크 참조 · 선수 사진·투어 로고 미사용</p>
+    </div>
+  </footer>
+
+  <!-- 전체 화면 선수 검색 오버레이 -->
+  <div id="search-overlay" class="search-overlay hidden" role="dialog" aria-modal="true" aria-labelledby="search-overlay-title">
+    <div class="search-overlay-backdrop" id="search-overlay-backdrop"></div>
+    <div class="search-overlay-sheet">
+      <div class="search-overlay-head">
+        <h2 id="search-overlay-title" class="search-overlay-title">선수 검색</h2>
+        <button type="button" id="close-search-btn" class="close-icon-btn" aria-label="검색 닫기">✕</button>
+      </div>
+      <div class="search-input-wrap">
+        <svg class="search-field-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <circle cx="11" cy="11" r="7" />
+          <line x1="20" y1="20" x2="16.65" y2="16.65" />
+        </svg>
+        <input
+          type="search"
+          id="overlay-search-input"
+          class="overlay-search-input"
+          placeholder="선수명 검색 (한글·영문·별칭)"
+          autocomplete="off"
+        />
+      </div>
+      <div id="search-results" class="search-results" role="listbox" aria-label="선수 검색 결과"></div>
+    </div>
+  </div>
+</body>
+</html>

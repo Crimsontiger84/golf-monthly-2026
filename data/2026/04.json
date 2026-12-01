@@ -1,0 +1,595 @@
+{
+ "year": 2026,
+ "month": 4,
+ "status": "published",
+ "summary": {
+  "ko": "4개 투어 13개 대회 — 매킬로이 마스터스 2연패, 코다 셰브론 정상, 이예원 KLPGA 통산 10승",
+  "en": "13 events across four tours — McIlroy goes back-to-back at Augusta, Korda wins the Chevron, Lee Ye-won reaches 10 KLPGA wins"
+ },
+ "cover": {
+  "event_id": "pga-2026-masters",
+  "story": {
+   "ko": "로리 매킬로이가 12언더파 276타로 스코티 셰플러를 1타 차로 따돌리고 마스터스 2연패를 달성했다. 36홀 이후 6타 차 선두를 거의 다 내주고도 끝내 그린 재킷을 지켜, 마스터스 역사상 네 번째 2연속 우승자가 됐다.",
+   "en": "Rory McIlroy won the Masters at 12-under 276, one shot ahead of Scottie Scheffler, to defend his title. After nearly squandering a six-shot lead built through 36 holes, he held on to become only the fourth back-to-back champion in Masters history."
+  }
+ },
+ "events": [
+  {
+   "id": "klpga-2026-the-siena-open",
+   "tour": "KLPGA",
+   "name": {
+    "ko": "더 시에나 오픈 2026",
+    "en": "The Siena Open 2026"
+   },
+   "start": "2026-04-02",
+   "end": "2026-04-05",
+   "venue": {
+    "ko": "더 시에나 벨루토 컨트리클럽",
+    "en": "The Siena Belluto Country Club"
+   },
+   "location": {
+    "ko": "대한민국 경기도 여주시",
+    "en": "Yeoju, Gyeonggi, South Korea"
+   },
+   "major": false,
+   "winner_id": "jiwon-ko",
+   "score": "-13 (275)",
+   "purse": {
+    "amount": 1000000000,
+    "currency": "KRW"
+   },
+   "winner_prize": {
+    "amount": 180000000,
+    "currency": "KRW"
+   },
+   "sources": [
+    "https://www.thegolftimes.co.kr/news/articleView.html?idxno=80757"
+   ],
+   "verified": true,
+   "notes": {
+    "ko": "연장 없음. 2026 KLPGA 투어 국내 개막전. 와이어 투 와이어 우승.",
+    "en": "No playoff. 2026 KLPGA Tour domestic season opener. Wire-to-wire victory."
+   }
+  },
+  {
+   "id": "lpga-2026-aramco-championship",
+   "tour": "LPGA",
+   "name": {
+    "ko": "아람코 챔피언십",
+    "en": "Aramco Championship"
+   },
+   "start": "2026-04-02",
+   "end": "2026-04-05",
+   "venue": {
+    "ko": "섀도우 크릭 골프 코스",
+    "en": "Shadow Creek Golf Course"
+   },
+   "location": {
+    "ko": "미국 네바다주 노스 라스베이거스",
+    "en": "North Las Vegas, NV, USA"
+   },
+   "major": false,
+   "winner_id": "lauren-coughlin",
+   "score": "-7 (281)",
+   "purse": {
+    "amount": 4000000,
+    "currency": "USD"
+   },
+   "winner_prize": {
+    "amount": 600000,
+    "currency": "USD"
+   },
+   "sources": [
+    "https://www.lpga.com/news/2026/icymi-2026-aramco-championship",
+    "https://thegolfnewsnet.com/golfnewsnetteam/2026/04/05/2026-aramco-championship-final-results-prize-money-payout-lpga-tour-leaderboard-and-how-much-each-golfer-won-141841/"
+   ],
+   "verified": true,
+   "notes": {
+    "ko": "연장 없음. LET(유럽여자프로골프투어) 공동 주관 대회. 와이어 투 와이어 5타 차 우승.",
+    "en": "No playoff. Co-sanctioned with the Ladies European Tour (LET). Wire-to-wire victory by 5 strokes."
+   }
+  },
+  {
+   "id": "pga-2026-valero-texas-open",
+   "tour": "PGA",
+   "name": {
+    "ko": "발레로 텍사스 오픈",
+    "en": "Valero Texas Open"
+   },
+   "start": "2026-04-02",
+   "end": "2026-04-05",
+   "venue": {
+    "ko": "TPC 샌안토니오 (오크스 코스)",
+    "en": "TPC San Antonio (Oaks Course)"
+   },
+   "location": {
+    "ko": "미국 텍사스주 샌안토니오",
+    "en": "San Antonio, TX, USA"
+   },
+   "major": false,
+   "winner_id": "jj-spaun",
+   "score": "-17 (271)",
+   "purse": {
+    "amount": 9800000,
+    "currency": "USD"
+   },
+   "winner_prize": {
+    "amount": 1764000,
+    "currency": "USD"
+   },
+   "sources": [
+    "https://www.pgatour.com/tournaments/2026/valero-texas-open/R2026041/overview",
+    "https://www.si.com/golf/2026-valero-texas-open-final-payouts-prize-money-winnings"
+   ],
+   "verified": true,
+   "notes": {
+    "ko": "연장 없음. 1타 차 우승(공동 2위 로버트 매킨타이어·마이클 김·맷 월리스).",
+    "en": "No playoff. Won by 1 stroke over Robert MacIntyre, Michael Kim, and Matt Wallace."
+   }
+  },
+  {
+   "id": "klpga-2026-im-financial-open",
+   "tour": "KLPGA",
+   "name": {
+    "ko": "iM금융오픈 2026",
+    "en": "iM Financial Open 2026"
+   },
+   "start": "2026-04-09",
+   "end": "2026-04-12",
+   "venue": {
+    "ko": "골프존카운티 선산",
+    "en": "Golfzon County Seonsan"
+   },
+   "location": {
+    "ko": "대한민국 경상북도 구미시",
+    "en": "Gumi, North Gyeongsang, South Korea"
+   },
+   "major": false,
+   "winner_id": "minsol-kim",
+   "score": "-11 (277)",
+   "purse": {
+    "amount": 1000000000,
+    "currency": "KRW"
+   },
+   "winner_prize": {
+    "amount": 180000000,
+    "currency": "KRW"
+   },
+   "sources": [
+    "https://mhnse.com/news/articleView.html?idxno=527571"
+   ],
+   "verified": true,
+   "notes": {
+    "ko": "연장 없음. 와이어 투 와이어 우승.",
+    "en": "No playoff. Wire-to-wire victory."
+   }
+  },
+  {
+   "id": "pga-2026-masters",
+   "tour": "PGA",
+   "name": {
+    "ko": "마스터스 토너먼트",
+    "en": "Masters Tournament"
+   },
+   "start": "2026-04-09",
+   "end": "2026-04-12",
+   "venue": {
+    "ko": "오거스타 내셔널 골프 클럽",
+    "en": "Augusta National Golf Club"
+   },
+   "location": {
+    "ko": "미국 조지아주 오거스타",
+    "en": "Augusta, GA, USA"
+   },
+   "major": true,
+   "winner_id": "rory-mcilroy",
+   "score": "-12 (276)",
+   "purse": {
+    "amount": 22500000,
+    "currency": "USD"
+   },
+   "winner_prize": {
+    "amount": 4500000,
+    "currency": "USD"
+   },
+   "sources": [
+    "https://www.pgatour.com/article/news/betting-dfs/2026/04/12/prize-money-purse-payouts-breakdown-fund-masters-2026-augusta-national-rory-mcilroy-scottie-scheffler",
+    "https://en.wikipedia.org/wiki/2026_Masters_Tournament",
+    "https://www.aljazeera.com/sports/2026/4/13/rory-mcilroy-wins-masters-to-become-fourth-back-to-back-champion"
+   ],
+   "verified": true,
+   "notes": {
+    "ko": "연장 없음. 2위 스코티 셰플러를 1타 차로 제치고 마스터스 2연패 달성.",
+    "en": "No playoff. Defended the Green Jacket by 1 stroke over runner-up Scottie Scheffler."
+   }
+  },
+  {
+   "id": "klpga-2026-nexen-saintnine-masters",
+   "tour": "KLPGA",
+   "name": {
+    "ko": "넥센·세인트나인 Masters 2026",
+    "en": "Nexen Saintnine Masters 2026"
+   },
+   "start": "2026-04-17",
+   "end": "2026-04-19",
+   "venue": {
+    "ko": "가야 컨트리클럽",
+    "en": "Gaya Country Club"
+   },
+   "location": {
+    "ko": "대한민국 경상남도 김해시",
+    "en": "Gimhae, South Gyeongsang, South Korea"
+   },
+   "major": false,
+   "winner_id": "min-sun-kim-7",
+   "score": "-16 (200)",
+   "purse": {
+    "amount": 1000000000,
+    "currency": "KRW"
+   },
+   "winner_prize": {
+    "amount": 180000000,
+    "currency": "KRW"
+   },
+   "sources": [
+    "https://www.joongang.co.kr/article/25421400",
+    "https://www.heraldk.com/article/2026041900071550790"
+   ],
+   "verified": true,
+   "notes": {
+    "ko": "연장 없음. 3라운드(54홀) 대회. 노보기 와이어 투 와이어 우승.",
+    "en": "No playoff. 54-hole (3-round) tournament. Bogey-free wire-to-wire victory."
+   }
+  },
+  {
+   "id": "kpga-2026-db-promy-open",
+   "tour": "KPGA",
+   "name": {
+    "ko": "제21회 DB손해보험 프로미 오픈",
+    "en": "21st DB Insurance Promy Open"
+   },
+   "start": "2026-04-16",
+   "end": "2026-04-19",
+   "venue": {
+    "ko": "라비에벨 골프앤리조트 (올드코스)",
+    "en": "Lavieestbelle Golf & Resort (Old Course)"
+   },
+   "location": {
+    "ko": "대한민국 강원특별자치도 춘천시",
+    "en": "Chuncheon, Gangwon, South Korea"
+   },
+   "major": false,
+   "winner_id": "sangyeop-lee",
+   "score": "-23 (265)",
+   "purse": {
+    "amount": 1000000000,
+    "currency": "KRW"
+   },
+   "winner_prize": {
+    "amount": 200000000,
+    "currency": "KRW"
+   },
+   "sources": [
+    "https://www.chosun.com/sports/sports_general/2026/04/19/GAYDIZRYGY3GEMRTMIYDINRVGM/"
+   ],
+   "verified": true,
+   "notes": {
+    "ko": "연장 없음. 2026 KPGA 투어 시즌 개막전. 2위 옥태훈을 2타 차로 따돌리고 대회 최저타 신기록 우승.",
+    "en": "No playoff. 2026 KPGA Tour season opener. Won by 2 strokes over Taehoon Ok with a tournament scoring record."
+   }
+  },
+  {
+   "id": "lpga-2026-jm-eagle-la-championship",
+   "tour": "LPGA",
+   "name": {
+    "ko": "JM 이글 LA 챔피언십",
+    "en": "JM Eagle LA Championship presented by Plastpro"
+   },
+   "start": "2026-04-16",
+   "end": "2026-04-19",
+   "venue": {
+    "ko": "엘 카바예로 컨트리클럽",
+    "en": "El Caballero Country Club"
+   },
+   "location": {
+    "ko": "미국 캘리포니아주 타자나",
+    "en": "Tarzana, CA, USA"
+   },
+   "major": false,
+   "winner_id": "hannah-green",
+   "score": "-17 (271)",
+   "purse": {
+    "amount": 4750000,
+    "currency": "USD"
+   },
+   "winner_prize": {
+    "amount": 712500,
+    "currency": "USD"
+   },
+   "sources": [
+    "https://www.lpga.com/news/2026/hannah-green-rallies-to-win-the-jm-eagle-la-championship-for-the-3rd-time-in-4-years",
+    "https://www.golfdigest.com/story/heres-prize-money-payout-each-golfer-2026-lpga-jm-eagle-la-championship"
+   ],
+   "verified": true,
+   "notes": {
+    "ko": "연장 1차전(18번 홀) 버디로 김세영·임진희와의 3인 연장전 승리.",
+    "en": "Won a 3-way playoff on the 1st extra hole (18th) with a birdie over Sei Young Kim and Jin Hee Im."
+   }
+  },
+  {
+   "id": "pga-2026-rbc-heritage",
+   "tour": "PGA",
+   "name": {
+    "ko": "RBC 헤리티지",
+    "en": "RBC Heritage"
+   },
+   "start": "2026-04-16",
+   "end": "2026-04-19",
+   "venue": {
+    "ko": "하버 타운 골프 링크스",
+    "en": "Harbour Town Golf Links"
+   },
+   "location": {
+    "ko": "미국 사우스캐롤라이나주 힐턴 헤드 아일랜드",
+    "en": "Hilton Head Island, SC, USA"
+   },
+   "major": false,
+   "winner_id": "matt-fitzpatrick",
+   "score": "-18 (266)",
+   "purse": {
+    "amount": 20000000,
+    "currency": "USD"
+   },
+   "winner_prize": {
+    "amount": 3600000,
+    "currency": "USD"
+   },
+   "sources": [
+    "https://www.pgatour.com/tournaments/2026/rbc-heritage/R2026012/overview",
+    "https://www.nbcsports.com/golf/news/2026-rbc-heritage-payout-prize-money-breakdown-and-full-earnings-table-scottie-scheffler-matt-fitzpatrick"
+   ],
+   "verified": true,
+   "notes": {
+    "ko": "연장 1차전(18번 홀) 버디로 스코티 셰플러를 제치고 우승. PGA 투어 시그니처 이벤트.",
+    "en": "Won in a playoff on the 1st extra hole (18th) with a birdie over Scottie Scheffler. PGA TOUR Signature Event."
+   }
+  },
+  {
+   "id": "klpga-2026-deokshin-epc-championship",
+   "tour": "KLPGA",
+   "name": {
+    "ko": "제2회 덕신EPC 챔피언십",
+    "en": "2nd Deokshin EPC Championship"
+   },
+   "start": "2026-04-24",
+   "end": "2026-04-26",
+   "venue": {
+    "ko": "킹스데일 골프클럽",
+    "en": "Kingsdale Golf Club"
+   },
+   "location": {
+    "ko": "대한민국 충청북도 충주시",
+    "en": "Chungju, North Chungcheong, South Korea"
+   },
+   "major": false,
+   "winner_id": "yewon-lee",
+   "score": "-12 (204)",
+   "purse": {
+    "amount": 1000000000,
+    "currency": "KRW"
+   },
+   "winner_prize": {
+    "amount": 180000000,
+    "currency": "KRW"
+   },
+   "sources": [
+    "https://golfmagazinekorea.com/TOUR/?bmode=view&idx=171033002",
+    "https://m.seoul.co.kr/news/2026/04/26/20260426500073"
+   ],
+   "verified": true,
+   "notes": {
+    "ko": "연장 없음. 3라운드(54홀) 대회. 2위 박현경을 3타 차로 따돌리고 KLPGA 투어 통산 10승 달성.",
+    "en": "No playoff. 54-hole (3-round) tournament. Won by 3 strokes over Hyunkyung Park for her 10th career KLPGA Tour title."
+   }
+  },
+  {
+   "id": "kpga-2026-woori-financial-championship",
+   "tour": "KPGA",
+   "name": {
+    "ko": "우리금융 챔피언십",
+    "en": "Woori Financial Group Championship"
+   },
+   "start": "2026-04-23",
+   "end": "2026-04-26",
+   "venue": {
+    "ko": "서원밸리 컨트리클럽 (밸리·서원 코스)",
+    "en": "Seowon Valley Country Club (Valley/Seowon Course)"
+   },
+   "location": {
+    "ko": "대한민국 경기도 파주시",
+    "en": "Paju, Gyeonggi, South Korea"
+   },
+   "major": false,
+   "winner_id": "chan-choi",
+   "score": "-13 (271)",
+   "purse": {
+    "amount": 1500000000,
+    "currency": "KRW"
+   },
+   "winner_prize": {
+    "amount": 300000000,
+    "currency": "KRW"
+   },
+   "sources": [
+    "https://www.kpga.co.kr/tours/player/playerDetail/?memberId=00044056",
+    "https://www.kyeonggi.com/article/20260426580346",
+    "https://newsseoul.co.kr/news/view/1065595825590753"
+   ],
+   "verified": true,
+   "notes": {
+    "ko": "연장 없음. 공동 2위 장유빈·정태양을 3타 차로 제치고 KPGA 투어 생애 첫 우승.",
+    "en": "No playoff. Claimed his maiden KPGA Tour victory by 3 strokes over runners-up Yubin Jang and Taeyang Jung."
+   }
+  },
+  {
+   "id": "lpga-2026-chevron-championship",
+   "tour": "LPGA",
+   "name": {
+    "ko": "셰브론 챔피언십",
+    "en": "The Chevron Championship"
+   },
+   "start": "2026-04-23",
+   "end": "2026-04-26",
+   "venue": {
+    "ko": "메모리얼 파크 골프 코스",
+    "en": "Memorial Park Golf Course"
+   },
+   "location": {
+    "ko": "미국 텍사스주 휴스턴",
+    "en": "Houston, TX, USA"
+   },
+   "major": true,
+   "winner_id": "nelly-korda",
+   "score": "-18 (270)",
+   "purse": {
+    "amount": 9000000,
+    "currency": "USD"
+   },
+   "winner_prize": {
+    "amount": 1350000,
+    "currency": "USD"
+   },
+   "sources": [
+    "https://www.lpga.com/news/2026/nelly-korda-wins-second-chevron-championship-with-dominant-18-under-performance-in-houston",
+    "https://www.theguardian.com/sport/2026/apr/26/nelly-korda-world-no-1-again-after-winning-chevron-championship",
+    "https://www.cbssports.com/golf/news/nelly-korda-wins-2026-chevron-championship-claiming-third-major-and-retaking-no-1-world-ranking/"
+   ],
+   "verified": true,
+   "notes": {
+    "ko": "연장 없음. 와이어 투 와이어 5타 차 우승으로 개인 통산 3번째 메이저 제패 및 세계랭킹 1위 탈환.",
+    "en": "No playoff. Wire-to-wire 5-stroke victory for her third career major title and return to World No. 1."
+   }
+  },
+  {
+   "id": "pga-2026-zurich-classic",
+   "tour": "PGA",
+   "name": {
+    "ko": "취리히 클래식 오브 뉴올리언스",
+    "en": "Zurich Classic of New Orleans"
+   },
+   "start": "2026-04-23",
+   "end": "2026-04-26",
+   "venue": {
+    "ko": "TPC 루이지애나",
+    "en": "TPC Louisiana"
+   },
+   "location": {
+    "ko": "미국 루이지애나주 에이번데일",
+    "en": "Avondale, LA, USA"
+   },
+   "major": false,
+   "winner_id": "matt-fitzpatrick",
+   "score": "-31 (257)",
+   "purse": {
+    "amount": 9500000,
+    "currency": "USD"
+   },
+   "winner_prize": {
+    "amount": 2745500,
+    "currency": "USD"
+   },
+   "sources": [
+    "https://www.pgatour.com/video/competition/6393953969112/matt-and-alex-fitzpatrick-birdie-nd-hole-to-win-zurich-classic-",
+    "https://www.foxsports.com/articles/golf/brotherly-boost-a-dramatic-zurich-classic-win-by-the-fitzpatricks-puts-alex-on-the-pga-tour",
+    "https://wtop.com/sports/2026/04/nelly-korda-wins-the-chevron-to-return-to-no-1-fitzpatrick-brothers-take-zurich-classic/"
+   ],
+   "verified": true,
+   "notes": {
+    "ko": "연장 없음. PGA 투어 공식 2인 1조 팀 대회로 맷 피츠패트릭·알렉스 피츠패트릭(alex-fitzpatrick) 형제 공동 우승. 우승 상금은 팀 합계 $2,745,500(1인당 $1,372,750).",
+    "en": "No playoff. Official PGA TOUR two-man team event won by brothers Matt Fitzpatrick and Alex Fitzpatrick (alex-fitzpatrick). Team winner's share $2,745,500 total ($1,372,750 each)."
+   },
+   "co_winner_ids": [
+    "alex-fitzpatrick"
+   ]
+  }
+ ],
+ "issues": [
+  {
+   "id": "2026-04-issue-1",
+   "category": "media",
+   "tours": [
+    "PGA"
+   ],
+   "title": {
+    "ko": "2026 마스터스 중계, CBS 11년 만에 최고 시청률·OTT 신기록 경신",
+    "en": "2026 Masters Broadcasts Hit 11-Year CBS High and Paramount+ Streaming Record"
+   },
+   "summary": {
+    "ko": "4월 중계된 2026 마스터스 최종 라운드가 CBS 평균 시청자 약 1,400만 명(순간 최고 2,005만 명)을 기록하며 2015년 이후 11년 만에 최고치를 찍었다. 파라마운트+는 역대 단일일 최고 골프 스트리밍 기록을 세웠고, ESPN 역시 1·2라운드 평균 시청자가 전년 대비 16% 증가하며 디지털·전통 중계 동반 성장세를 입증했다.",
+    "en": "CBS's final-round coverage of the 2026 Masters averaged roughly 14 million viewers and peaked at 20.05 million, marking the tournament's largest Sunday audience in 11 years. Paramount+ also logged its biggest golf streaming day on record while ESPN's early-round viewership climbed 16% year over year."
+   },
+   "date": "2026-04-14",
+   "sources": [
+    "https://www.sportspro.com/news/broadcast-ott/the-masters-rory-mcilroy-cbs-espn-viewership-april-2026/",
+    "https://espnpressroom.com/press-release/espns-masters-tournament-coverage-averages-3-1-million-viewers-most-watched-since-2022/"
+   ]
+  },
+  {
+   "id": "2026-04-issue-2",
+   "category": "equipment",
+   "tours": [
+    "PGA"
+   ],
+   "title": {
+    "ko": "캘러웨이, '퀀텀 미니 드라이버'·티타늄 페어웨이 우드 공개로 미니 드라이버 경쟁 가열",
+    "en": "Callaway Unveils Quantum Mini Driver and Ti Fairway Woods Amid Tour Mini-Driver Boom"
+   },
+   "summary": {
+    "ko": "캘러웨이골프가 4월 15일 340cc 헤드와 티타늄·폴리메시·카본 복합 트라이포스 페이스를 적용한 '퀀텀 미니 드라이버'와 퀀텀 Ti 페어웨이 우드를 공식 발표했다. 투어 선수들의 실전 투입으로 주목받은 미니 드라이버 카테고리가 4월 말 글로벌 정식 출시와 함께 봄 용품 시장의 핵심 화두로 부상했다.",
+    "en": "Callaway Golf officially announced its 340cc Quantum Mini Driver—featuring a multi-material Tri-Force Face and Step Sole design—alongside Quantum Ti Fairway Woods ahead of an April 29 retail launch. Backed by early PGA Tour adoption, the release highlights growing demand for versatile tee-and-turf fairway alternatives."
+   },
+   "date": "2026-04-15",
+   "sources": [
+    "https://www.callawaygolf.com/press/callaway-golf-announces-quantum-mini-driver-and-ti-fairway-woods",
+    "https://mygolfspy.com/news-opinion/is-the-callaway-quantum-mini-driver-the-one-youve-been-waiting-for/"
+   ]
+  },
+  {
+   "id": "2026-04-issue-3",
+   "category": "sponsorship",
+   "tours": [
+    "KPGA"
+   ],
+   "title": {
+    "ko": "KPGT·데이비드골프, KPGA 2부 투어 타이틀 스폰서 협약 체결",
+    "en": "KPGT Signs David Golf as Title Sponsor for KPGA 2nd-Tier Tour"
+   },
+   "summary": {
+    "ko": "한국프로골프투어(KPGT)와 국내 골프용품 브랜드 데이비드골프가 4월 21일 경기 성남 KPGA 빌딩에서 2부 투어 타이틀 스폰서 조인식을 열었다. 공석이던 후원사가 확정되면서 2026시즌 2부 투어가 'KPGA 데이비드골프 투어'로 새롭게 출범해 국내 남자 골프 육성 생태계의 안정성을 높였다.",
+    "en": "Korea Professional Golf Tour (KPGT) and club brand David Golf signed a title sponsorship agreement on April 21 at the KPGA Building in Seongnam. The partnership fills a key commercial vacancy by rebranding the developmental circuit as the 2026 KPGA David Golf Tour."
+   },
+   "date": "2026-04-21",
+   "sources": [
+    "https://biz.heraldcorp.com/article/10722196",
+    "https://www.thegolftimes.co.kr/news/articleView.html?idxno=80896"
+   ]
+  },
+  {
+   "id": "2026-04-issue-4",
+   "category": "screen_tech",
+   "tours": [],
+   "title": {
+    "ko": "골프존, NFL 마이애미 돌핀스 공식 골프 시뮬레이터 파트너십 체결",
+    "en": "Golfzon Becomes Official Golf Simulator of the NFL's Miami Dolphins"
+   },
+   "summary": {
+    "ko": "한국 대표 골프 테크 기업 골프존이 4월 23일 NFL 마이애미 돌핀스와 다년 전략적 파트너십을 체결하고 구단 공식 골프 시뮬레이터로 선정됐다. 홈구장 하드록 스타디움 내 전용 쇼룸과 프리미엄 클럽 공간에 투비전NX 시뮬레이터를 구축하며 북미 스포츠 엔터테인먼트 시장 공략에 속도를 냈다.",
+    "en": "South Korean golf-tech leader Golfzon announced a multi-year partnership on April 23 naming it the Official Golf Simulator of the NFL's Miami Dolphins. The agreement brings TwoVisionNX simulators and a dedicated Golfzon Showroom to Hard Rock Stadium, accelerating Korean screen-golf expansion in North America."
+   },
+   "date": "2026-04-23",
+   "sources": [
+    "https://www.golfzongolf.com/news/golfzon-forms-new-strategic-partnership-miami-dolphins"
+   ]
+  }
+ ]
+}

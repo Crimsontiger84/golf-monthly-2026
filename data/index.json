@@ -1,0 +1,53 @@
+{
+ "year": 2026,
+ "months": [
+  {
+   "month": 1,
+   "status": "planned"
+  },
+  {
+   "month": 2,
+   "status": "planned"
+  },
+  {
+   "month": 3,
+   "status": "planned"
+  },
+  {
+   "month": 4,
+   "status": "published"
+  },
+  {
+   "month": 5,
+   "status": "planned"
+  },
+  {
+   "month": 6,
+   "status": "planned"
+  },
+  {
+   "month": 7,
+   "status": "planned"
+  },
+  {
+   "month": 8,
+   "status": "planned"
+  },
+  {
+   "month": 9,
+   "status": "planned"
+  },
+  {
+   "month": 10,
+   "status": "planned"
+  },
+  {
+   "month": 11,
+   "status": "planned"
+  },
+  {
+   "month": 12,
+   "status": "planned"
+  }
+ ]
+}

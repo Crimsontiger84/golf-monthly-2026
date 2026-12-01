@@ -1,0 +1,55 @@
+# 데이터 형식 — 페어웨이 2026 (골프 월간 웹진)
+
+모든 텍스트는 `{"ko": "...", "en": "..."}` 형태(이하 `I18n`). 날짜는 `YYYY-MM-DD`.
+
+## data/index.json — 발행 목록
+```json
+{"year": 2026, "months": [{"month": 4, "status": "published"}]}
+```
+`status`: `published` | `in_progress` | `planned`
+
+## data/2026/MM.json — 월간지 한 호
+```json
+{
+  "year": 2026, "month": 4, "status": "published",
+  "summary": {"ko": "이달 핵심 한 줄", "en": "..."},
+  "cover": {"event_id": "pga-2026-masters", "story": {"ko": "표지 스토리 2~3문장", "en": "..."}},
+  "events": [{
+    "id": "pga-2026-masters",                       // <tour 소문자>-2026-<슬러그>, 전체에서 유일
+    "tour": "PGA",                                   // PGA | LPGA | KPGA | KLPGA
+    "name": {"ko": "마스터스 토너먼트", "en": "Masters Tournament"},
+    "start": "2026-04-09", "end": "2026-04-12",     // end(최종 라운드)가 이 달에 속하는 대회만
+    "venue": {"ko": "오거스타 내셔널 GC", "en": "Augusta National GC"},
+    "location": {"ko": "미국 조지아주 오거스타", "en": "Augusta, GA, USA"},
+    "major": true,
+    "winner_id": "player-slug",                      // players.json의 id
+    "co_winner_ids": ["player-slug-2"],              // (선택) 팀 대회 공동 우승자. 화면에 "A & B"로 표시
+    "score": "-11 (277)",                            // 언더파 (총타수), 연장 시 "(연장)" / "(playoff)" 표기는 notes에
+    "purse": {"amount": 21000000, "currency": "USD"},// 총상금. 모르면 null
+    "winner_prize": {"amount": 4200000, "currency": "USD"}, // 우승 상금. 모르면 null
+    "sources": ["https://공식 결과 페이지", "https://보조 출처"],   // 1개 이상, 첫째는 투어 공식/주최측 우선
+    "verified": true,                                // 공식 출처와 우승자·스코어 일치 확인 시에만 true
+    "notes": {"ko": "", "en": ""}
+  }],
+  "issues": [{
+    "id": "2026-04-issue-1",
+    "category": "equipment",   // equipment | media | sponsorship | screen_tech | course_travel | policy
+    "tours": ["PGA"],          // 관련 투어(없으면 [])
+    "title": {"ko": "", "en": ""},
+    "summary": {"ko": "2~3문장, 직접 작성한 요약", "en": "..."},
+    "date": "2026-04-15",
+    "sources": ["https://..."]
+  }]
+}
+```
+
+## data/players.json — 선수 사전
+```json
+[{"id": "player-slug", "name": {"ko": "", "en": ""}, "country": "KOR", "tours": ["KLPGA"], "aliases": ["별칭", "다른 표기"]}]
+```
+`country`: ISO 3166-1 alpha-3. 선수 사진은 사용하지 않는다.
+
+## 규칙
+- `verified: false`인 대회는 사이트에 노출하지 않는다.
+- 기사 문장을 그대로 옮기지 않는다. 요약은 직접 작성하고 출처 링크만 단다.
+- 검증: `python tools/validate.py` (형식·참조·날짜·출처 검사)

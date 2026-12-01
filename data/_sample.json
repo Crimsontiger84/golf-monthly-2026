@@ -1,0 +1,23 @@
+{
+  "year": 2026, "month": 4, "status": "published",
+  "summary": {"ko": "샘플: 4월, 4개 투어 시즌 본격 개막", "en": "Sample: April, all four tours in full swing"},
+  "cover": {"event_id": "pga-2026-sample-open", "story": {"ko": "샘플 표지 스토리입니다. 실제 데이터로 교체됩니다.", "en": "Sample cover story, to be replaced with real data."}},
+  "events": [
+    {"id": "pga-2026-sample-open", "tour": "PGA", "name": {"ko": "샘플 오픈", "en": "Sample Open"}, "start": "2026-04-09", "end": "2026-04-12",
+     "venue": {"ko": "샘플 GC", "en": "Sample GC"}, "location": {"ko": "미국", "en": "USA"}, "major": true, "winner_id": "sample-player-a",
+     "score": "-12 (276)", "purse": {"amount": 20000000, "currency": "USD"}, "winner_prize": {"amount": 3600000, "currency": "USD"},
+     "sources": ["https://example.com"], "verified": true, "notes": {"ko": "", "en": ""}},
+    {"id": "klpga-2026-sample-cup", "tour": "KLPGA", "name": {"ko": "샘플 컵", "en": "Sample Cup"}, "start": "2026-04-16", "end": "2026-04-19",
+     "venue": {"ko": "샘플 CC", "en": "Sample CC"}, "location": {"ko": "제주", "en": "Jeju, Korea"}, "major": false, "winner_id": "sample-player-b",
+     "score": "-9 (207)", "purse": {"amount": 1000000000, "currency": "KRW"}, "winner_prize": null,
+     "sources": ["https://example.com"], "verified": true, "notes": {"ko": "", "en": ""}}
+  ],
+  "issues": [
+    {"id": "2026-04-issue-1", "category": "screen_tech", "tours": [], "title": {"ko": "샘플 이슈", "en": "Sample issue"},
+     "summary": {"ko": "샘플 요약입니다.", "en": "Sample summary."}, "date": "2026-04-15", "sources": ["https://example.com"]}
+  ],
+  "_players": [
+    {"id": "sample-player-a", "name": {"ko": "샘플 선수 A", "en": "Sample Player A"}, "country": "USA", "tours": ["PGA"], "aliases": []},
+    {"id": "sample-player-b", "name": {"ko": "샘플 선수 B", "en": "Sample Player B"}, "country": "KOR", "tours": ["KLPGA"], "aliases": []}
+  ]
+}

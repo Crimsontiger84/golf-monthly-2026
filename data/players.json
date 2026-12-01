@@ -1,0 +1,196 @@
+[
+ {
+  "id": "jj-spaun",
+  "name": {
+   "ko": "J.J. 스폰",
+   "en": "J.J. Spaun"
+  },
+  "country": "USA",
+  "tours": [
+   "PGA"
+  ],
+  "aliases": [
+   "JJ Spaun",
+   "John Michael Spaun Jr.",
+   "제이제이 스폰"
+  ]
+ },
+ {
+  "id": "rory-mcilroy",
+  "name": {
+   "ko": "로리 매킬로이",
+   "en": "Rory McIlroy"
+  },
+  "country": "GBR",
+  "tours": [
+   "PGA"
+  ],
+  "aliases": [
+   "로리 맥길로이",
+   "Rory McIlroy (NIR)"
+  ]
+ },
+ {
+  "id": "matt-fitzpatrick",
+  "name": {
+   "ko": "맷 피츠패트릭",
+   "en": "Matt Fitzpatrick"
+  },
+  "country": "GBR",
+  "tours": [
+   "PGA"
+  ],
+  "aliases": [
+   "Matthew Fitzpatrick",
+   "매튜 피츠패트릭"
+  ]
+ },
+ {
+  "id": "alex-fitzpatrick",
+  "name": {
+   "ko": "알렉스 피츠패트릭",
+   "en": "Alex Fitzpatrick"
+  },
+  "country": "GBR",
+  "tours": [
+   "PGA"
+  ],
+  "aliases": [
+   "Alexander Fitzpatrick",
+   "취리히 클래식 공동 우승자"
+  ]
+ },
+ {
+  "id": "lauren-coughlin",
+  "name": {
+   "ko": "로렌 코글린",
+   "en": "Lauren Coughlin"
+  },
+  "country": "USA",
+  "tours": [
+   "LPGA"
+  ],
+  "aliases": [
+   "로런 코글린"
+  ]
+ },
+ {
+  "id": "hannah-green",
+  "name": {
+   "ko": "한나 그린",
+   "en": "Hannah Green"
+  },
+  "country": "AUS",
+  "tours": [
+   "LPGA"
+  ],
+  "aliases": [
+   "해나 그린"
+  ]
+ },
+ {
+  "id": "nelly-korda",
+  "name": {
+   "ko": "넬리 코르다",
+   "en": "Nelly Korda"
+  },
+  "country": "USA",
+  "tours": [
+   "LPGA"
+  ],
+  "aliases": [
+   "넬리 코다"
+  ]
+ },
+ {
+  "id": "sangyeop-lee",
+  "name": {
+   "ko": "이상엽",
+   "en": "Sangyeop Lee"
+  },
+  "country": "KOR",
+  "tours": [
+   "KPGA"
+  ],
+  "aliases": [
+   "Sangyeop LEE",
+   "Lee Sang-yeop"
+  ]
+ },
+ {
+  "id": "chan-choi",
+  "name": {
+   "ko": "최찬",
+   "en": "Chan Choi"
+  },
+  "country": "KOR",
+  "tours": [
+   "KPGA"
+  ],
+  "aliases": [
+   "Chan CHOI",
+   "Choi Chan"
+  ]
+ },
+ {
+  "id": "jiwon-ko",
+  "name": {
+   "ko": "고지원",
+   "en": "Jiwon Ko"
+  },
+  "country": "KOR",
+  "tours": [
+   "KLPGA"
+  ],
+  "aliases": [
+   "Jiwon KO",
+   "Ko Ji-won"
+  ]
+ },
+ {
+  "id": "minsol-kim",
+  "name": {
+   "ko": "김민솔",
+   "en": "Minsol Kim"
+  },
+  "country": "KOR",
+  "tours": [
+   "KLPGA"
+  ],
+  "aliases": [
+   "Min Sol Kim",
+   "Kim Min-sol"
+  ]
+ },
+ {
+  "id": "min-sun-kim-7",
+  "name": {
+   "ko": "김민선7",
+   "en": "Min Sun7 Kim"
+  },
+  "country": "KOR",
+  "tours": [
+   "KLPGA"
+  ],
+  "aliases": [
+   "Min Sun7 KIM",
+   "김민선",
+   "Kim Min-sun 7"
+  ]
+ },
+ {
+  "id": "yewon-lee",
+  "name": {
+   "ko": "이예원",
+   "en": "Yewon Lee"
+  },
+  "country": "KOR",
+  "tours": [
+   "KLPGA"
+  ],
+  "aliases": [
+   "Ye Won Lee",
+   "Lee Ye-won"
+  ]
+ }
+]
