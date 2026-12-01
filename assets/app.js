@@ -242,8 +242,8 @@
         <ellipse cx="428" cy="322" rx="8" ry="2.6" fill="#0f291e" />
         <line x1="428" y1="138" x2="428" y2="322" stroke="#fbf9f3" stroke-width="3.2" stroke-linecap="round" />
         <polygon points="428,140 502,165 428,190" fill="#e9c46a" />
-        <text x="34" y="54" fill="#e9d8a6" font-family="Georgia,serif" font-size="14" font-weight="700" letter-spacing="3.5">FAIRWAY ${issueLabel}</text>
-        <text x="34" y="384" fill="#fbf9f3" font-family="Georgia,serif" font-size="22" font-weight="700" opacity="0.9">${tour} · ${score}</text>
+        <text x="34" y="54" fill="#e9d8a6" font-family="Pretendard Variable, Pretendard, -apple-system, BlinkMacSystemFont, system-ui, sans-serif" font-size="13.5" font-weight="700" letter-spacing="1.6">FAIRWAY ${issueLabel}</text>
+        <text x="34" y="384" fill="#fbf9f3" font-family="Pretendard Variable, Pretendard, -apple-system, BlinkMacSystemFont, system-ui, sans-serif" font-size="22" font-weight="800" letter-spacing="-0.4" opacity="0.92">${tour} · ${score}</text>
       </svg>
     `;
   }
