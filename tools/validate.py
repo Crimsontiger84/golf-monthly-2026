@@ -167,6 +167,8 @@ for m in index["months"]:
         for s in srcs:
             if not (s.get("outlet") and s.get("url", "").startswith("http")):
                 err(wa, f"출처 형식 오류 {s}")
+            if "image" in s and not str(s["image"]).startswith("https://"):
+                err(wa, f"출처 image는 https 외부 주소여야 함: {s['image']}")
             urls.append(s.get("url", ""))
         for c in a.get("charts", []):
             if any(len(s.get("values", [])) != len(c.get("labels", [])) for s in c.get("series", [])):

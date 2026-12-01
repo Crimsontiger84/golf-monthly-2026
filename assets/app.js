@@ -400,6 +400,20 @@
         handleErr();
       }
     });
+
+    // 참고 기사 링크 미리보기 외부 이미지: 로딩 실패 시 이미지 영역 숨기고 글자 카드로 자동 전환
+    root.querySelectorAll('img.source-ref-img').forEach((img) => {
+      const collapseToTextCard = () => {
+        const card = img.closest('.source-ref-card');
+        const media = img.closest('.source-ref-media');
+        if (media) media.remove();
+        if (card) card.classList.remove('has-image');
+      };
+      img.addEventListener('error', collapseToTextCard, { once: true });
+      if (img.complete && img.naturalWidth === 0) {
+        collapseToTextCard();
+      }
+    });
   }
 
   // =========================================================================
@@ -1263,7 +1277,7 @@
       `
       : '';
 
-    // 참고 기사 카드 (썸네일 없음)
+    // 참고 기사 카드 (og:image 있으면 링크 미리보기 이미지 카드, 없거나 로딩 실패 시 글자 카드)
     const sources = Array.isArray(article.sources) ? article.sources : [];
     const sourcesCardsHtml = sources.length
       ? `
@@ -1271,18 +1285,44 @@
           <h2 class="article-subblock-title">${escapeHtml(t('sourcesCardTitle'))}</h2>
           <div class="source-cards-grid">
             ${sources
-              .map(
-                (src) => `
-                  <a class="source-ref-card" href="${escapeHtml(src.url)}" target="_blank" rel="noopener noreferrer">
-                    <div class="source-ref-top">
-                      <span class="source-outlet-badge">${escapeHtml(src.outlet || hostLabel(src.url))}</span>
-                      <span class="source-ref-date">${escapeHtml(formatSingleDate(src.date, state.lang))}</span>
+              .map((src) => {
+                const outlet = src.outlet || hostLabel(src.url);
+                const imgUrl = typeof src.image === 'string' && /^https:\/\//i.test(src.image.trim())
+                  ? src.image.trim()
+                  : '';
+                const mediaHtml = imgUrl
+                  ? `
+                    <div class="source-ref-media">
+                      <div class="source-ref-thumb">
+                        <img
+                          class="source-ref-img"
+                          src="${escapeHtml(imgUrl)}"
+                          alt="${escapeHtml(src.title || outlet)}"
+                          loading="lazy"
+                          decoding="async"
+                        />
+                      </div>
+                      <div class="source-ref-credit">${escapeHtml(t('sourceImageCredit')(outlet))}</div>
                     </div>
-                    <div class="source-ref-title">${escapeHtml(src.title || src.url)}</div>
-                    <div class="source-ref-host">${escapeHtml(hostLabel(src.url))} ↗</div>
+                  `
+                  : '';
+                return `
+                  <a class="source-ref-card ${imgUrl ? 'has-image' : ''}" href="${escapeHtml(src.url)}" target="_blank" rel="noopener">
+                    ${mediaHtml}
+                    <div class="source-ref-body">
+                      <div class="source-ref-top">
+                        <span class="source-outlet-badge">${escapeHtml(outlet)}</span>
+                        <span class="source-ref-date">${escapeHtml(formatSingleDate(src.date, state.lang))}</span>
+                      </div>
+                      <div class="source-ref-title">${escapeHtml(src.title || src.url)}</div>
+                      <div class="source-ref-footer">
+                        <span class="source-ref-host">${escapeHtml(hostLabel(src.url))}</span>
+                        <span class="source-ref-cta">${escapeHtml(t('viewOriginal'))}</span>
+                      </div>
+                    </div>
                   </a>
-                `
-              )
+                `;
+              })
               .join('')}
           </div>
         </section>

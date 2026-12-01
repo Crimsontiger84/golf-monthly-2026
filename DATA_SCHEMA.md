@@ -64,7 +64,9 @@
   "charts": [{"type": "bar|line", "title": {"ko": "", "en": ""}, "unit": {"ko": "", "en": ""},
               "labels": ["R1", "R2"], "series": [{"name": {"ko": "", "en": ""}, "values": [1, 2]}]}],
   "stats": [{"value": "13", "label": {"ko": "", "en": ""}}],         // numbers 섹션용 (선택)
-  "sources": [{"outlet": "AP", "title": "기사 제목", "date": "2026-04-13", "url": "https://..."}]   // 2개 이상
+  "sources": [{"outlet": "AP", "title": "기사 제목", "date": "2026-04-13", "url": "https://...",
+               "image": "https://언론사 서버의 og:image"}]   // 2개 이상. image(선택)는 tools/fetch_og.py가 채움:
+               // 링크 미리보기 전용 — 우리 저장소에 이미지 파일을 저장·복제하지 않고 언론사 서버에서 직접 불러온다
 }]}
 ```
 이미지는 `assets/img/2026-MM/<id>.png` (16:9, 글자 없음, 실존 인물 얼굴 사실 묘사 금지). 언론사 기사 화면·보도사진·선수 사진 사용 금지.
