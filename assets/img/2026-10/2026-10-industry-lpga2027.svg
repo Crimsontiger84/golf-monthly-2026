@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" width="1600" height="900">
+  
+  <defs>
+    <pattern id="paper" width="16" height="16" patternUnits="userSpaceOnUse">
+      <circle cx="4" cy="4" r="0.8" fill="#0B3D2E" opacity="0.035"/>
+      <circle cx="12" cy="12" r="0.8" fill="#8B7355" opacity="0.035"/>
+    </pattern>
+    <linearGradient id="skyWarm" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#F7F4EC"/>
+      <stop offset="100%" stop-color="#ECE3CE"/>
+    </linearGradient>
+    <linearGradient id="fairway" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#1B4332"/>
+      <stop offset="100%" stop-color="#0B3D2E"/>
+    </linearGradient>
+    <linearGradient id="greenLight" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#2D6A4F"/>
+      <stop offset="100%" stop-color="#1B4332"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1600" height="900" fill="#F7F4EC"/>
+  <!-- Left panel: Hawaiian coastal headland -->
+  <path d="M0 430 Q220 340 480 460 Q560 500 620 620 L620 900 L0 900 Z" fill="url(#fairway)"/>
+  <ellipse cx="305" cy="595" rx="165" ry="42" fill="#40916C"/>
+  <line x1="335" y1="590" x2="335" y2="415" stroke="#F7F4EC" stroke-width="5" stroke-linecap="round"/>
+  <polygon points="335,417 415,442 335,467" fill="#BE185D"/>
+  <!-- Right: Abstract North America & Pacific routing clusters -->
+  <path d="M740 245 Q930 165 1190 205 Q1385 230 1495 340 Q1465 510 1335 610 Q1145 695 940 615 Q795 545 740 390 Z" fill="#D9C9A8" opacity="0.72"/>
+  <!-- Three regional block-schedule nodes (West, Midwest, East) -->
+  <circle cx="910" cy="425" r="46" fill="#0B3D2E" opacity="0.18"/>
+  <circle cx="910" cy="425" r="18" fill="#0B3D2E"/>
+  <circle cx="1145" cy="340" r="46" fill="#0B3D2E" opacity="0.18"/>
+  <circle cx="1145" cy="340" r="18" fill="#0B3D2E"/>
+  <circle cx="1365" cy="445" r="46" fill="#BE185D" opacity="0.2"/>
+  <circle cx="1365" cy="445" r="18" fill="#BE185D"/>
+  <!-- Smooth optimized routing arrows from Hawaii -> West -> Midwest -> East -->
+  <path d="M435 520 Q655 335 882 420" fill="none" stroke="#BE185D" stroke-width="6" stroke-linecap="round"/>
+  <polygon points="888,422 864,405 860,432" fill="#BE185D"/>
+  <path d="M932 412 Q1025 320 1120 338" fill="none" stroke="#0B3D2E" stroke-width="6" stroke-linecap="round"/>
+  <polygon points="1126,339 1102,324 1100,350" fill="#0B3D2E"/>
+  <path d="M1168 348 Q1275 355 1344 426" fill="none" stroke="#BE185D" stroke-width="6" stroke-linecap="round"/>
+  <polygon points="1350,432 1342,404 1322,422" fill="#BE185D"/>
+  <!-- Subtle upward growth bars bottom-right -->
+  <g fill="#0B3D2E" opacity="0.22">
+    <rect x="820" y="750" width="90" height="70" rx="8"/>
+    <rect x="940" y="715" width="90" height="105" rx="8"/>
+    <rect x="1060" y="675" width="90" height="145" rx="8"/>
+    <rect x="1180" y="625" width="90" height="195" rx="8" fill="#BE185D" opacity="0.72"/>
+  </g>
+  <rect width="1600" height="900" fill="url(#paper)"/>
+</svg>

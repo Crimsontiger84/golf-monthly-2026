@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" width="1600" height="900">
+  
+  <defs>
+    <pattern id="paper" width="16" height="16" patternUnits="userSpaceOnUse">
+      <circle cx="4" cy="4" r="0.8" fill="#0B3D2E" opacity="0.035"/>
+      <circle cx="12" cy="12" r="0.8" fill="#8B7355" opacity="0.035"/>
+    </pattern>
+    <linearGradient id="skyWarm" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#F7F4EC"/>
+      <stop offset="100%" stop-color="#ECE3CE"/>
+    </linearGradient>
+    <linearGradient id="fairway" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#1B4332"/>
+      <stop offset="100%" stop-color="#0B3D2E"/>
+    </linearGradient>
+    <linearGradient id="greenLight" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#2D6A4F"/>
+      <stop offset="100%" stop-color="#1B4332"/>
+    </linearGradient>
+  </defs>
+
+  <defs>
+    <radialGradient id="ballGrad" cx="38%" cy="32%" r="68%">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="62%" stop-color="#F1F5F9"/>
+      <stop offset="100%" stop-color="#CBD5E1"/>
+    </radialGradient>
+  </defs>
+  <!-- Split minimal studio backdrop -->
+  <rect width="1600" height="900" fill="#0B3D2E"/>
+  <rect x="0" y="575" width="1600" height="325" fill="#F7F4EC"/>
+  <polygon points="0,575 1600,575 1420,900 180,900" fill="#EAE1CC" opacity="0.65"/>
+  <!-- Subtle aerodynamic rings -->
+  <circle cx="800" cy="435" r="345" fill="none" stroke="#D9C9A8" stroke-width="2" stroke-dasharray="8 12" opacity="0.5"/>
+  <circle cx="800" cy="435" r="285" fill="none" stroke="#D9C9A8" stroke-width="1.5" opacity="0.35"/>
+  <!-- Soft studio shadow -->
+  <ellipse cx="835" cy="655" rx="220" ry="38" fill="#0B3D2E" opacity="0.24"/>
+  <!-- Hero white golf ball (zero text, zero logo) -->
+  <circle cx="800" cy="435" r="225" fill="url(#ballGrad)" stroke="#94A3B8" stroke-width="2"/>
+  <!-- Crisp geometric dimple grid pattern clipped to ball -->
+  <clipPath id="bclip"><circle cx="800" cy="435" r="215"/></clipPath>
+  <g clip-path="url(#bclip)" fill="#94A3B8" opacity="0.28">
+    <circle cx="590" cy="235" r="10"/><circle cx="624" cy="235" r="10"/><circle cx="658" cy="235" r="10"/><circle cx="692" cy="235" r="10"/><circle cx="726" cy="235" r="10"/><circle cx="760" cy="235" r="10"/><circle cx="794" cy="235" r="10"/><circle cx="828" cy="235" r="10"/><circle cx="862" cy="235" r="10"/><circle cx="896" cy="235" r="10"/><circle cx="930" cy="235" r="10"/><circle cx="964" cy="235" r="10"/><circle cx="998" cy="235" r="10"/><circle cx="1032" cy="235" r="10"/><circle cx="607" cy="266" r="10"/><circle cx="641" cy="266" r="10"/><circle cx="675" cy="266" r="10"/><circle cx="709" cy="266" r="10"/><circle cx="743" cy="266" r="10"/><circle cx="777" cy="266" r="10"/><circle cx="811" cy="266" r="10"/><circle cx="845" cy="266" r="10"/><circle cx="879" cy="266" r="10"/><circle cx="913" cy="266" r="10"/><circle cx="947" cy="266" r="10"/><circle cx="981" cy="266" r="10"/><circle cx="1015" cy="266" r="10"/><circle cx="1049" cy="266" r="10"/><circle cx="590" cy="297" r="10"/><circle cx="624" cy="297" r="10"/><circle cx="658" cy="297" r="10"/><circle cx="692" cy="297" r="10"/><circle cx="726" cy="297" r="10"/><circle cx="760" cy="297" r="10"/><circle cx="794" cy="297" r="10"/><circle cx="828" cy="297" r="10"/><circle cx="862" cy="297" r="10"/><circle cx="896" cy="297" r="10"/><circle cx="930" cy="297" r="10"/><circle cx="964" cy="297" r="10"/><circle cx="998" cy="297" r="10"/><circle cx="1032" cy="297" r="10"/><circle cx="607" cy="328" r="10"/><circle cx="641" cy="328" r="10"/><circle cx="675" cy="328" r="10"/><circle cx="709" cy="328" r="10"/><circle cx="743" cy="328" r="10"/><circle cx="777" cy="328" r="10"/><circle cx="811" cy="328" r="10"/><circle cx="845" cy="328" r="10"/><circle cx="879" cy="328" r="10"/><circle cx="913" cy="328" r="10"/><circle cx="947" cy="328" r="10"/><circle cx="981" cy="328" r="10"/><circle cx="1015" cy="328" r="10"/><circle cx="1049" cy="328" r="10"/><circle cx="590" cy="359" r="10"/><circle cx="624" cy="359" r="10"/><circle cx="658" cy="359" r="10"/><circle cx="692" cy="359" r="10"/><circle cx="726" cy="359" r="10"/><circle cx="760" cy="359" r="10"/><circle cx="794" cy="359" r="10"/><circle cx="828" cy="359" r="10"/><circle cx="862" cy="359" r="10"/><circle cx="896" cy="359" r="10"/><circle cx="930" cy="359" r="10"/><circle cx="964" cy="359" r="10"/><circle cx="998" cy="359" r="10"/><circle cx="1032" cy="359" r="10"/><circle cx="607" cy="390" r="10"/><circle cx="641" cy="390" r="10"/><circle cx="675" cy="390" r="10"/><circle cx="709" cy="390" r="10"/><circle cx="743" cy="390" r="10"/><circle cx="777" cy="390" r="10"/><circle cx="811" cy="390" r="10"/><circle cx="845" cy="390" r="10"/><circle cx="879" cy="390" r="10"/><circle cx="913" cy="390" r="10"/><circle cx="947" cy="390" r="10"/><circle cx="981" cy="390" r="10"/><circle cx="1015" cy="390" r="10"/><circle cx="1049" cy="390" r="10"/><circle cx="590" cy="421" r="10"/><circle cx="624" cy="421" r="10"/><circle cx="658" cy="421" r="10"/><circle cx="692" cy="421" r="10"/><circle cx="726" cy="421" r="10"/><circle cx="760" cy="421" r="10"/><circle cx="794" cy="421" r="10"/><circle cx="828" cy="421" r="10"/><circle cx="862" cy="421" r="10"/><circle cx="896" cy="421" r="10"/><circle cx="930" cy="421" r="10"/><circle cx="964" cy="421" r="10"/><circle cx="998" cy="421" r="10"/><circle cx="1032" cy="421" r="10"/><circle cx="607" cy="452" r="10"/><circle cx="641" cy="452" r="10"/><circle cx="675" cy="452" r="10"/><circle cx="709" cy="452" r="10"/><circle cx="743" cy="452" r="10"/><circle cx="777" cy="452" r="10"/><circle cx="811" cy="452" r="10"/><circle cx="845" cy="452" r="10"/><circle cx="879" cy="452" r="10"/><circle cx="913" cy="452" r="10"/><circle cx="947" cy="452" r="10"/><circle cx="981" cy="452" r="10"/><circle cx="1015" cy="452" r="10"/><circle cx="1049" cy="452" r="10"/><circle cx="590" cy="483" r="10"/><circle cx="624" cy="483" r="10"/><circle cx="658" cy="483" r="10"/><circle cx="692" cy="483" r="10"/><circle cx="726" cy="483" r="10"/><circle cx="760" cy="483" r="10"/><circle cx="794" cy="483" r="10"/><circle cx="828" cy="483" r="10"/><circle cx="862" cy="483" r="10"/><circle cx="896" cy="483" r="10"/><circle cx="930" cy="483" r="10"/><circle cx="964" cy="483" r="10"/><circle cx="998" cy="483" r="10"/><circle cx="1032" cy="483" r="10"/><circle cx="607" cy="514" r="10"/><circle cx="641" cy="514" r="10"/><circle cx="675" cy="514" r="10"/><circle cx="709" cy="514" r="10"/><circle cx="743" cy="514" r="10"/><circle cx="777" cy="514" r="10"/><circle cx="811" cy="514" r="10"/><circle cx="845" cy="514" r="10"/><circle cx="879" cy="514" r="10"/><circle cx="913" cy="514" r="10"/><circle cx="947" cy="514" r="10"/><circle cx="981" cy="514" r="10"/><circle cx="1015" cy="514" r="10"/><circle cx="1049" cy="514" r="10"/><circle cx="590" cy="545" r="10"/><circle cx="624" cy="545" r="10"/><circle cx="658" cy="545" r="10"/><circle cx="692" cy="545" r="10"/><circle cx="726" cy="545" r="10"/><circle cx="760" cy="545" r="10"/><circle cx="794" cy="545" r="10"/><circle cx="828" cy="545" r="10"/><circle cx="862" cy="545" r="10"/><circle cx="896" cy="545" r="10"/><circle cx="930" cy="545" r="10"/><circle cx="964" cy="545" r="10"/><circle cx="998" cy="545" r="10"/><circle cx="1032" cy="545" r="10"/><circle cx="607" cy="576" r="10"/><circle cx="641" cy="576" r="10"/><circle cx="675" cy="576" r="10"/><circle cx="709" cy="576" r="10"/><circle cx="743" cy="576" r="10"/><circle cx="777" cy="576" r="10"/><circle cx="811" cy="576" r="10"/><circle cx="845" cy="576" r="10"/><circle cx="879" cy="576" r="10"/><circle cx="913" cy="576" r="10"/><circle cx="947" cy="576" r="10"/><circle cx="981" cy="576" r="10"/><circle cx="1015" cy="576" r="10"/><circle cx="1049" cy="576" r="10"/><circle cx="590" cy="607" r="10"/><circle cx="624" cy="607" r="10"/><circle cx="658" cy="607" r="10"/><circle cx="692" cy="607" r="10"/><circle cx="726" cy="607" r="10"/><circle cx="760" cy="607" r="10"/><circle cx="794" cy="607" r="10"/><circle cx="828" cy="607" r="10"/><circle cx="862" cy="607" r="10"/><circle cx="896" cy="607" r="10"/><circle cx="930" cy="607" r="10"/><circle cx="964" cy="607" r="10"/><circle cx="998" cy="607" r="10"/><circle cx="1032" cy="607" r="10"/><circle cx="607" cy="638" r="10"/><circle cx="641" cy="638" r="10"/><circle cx="675" cy="638" r="10"/><circle cx="709" cy="638" r="10"/><circle cx="743" cy="638" r="10"/><circle cx="777" cy="638" r="10"/><circle cx="811" cy="638" r="10"/><circle cx="845" cy="638" r="10"/><circle cx="879" cy="638" r="10"/><circle cx="913" cy="638" r="10"/><circle cx="947" cy="638" r="10"/><circle cx="981" cy="638" r="10"/><circle cx="1015" cy="638" r="10"/><circle cx="1049" cy="638" r="10"/>
+  </g>
+  <!-- Clean highlight crescent -->
+  <path d="M645 335 Q710 235 835 235" fill="none" stroke="#FFFFFF" stroke-width="14" stroke-linecap="round" opacity="0.72"/>
+  <!-- Wooden golf tee silhouette resting beside ball -->
+  <g transform="translate(1075 635) rotate(-14)">
+    <polygon points="0,0 130,10 130,18 0,28" fill="#D9C9A8"/>
+    <ellipse cx="0" cy="14" rx="10" ry="22" fill="#BFA87E"/>
+  </g>
+  <rect width="1600" height="900" fill="url(#paper)"/>
+</svg>

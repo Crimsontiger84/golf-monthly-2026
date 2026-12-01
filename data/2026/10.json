@@ -1,0 +1,765 @@
+{
+ "year": 2026,
+ "month": 10,
+ "status": "published",
+ "summary": {
+  "ko": "첫 승의 달 — 오스틴 스모더먼 100번째 출전 첫 승에 연승, 유해란 국내 메이저 첫 승, LPGA 아시안 스윙",
+  "en": "A month of breakthroughs — Austin Smotherman wins in his 100th start and then again, Haeran Ryu's first Korean major, and the LPGA's Asian swing"
+ },
+ "cover": {
+  "event_id": "pga-2026-bank-of-utah-championship",
+  "story": {
+   "ko": "PGA 투어 100번째 출전에서 오스틴 스모더먼이 대회 최저타 258타로 첫 우승을 거뒀다. 3주 뒤 강풍으로 54홀로 줄어든 버뮤다에서는 월요일 연장 끝에 다시 정상에 섰다.",
+   "en": "In his 100th PGA Tour start, Austin Smotherman broke the tournament scoring record at 258 for his first win. Three weeks later, in a wind-shortened 54-hole event in Bermuda, he won again in a Monday playoff."
+  }
+ },
+ "events": [
+  {
+   "id": "pga-2026-bank-of-utah-championship",
+   "tour": "PGA",
+   "name": {
+    "ko": "뱅크 오브 유타 챔피언십",
+    "en": "Bank of Utah Championship"
+   },
+   "start": "2026-10-01",
+   "end": "2026-10-04",
+   "venue": {
+    "ko": "블랙 데저트 리조트 골프 코스",
+    "en": "Black Desert Resort Golf Course"
+   },
+   "location": {
+    "ko": "미국 유타주 아이빈스",
+    "en": "Ivins, UT, USA"
+   },
+   "major": false,
+   "winner_id": "austin-smotherman",
+   "score": "-26 (258)",
+   "purse": {
+    "amount": 6000000,
+    "currency": "USD"
+   },
+   "winner_prize": {
+    "amount": 1080000,
+    "currency": "USD"
+   },
+   "sources": [
+    "https://pgatourmedia.pgatourhq.com/static-assets/page/files/tours/2026/pgatour/bankofutahchampionship/tieTable/Purse.pdf",
+    "https://www.golfdigest.com/story/austin-smotherman-captures-first-pga-tour-title-at-2026-bank-of-utah-championship",
+    "https://nbcsports.com/golf/news/austin-smotherman-wins-in-utah-for-first-pga-tour-title"
+   ],
+   "verified": true,
+   "notes": {
+    "ko": "연장 없음. 오스틴 스모더먼이 PGA 투어 100번째 출전 만에 대회 최저타 신기록(63-62-65-68)으로 2위 더그 김(Doug Ghim)을 2타 차로 따돌리고 생애 첫 승 달성.",
+    "en": "No playoff. Austin Smotherman earned his first career PGA Tour victory in his 100th start, setting a tournament scoring record (63-62-65-68) to beat Doug Ghim by two strokes."
+   },
+   "video": {
+    "youtube_id": "1NVyBfA-eQg",
+    "title": "PGA Tour Highlights | Round 4 | Bank of Utah Championship | 2026",
+    "channel": "PGA Tour",
+    "kind": "final_round",
+    "url": "https://www.youtube.com/watch?v=1NVyBfA-eQg"
+   }
+  },
+  {
+   "id": "lpga-2026-lotte-championship",
+   "tour": "LPGA",
+   "name": {
+    "ko": "롯데 챔피언십 프레젠티드 바이 호아칼레이",
+    "en": "LOTTE Championship presented by Hoakalei"
+   },
+   "start": "2026-10-01",
+   "end": "2026-10-04",
+   "venue": {
+    "ko": "호아칼레이 컨트리클럽",
+    "en": "Hoakalei Country Club"
+   },
+   "location": {
+    "ko": "미국 하와이주 오아후 에와 비치",
+    "en": "Ewa Beach, Oahu, HI, USA"
+   },
+   "major": false,
+   "winner_id": "jeeno-thitikul",
+   "score": "-21 (267)",
+   "purse": {
+    "amount": 3000000,
+    "currency": "USD"
+   },
+   "winner_prize": {
+    "amount": 450000,
+    "currency": "USD"
+   },
+   "sources": [
+    "https://www.lpga.com/news/2026/icymi-2026-lotte-championship-presented-by-hoakalei",
+    "https://golfdigestme.com/heres-the-prize-money-payout-for-each-golfer-at-the-lpgas-2026-lotte-championship/",
+    "https://www.golfchannel.com/lpga/news/jeeno-thitikul-wins-fourth-lpga-event-of-2026-moves-to-fourth-on-all-time-money-list"
+   ],
+   "verified": true,
+   "notes": {
+    "ko": "연장 없음. 지노 티띠꾼이 최종 라운드 68타로 2위 윤이나(-18)를 3타 차로 제치고 우승.",
+    "en": "No playoff. Jeeno Thitikul closed with a 68 to win outright by three strokes over runner-up Ina Yoon (-18)."
+   },
+   "video": {
+    "youtube_id": "lay9ULw6HD4",
+    "title": "Condensed Final Round presented by SHI | 2026 Lotte Championship",
+    "channel": "LPGA",
+    "kind": "final_round",
+    "url": "https://www.youtube.com/watch?v=lay9ULw6HD4"
+   },
+   "photo": {
+    "src": "https://www.lpga.com/-/media/images/lpga/tournaments/lpga-lotte-championship/2026/rd4/thitikulj_2298619690_2000x1125.jpg",
+    "outlet": "LPGA",
+    "url": "https://www.lpga.com/news/2026/icymi-2026-lotte-championship-presented-by-hoakalei"
+   }
+  },
+  {
+   "id": "kpga-2026-hyundai-kj-choi-invitational",
+   "tour": "KPGA",
+   "name": {
+    "ko": "현대해상 최경주 인비테이셔널",
+    "en": "Hyundai Marine & Fire Insurance KJ Choi Invitational"
+   },
+   "start": "2026-10-01",
+   "end": "2026-10-04",
+   "venue": {
+    "ko": "페럼클럽 (동·서코스)",
+    "en": "Ferrum Club (East/West Course)"
+   },
+   "location": {
+    "ko": "대한민국 경기도 여주시",
+    "en": "Yeoju, Gyeonggi, South Korea"
+   },
+   "major": false,
+   "winner_id": "jeunghun-wang",
+   "score": "-10 (278)",
+   "purse": {
+    "amount": 1250000000,
+    "currency": "KRW"
+   },
+   "winner_prize": {
+    "amount": 250000000,
+    "currency": "KRW"
+   },
+   "sources": [
+    "https://www.kpga.co.kr/tours/game/game/?tourId=11&year=2026&gameId=202611000012M&type=leaderboard",
+    "https://www.golftimes.co.kr/news/articleView.html?idxno=201274"
+   ],
+   "verified": true,
+   "notes": {
+    "ko": "연장 없음. 왕정훈이 최종 라운드 노보기 68타로 2위 김홍택(-7, 281타)을 3타 차로 따돌리고 KPGA 투어 첫 승 달성.",
+    "en": "No playoff. Jeunghun Wang posted a bogey-free final-round 68 to beat Hongtaek Kim (-7, 281) by three strokes for his first KPGA Tour victory."
+   },
+   "video": {
+    "youtube_id": "Oc1cMKpP6ao",
+    "title": "[2026 KPGA] 중압감을 이기고 우승을 거머쥘 선수는!? 👉 51분 몰아보기 쌩쌩 하이라이트_현대해상 최경주 인비테이셔널 FR",
+    "channel": "SBS Golf",
+    "kind": "final_round",
+    "url": "https://www.youtube.com/watch?v=Oc1cMKpP6ao"
+   },
+   "photo": {
+    "src": "https://cdn.golftimes.co.kr/news/photo/202610/201274_71905_3559.jpeg",
+    "outlet": "golftimes.co.kr",
+    "url": "https://www.golftimes.co.kr/news/articleView.html?idxno=201274"
+   }
+  },
+  {
+   "id": "klpga-2026-hite-jinro-championship",
+   "tour": "KLPGA",
+   "name": {
+    "ko": "제26회 하이트진로 챔피언십",
+    "en": "26th Hite Jinro Championship"
+   },
+   "start": "2026-10-01",
+   "end": "2026-10-04",
+   "venue": {
+    "ko": "블루헤런 골프클럽 (동·서코스)",
+    "en": "Blue Heron Golf Club (East/West Course)"
+   },
+   "location": {
+    "ko": "대한민국 경기도 여주시",
+    "en": "Yeoju, Gyeonggi, South Korea"
+   },
+   "major": true,
+   "winner_id": "haeran-ryu",
+   "score": "-4 (284)",
+   "purse": {
+    "amount": 1500000000,
+    "currency": "KRW"
+   },
+   "winner_prize": {
+    "amount": 270000000,
+    "currency": "KRW"
+   },
+   "sources": [
+    "https://klpga.co.kr/web/media/newsDetail?sn=131743",
+    "https://www.hani.co.kr/arti/sports/golf/1280840.html",
+    "https://biz.heraldcorp.com/article/10892974"
+   ],
+   "verified": true,
+   "notes": {
+    "ko": "연장 없음. 2026 KLPGA 투어 시즌 마지막 메이저 대회. 유해란이 유일한 언더파 스코어로 KLPGA 통산 6승이자 국내 메이저 첫 승 달성.",
+    "en": "No playoff. Final major of the 2026 KLPGA Tour season. Haeran Ryu posted the only under-par total  for her 6th KLPGA Tour title and first domestic major."
+   },
+   "video": {
+    "youtube_id": "E5iq_T0yt9w",
+    "title": "[2026 KLPGA] 인내심이 필요했던 이번 대회! 시즌 마지막 챔피언이 될 선수는!? 👉 58분 몰아보기 쌩쌩 하이라이트_하이트진로 FR",
+    "channel": "SBS Golf",
+    "kind": "final_round",
+    "url": "https://www.youtube.com/watch?v=E5iq_T0yt9w"
+   },
+   "photo": {
+    "src": "https://flexible.img.hani.co.kr/flexible/normal/1200/800/imgdb/original/2026/1004/20261004501788.webp",
+    "outlet": "한겨레",
+    "url": "https://www.hani.co.kr/arti/sports/golf/1280840.html"
+   }
+  },
+  {
+   "id": "pga-2026-baycurrent-classic",
+   "tour": "PGA",
+   "name": {
+    "ko": "베이커런트 클래식",
+    "en": "Baycurrent Classic"
+   },
+   "start": "2026-10-08",
+   "end": "2026-10-11",
+   "venue": {
+    "ko": "요코하마 컨트리클럽",
+    "en": "Yokohama Country Club"
+   },
+   "location": {
+    "ko": "일본 가나가와현 요코하마시",
+    "en": "Yokohama, Kanagawa, Japan"
+   },
+   "major": false,
+   "winner_id": "michael-brennan",
+   "score": "-16 (268)",
+   "purse": {
+    "amount": 8000000,
+    "currency": "USD"
+   },
+   "winner_prize": {
+    "amount": 1440000,
+    "currency": "USD"
+   },
+   "sources": [
+    "https://www.pgatour.com/tournaments/2026/baycurrent-classic/R2026527/overview",
+    "https://www.golfdigest.com/story/heres-prize-money-payout-each-golfer-at-2026-baycurrent-classic",
+    "https://www.golfchannel.com/pga-tour/news/2026-baycurrent-classic-michael-brennan-edges-jacob-bridgeman-keith-mitchell-for-third-career-win"
+   ],
+   "verified": true,
+   "notes": {
+    "ko": "연장 없음. 마이클 브레넌이 최종 라운드 68타로 공동 2위 제이컵 브리지먼·키스 미첼을 1타 차로 제치고 시즌 2승·통산 3승 달성.",
+    "en": "No playoff. Michael Brennan closed with a 68 to edge co-runners-up Jacob Bridgeman and Keith Mitchell by one stroke for his second win of 2026 and third career PGA Tour title."
+   },
+   "video": {
+    "youtube_id": "9MZqHdyua-s",
+    "title": "PGA Tour Highlights | Round 4 | Baycurrent Classic | 2026",
+    "channel": "PGA Tour",
+    "kind": "final_round",
+    "url": "https://www.youtube.com/watch?v=9MZqHdyua-s"
+   }
+  },
+  {
+   "id": "kpga-2026-amazingcre-open",
+   "tour": "KPGA",
+   "name": {
+    "ko": "어메이징크리 오픈",
+    "en": "Amazingcre Open"
+   },
+   "start": "2026-10-08",
+   "end": "2026-10-11",
+   "venue": {
+    "ko": "플라밍고 컨트리클럽 (링크스·파크코스)",
+    "en": "Flamingo Country Club (Links/Park Course)"
+   },
+   "location": {
+    "ko": "대한민국 충청남도 당진시",
+    "en": "Dangjin, South Chungcheong, South Korea"
+   },
+   "major": false,
+   "winner_id": "daehan-lee",
+   "score": "-18 (262)",
+   "purse": {
+    "amount": 700000000,
+    "currency": "KRW"
+   },
+   "winner_prize": {
+    "amount": 140000000,
+    "currency": "KRW"
+   },
+   "sources": [
+    "https://golfmagazinekorea.com/TOUR/?bmode=view&idx=175060847",
+    "https://www.dailian.co.kr/news/view/1700055/%E2%80%98%EC%9E%A5%ED%83%80-%EC%97%86%EC%96%B4%EB%8F%84-%ED%8D%BC%ED%8A%B8-%ED%9A%A8%EC%9E%90%E2%80%99-%EC%9D%B4%EB%8C%80%ED%95%9C%EC%96%B4%EB%A9%94-2026",
+    "https://biz.heraldcorp.com/article/10898669"
+   ],
+   "verified": true,
+   "notes": {
+    "ko": "연장 없음. 2026시즌 신설 대회(파70). 이대한이 262타로 2위 브랜든 케왈라마니(-17, 263타)를 1타 차로 제치고 초대 챔피언 및 KPGA 통산 2승 달성.",
+    "en": "No playoff. Inaugural 2026 KPGA Tour event (par 70). Daehan Lee shot  (262) to edge Brandon Kewalramani (-17, 263) by one stroke for his second career KPGA Tour title."
+   },
+   "video": {
+    "youtube_id": "RqnNNRBJniQ",
+    "title": "[2026 KPGA] 초대 챔피언을 걸고 펼쳐진 엄청난 명승부 👉 40분 몰아보기 쌩쌩 하이라이트_어메이징크리 오픈 FR",
+    "channel": "SBS Golf",
+    "kind": "final_round",
+    "url": "https://www.youtube.com/watch?v=RqnNNRBJniQ"
+   },
+   "photo": {
+    "src": "https://cdn.imweb.me/thumbnail/20261012/020a6bf806cf0.jpg",
+    "outlet": "골프매거진코리아",
+    "url": "https://golfmagazinekorea.com/TOUR/?bmode=view&idx=175060847"
+   }
+  },
+  {
+   "id": "klpga-2026-hj-dongbu-championship",
+   "tour": "KLPGA",
+   "name": {
+    "ko": "2026 HJ중공업·동부건설 챔피언십",
+    "en": "2026 HJ Shipbuilding & Construction · Dongbu Corporation Championship"
+   },
+   "start": "2026-10-08",
+   "end": "2026-10-11",
+   "venue": {
+    "ko": "에이원 컨트리클럽",
+    "en": "A-One Country Club"
+   },
+   "location": {
+    "ko": "대한민국 경상남도 양산시",
+    "en": "Yangsan, South Gyeongsang, South Korea"
+   },
+   "major": false,
+   "winner_id": "hyunjo-yoo",
+   "score": "+52 pts",
+   "purse": {
+    "amount": 1000000000,
+    "currency": "KRW"
+   },
+   "winner_prize": {
+    "amount": 180000000,
+    "currency": "KRW"
+   },
+   "sources": [
+    "https://klpga.co.kr/web/media/newsDetail?sn=131936",
+    "https://www.edaily.co.kr/News/Read?newsId=02853606645611936&mediaCodeNo=257",
+    "https://biz.heraldcorp.com/article/10898667"
+   ],
+   "verified": true,
+   "notes": {
+    "ko": "연장 없음. 변형 스테이블포드 방식(이글 5점·버디 2점·파 0점·보기 -1점·더블보기 이하 -3점)으로 진행. 유현조가 최종 합계 52점으로 1점 차 우승하며 시즌 2승·통산 4승 달성.",
+    "en": "No playoff. Played under Modified Stableford scoring (eagle +5, birdie +2, par 0, bogey -1, double bogey or worse -3). Hyunjo Yoo won by one point with 52 points for her second win of 2026 and fourth career KLPGA title."
+   },
+   "video": {
+    "youtube_id": "RUl1KBLszH0",
+    "title": "[2026 KLPGA] 추격하는 자와 도망가려는 자! 우승컵을 들기 위한 치열했던 명승부 👉 41분 몰아보기 쌩쌩 하이라이트_HJ중공업•동부건설 FR",
+    "channel": "SBS Golf",
+    "kind": "final_round",
+    "url": "https://www.youtube.com/watch?v=RUl1KBLszH0"
+   },
+   "photo": {
+    "src": "https://image.edaily.co.kr/images/Photo/files/NP/S/2026/10/PS26101100702.jpg",
+    "outlet": "이데일리",
+    "url": "https://www.edaily.co.kr/News/Read?newsId=02853606645611936&mediaCodeNo=257"
+   }
+  },
+  {
+   "id": "lpga-2026-buick-lpga-shanghai",
+   "tour": "LPGA",
+   "name": {
+    "ko": "뷰익 LPGA 상하이",
+    "en": "Buick LPGA Shanghai"
+   },
+   "start": "2026-10-15",
+   "end": "2026-10-18",
+   "venue": {
+    "ko": "서산 골프 클럽",
+    "en": "Sheshan Golf Club"
+   },
+   "location": {
+    "ko": "중국 상하이",
+    "en": "Shanghai, China"
+   },
+   "major": false,
+   "winner_id": "ruoning-yin",
+   "score": "-11 (277)",
+   "purse": {
+    "amount": 3200000,
+    "currency": "USD"
+   },
+   "winner_prize": {
+    "amount": 480000,
+    "currency": "USD"
+   },
+   "sources": [
+    "https://www.lpga.com/news/2026/ruoning-yin-overtakes-hye-jin-choi-to-win-the-2026-buick-lpga-shanghai",
+    "https://www.golfdigest.com/story/heres-prize-money-payout-for-each-golfer-at-2026-buick-lpga-shanghai",
+    "https://golf.com/news/ruoning-yin-defends-buick-lpga-shanghai-title-earns-7th-lpga-win/"
+   ],
+   "verified": true,
+   "notes": {
+    "ko": "연장 없음. LPGA 아시안 스윙 개막전. 인뤄닝이 68-74-67-68(277타)로 2위 최혜진(-10)을 1타 차로 제치고 홈 무대 우승.",
+    "en": "No playoff. Opening stop of the LPGA Fall Asian Swing. Ruoning Yin carded 68-74-67-68 (277) to edge Hye-Jin Choi (-10) by one stroke on home soil."
+   },
+   "video": {
+    "youtube_id": "b3hHWWxGaZg",
+    "title": "Condensed Final Round presented by SHI | 2026 Buick LPGA Shanghai",
+    "channel": "LPGA",
+    "kind": "final_round",
+    "url": "https://www.youtube.com/watch?v=b3hHWWxGaZg"
+   },
+   "photo": {
+    "src": "https://www.lpga.com/-/media/images/lpga/tournaments/buick-lpga-shanghai/2026/rd4/yinr_2300765164_2000x1125.jpg",
+    "outlet": "LPGA",
+    "url": "https://www.lpga.com/news/2026/ruoning-yin-overtakes-hye-jin-choi-to-win-the-2026-buick-lpga-shanghai"
+   }
+  },
+  {
+   "id": "kpga-2026-the-charity-classic",
+   "tour": "KPGA",
+   "name": {
+    "ko": "더채리티클래식 2026",
+    "en": "The Charity Classic 2026"
+   },
+   "start": "2026-10-15",
+   "end": "2026-10-18",
+   "venue": {
+    "ko": "서원밸리 컨트리클럽",
+    "en": "Seowon Valley Country Club"
+   },
+   "location": {
+    "ko": "대한민국 경기도 파주시",
+    "en": "Paju, Gyeonggi, South Korea"
+   },
+   "major": false,
+   "winner_id": "chanmin-jung",
+   "score": "-19 (269)",
+   "purse": {
+    "amount": 1000000000,
+    "currency": "KRW"
+   },
+   "winner_prize": {
+    "amount": 200000000,
+    "currency": "KRW"
+   },
+   "sources": [
+    "https://www.kpga.co.kr/tours/game/game/?tourId=11&gameId=202611000007M&type=leaderboard",
+    "https://www.golftimes.co.kr/news/articleView.html?idxno=201321"
+   ],
+   "verified": true,
+   "notes": {
+    "ko": "연장 없음. 정찬민이 63-64-66-76(269타)으로 2위 신상훈을 1타 차로 따돌리고 와이어 투 와이어 우승 및 KPGA 투어 통산 3승 달성.",
+    "en": "No playoff. Chanmin Jung shot 63-64-66-76 (269) for a wire-to-wire one-stroke victory over Sanghun Shin, capturing his third career KPGA Tour title."
+   },
+   "video": {
+    "youtube_id": "X8W1nobpQzw",
+    "title": "[2026 KPGA] 날씨 변수로 지난 3일과는 전혀 다른 양상! 👉 분 몰아보기 쌩쌩 하이라이트_더 채리티 클래식 FR",
+    "channel": "SBS Golf",
+    "kind": "final_round",
+    "url": "https://www.youtube.com/watch?v=X8W1nobpQzw"
+   },
+   "photo": {
+    "src": "https://cdn.golftimes.co.kr/news/photo/202610/201321_71977_4654.jpeg",
+    "outlet": "golftimes.co.kr",
+    "url": "https://www.golftimes.co.kr/news/articleView.html?idxno=201321"
+   }
+  },
+  {
+   "id": "klpga-2026-iceberg-seoul-shinmun-open",
+   "tour": "KLPGA",
+   "name": {
+    "ko": "아이스버그골프·서울신문 오픈",
+    "en": "Iceberg Golf · Seoul Shinmun Open"
+   },
+   "start": "2026-10-16",
+   "end": "2026-10-18",
+   "venue": {
+    "ko": "H1 클럽",
+    "en": "H1 Club"
+   },
+   "location": {
+    "ko": "대한민국 경기도 이천시",
+    "en": "Icheon, Gyeonggi, South Korea"
+   },
+   "major": false,
+   "winner_id": "seoyoung-ma",
+   "score": "-4 (212)",
+   "purse": {
+    "amount": 1500000000,
+    "currency": "KRW"
+   },
+   "winner_prize": {
+    "amount": 270000000,
+    "currency": "KRW"
+   },
+   "sources": [
+    "https://klpga.co.kr/web/media/newsDetail?sn=131954",
+    "https://www.seoul.co.kr/news/sport/golf/iceberggolf/2026/10/18/20261018500098",
+    "https://khan.co.kr/article/202610181812001"
+   ],
+   "verified": true,
+   "notes": {
+    "ko": "연장전(연장 2차 홀). 2026시즌 신설 54홀 대회. 마서영이 성유진과 동타(-4, 212타) 후 연장 2차전 끝에 KLPGA 정규투어 생애 첫 승 및 초대 챔피언 등극.",
+    "en": "Playoff (2nd extra hole). Inaugural 54-hole event of the 2026 KLPGA season. Seoyoung Ma defeated Yujin Sung on the second playoff hole after tying at 4-under 212 for her first career KLPGA Tour victory."
+   },
+   "video": {
+    "youtube_id": "2imlZy4Neng",
+    "title": "[2026 KLPGA] 끊임없이 바뀌는 선두에 긴장감 MAX 역대급 치열했던 우승 경쟁! 👉48분 몰아보기 쌩쌩 하이라이트_아이스버그골프·서울신문 오픈 FR",
+    "channel": "SBS Golf",
+    "kind": "final_round",
+    "url": "https://www.youtube.com/watch?v=2imlZy4Neng"
+   },
+   "photo": {
+    "src": "https://img.seoul.co.kr//img/upload/2026/10/18/SSC_20261018164840_O2.png",
+    "outlet": "서울신문",
+    "url": "https://www.seoul.co.kr/news/sport/golf/iceberggolf/2026/10/18/20261018500098"
+   }
+  },
+  {
+   "id": "lpga-2026-bmw-ladies-championship",
+   "tour": "LPGA",
+   "name": {
+    "ko": "BMW 레이디스 챔피언십",
+    "en": "BMW Ladies Championship"
+   },
+   "start": "2026-10-22",
+   "end": "2026-10-25",
+   "venue": {
+    "ko": "파인비치 골프 링크스",
+    "en": "Pine Beach Golf Links"
+   },
+   "location": {
+    "ko": "대한민국 전라남도 해남군",
+    "en": "Haenam, South Jeolla, South Korea"
+   },
+   "major": false,
+   "winner_id": "yuri-yoshida",
+   "score": "-17 (271)",
+   "purse": {
+    "amount": 2350000,
+    "currency": "USD"
+   },
+   "winner_prize": {
+    "amount": 352500,
+    "currency": "USD"
+   },
+   "sources": [
+    "https://www.lpga.com/news/2026/yuri-yoshida-wins-in-republic-of-korea-for-her-first-lpga-tour-victory",
+    "https://thegolfnewsnet.com/golfnewsnetteam/2026/10/25/2026-bmw-ladies-championship-final-results-prize-money-payout-lpga-tour-leaderboard-and-how-much-each-golfer-won-145286/",
+    "https://www.golfdigest.com/story/lpga-tour-winner-2026-bmw-ladies-championship-yuri-yoshida"
+   ],
+   "verified": true,
+   "notes": {
+    "ko": "연장 없음. 한국에서 열린 LPGA 아시안 스윙 대회(KLPGA 일정표에도 병기). 요시다 유리가 66-69-68-68(271타)으로 LPGA 투어 생애 첫 승 달성.",
+    "en": "No playoff. LPGA Fall Asian Swing stop in South Korea (also listed on the KLPGA calendar). Yuri Yoshida fired 66-69-68-68 (271) to capture her maiden LPGA Tour victory."
+   },
+   "video": {
+    "youtube_id": "x31kvvWOVVQ",
+    "title": "Condensed Final Round presented by SHI | 2026 BMW Ladies Championship",
+    "channel": "LPGA",
+    "kind": "final_round",
+    "url": "https://www.youtube.com/watch?v=x31kvvWOVVQ"
+   },
+   "photo": {
+    "src": "https://www.lpga.com/-/media/images/lpga/tournaments/bmw-ladies-championship/2026/rd4/yoshiday-2301875561-2000x1125.png",
+    "outlet": "LPGA",
+    "url": "https://www.lpga.com/news/2026/yuri-yoshida-wins-in-republic-of-korea-for-her-first-lpga-tour-victory"
+   }
+  },
+  {
+   "id": "kpga-2026-genesis-championship",
+   "tour": "KPGA",
+   "name": {
+    "ko": "제네시스 챔피언십",
+    "en": "Genesis Championship"
+   },
+   "start": "2026-10-22",
+   "end": "2026-10-25",
+   "venue": {
+    "ko": "우정힐스 컨트리클럽",
+    "en": "Woo Jeong Hills Country Club"
+   },
+   "location": {
+    "ko": "대한민국 충청남도 천안시",
+    "en": "Cheonan, South Chungcheong, South Korea"
+   },
+   "major": false,
+   "winner_id": "yuto-katsuragawa",
+   "score": "-13 (271)",
+   "purse": {
+    "amount": 4000000,
+    "currency": "USD"
+   },
+   "winner_prize": {
+    "amount": 680000,
+    "currency": "USD"
+   },
+   "sources": [
+    "https://www.europeantour.com/dpworld-tour/news/articles/detail/with-this-win-yuto-katsuragawa-2026-genesis-championship/",
+    "https://newsroom.genesis.com/yuto-katsuragawa-triumphs-at-2026-genesis-championship/",
+    "https://www.golfchannel.com/dp-world-tour/news/yuto-katsuragawa-wins-second-dp-world-tour-title-in-regular-season-finale"
+   ],
+   "verified": true,
+   "notes": {
+    "ko": "연장 없음. KPGA 투어·DP 월드투어 공동 주관 대회. 가쓰라가와 유토가 3라운드 코스 타이 기록(63타)을 포함해 69-68-63-71(271타)로 공동 2위 프레데리크 라크루아·마르탱 쿠브라를 2타 차로 따돌리고 우승.",
+    "en": "No playoff. Co-sanctioned by the KPGA Tour and DP World Tour. Yuto Katsuragawa shot 69-68-63-71 (271), including a course-record-tying 63 in Round 3, to win by two strokes over Frederic Lacroix and Martin Couvra."
+   },
+   "video": {
+    "youtube_id": "cUmhWzsccCo",
+    "title": "[2026 KPGA] 한국 선수의 우승 행진, 계속될까? 난도 높은 코스에서 펼쳐진 마지막 승부! 👉54분 몰아보기 쌩쌩 하이라이트_제네시스 챔피언십 FR",
+    "channel": "SBS Golf",
+    "kind": "final_round",
+    "url": "https://www.youtube.com/watch?v=cUmhWzsccCo"
+   },
+   "photo": {
+    "src": "https://content.presspage.com/uploads/2934/495f1ce8-7fa8-4038-abba-3c9ca9b5f070/1920_261025_yutokatsuragawatriumphsat2026genesischampionship_1.jpg?10000",
+    "outlet": "Genesis",
+    "url": "https://newsroom.genesis.com/yuto-katsuragawa-triumphs-at-2026-genesis-championship/"
+   }
+  },
+  {
+   "id": "pga-2026-butterfield-bermuda-championship",
+   "tour": "PGA",
+   "name": {
+    "ko": "버터필드 버뮤다 챔피언십",
+    "en": "Butterfield Bermuda Championship"
+   },
+   "start": "2026-10-22",
+   "end": "2026-10-26",
+   "venue": {
+    "ko": "포트 로열 골프 코스",
+    "en": "Port Royal Golf Course"
+   },
+   "location": {
+    "ko": "버뮤다 사우샘프턴",
+    "en": "Southampton, Bermuda"
+   },
+   "major": false,
+   "winner_id": "austin-smotherman",
+   "score": "-16 (197)",
+   "purse": {
+    "amount": 6000000,
+    "currency": "USD"
+   },
+   "winner_prize": {
+    "amount": 1080000,
+    "currency": "USD"
+   },
+   "sources": [
+    "https://apnews.com/article/austin-smotherman-bermuda-seamus-power-pga-tour-e813d025ef0087d3b6d18e9eb3e6bab2",
+    "https://www.golfdigest.com/story/heres-prize-money-payout-for-each-golfer-at-2026-butterfield-bermuda-championship",
+    "https://www.golfchannel.com/pga-tour/news/austin-smotherman-ousts-seamus-power-in-bermuda-playoff-for-second-straight-win"
+   ],
+   "verified": true,
+   "notes": {
+    "ko": "연장전(월요일 16번 홀 3차 연장). 시속 40마일 이상 강풍으로 일요일 4라운드가 취소돼 54홀로 축소 종료. 오스틴 스모더먼이 셰이머스 파워와 동타(-16, 197타) 후 월요일 연장 3차 홀에서 승리하며 개인 출전 2개 대회 연속 우승.",
+    "en": "Playoff (Monday, 3rd extra hole on No. 16). Shortened to 54 holes after 40+ mph winds canceled Sunday's final round. Austin Smotherman tied Seamus Power at 16-under 197 and won the Monday sudden-death playoff for back-to-back PGA Tour victories."
+   },
+   "video": {
+    "youtube_id": "virGQAaJsB8",
+    "title": "Every shot from WEATHER DELAY 3-hole playoff | Butterfield Bermuda Championship | 2026",
+    "channel": "PGA Tour",
+    "kind": "winning_moment",
+    "url": "https://www.youtube.com/watch?v=virGQAaJsB8"
+   }
+  }
+ ],
+ "issues": [
+  {
+   "id": "2026-10-issue-1",
+   "category": "media",
+   "tours": [
+    "PGA"
+   ],
+   "title": {
+    "ko": "TMRW 스포츠·ESPN, TGL 미국 중계권 다년 연장 계약 체결",
+    "en": "TMRW Sports and ESPN Sign Multi-Year U.S. Media Rights Extension for TGL"
+   },
+   "summary": {
+    "ko": "TMRW 스포츠와 ESPN이 스크린·실내 아레나 기반 팀 골프 리그 TGL의 미국 중계권 계약을 다년간 연장했다. 리그가 신생 구단 모터 시티 골프 클럽 합류로 7개 팀 체제로 확대되는 가운데, 양측은 전체 시청자의 30% 이상이 기존 프로 골프 비시청층이라는 젊은 팬 유입 성과를 연장 배경으로 강조했다.",
+    "en": "TMRW Sports and ESPN agreed to a multi-year extension that keeps ESPN as the U.S. media home of TGL, the arena-based team golf league. The deal comes as TGL grows to seven teams with the addition of Motor City Golf Club, and both sides pointed to its reach beyond core golf fans: more than 30% of viewers say they don't regularly watch other pro golf."
+   },
+   "date": "2026-10-01",
+   "sources": [
+    "https://tglgolf.com/articles/2026/09/espn-to-remain-u-s--media-home-of-tgl-presented-by-sofi",
+    "https://www.sportcal.com/media/espn-seals-multi-year-tgl-extension-in-the-us/"
+   ]
+  },
+  {
+   "id": "2026-10-issue-2",
+   "category": "equipment",
+   "tours": [
+    "PGA"
+   ],
+   "title": {
+    "ko": "타이틀리스트, 차세대 2027 Pro V1·Pro V1x 골프공 글로벌 투어 검증 돌입",
+    "en": "Titleist Kicks Off Global Tour Validation for Next-Generation 2027 Pro V1 and Pro V1x Golf Balls"
+   },
+   "summary": {
+    "ko": "타이틀리스트가 일본 요코하마 CC에서 열린 PGA 투어 베이커런트 클래식 주간에 차세대 Pro V1(15세대)·Pro V1x(13세대) 골프공의 글로벌 투어 검증 단계를 시작했다. 일본에서 선수 12명이 새 공을 실전에 썼고, 일반 소비자 출시는 2027년으로 예상된다.",
+    "en": "Titleist began the global tour validation phase for its next-generation Pro V1 (15th generation) and Pro V1x (13th generation) during the PGA Tour's Baycurrent Classic week at Yokohama Country Club in Japan. Twelve players put the new balls in play there, with a consumer launch expected in 2027."
+   },
+   "date": "2026-10-04",
+   "sources": [
+    "https://www.golfmonthly.com/news/titleist-pro-v1-and-pro-v1x-2027-baycurrent-classic",
+    "https://golfbusinessnews.com/news/new-products/tour-validation-process-in-play-for-new-titleist-pro-v1-golf-balls/"
+   ]
+  },
+  {
+   "id": "2026-10-issue-3",
+   "category": "policy",
+   "tours": [
+    "LPGA"
+   ],
+   "title": {
+    "ko": "LPGA, 2027 시즌 역대 최대 총상금 1억 4,700만 달러·동선 최적화 일정 발표",
+    "en": "LPGA Unveils Record $147M+ 2027 Schedule with Smarter Routing and Expanded Player Support"
+   },
+   "summary": {
+    "ko": "LPGA 투어가 2027시즌 33개 대회, 역대 최대인 총상금 1억 4,700만 달러 이상(2026년 약 1억 3,200만 달러에서 약 1,500만 달러 증가)의 일정을 발표했다. 롯데 챔피언십이 카팔루아 플랜테이션 코스로 옮겨 봄 하와이 스윙을 이루고, 약 20개 대회에서 숙박·항공·이동 지원이 제공된다. 외신은 동선 개선으로 선수 이동 거리가 약 1만 2,000마일 줄어든다고 전했다.",
+    "en": "The LPGA Tour unveiled a 2027 schedule of 33 events with a record purse of more than $147 million, up about $15 million from roughly $132 million in 2026. The LOTTE Championship moves to Kapalua's Plantation Course as part of a spring Hawaii swing, and nearly 20 events will offer hotel, flight or transport support. Media reports put the travel savings from smarter routing at about 12,000 miles."
+   },
+   "date": "2026-10-07",
+   "sources": [
+    "https://www.firstcallgolf.com/industry-news/release/2026-10-07/lpga-tour-announces-2027-schedule",
+    "https://www.staradvertiser.com/2026/10/07/sports/sports-breaking/lpga-2027-schedule-brings-2-hawaii-events-bigger-147m-purse/"
+   ]
+  },
+  {
+   "id": "2026-10-issue-4",
+   "category": "course_travel",
+   "tours": [],
+   "title": {
+    "ko": "국내 골퍼 74.2% \"골프장 중과세 완화 필요\"…최대 비용 부담은 그린피(51.6%)",
+    "en": "74.2% of Korean Golfers Call for Golf Course Tax Relief as Green Fees Top Cost Burden"
+   },
+   "summary": {
+    "ko": "레저신문이 10월 발표한 가을 특집 골퍼 설문조사에서 응답자의 74.2%가 골프장 중과세 제도를 폐지하거나 일반 사업용 부동산 수준으로 과세를 완화해야 한다고 답했다. 라운드 비용 중 가장 큰 부담으로는 그린피(51.6%)가 1위, 캐디피(21.8%)가 2위를 차지했으며, 명문 골프장의 최우선 기준으로는 코스 설계와 관리 상태(66.4%)가 꼽혔다.",
+    "en": "An October 2026 autumn survey of South Korean golfers reported by Leisure Shinmun found that 74.2% favor abolishing or easing heavy golf course property taxes toward standard commercial rates. Respondents cited green fees (51.6%) as their single biggest cost burden ahead of caddie fees (21.8%), while naming course design and maintenance quality (66.4%) as the top hallmark of a premier golf club."
+   },
+   "date": "2026-10-21",
+   "sources": [
+    "https://www.golftimes.co.kr/news/articleView.html?idxno=201336",
+    "https://www.golftimes.co.kr/news/articleView.html?idxno=201326"
+   ]
+  },
+  {
+   "id": "2026-10-issue-5",
+   "category": "sponsorship",
+   "tours": [
+    "KPGA"
+   ],
+   "title": {
+    "ko": "방산 전문기업 KS시스템, 옥태훈과 공식 후원 계약 체결",
+    "en": "Defense Firm KS System Signs Sponsorship Deal with Taehoon Ok"
+   },
+   "summary": {
+    "ko": "방산 전문기업 KS시스템이 10월 26일 수원 광교 본사에서 2025시즌 3승을 거둔 옥태훈과 공식 후원 조인식을 열었다. 골프와 거리가 먼 업종의 기업이 남자 프로골프 후원에 나선 사례로, 옥태훈은 경기복 오른쪽 옷깃에 KS시스템 로고를 달고 뛴다.",
+    "en": "Defense company KS System signed an official sponsorship with Taehoon Ok, a three-time winner in the 2025 KPGA season, at its Gwanggyo headquarters in Suwon on October 26. It is another case of a non-golf industrial firm backing men's pro golf, and Ok will wear the KS System logo on the right collar of his shirt."
+   },
+   "date": "2026-10-26",
+   "sources": [
+    "https://www.thegolftimes.co.kr/news/articleView.html?idxno=82199",
+    "https://www.dailian.co.kr/news/view/1707100/KPGA-%EC%98%A5%ED%83%9C%ED%9B%88-%EB%B0%A9%EC%82%B0-%EC%A0%84%EB%AC%B8%EA%B8%B0%EC%97%85-KS%EC%8B%9C-2026",
+    "https://www.starnewskorea.com/en/sports/2026/10/27/2026102713434756314"
+   ]
+  }
+ ]
+}

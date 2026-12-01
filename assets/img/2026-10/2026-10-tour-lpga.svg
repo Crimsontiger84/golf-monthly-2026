@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" width="1600" height="900">
+  
+  <defs>
+    <pattern id="paper" width="16" height="16" patternUnits="userSpaceOnUse">
+      <circle cx="4" cy="4" r="0.8" fill="#0B3D2E" opacity="0.035"/>
+      <circle cx="12" cy="12" r="0.8" fill="#8B7355" opacity="0.035"/>
+    </pattern>
+    <linearGradient id="skyWarm" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#F7F4EC"/>
+      <stop offset="100%" stop-color="#ECE3CE"/>
+    </linearGradient>
+    <linearGradient id="fairway" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#1B4332"/>
+      <stop offset="100%" stop-color="#0B3D2E"/>
+    </linearGradient>
+    <linearGradient id="greenLight" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#2D6A4F"/>
+      <stop offset="100%" stop-color="#1B4332"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1600" height="900" fill="#F7F4EC"/>
+  <!-- Subtle ocean latitude curves -->
+  <g stroke="#D9C9A8" stroke-width="1.5" fill="none" opacity="0.65">
+    <path d="M0 240 Q800 200 1600 240"/>
+    <path d="M0 440 Q800 400 1600 440"/>
+    <path d="M0 640 Q800 600 1600 640"/>
+  </g>
+  <!-- Left: Hawaii island & palms -->
+  <path d="M0 630 Q170 545 360 610 Q460 645 500 720 L500 900 L0 900 Z" fill="#1B4332"/>
+  <path d="M0 710 Q210 650 430 725 L430 900 L0 900 Z" fill="#D9C9A8"/>
+  <g stroke="#0B3D2E" stroke-width="10" fill="none" stroke-linecap="round">
+    <path d="M165 655 Q185 520 155 415"/>
+    <path d="M265 675 Q245 555 275 465"/>
+  </g>
+  <g fill="#0B3D2E">
+    <path d="M155 415 Q95 390 60 435 Q110 422 155 426 Z"/>
+    <path d="M155 415 Q130 355 190 345 Q172 385 162 418 Z"/>
+    <path d="M155 415 Q215 380 250 422 Q205 416 158 424 Z"/>
+    <path d="M275 465 Q225 445 198 480 Q238 470 275 473 Z"/>
+    <path d="M275 465 Q325 435 352 475 Q315 468 278 472 Z"/>
+  </g>
+  <!-- Center: Shanghai minimalist skyline island -->
+  <path d="M540 720 Q790 640 1050 710 L1050 900 L540 900 Z" fill="#D9C9A8"/>
+  <g fill="#0B3D2E" opacity="0.9">
+    <rect x="680" y="510" width="44" height="175" rx="3"/>
+    <rect x="734" y="455" width="38" height="230" rx="3"/>
+    <polygon points="802,380 818,685 786,685"/>
+    <circle cx="802" cy="495" r="22" fill="#BE185D"/>
+    <circle cx="802" cy="438" r="12" fill="#BE185D"/>
+    <rect x="836" y="485" width="48" height="200" rx="3"/>
+    <rect x="894" y="540" width="36" height="145" rx="3"/>
+  </g>
+  <!-- Right: Korean coastal golf links cliff (Haenam) -->
+  <path d="M1070 675 Q1280 515 1600 500 L1600 900 L1070 900 Z" fill="url(#fairway)"/>
+  <ellipse cx="1370" cy="615" rx="145" ry="38" fill="#40916C"/>
+  <line x1="1410" y1="612" x2="1410" y2="458" stroke="#F7F4EC" stroke-width="5" stroke-linecap="round"/>
+  <polygon points="1410,460 1485,484 1410,508" fill="#BE185D"/>
+  <!-- Connecting Pacific golf ball flight path -->
+  <path d="M235 615 Q515 190 802 355 Q1100 185 1385 590" fill="none" stroke="#BE185D" stroke-width="4.5" stroke-dasharray="10 12" stroke-linecap="round"/>
+  <circle cx="235" cy="615" r="10" fill="#BE185D"/>
+  <circle cx="802" cy="355" r="10" fill="#BE185D"/>
+  <circle cx="1105" cy="296" r="18" fill="#FFFFFF" stroke="#0B3D2E" stroke-width="3"/>
+  <rect width="1600" height="900" fill="url(#paper)"/>
+</svg>

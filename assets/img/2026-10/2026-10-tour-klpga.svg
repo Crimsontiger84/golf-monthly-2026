@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" width="1600" height="900">
+  
+  <defs>
+    <pattern id="paper" width="16" height="16" patternUnits="userSpaceOnUse">
+      <circle cx="4" cy="4" r="0.8" fill="#0B3D2E" opacity="0.035"/>
+      <circle cx="12" cy="12" r="0.8" fill="#8B7355" opacity="0.035"/>
+    </pattern>
+    <linearGradient id="skyWarm" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#F7F4EC"/>
+      <stop offset="100%" stop-color="#ECE3CE"/>
+    </linearGradient>
+    <linearGradient id="fairway" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#1B4332"/>
+      <stop offset="100%" stop-color="#0B3D2E"/>
+    </linearGradient>
+    <linearGradient id="greenLight" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#2D6A4F"/>
+      <stop offset="100%" stop-color="#1B4332"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1600" height="900" fill="url(#skyWarm)"/>
+  <circle cx="800" cy="360" r="165" fill="#F2E4C4"/>
+  <!-- Rolling autumn hills -->
+  <path d="M0 540 Q380 420 820 510 Q1220 430 1600 500 L1600 900 L0 900 Z" fill="#1B4332"/>
+  <path d="M0 640 Q420 565 800 620 Q1220 555 1600 635 L1600 900 L0 900 Z" fill="#0B3D2E"/>
+  <!-- Center stone plinth & golden championship trophy -->
+  <rect x="690" y="645" width="220" height="255" rx="6" fill="#D9C9A8"/>
+  <rect x="670" y="625" width="260" height="28" rx="4" fill="#E8DCC2"/>
+  <!-- Trophy cup -->
+  <g fill="#B45309">
+    <rect x="745" y="592" width="110" height="33" rx="4"/>
+    <rect x="784" y="510" width="32" height="86"/>
+    <path d="M712 340 L888 340 Q882 470 800 520 Q718 470 712 340 Z"/>
+    <path d="M715 368 Q655 375 668 438 Q682 478 738 468" fill="none" stroke="#B45309" stroke-width="14" stroke-linecap="round"/>
+    <path d="M885 368 Q945 375 932 438 Q918 478 862 468" fill="none" stroke="#B45309" stroke-width="14" stroke-linecap="round"/>
+  </g>
+  <ellipse cx="800" cy="340" rx="88" ry="15" fill="#D97706"/>
+  <!-- Swaying autumn silver grass (eulalia reeds) left and right -->
+  <g stroke="#E9D8A6" stroke-width="5" fill="none" stroke-linecap="round">
+    <path d="M120 900 Q150 680 210 470"/>
+    <path d="M195 900 Q215 700 265 510"/>
+    <path d="M275 900 Q290 730 335 565"/>
+    <path d="M1480 900 Q1445 680 1385 470"/>
+    <path d="M1405 900 Q1380 700 1330 515"/>
+    <path d="M1320 900 Q1305 735 1260 570"/>
+  </g>
+  <g fill="#F7F4EC" opacity="0.88">
+    <ellipse cx="215" cy="455" rx="22" ry="62" transform="rotate(14 215 455)"/>
+    <ellipse cx="272" cy="495" rx="18" ry="52" transform="rotate(16 272 495)"/>
+    <ellipse cx="340" cy="552" rx="16" ry="44" transform="rotate(18 340 552)"/>
+    <ellipse cx="1380" cy="455" rx="22" ry="62" transform="rotate(-14 1380 455)"/>
+    <ellipse cx="1324" cy="500" rx="18" ry="52" transform="rotate(-16 1324 500)"/>
+    <ellipse cx="1256" cy="556" rx="16" ry="44" transform="rotate(-18 1256 556)"/>
+  </g>
+  <rect width="1600" height="900" fill="url(#paper)"/>
+</svg>

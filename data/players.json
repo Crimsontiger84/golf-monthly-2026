@@ -359,5 +359,161 @@
    "Yoo Hyun-jo",
    "Hyunjo YOO"
   ]
+ },
+ {
+  "id": "austin-smotherman",
+  "name": {
+   "ko": "오스틴 스모더먼",
+   "en": "Austin Smotherman"
+  },
+  "country": "USA",
+  "tours": [
+   "PGA"
+  ],
+  "aliases": [
+   "오스틴 스머더먼",
+   "Austin Smotherman"
+  ]
+ },
+ {
+  "id": "michael-brennan",
+  "name": {
+   "ko": "마이클 브레넌",
+   "en": "Michael Brennan"
+  },
+  "country": "USA",
+  "tours": [
+   "PGA"
+  ],
+  "aliases": [
+   "마이클 브래넌",
+   "Michael Brennan"
+  ]
+ },
+ {
+  "id": "ruoning-yin",
+  "name": {
+   "ko": "인뤄닝",
+   "en": "Ruoning Yin"
+  },
+  "country": "CHN",
+  "tours": [
+   "LPGA"
+  ],
+  "aliases": [
+   "인 뤄닝",
+   "루오닝 인",
+   "殷若宁",
+   "Yin Ruoning"
+  ]
+ },
+ {
+  "id": "yuri-yoshida",
+  "name": {
+   "ko": "요시다 유리",
+   "en": "Yuri Yoshida"
+  },
+  "country": "JPN",
+  "tours": [
+   "LPGA"
+  ],
+  "aliases": [
+   "유리 요시다",
+   "吉田優利",
+   "Yuri Yoshida"
+  ]
+ },
+ {
+  "id": "jeunghun-wang",
+  "name": {
+   "ko": "왕정훈",
+   "en": "Jeunghun Wang"
+  },
+  "country": "KOR",
+  "tours": [
+   "KPGA"
+  ],
+  "aliases": [
+   "Wang Jeung-hun",
+   "Jeunghun WANG"
+  ]
+ },
+ {
+  "id": "daehan-lee",
+  "name": {
+   "ko": "이대한",
+   "en": "Daehan Lee"
+  },
+  "country": "KOR",
+  "tours": [
+   "KPGA"
+  ],
+  "aliases": [
+   "Lee Dae-han",
+   "Daehan LEE"
+  ]
+ },
+ {
+  "id": "chanmin-jung",
+  "name": {
+   "ko": "정찬민",
+   "en": "Chanmin Jung"
+  },
+  "country": "KOR",
+  "tours": [
+   "KPGA"
+  ],
+  "aliases": [
+   "Jung Chan-min",
+   "Chanmin JUNG"
+  ]
+ },
+ {
+  "id": "yuto-katsuragawa",
+  "name": {
+   "ko": "가쓰라가와 유토",
+   "en": "Yuto Katsuragawa"
+  },
+  "country": "JPN",
+  "tours": [
+   "KPGA"
+  ],
+  "aliases": [
+   "카츠라가와 유토",
+   "桂川有人",
+   "Yuto Katsuragawa"
+  ]
+ },
+ {
+  "id": "haeran-ryu",
+  "name": {
+   "ko": "유해란",
+   "en": "Haeran Ryu"
+  },
+  "country": "KOR",
+  "tours": [
+   "LPGA",
+   "KLPGA"
+  ],
+  "aliases": [
+   "Hae Ran Ryu",
+   "Ryu Hae-ran",
+   "Haeran RYU"
+  ]
+ },
+ {
+  "id": "seoyoung-ma",
+  "name": {
+   "ko": "마서영",
+   "en": "Seoyoung Ma"
+  },
+  "country": "KOR",
+  "tours": [
+   "KLPGA"
+  ],
+  "aliases": [
+   "Ma Seo-young",
+   "Seoyoung MA"
+  ]
  }
 ]

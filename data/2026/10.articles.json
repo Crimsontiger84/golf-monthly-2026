@@ -1,0 +1,1043 @@
+{
+ "year": 2026,
+ "month": 10,
+ "articles": [
+  {
+   "id": "2026-10-editor",
+   "section": "editor",
+   "order": 1,
+   "title": {
+    "ko": "기다림이 트로피가 된 10월: 첫 승의 물결과 아시안 스윙",
+    "en": "October of Breakthroughs: First Wins and the Asian Swing"
+   },
+   "dek": {
+    "ko": "4개 투어 13개 대회가 몰린 가을 한복판에서 100번째 출전, 83번째 출전, 그리고 생애 첫 승의 서사가 잇달아 완성됐다.",
+    "en": "Across 13 tournaments on four tours, October delivered a wave of breakthrough victories from 100th starts to 83rd tries."
+   },
+   "byline": {
+    "ko": "페어웨이 편집부 · AI 작성",
+    "en": "Fairway Editors · AI-written"
+   },
+   "date": "2026-10-31",
+   "read_min": 1,
+   "hero": {
+    "src": "assets/img/2026-10/2026-10-editor.png",
+    "alt": {
+     "ko": "가을 낙엽이 내려앉은 편집실 책상 위 골프공과 만년필, 10월호 스코어 노트를 담은 미니멀 에디토리얼 일러스트",
+     "en": "Minimal editorial illustration of a golf ball, fountain pen, and autumn leaves resting on an editor's desk beside a score notebook"
+    },
+    "credit": {
+     "ko": "AI 생성 일러스트",
+     "en": "AI-generated illustration"
+    }
+   },
+   "body": {
+    "ko": "10월은 네 개 투어의 계절이 한꺼번에 교차하는 달이었다. PGA 3개, LPGA 3개, KPGA 4개, KLPGA 3개까지 총 13개 정규 대회가 4주 동안 쉼 없이 이어졌다. 유타의 사막과 버뮤다의 강풍, 하와이와 상하이·해남을 잇는 아시안 스윙, 그리고 한국 남녀 투어의 가을 메이저와 신설 대회까지 무대는 저마다 달랐지만 관통한 단어는 하나였다. 바로 ‘첫 승’이었다.\n\n오스틴 스모더먼은 PGA 투어 100번째 출전에서 첫 트로피를 들어 올린 뒤 3주 만에 연승까지 거뒀고, 요시다 유리는 해남 파인비치에서 생애 첫 LPGA 우승을 일궜다. 왕정훈의 KPGA 투어 첫 승, 유해란의 국내 메이저 첫 제패, 마서영의 83번째 출전 첫 우승까지 10월의 페어웨이는 오래 버틴 선수들의 편이었다.",
+    "en": "October is the crossroads of the professional golf calendar, and this year all four tours converged at full speed. Thirteen official tournaments—three on the PGA Tour, three on the LPGA Tour, four on the KPGA Tour, and three on the KLPGA Tour—unfolded across four relentless weeks. From Utah's black lava rock and Bermuda's Atlantic gales to the LPGA's Asian swing and Korea's autumn major, every venue told a different version of the same story: breakthrough.\n\nAustin Smotherman won for the first time in his 100th PGA Tour start and doubled down three weeks later. Yuri Yoshida broke through in Korea, Jeunghun Wang claimed his first KPGA title, Haeran Ryu captured her first domestic major, and Seoyoung Ma triumphed on her 83rd start. October belonged to the players who refused to let go."
+   },
+   "event_ids": [],
+   "player_ids": [
+    "austin-smotherman",
+    "haeran-ryu",
+    "yuri-yoshida",
+    "jeunghun-wang",
+    "seoyoung-ma"
+   ],
+   "charts": [],
+   "sources": [
+    {
+     "outlet": "Golf Digest",
+     "title": "Austin Smotherman captures first PGA Tour title at 2026 Bank of Utah Championship",
+     "date": "2026-10-04",
+     "url": "https://www.golfdigest.com/story/austin-smotherman-captures-first-pga-tour-title-at-2026-bank-of-utah-championship"
+    },
+    {
+     "outlet": "LPGA",
+     "title": "Yuri Yoshida Wins in Republic of Korea for Her First LPGA Tour Victory",
+     "date": "2026-10-25",
+     "url": "https://www.lpga.com/news/2026/yuri-yoshida-wins-in-republic-of-korea-for-her-first-lpga-tour-victory",
+     "image": "https://www.lpga.com/-/media/images/lpga/tournaments/bmw-ladies-championship/2026/rd4/yoshiday-2301875561-2000x1125.png"
+    },
+    {
+     "outlet": "KLPGA",
+     "title": "제26회 하이트진로 챔피언십 유해란 우승 공식 보도자료",
+     "date": "2026-10-04",
+     "url": "https://klpga.co.kr/web/media/newsDetail?sn=131743"
+    }
+   ]
+  },
+  {
+   "id": "2026-10-cover",
+   "section": "cover",
+   "order": 2,
+   "tour": "PGA",
+   "title": {
+    "ko": "100번째 출전의 첫 트로피, 그리고 강풍을 뚫은 연승: 오스틴 스모더먼의 10월",
+    "en": "Start No. 100, Then Start No. 101: Austin Smotherman Owns October"
+   },
+   "dek": {
+    "ko": "99번의 도전 동안 우승이 없던 오스틴 스모더먼이 뱅크 오브 유타 26언더파 신기록으로 첫 승을 거둔 데 이어, 3주 뒤 버뮤다 월요일 연장전까지 제패하며 개인 출전 2연승으로 커리어의 궤도를 완전히 바꿨다.",
+    "en": "Winless through 99 PGA Tour starts, Austin Smotherman shattered the tournament scoring record at -26 in Utah, then conquered 40-mph winds and a Monday playoff in Bermuda three weeks later to rewrite his career."
+   },
+   "byline": {
+    "ko": "페어웨이 편집부 · AI 작성",
+    "en": "Fairway Editors · AI-written"
+   },
+   "date": "2026-10-31",
+   "read_min": 5,
+   "hero": {
+    "src": "assets/img/2026-10/2026-10-cover.png",
+    "alt": {
+     "ko": "검은 용암 지대와 붉은 절벽을 배경으로 한 유타 페어웨이와 대서양 바람이 부는 해안 파3 그린을 나란히 담은 커버 일러스트",
+     "en": "Editorial cover illustration pairing Utah's dark lava fairway and red cliffs with a windswept coastal par-3 green overlooking the Atlantic"
+    },
+    "credit": {
+     "ko": "AI 생성 일러스트",
+     "en": "AI-generated illustration"
+    }
+   },
+   "body": {
+    "ko": "검은 현무암 용암 지대와 붉은 사암 절벽이 맞닿은 유타주 아이빈스의 블랙 데저트 리조트 18번 홀 그린. 오스틴 스모더먼이 마지막 버디 퍼트를 떨어뜨리는 순간, 99번의 PGA 투어 출전 동안 묵묵히 쌓아 온 기다림이 단번에 풀렸다. 100번째 투어 무대에서 써 낸 숫자는 최종 합계 26언더파 258타, 대회 최저타 신기록이었다. 그로부터 약 3주 뒤, 이번에는 대서양의 시속 40마일이 넘는 돌풍이 몰아친 버뮤다 포트 로열 골프 코스 16번 파3 홀에서 스모더먼은 다시 한 번 두 팔을 번쩍 들었다. 10월 한 달 동안 서로 완전히 다른 두 얼굴의 골프를 모두 정복한 그는 2026년 가을 시리즈의 가장 극적인 주인공이 됐다.\n\n## 블랙 데저트의 63-62-65-68: 100번째 출전에서 터진 완벽한 폭발\n\n뱅크 오브 유타 챔피언십(10월 1~4일, 총상금 600만 달러)은 버디가 쏟아지는 화력전이었다. 스모더먼은 1라운드 63타로 포문을 연 뒤 2라운드에서 62타를 몰아치며 단숨에 리더보드 최상단을 장악했다. 3라운드에서도 65타로 기세를 꺾지 않으며 사흘 합계 23언더파로 최종일을 맞이했다. 하지만 첫 승을 앞둔 마지막 18홀은 결코 평탄하지 않았다.\n\n최종 라운드 후반 13번 홀(파4)에서 치명적인 더블보기가 나오며 14번 홀 이글을 잡은 트레이스 크로와의 격차가 순식간에 1타로 좁혀졌다. 자칫 100번째 도전마저 물거품이 될 수 있던 벼랑 끝에서 스모더먼은 무너지지 않았다. 곧바로 14번 홀 버디로 숨을 고른 그는 16번 홀 버디, 17번 홀 보기에 이어 18번 홀 버디로 68타를 적어 경기를 매듭지었다. 최종 합계 26언더파 258타로 더그 김을 2타 차로 따돌린 그는 우승 상금 108만 달러와 함께 PGA 투어 2년 시드, 그리고 자신감이라는 가장 값진 자산을 손에 넣었다.\n\n## 40마일 돌풍과 월요일 연장전: 정반대의 무대에서 증명한 실력\n\n유타에서 첫 승과 시드를 이미 확보한 뒤 스모더먼이 버뮤다행 비행기에 오르자 주변에서는 의아해하는 시선이 적지 않았다. 이미 목표를 이룬 상태에서 굳이 바람 거센 대서양 원정까지 나설 필요가 있느냐는 질문이었다. 그러나 스모더먼은 감각이 올라온 지금이야말로 흐름을 이어 갈 적기라고 판단했고, 그 선택은 불과 3주 만에 개인 출전 2개 대회 연속 우승이라는 결과로 돌아왔다.\n\n버터필드 버뮤다 챔피언십(10월 22~26일, 총상금 600만 달러)은 유타의 버디 쇼와 정반대의 생존전이었다. 포트 로열 골프 코스를 덮친 시속 40마일 이상의 강풍으로 일요일 최종 4라운드가 결국 취소되면서 대회는 54홀로 축소됐다. 스모더먼은 아일랜드의 셰이머스 파워와 54홀 합계 16언더파 197타로 공동 선두에 오른 채 월요일 아침 서든데스 연장전을 맞이했다. 승부처는 절벽 위 바다 바람을 정면으로 맞는 시그니처 파3 16번 홀이었다. 거센 돌풍 속에서 두 선수는 두 차례 연장 홀을 비긴 뒤 세 번째 연장전에 돌입했고, 끝까지 침착하게 파를 지켜 낸 스모더먼이 파워를 제치고 또 하나의 우승 상금 108만 달러를 추가했다.\n\n## 3주 만에 바뀐 투어 인생, 2026 가을의 상징\n\n한 달 사이 PGA 투어에서 2승을 쓸어 담은 스모더먼의 10월은 단순한 이변이 아니라 스타일의 폭을 입증한 기록이었다. 4라운드 26언더파 258타의 공격적인 스코어링 능력과, 강풍 속 54홀 생존전과 3차 연장전을 견뎌 내는 단단한 경기 운영을 모두 보여 줬기 때문이다. 두 번의 우승으로 그는 상금 216만 달러를 벌어들였을 뿐 아니라, 차기 시즌 주요 시그니처 대회와 메이저 출전 기회까지 넓히며 투어 내 위상을 완전히 바꿔 놓았다.\n\n99번째 출전까지 무명이 가까웠던 32세의 베테랑이 단 두 번의 출전(100번째·101번째)으로 시즌 가을의 얼굴이 됐다. 유타에서 더블보기 위기를 버디 세 개로 되받아친 담대함과, 버뮤다 강풍 속에서 연장 세 홀을 버텨 낸 냉정함은 모두 오랜 무명 시절이 단련해 낸 힘이었다. 10월 한 달간 유타의 붉은 사막과 버뮤다의 거친 바다 바람을 잇따라 정복한 오스틴 스모더먼의 이야기는, 투어 무대에서 끝까지 버티며 준비한 순간이 어떻게 한 번에 꽃피는지를 가장 선명하게 보여 준 장면으로 남았다.",
+    "en": "On the 18th green at Black Desert Resort in Ivins, Utah, framed by black volcanic lava rock and red sandstone cliffs, Austin Smotherman rolled in his final birdie putt and exhaled ninety-nine tournaments of waiting. Playing in his 100th career PGA Tour start, he signed for a tournament-record 26-under 258 and his first Tour trophy. About three weeks later, under howling 40-mph Atlantic gales on the cliffside par-3 16th at Port Royal Golf Course in Bermuda, he raised his arms again. In the span of one October, Smotherman mastered two opposite versions of golf and became the defining story of the 2026 FedExCup Fall.\n\n## 63-62-65-68 in the Desert: A Breakthrough at Start No. 100\n\nThe Bank of Utah Championship (October 1–4, $6 million purse) was a week built for aggressive scoring, and Smotherman set the pace from the opening bell. Rounds of 63 and 62 thrust him atop the leaderboard before a Saturday 65 carried him to 23-under through 54 holes. Yet closing out a maiden PGA Tour victory rarely comes without a test of nerve.\n\nOn Sunday, a costly double bogey at the par-4 13th cut his lead to a single stroke over Trace Crowe, who had just eagled the 14th. Rather than unraveling with the finish line in sight, Smotherman steadied himself immediately. He answered with a birdie at No. 14, added another at No. 16, and sealed a closing 68 with a final birdie on 18. His 26-under 258 beat Ghim by two, delivering a $1.08 million winner's check, a two-year PGA Tour exemption, and proof that his best golf could hold up under Sunday heat.\n\n## 40-MPH Gales and a Monday Playoff in Bermuda\n\nWhen Smotherman boarded the flight to Bermuda three weeks later, plenty of observers wondered why he bothered. Fresh off securing his status and his first title, he could easily have taken a breather. Instead, trusting the momentum in his game, he teed it up in his 101st start—and turned it into back-to-back victories.\n\nThe Butterfield Bermuda Championship (October 22–26, $6 million purse) demanded the exact opposite skill set from Utah's shootout. Gusts topping 40 mph swept across Port Royal and forced PGA Tour officials to cancel Sunday's scheduled final round, shortening the event to 54 holes. Tied with Ireland's Seamus Power at 16-under 197, Smotherman returned Monday morning for a sudden-death playoff on the exposed par-3 16th. After trading halves across the first two extra holes, Smotherman gritted out a par on the third trip to outlast Power and collect a second $1.08 million payday.\n\n## Two Starts, Two Opposite Tests, One Transformed Career\n\nWinning twice in a single month reshaped everything for the 32-year-old Californian. Over two consecutive appearances, Smotherman pocketed $2.16 million, extended his Tour security, and opened doors to major championships and signature fields. More impressive than the trophies themselves was the contrast between them: a 26-under birdie barrage in the Utah desert followed by a wind-battered survival test in Bermuda. After 99 starts spent knocking on the door, Austin Smotherman kicked it wide open in October—and made the autumn swing unmistakably his own."
+   },
+   "pull_quote": {
+    "ko": "우승으로 마무리한 건 그 위에 얹은 체리 같은 것, 정말 멋지다.",
+    "en": "To come out on top is a cherry on top of that, so pretty awesome.",
+    "by": {
+     "ko": "오스틴 스모더먼 (버터필드 버뮤다 챔피언십 우승 후)",
+     "en": "Austin Smotherman, after winning the Butterfield Bermuda Championship"
+    }
+   },
+   "event_ids": [
+    "pga-2026-bank-of-utah-championship",
+    "pga-2026-butterfield-bermuda-championship"
+   ],
+   "player_ids": [
+    "austin-smotherman"
+   ],
+   "charts": [
+    {
+     "type": "line",
+     "title": {
+      "ko": "오스틴 스모더먼 · 뱅크 오브 유타 라운드별 스코어",
+      "en": "Austin Smotherman · Bank of Utah Round-by-Round Scores"
+     },
+     "unit": {
+      "ko": "타수",
+      "en": "Strokes"
+     },
+     "labels": [
+      "R1",
+      "R2",
+      "R3",
+      "R4"
+     ],
+     "series": [
+      {
+       "name": {
+        "ko": "오스틴 스모더먼 (합계 258타, -26)",
+        "en": "Austin Smotherman (Total 258, -26)"
+       },
+       "values": [
+        63,
+        62,
+        65,
+        68
+       ]
+      }
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "outlet": "Golf Digest",
+     "title": "Austin Smotherman captures first PGA Tour title at 2026 Bank of Utah Championship",
+     "date": "2026-10-04",
+     "url": "https://www.golfdigest.com/story/austin-smotherman-captures-first-pga-tour-title-at-2026-bank-of-utah-championship"
+    },
+    {
+     "outlet": "NBC Sports",
+     "title": "Austin Smotherman wins in Utah for first PGA Tour title",
+     "date": "2026-10-04",
+     "url": "https://nbcsports.com/golf/news/austin-smotherman-wins-in-utah-for-first-pga-tour-title"
+    },
+    {
+     "outlet": "AP News",
+     "title": "Austin Smotherman wins weather-shortened Butterfield Bermuda Championship in playoff",
+     "date": "2026-10-26",
+     "url": "https://apnews.com/article/austin-smotherman-bermuda-seamus-power-pga-tour-e813d025ef0087d3b6d18e9eb3e6bab2"
+    },
+    {
+     "outlet": "Golf Channel",
+     "title": "Austin Smotherman ousts Seamus Power in Bermuda playoff for second straight win",
+     "date": "2026-10-26",
+     "url": "https://www.golfchannel.com/pga-tour/news/austin-smotherman-ousts-seamus-power-in-bermuda-playoff-for-second-straight-win"
+    }
+   ]
+  },
+  {
+   "id": "2026-10-tour-pga",
+   "section": "tour",
+   "order": 3,
+   "tour": "PGA",
+   "title": {
+    "ko": "유타의 신기록, 요코하마의 정밀함, 버뮤다의 돌풍: PGA 가을 시리즈",
+    "en": "Utah's Record, Yokohama's Precision, Bermuda's Gales: PGA Tour Fall Report"
+   },
+   "dek": {
+    "ko": "오스틴 스모더먼이 10월 PGA 투어 3개 대회 중 2승을 휩쓸며 가을 시리즈의 중심에 섰고, 일본 원정 베이커런트 클래식에서는 마이클 브레넌이 1타 차 승부 끝에 통산 3승 고지에 올랐다.",
+    "en": "Austin Smotherman captured two of October's three PGA Tour stops, while Michael Brennan edged a tight race in Japan to claim his third career title at the Baycurrent Classic."
+   },
+   "byline": {
+    "ko": "페어웨이 편집부 · AI 작성",
+    "en": "Fairway Editors · AI-written"
+   },
+   "date": "2026-10-31",
+   "read_min": 3,
+   "hero": {
+    "src": "assets/img/2026-10/2026-10-tour-pga.png",
+    "alt": {
+     "ko": "유타 사막, 요코하마 나무 숲, 버뮤다 해안 페어웨이를 잇는 가을 PGA 투어 원정 일러스트",
+     "en": "Minimal editorial illustration uniting Utah's desert fairway, Yokohama's tree-lined course, and Bermuda's windswept Atlantic coast"
+    },
+    "credit": {
+     "ko": "AI 생성 일러스트",
+     "en": "AI-generated illustration"
+    }
+   },
+   "body": {
+    "ko": "2026 페덱스컵 가을 시리즈가 본격화된 10월, PGA 투어는 미국 유타에서 일본 요코하마, 다시 대서양의 버뮤다까지 미국·일본·버뮤다를 넘나드는 강행군을 펼쳤다. 차기 시즌 시드와 주요 대회 출전권이 걸린 세 무대에서 두 명의 미국 선수가 강렬한 인상을 남겼다. 오스틴 스모더먼의 생애 첫 승과 연승, 그리고 마이클 브레넌의 초고속 통산 3승이었다.\n\n## 뱅크 오브 유타: 26언더파 258타로 열린 가을의 포문\n\n10월 첫 주 블랙 데저트 리조트에서 열린 뱅크 오브 유타 챔피언십(총상금 600만 달러)은 초반부터 기록적인 저타수 경쟁으로 달아올랐다. 오스틴 스모더먼은 63-62-65-68타라는 압도적인 스코어카드로 대회 최저타 신기록인 26언더파 258타를 작성했다. 최종일 13번 홀 더블보기 위기에도 후반 버디 세 개로 응수하며 더그 김을 2타 차로 제쳤고, PGA 투어 100번째 출전 만에 감격의 첫 승과 우승 상금 108만 달러를 거머쥐었다.\n\n## 베이커런트 클래식: 요코하마에서 빛난 마이클 브레넌의 티샷\n\n둘째 주 일본 요코하마 컨트리클럽으로 무대를 옮긴 베이커런트 클래식(총상금 800만 달러)에서는 마이클 브레넌이 주인공이 됐다. 브레넌은 최종 라운드 68타를 적어 내며 최종 합계 16언더파 268타로 공동 2위 제이컵 브리지먼과 키스 미첼을 1타 차로 따돌렸다. 최종일 페어웨이 안착률 100%에 가까운 정교한 티샷을 앞세워 우승 상금 144만 달러를 챙긴 그는 시즌 2승이자 통산 3승 고지에 오르며 젊은 강자의 입지를 굳혔다.\n\n## 버터필드 버뮤다: 강풍 54홀 축소 끝 스모더먼의 월요일 연승\n\n10월 마지막 무대였던 버터필드 버뮤다 챔피언십(총상금 600만 달러)은 시속 40마일이 넘는 강풍이 변수였다. 일요일 최종 라운드가 전면 취소되면서 대회는 54홀로 축소됐고, 16언더파 197타로 동타를 이룬 스모더먼과 셰이머스 파워가 월요일 오전 파3 16번 홀 연장전에 나섰다. 연장 3차 홀에서 파를 지켜 낸 스모더먼은 개인 출전 2개 대회 연속 우승을 완성하며 10월 PGA 투어의 확실한 주인공으로 자리매김했다.",
+    "en": "As the 2026 FedExCup Fall hit full stride in October, the PGA Tour crossed deserts, oceans, and time zones—from Utah to Yokohama and out to Bermuda. Across three official stops packed with 2027 eligibility stakes, two American players defined the month: Austin Smotherman with a breakthrough double, and Michael Brennan with a clinic in ball-striking precision.\n\n## Bank of Utah: A 26-Under Record Opens the Month\n\nAt Black Desert Resort in Ivins, Utah ($6 million purse), Austin Smotherman seized his milestone 100th PGA Tour start with both hands. Firing rounds of 63-62-65-68, he shattered the tournament scoring record at 26-under 258. Even after a late double bogey on Sunday's 13th hole narrowed his lead, Smotherman finished with three birdies over his final five holes to hold off Doug Ghim by two strokes and collect $1.08 million.\n\n## Baycurrent Classic: Brennan's Fairway Mastery in Yokohama\n\nA week later at Yokohama Country Club in Japan ($8 million purse), Michael Brennan turned accuracy off the tee into gold. Closing with a composed 3-under 68 to finish at 16-under 268, Brennan edged co-runners-up Jacob Bridgeman and Keith Mitchell by a single stroke. The $1.44 million victory gave Brennan his second title of the 2026 season and third career PGA Tour win, cementing his rapid rise among the Tour's young contenders.\n\n## Butterfield Bermuda: Gales, 54 Holes, and a Monday Encore\n\nOctober closed in brutal conditions at Port Royal Golf Course ($6 million purse), where sustained gusts above 40 mph forced the cancellation of Sunday's final round. Tied with Seamus Power at 16-under 197 through 54 holes, Smotherman returned Monday morning and outlasted Power on the third playoff hole at the par-3 16th. With two wins in his last two starts, Smotherman turned October into a personal launching pad."
+   },
+   "event_ids": [
+    "pga-2026-bank-of-utah-championship",
+    "pga-2026-baycurrent-classic",
+    "pga-2026-butterfield-bermuda-championship"
+   ],
+   "player_ids": [
+    "austin-smotherman",
+    "michael-brennan"
+   ],
+   "charts": [
+    {
+     "type": "bar",
+     "title": {
+      "ko": "10월 PGA 투어 대회별 우승 스코어 (언더파)",
+      "en": "October PGA Tour Winning Scores (To Par)"
+     },
+     "unit": {
+      "ko": "언더파",
+      "en": "To Par"
+     },
+     "labels": [
+      {
+       "ko": "뱅크 오브 유타 (스모더먼)",
+       "en": "Bank of Utah (Smotherman)"
+      },
+      {
+       "ko": "베이커런트 (브레넌)",
+       "en": "Baycurrent (Brennan)"
+      },
+      {
+       "ko": "버뮤다 54홀 (스모더먼)",
+       "en": "Bermuda 54H (Smotherman)"
+      }
+     ],
+     "series": [
+      {
+       "name": {
+        "ko": "우승 스코어",
+        "en": "Winning Score"
+       },
+       "values": [
+        -26,
+        -16,
+        -16
+       ]
+      }
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "outlet": "PGA TOUR",
+     "title": "2026 Baycurrent Classic Overview",
+     "date": "2026-10-11",
+     "url": "https://www.pgatour.com/tournaments/2026/baycurrent-classic/R2026527/overview"
+    },
+    {
+     "outlet": "Golf Channel",
+     "title": "2026 Baycurrent Classic: Michael Brennan edges Jacob Bridgeman, Keith Mitchell for third career win",
+     "date": "2026-10-11",
+     "url": "https://www.golfchannel.com/pga-tour/news/2026-baycurrent-classic-michael-brennan-edges-jacob-bridgeman-keith-mitchell-for-third-career-win"
+    },
+    {
+     "outlet": "Golf Digest",
+     "title": "Austin Smotherman captures first PGA Tour title at 2026 Bank of Utah Championship",
+     "date": "2026-10-04",
+     "url": "https://www.golfdigest.com/story/austin-smotherman-captures-first-pga-tour-title-at-2026-bank-of-utah-championship"
+    },
+    {
+     "outlet": "AP News",
+     "title": "Austin Smotherman wins weather-shortened Butterfield Bermuda Championship in playoff",
+     "date": "2026-10-26",
+     "url": "https://apnews.com/article/austin-smotherman-bermuda-seamus-power-pga-tour-e813d025ef0087d3b6d18e9eb3e6bab2"
+    }
+   ]
+  },
+  {
+   "id": "2026-10-tour-lpga",
+   "section": "tour",
+   "order": 4,
+   "tour": "LPGA",
+   "title": {
+    "ko": "하와이에서 상하이·해남까지: 티띠꾼의 독주와 아시안 스윙의 반전",
+    "en": "From Hawaii to Shanghai and Haenam: Thitikul Surges, Asian Swing Delivers Drama"
+   },
+   "dek": {
+    "ko": "지노 티띠꾼이 하와이에서 시즌 4승을 선점했고, 상하이에서는 인뤄닝이 2년 만에 정상을 되찾았다. 한국 해남 파인비치에서는 요시다 유리가 4타 차를 뒤집고 생애 첫 LPGA 트로피를 들어 올렸다.",
+    "en": "Jeeno Thitikul claimed her fourth title of 2026 in Hawaii, Ruoning Yin reclaimed her 2024 title in Shanghai, and Yuri Yoshida rallied from four shots back in South Korea for her maiden LPGA victory."
+   },
+   "byline": {
+    "ko": "페어웨이 편집부 · AI 작성",
+    "en": "Fairway Editors · AI-written"
+   },
+   "date": "2026-10-31",
+   "read_min": 3,
+   "hero": {
+    "src": "assets/img/2026-10/2026-10-tour-lpga.png",
+    "alt": {
+     "ko": "태평양 하와이에서 중국 상하이, 한국 해남 해안 링크스를 잇는 골프공 궤적을 그린 에디토리얼 일러스트",
+     "en": "Minimal editorial illustration tracing a golf ball arc across the Pacific from Hawaii to Shanghai and Haenam's coastal links"
+    },
+    "credit": {
+     "ko": "AI 생성 일러스트",
+     "en": "AI-generated illustration"
+    }
+   },
+   "body": {
+    "ko": "10월 LPGA 투어는 하와이의 무역풍을 지나 본격적인 가을 아시안 스윙으로 접어들었다. 세 차례 대회 모두 아시아 국적 선수들이 우승컵을 들어 올렸고, 한국 선수들은 세 대회 연속 준우승으로 마지막 한 끗 싸움을 벌였다. 지노 티띠꾼의 압도적 시즌 4승, 인뤄닝의 2년 만의 상하이 정상 탈환, 그리고 요시다 유리의 4타 차 역전 첫 승이 태평양 서쪽 무대를 뜨겁게 달궜다.\n\n## 롯데 챔피언십: 지노 티띠꾼, 하와이에서 시즌 4승 질주\n\n10월 첫 주 하와이 오아후 호아칼레이 컨트리클럽에서 열린 롯데 챔피언십(총상금 300만 달러)은 지노 티띠꾼의 무대였다. 최종 라운드 68타를 기록한 티띠꾼은 최종 합계 21언더파 267타로 2위 윤이나(-18)를 3타 차로 따돌리며 시즌 4승을 완성했다. 우승 상금 45만 달러를 보탠 그는 LPGA 통산 상금 순위에서도 역대 4위로 올라섰다.\n\n## 뷰익 LPGA 상하이: 인뤄닝, 최혜진 1타 차 따돌리고 2년 만의 정상 탈환\n\n아시안 스윙의 막을 연 뷰익 LPGA 상하이(10월 15~18일, 서산 골프 클럽, 총상금 320만 달러)에서는 중국의 간판 인뤄닝이 홈 팬들 앞에서 다시 정상에 섰다. 68-74-67-68타로 최종 합계 11언더파 277타를 적어 낸 인뤄닝은 끝까지 추격한 최혜진(-10)을 1타 차로 제치고 2024년에 이어 두 번째 상하이 우승과 함께 LPGA 통산 7승(우승 상금 48만 달러)을 수확했다.\n\n## BMW 레이디스 챔피언십: 요시다 유리, 해남에서 4타 차 대역전 첫 승\n\n한국 전남 해남 파인비치 골프 링크스에서 열린 BMW 레이디스 챔피언십(10월 22~25일, 총상금 235만 달러)은 극적인 역전 드라마였다. 최종일 4타 차를 뒤집으며 66-69-68-68타, 합계 17언더파 271타를 기록한 일본의 요시다 유리가 공동 2위 유해란과 최혜진을 1타 차로 따돌리고 생애 첫 LPGA 투어 우승(우승 상금 35만 2,500달러)을 차지했다. 한국 팬들 앞에서 유해란과 최혜진이 막판까지 1타 차 접전을 펼쳤지만, 17번 홀 클러치 벙커샷을 살려 낸 요시다의 집중력이 승부를 갈랐다.",
+    "en": "October carried the LPGA Tour from Oahu's trade winds straight into the heart of the Fall Asian Swing. Asian stars swept all three titles during the month, while South Korean contenders finished runner-up in all three events in Hawaii, Shanghai and Haenam.\n\n## LOTTE Championship: Thitikul Cruises to Win No. 4\n\nAt Hoakalei Country Club in Hawaii ($3 million purse), Jeeno Thitikul delivered a commanding performance. Closing with a 4-under 68 to reach 21-under 267, she beat runner-up Ina Yoon (-18) by three strokes for her fourth LPGA victory of 2026. The $450,000 winner's check moved Thitikul up to fourth on the LPGA's all-time money list.\n\n## Buick LPGA Shanghai: Ruoning Yin Reclaims Her Home Title\n\nThe Asian Swing opened at Sheshan Golf Club ($3.2 million purse), where home favorite Ruoning Yin once again rose to the occasion. Posting rounds of 68-74-67-68 for an 11-under 277 total, Yin overtook Hye-Jin Choi (-10) down the stretch to win by one stroke. The successful title defense earned her $480,000 and lifted her career total to seven LPGA Tour victories.\n\n## BMW Ladies Championship: Yoshida Rallies from Four Back in Korea\n\nAt Pine Beach Golf Links in Haenam, South Korea ($2.35 million purse), Japan's Yuri Yoshida authored October's biggest Sunday comeback. Erasing a four-shot final-round deficit with a steady 68 to finish at 17-under 271 (66-69-68-68), Yoshida edged co-runners-up Haeran Ryu and Hye-Jin Choi by one stroke. A clutch bunker recovery on the 17th hole sealed her maiden LPGA Tour title and a $352,500 check."
+   },
+   "pull_quote": {
+    "ko": "나에게 정말 특별한 순간이고 긴장됐지만, 지금 이 순간 정말 행복하다.",
+    "en": "It's a special moment for me, and actually, I was nervous, but at this moment I'm really happy.",
+    "by": {
+     "ko": "요시다 유리 (BMW 레이디스 챔피언십 우승 후)",
+     "en": "Yuri Yoshida, after winning the BMW Ladies Championship"
+    }
+   },
+   "event_ids": [
+    "lpga-2026-lotte-championship",
+    "lpga-2026-buick-lpga-shanghai",
+    "lpga-2026-bmw-ladies-championship"
+   ],
+   "player_ids": [
+    "jeeno-thitikul",
+    "ruoning-yin",
+    "yuri-yoshida"
+   ],
+   "charts": [
+    {
+     "type": "bar",
+     "title": {
+      "ko": "10월 LPGA 투어 대회별 우승 스코어 (언더파)",
+      "en": "October LPGA Tour Winning Scores (To Par)"
+     },
+     "unit": {
+      "ko": "언더파",
+      "en": "To Par"
+     },
+     "labels": [
+      {
+       "ko": "롯데 챔피언십 (티띠꾼)",
+       "en": "LOTTE (Thitikul)"
+      },
+      {
+       "ko": "뷰익 상하이 (인뤄닝)",
+       "en": "Buick Shanghai (Yin)"
+      },
+      {
+       "ko": "BMW 레이디스 (요시다)",
+       "en": "BMW Ladies (Yoshida)"
+      }
+     ],
+     "series": [
+      {
+       "name": {
+        "ko": "우승 스코어",
+        "en": "Winning Score"
+       },
+       "values": [
+        -21,
+        -11,
+        -17
+       ]
+      }
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "outlet": "LPGA",
+     "title": "ICYMI: 2026 LOTTE Championship presented by Hoakalei",
+     "date": "2026-10-04",
+     "url": "https://www.lpga.com/news/2026/icymi-2026-lotte-championship-presented-by-hoakalei",
+     "image": "https://www.lpga.com/-/media/images/lpga/tournaments/lpga-lotte-championship/2026/rd4/thitikulj_2298619690_2000x1125.jpg"
+    },
+    {
+     "outlet": "Golf Channel",
+     "title": "Jeeno Thitikul wins fourth LPGA event of 2026, moves to fourth on all-time money list",
+     "date": "2026-10-04",
+     "url": "https://www.golfchannel.com/lpga/news/jeeno-thitikul-wins-fourth-lpga-event-of-2026-moves-to-fourth-on-all-time-money-list"
+    },
+    {
+     "outlet": "LPGA",
+     "title": "Ruoning Yin Overtakes Hye-Jin Choi to Win the 2026 Buick LPGA Shanghai",
+     "date": "2026-10-18",
+     "url": "https://www.lpga.com/news/2026/ruoning-yin-overtakes-hye-jin-choi-to-win-the-2026-buick-lpga-shanghai",
+     "image": "https://www.lpga.com/-/media/images/lpga/tournaments/buick-lpga-shanghai/2026/rd4/yinr_2300765164_2000x1125.jpg"
+    },
+    {
+     "outlet": "LPGA",
+     "title": "Yuri Yoshida Wins in Republic of Korea for Her First LPGA Tour Victory",
+     "date": "2026-10-25",
+     "url": "https://www.lpga.com/news/2026/yuri-yoshida-wins-in-republic-of-korea-for-her-first-lpga-tour-victory",
+     "image": "https://www.lpga.com/-/media/images/lpga/tournaments/bmw-ladies-championship/2026/rd4/yoshiday-2301875561-2000x1125.png"
+    }
+   ],
+   "hero_photo": {
+    "src": "https://www.lpga.com/-/media/images/lpga/tournaments/lpga-lotte-championship/2026/rd4/thitikulj_2298619690_2000x1125.jpg",
+    "outlet": "LPGA",
+    "url": "https://www.lpga.com/news/2026/icymi-2026-lotte-championship-presented-by-hoakalei"
+   }
+  },
+  {
+   "id": "2026-10-tour-kpga",
+   "section": "tour",
+   "order": 5,
+   "tour": "KPGA",
+   "title": {
+    "ko": "왕정훈 첫 승부터 우정힐스 63타까지: 네 번의 드라마가 쓴 KPGA 10월",
+    "en": "From Wang's Home Breakthrough to a 63 at Woo Jeong Hills: KPGA October Report"
+   },
+   "dek": {
+    "ko": "왕정훈의 국내 투어 첫 승, 이대한의 신설 대회 초대 우승, 정찬민의 와이어 투 와이어 수성, 그리고 가쓰라가와 유토의 제네시스 챔피언십 제패까지 4주 내내 굵직한 승부가 이어졌다.",
+    "en": "Four consecutive weeks produced four distinct stories on the KPGA Tour: Jeunghun Wang's first domestic win, Daehan Lee's inaugural title, Chanmin Jung's wire-to-wire escape, and Yuto Katsuragawa's Genesis triumph."
+   },
+   "byline": {
+    "ko": "페어웨이 편집부 · AI 작성",
+    "en": "Fairway Editors · AI-written"
+   },
+   "date": "2026-10-31",
+   "read_min": 3,
+   "hero": {
+    "src": "assets/img/2026-10/2026-10-tour-kpga.png",
+    "alt": {
+     "ko": "단풍이 물든 한국 산악 골프 코스 페어웨이와 깃발을 그린 미니멀 에디토리얼 일러스트",
+     "en": "Minimal editorial illustration of a Korean mountain golf fairway framed by autumn foliage and a crisp pin flag"
+    },
+    "credit": {
+     "ko": "AI 생성 일러스트",
+     "en": "AI-generated illustration"
+    }
+   },
+   "body": {
+    "ko": "KPGA 투어 10월 일정은 매주 빠짐없이 4개 대회가 연달아 열리며 시즌 막바지 판도를 흔들었다. 여주 페럼클럽에서 시작해 당진, 파주, 천안 우정힐스로 이어진 가을 레이스는 모두 연장전 없는 72홀 스트로크 승부였지만, 매주 마지막 홀까지 긴장을 놓을 수 없는 명승부가 펼쳐졌다.\n\n## 현대해상 최경주 인비테이셔널: 왕정훈, 노보기 68타로 KPGA 첫 승\n\nDP 월드투어 통산 3승 경력의 왕정훈이 마침내 한국 무대 첫 우승컵을 품었다. 10월 1~4일 여주 페럼클럽에서 열린 현대해상 최경주 인비테이셔널(총상금 12억 5,000만 원) 최종 라운드에서 보기 없이 버디만 4개를 솎아 낸 왕정훈은 합계 10언더파 278타로 2위 김홍택(-7, 281타)을 3타 차로 따돌리고 우승 상금 2억 5,000만 원을 거머쥐었다.\n\n## 어메이징크리 오픈: 이대한, 신설 대회 초대 챔피언 등극\n\n10월 8~11일 충남 당진 플라밍고 컨트리클럽(파70)에서 신설된 어메이징크리 오픈(총상금 7억 원)에서는 이대한이 초대 챔피언에 올랐다. 최종 합계 18언더파 262타를 기록한 이대한은 브랜든 케왈라마니(-17, 263타)의 추격을 1타 차로 뿌리치며 KPGA 통산 2승과 우승 상금 1억 4,000만 원을 챙겼다.\n\n## 더채리티클래식 2026: 정찬민, 최종 76타 악천후 뚫고 와이어 투 와이어\n\n10월 15~18일 파주 서원밸리 컨트리클럽에서 열린 더채리티클래식(총상금 10억 원)은 극적인 생존전이었다. 1라운드 63타 코스 타이 기록을 시작으로 사흘간 63-64-66타를 몰아친 정찬민은 최종일 악천후 속 76타로 크게 흔들렸지만, 앞서 쌓아 둔 여유 덕에 합계 19언더파 269타로 2위 신상훈을 1타 차로 따돌리며 와이어 투 와이어 우승(통산 3승, 우승 상금 2억 원)을 지켜 냈다.\n\n## 제네시스 챔피언십: 가쓰라가와 유토, 우정힐스 63타 코스 타이 앞세워 정상\n\n10월 22~25일 천안 우정힐스 컨트리클럽에서 KPGA 투어와 DP 월드투어 공동 주관으로 열린 제네시스 챔피언십(총상금 400만 달러)에서는 일본의 가쓰라가와 유토가 정상에 올랐다. 3라운드에서 2006년 강지만이 세운 우정힐스 코스 기록과 타이를 이루는 63타를 몰아친 가쓰라가와는 69-68-63-71타(합계 13언더파 271타)로 공동 2위 프레데리크 라크루아와 마르탱 쿠브라를 2타 차로 제치며 우승 상금 68만 달러를 거머쥐었다.",
+    "en": "The KPGA Tour ran four straight weeks in October without a pause, turning autumn into a decisive stretch from Yeoju to Dangjin, Paju, and Cheonan. None of the four tournaments required a playoff, yet every Sunday tested nerves down to the closing holes.\n\n## Hyundai KJ Choi Invitational: Jeunghun Wang Breaks Through at Home\n\nAlready a three-time winner on the DP World Tour, Jeunghun Wang finally captured his first KPGA Tour trophy at Ferrum Club (KRW 1.25 billion purse). Firing a bogey-free final-round 68 to finish at 10-under 278, Wang pulled three strokes clear of runner-up Hongtaek Kim (-7, 281) and earned KRW 250 million.\n\n## Amazingcre Open: Daehan Lee Takes the Inaugural Crown\n\nAt Flamingo Country Club in Dangjin (par 70, KRW 700 million purse), Daehan Lee became the inaugural champion of the newly created Amazingcre Open. Finishing at 18-under 262, Lee held off Brandon Kewalramani (-17, 263) by a single shot for his second career KPGA title and a KRW 140 million winner's share.\n\n## The Charity Classic 2026: Chanmin Jung Survives Sunday to Go Wire-to-Wire\n\nSeowon Valley Country Club (KRW 1 billion purse) hosted October's wildest finish. After opening with a course-record-tying 63 and racing through three rounds in 63-64-66, Chanmin Jung battled brutal Sunday weather for a 76. Thanks to his massive cushion, his 19-under 269 still held off Sanghun Shin by one stroke, giving Jung a wire-to-wire triumph, his third career KPGA title, and KRW 200 million.\n\n## Genesis Championship: Katsuragawa Fires 63 at Woo Jeong Hills\n\nCo-sanctioned by the KPGA Tour and DP World Tour at Woo Jeong Hills Country Club ($4 million purse), the Genesis Championship belonged to Japan's Yuto Katsuragawa. Matching Jiman Kang's 2006 course record with a Saturday 63, Katsuragawa finished 69-68-63-71 (13-under 271) to defeat Frederic Lacroix and Martin Couvra by two strokes and take home $680,000."
+   },
+   "pull_quote": {
+    "ko": "국내 팬들 앞에서 우승해 기쁘다.",
+    "en": "I'm happy to win in front of the home fans.",
+    "by": {
+     "ko": "왕정훈 (현대해상 최경주 인비테이셔널 우승 후)",
+     "en": "Jeunghun Wang, after winning the Hyundai KJ Choi Invitational"
+    }
+   },
+   "event_ids": [
+    "kpga-2026-hyundai-kj-choi-invitational",
+    "kpga-2026-amazingcre-open",
+    "kpga-2026-the-charity-classic",
+    "kpga-2026-genesis-championship"
+   ],
+   "player_ids": [
+    "jeunghun-wang",
+    "daehan-lee",
+    "chanmin-jung",
+    "yuto-katsuragawa"
+   ],
+   "charts": [
+    {
+     "type": "bar",
+     "title": {
+      "ko": "10월 KPGA 투어 대회별 우승 스코어 (언더파)",
+      "en": "October KPGA Tour Winning Scores (To Par)"
+     },
+     "unit": {
+      "ko": "언더파",
+      "en": "To Par"
+     },
+     "labels": [
+      {
+       "ko": "최경주 인비테이셔널 (왕정훈)",
+       "en": "KJ Choi Inv. (Wang)"
+      },
+      {
+       "ko": "어메이징크리 오픈 (이대한)",
+       "en": "Amazingcre (Lee)"
+      },
+      {
+       "ko": "더채리티클래식 (정찬민)",
+       "en": "Charity Classic (Jung)"
+      },
+      {
+       "ko": "제네시스 챔피언십 (가쓰라가와)",
+       "en": "Genesis (Katsuragawa)"
+      }
+     ],
+     "series": [
+      {
+       "name": {
+        "ko": "우승 스코어",
+        "en": "Winning Score"
+       },
+       "values": [
+        -10,
+        -18,
+        -19,
+        -13
+       ]
+      }
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "outlet": "KPGA",
+     "title": "2026 현대해상 최경주 인비테이셔널 리더보드",
+     "date": "2026-10-04",
+     "url": "https://www.kpga.co.kr/tours/game/game/?tourId=11&year=2026&gameId=202611000012M&type=leaderboard"
+    },
+    {
+     "outlet": "헤럴드경제",
+     "title": "이대한, 신설 어메이징크리 오픈 초대 챔피언 등극",
+     "date": "2026-10-11",
+     "url": "https://biz.heraldcorp.com/article/10898669",
+     "image": "https://wimg.heraldcorp.com/news/cms/2026/10/11/news-p.v1.20261011.588d9608e94e4506bc9f0212acc68ddc_P1.jpg"
+    },
+    {
+     "outlet": "KPGA",
+     "title": "더채리티클래식 2026 리더보드",
+     "date": "2026-10-18",
+     "url": "https://www.kpga.co.kr/tours/game/game/?tourId=11&gameId=202611000007M&type=leaderboard"
+    },
+    {
+     "outlet": "DP World Tour",
+     "title": "With This Win: Yuto Katsuragawa (2026 Genesis Championship)",
+     "date": "2026-10-25",
+     "url": "https://www.europeantour.com/dpworld-tour/news/articles/detail/with-this-win-yuto-katsuragawa-2026-genesis-championship/"
+    }
+   ],
+   "hero_photo": {
+    "src": "https://wimg.heraldcorp.com/news/cms/2026/10/11/news-p.v1.20261011.588d9608e94e4506bc9f0212acc68ddc_P1.jpg",
+    "outlet": "헤럴드경제",
+    "url": "https://biz.heraldcorp.com/article/10898669"
+   }
+  },
+  {
+   "id": "2026-10-tour-klpga",
+   "section": "tour",
+   "order": 6,
+   "tour": "KLPGA",
+   "title": {
+    "ko": "메이저의 유일한 언더파, 52점의 공세, 83번째 출전의 기적: KLPGA 10월",
+    "en": "One Under-Par Major Winner, 52 Points, and an 83rd-Start Miracle: KLPGA October Report"
+   },
+   "dek": {
+    "ko": "유해란이 하이트진로 챔피언십에서 유일한 언더파로 국내 메이저 첫 승을 올렸고, 유현조는 변형 스테이블포드 52점으로 1점 차 우승, 마서영은 신설 대회 연장 2차전 끝에 83번째 출전 첫 우승을 일궜다.",
+    "en": "Haeran Ryu was the lone player under par at the Hite Jinro Championship, Hyunjo Yoo edged a Modified Stableford shootout at 52 points, and Seoyoung Ma won in a playoff on her 83rd career start."
+   },
+   "byline": {
+    "ko": "페어웨이 편집부 · AI 작성",
+    "en": "Fairway Editors · AI-written"
+   },
+   "date": "2026-10-31",
+   "read_min": 3,
+   "hero": {
+    "src": "assets/img/2026-10/2026-10-tour-klpga.png",
+    "alt": {
+     "ko": "깊은 가을 러프와 좁은 페어웨이, 그리고 그린 위 우승 트로피 실루엣을 담은 KLPGA 일러스트",
+     "en": "Minimal editorial illustration of thick autumn rough, a tight Korean fairway, and a championship trophy silhouette by the green"
+    },
+    "credit": {
+     "ko": "AI 생성 일러스트",
+     "en": "AI-generated illustration"
+    }
+   },
+   "body": {
+    "ko": "KLPGA 투어의 10월은 서로 다른 경기 방식과 코스 난이도가 연달아 펼쳐진 종합 시험대였다. 2026시즌 마지막 메이저의 혹독한 러프, 공격적인 버디 사냥이 요구된 변형 스테이블포드, 그리고 신설 54홀 대회의 연장 승부까지 세 대회 모두 뚜렷한 색깔을 남겼다.\n\n## 하이트진로 챔피언십: 유해란, 유일한 언더파로 국내 메이저 첫 제패\n\n10월 1~4일 여주 블루헤런 골프클럽에서 열린 시즌 마지막 메이저 제26회 하이트진로 챔피언십(총상금 15억 원)은 극한의 난코스 승부였다. 오랜만에 국내 무대에 선 유해란은 4라운드 합계 4언더파 284타를 기록하며 출전 선수 중 유일한 언더파 스코어로 정상에 올랐다. 공동 2위 김민솔과 김민주(이븐파)를 4타 차로 따돌린 유해란은 우승 상금 2억 7,000만 원과 함께 KLPGA 통산 6승이자 첫 국내 메이저 타이틀을 품었다.\n\n## HJ중공업·동부건설 챔피언십: 유현조, 52점(변형 스테이블포드) 1점 차 우승\n\n둘째 주 경남 양산 에이원 컨트리클럽에서 열린 2026 HJ중공업·동부건설 챔피언십(총상금 10억 원)은 이글 5점·버디 2점·파 0점·보기 -1점·더블보기 이하 -3점을 부여하는 변형 스테이블포드 방식으로 치러졌다. 공격적인 플레이를 펼친 유현조가 최종 합계 52점(변형 스테이블포드)을 쌓아 1점 차 짜릿한 우승을 거두며 시즌 2승·KLPGA 통산 4승(우승 상금 1억 8,000만 원)을 달성했다.\n\n## 아이스버그골프·서울신문 오픈: 마서영, 83번째 출전 만에 연장 첫 승\n\n10월 16~18일 경기도 이천 H1 클럽에서 신설된 54홀 대회 아이스버그골프·서울신문 오픈(총상금 15억 원)에서는 감동적인 첫 승이 탄생했다. 최종 합계 4언더파 212타로 성유진과 동타를 이룬 마서영은 연장 2차 홀에서 끝까지 집중력을 잃지 않고 파를 지켜 내며 정규투어 83번째 출전 만에 생애 첫 우승이자 초대 챔피언(우승 상금 2억 7,000만 원)에 올랐다. 메이저 여왕의 귀환부터 변형 스테이블포드 공세, 오랜 기다림 끝 첫 승까지 10월 KLPGA는 한 달 내내 풍성한 이야기를 남겼다.",
+    "en": "October put KLPGA Tour players through three sharply different tests: a punishing major setup, an aggressive Modified Stableford points battle, and an inaugural 54-hole shootout decided in extra holes.\n\n## Hite Jinro Championship: Haeran Ryu Stands Alone Under Par\n\nThe season's final major, the 26th Hite Jinro Championship at Blue Heron Golf Club in Yeoju (KRW 1.5 billion purse), lived up to its grueling reputation. Returning to domestic competition, Haeran Ryu carded a 4-under 284 to finish as the only player in the field under par. Pulling four strokes clear of co-runners-up Minsol Kim and Minju Kim (even par), Ryu claimed KRW 270 million, her sixth career KLPGA victory, and her first domestic major crown.\n\n## HJ Shipbuilding · Dongbu Championship: Hyunjo Yoo Wins by One Point\n\nAt A-One Country Club in Yangsan (KRW 1 billion purse), the format shifted to Modified Stableford (+5 eagle, +2 birdie, 0 par, -1 bogey, -3 double bogey or worse). Attacking pins all week, Hyunjo Yoo totaled 52 points (Modified Stableford) to edge the field by a single point, earning KRW 180 million for her second win of 2026 and fourth career KLPGA title.\n\n## Iceberg Golf · Seoul Shinmun Open: Seoyoung Ma Breaks Through on Start No. 83\n\nAt the inaugural 54-hole Iceberg Golf · Seoul Shinmun Open at H1 Club in Icheon (KRW 1.5 billion purse), persistence paid off. After tying Yujin Sung at 4-under 212, Seoyoung Ma prevailed on the second playoff hole to capture her first career KLPGA victory—and a KRW 270 million check—in her 83rd regular-tour start."
+   },
+   "pull_quote": {
+    "ko": "그동안 우승은 재능 있는 선수들만 하는 줄 알았다.",
+    "en": "I always thought only talented players won.",
+    "by": {
+     "ko": "마서영 (아이스버그골프·서울신문 오픈 우승 후)",
+     "en": "Seoyoung Ma, after winning the Iceberg Golf · Seoul Shinmun Open"
+    }
+   },
+   "event_ids": [
+    "klpga-2026-hite-jinro-championship",
+    "klpga-2026-hj-dongbu-championship",
+    "klpga-2026-iceberg-seoul-shinmun-open"
+   ],
+   "player_ids": [
+    "haeran-ryu",
+    "hyunjo-yoo",
+    "seoyoung-ma"
+   ],
+   "charts": [
+    {
+     "type": "bar",
+     "title": {
+      "ko": "10월 KLPGA 스트로크 대회 우승 스코어 (변형 스테이블포드 제외)",
+      "en": "October KLPGA Stroke-Play Winning Scores (Excl. Stableford)"
+     },
+     "unit": {
+      "ko": "언더파",
+      "en": "To Par"
+     },
+     "labels": [
+      {
+       "ko": "하이트진로 챔피언십 (유해란)",
+       "en": "Hite Jinro (Ryu)"
+      },
+      {
+       "ko": "아이스버그·서울신문 54H (마서영)",
+       "en": "Iceberg·Seoul 54H (Ma)"
+      }
+     ],
+     "series": [
+      {
+       "name": {
+        "ko": "우승 스코어",
+        "en": "Winning Score"
+       },
+       "values": [
+        -4,
+        -4
+       ]
+      }
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "outlet": "KLPGA",
+     "title": "제26회 하이트진로 챔피언십 유해란 우승 공식 보도자료",
+     "date": "2026-10-04",
+     "url": "https://klpga.co.kr/web/media/newsDetail?sn=131743"
+    },
+    {
+     "outlet": "KLPGA",
+     "title": "2026 HJ중공업·동부건설 챔피언십 유현조 우승 공식 보도자료",
+     "date": "2026-10-11",
+     "url": "https://klpga.co.kr/web/media/newsDetail?sn=131936"
+    },
+    {
+     "outlet": "KLPGA",
+     "title": "아이스버그골프·서울신문 오픈 마서영 연장 우승 공식 보도자료",
+     "date": "2026-10-18",
+     "url": "https://klpga.co.kr/web/media/newsDetail?sn=131954"
+    },
+    {
+     "outlet": "경향신문",
+     "title": "마서영, 83번째 출전 만에 연장 끝 생애 첫 우승",
+     "date": "2026-10-18",
+     "url": "https://khan.co.kr/article/202610181812001",
+     "image": "https://img.khan.co.kr/news/2026/10/18/news-p.v1.20261018.3819fdbf559f4156ac170f4aea244bdf_P1.jpg"
+    }
+   ],
+   "hero_photo": {
+    "src": "https://img.khan.co.kr/news/2026/10/18/news-p.v1.20261018.3819fdbf559f4156ac170f4aea244bdf_P1.jpg",
+    "outlet": "경향신문",
+    "url": "https://khan.co.kr/article/202610181812001"
+   }
+  },
+  {
+   "id": "2026-10-industry-lpga2027",
+   "section": "industry",
+   "order": 7,
+   "tour": "LPGA",
+   "title": {
+    "ko": "총상금 1억 4,700만 달러와 약 1만 2,000마일 단축 전망: LPGA 2027 대개편",
+    "en": "Over $147 Million and ~12,000 Fewer Miles (Projected): Inside the LPGA's 2027 Schedule Overhaul"
+   },
+   "dek": {
+    "ko": "LPGA가 2027시즌 33개 대회, 역대 최대 규모인 총상금 1억 4,700만 달러 이상 일정과 동선 최적화, 약 20개 대회 선수 이동·숙박 지원 확대안을 발표했다.",
+    "en": "The LPGA unveiled a 33-event 2027 calendar surpassing $147 million in total purses while cutting travel miles and expanding lodging and flight support across nearly 20 stops."
+   },
+   "byline": {
+    "ko": "페어웨이 편집부 · AI 작성",
+    "en": "Fairway Editors · AI-written"
+   },
+   "date": "2026-10-31",
+   "read_min": 3,
+   "hero": {
+    "src": "assets/img/2026-10/2026-10-industry-lpga2027.png",
+    "alt": {
+     "ko": "태평양과 미 대륙을 연결하는 깔끔한 동선 라인과 하와이 해안 페어웨이를 담은 에디토리얼 일러스트",
+     "en": "Minimal editorial illustration of streamlined travel routes connecting Pacific islands and mainland fairways"
+    },
+    "credit": {
+     "ko": "AI 생성 일러스트",
+     "en": "AI-generated illustration"
+    }
+   },
+   "body": {
+    "ko": "2026년 10월 7일, LPGA 투어가 내놓은 2027시즌 일정표는 단순한 달력 공개가 아니라 투어 운영 철학의 전환 선언이었다. 33개 정규 대회에 걸린 총상금은 1억 4,700만 달러를 돌파해 2026시즌(약 1억 3,200만 달러)보다 약 1,500만 달러 늘어나며 사상 최대 기록을 다시 갈아치웠다. 하지만 선수들과 업계가 상금 숫자만큼이나 주목한 대목은 ‘어떻게 덜 지치고 더 오래 뛸 것인가’에 대한 답안이었다.\n\n## 상금 외연 확장과 하와이 봄 스윙의 부활\n\n새 일정의 상징적인 변화는 하와이 스윙의 재편이다. 최근 가을에 열려 온 롯데 챔피언십이 봄 일정으로 옮겨 마우이섬 카팔루아 플랜테이션 코스로 무대를 옮기면서, 신설 대회와 함께 봄철 하와이 2연전 구도를 형성하게 됐다. 오랫동안 PGA 투어 개막전의 상징이었던 카팔루아에 여자 투어 정규 대회가 자리 잡는다는 사실만으로도 중계와 스폰서 시장에서 갖는 상징성은 크다. 총상금이 역대 최대로 커지면서 선수들의 시즌 수익 기반도 함께 두터워질 전망이다.\n\n## 약 1만 2,000마일을 줄일 ‘스마트 라우팅’과 선수 복지\n\n그동안 LPGA 선수들이 가장 크게 호소해 온 피로 요인은 대륙과 시차를 지그재그로 오가는 비효율적 이동 동선이었다. LPGA는 2027시즌 권역별 블록 편성을 도입해 이동 효율을 끌어올렸고, 외신 보도에 따르면 이를 통해 선수들의 연간 이동 거리가 약 1만 2,000마일 줄어들 전망이다. 여기에 약 20개 대회에서 숙박·항공·현지 이동 지원이 제공되면서, 투어 경비 부담이 컸던 신인과 중위권 선수들의 실질적인 비용 절감 효과도 기대된다. 상금 총액 경쟁을 넘어 ‘지속 가능한 투어 환경’으로 기준을 끌어올린 10월의 발표는 여자 골프 산업의 체질 개선을 알리는 이정표가 됐다.",
+    "en": "When the LPGA Tour released its 2027 calendar on October 7, the headline number was impossible to miss: 33 official tournaments and a record total purse exceeding $147 million, up roughly $15 million from about $132 million in 2026. Yet for players and industry executives alike, the deeper story lay beneath the prize money—in a structural redesign aimed at making life on tour more sustainable.\n\n## Record Purses Meet a Revived Spring Hawaii Swing\n\nOne of the schedule's signature moves reshapes the tour's Pacific footprint. Moving from autumn into spring, the LOTTE Championship shifts to Kapalua's iconic Plantation Course on Maui to help anchor a revived multi-week Hawaii swing. Placing an LPGA stop on a venue long associated with major broadcast prestige amplifies the tour's commercial visibility.\n\n## Smarter Routing and Practical Relief for Players\n\nFor years, zigzagging across coasts and time zones drained players physically and financially. By clustering events regionally under a smarter routing model, the 2027 schedule is projected by media reports to trim roughly 12,000 travel miles from the year. Equally important, nearly 20 tournaments will provide hotel, flight, or local transportation support—offering tangible cost relief to rookies and mid-tier professionals alike. Beyond chasing bigger checks, the LPGA's October announcement signaled a broader shift toward operational maturity."
+   },
+   "event_ids": [],
+   "player_ids": [],
+   "charts": [],
+   "sources": [
+    {
+     "outlet": "First Call Golf",
+     "title": "LPGA Tour Announces 2027 Schedule",
+     "date": "2026-10-07",
+     "url": "https://www.firstcallgolf.com/industry-news/release/2026-10-07/lpga-tour-announces-2027-schedule"
+    },
+    {
+     "outlet": "Honolulu Star-Advertiser",
+     "title": "LPGA 2027 schedule brings 2 Hawaii events, bigger $147M purse",
+     "date": "2026-10-07",
+     "url": "https://www.staradvertiser.com/2026/10/07/sports/sports-breaking/lpga-2027-schedule-brings-2-hawaii-events-bigger-147m-purse/",
+     "image": "https://www.staradvertiser.com/wp-content/uploads/2026/10/web1_20261007_brk_lpg02.jpg"
+    }
+   ],
+   "hero_photo": {
+    "src": "https://www.staradvertiser.com/wp-content/uploads/2026/10/web1_20261007_brk_lpg02.jpg",
+    "outlet": "Honolulu Star-Advertiser",
+    "url": "https://www.staradvertiser.com/2026/10/07/sports/sports-breaking/lpga-2027-schedule-brings-2-hawaii-events-bigger-147m-purse/"
+   }
+  },
+  {
+   "id": "2026-10-industry-tgl",
+   "section": "industry",
+   "order": 8,
+   "tour": "PGA",
+   "title": {
+    "ko": "ESPN과 다년 연장, 그리고 7번째 팀: TGL이 증명한 프라임타임 골프의 힘",
+    "en": "ESPN Extends, Team No. 7 Arrives: How TGL Proved Primetime Arena Golf Works"
+   },
+   "dek": {
+    "ko": "TMRW 스포츠와 ESPN이 TGL 미국 중계권 계약을 다년 연장했다. 모터 시티 골프 클럽 합류로 7개 팀 체제가 열리는 가운데, 기존 비골프 시청층 30% 이상 유입이 미디어 시장의 판을 넓히고 있다.",
+    "en": "TMRW Sports and ESPN signed a multi-year U.S. broadcast extension ahead of TGL's expansion to seven teams with Motor City Golf Club, powered by a young audience where over 30% don't regularly watch pro golf."
+   },
+   "byline": {
+    "ko": "페어웨이 편집부 · AI 작성",
+    "en": "Fairway Editors · AI-written"
+   },
+   "date": "2026-10-31",
+   "read_min": 3,
+   "hero": {
+    "src": "assets/img/2026-10/2026-10-industry-tgl.png",
+    "alt": {
+     "ko": "실내 아레나 대형 스크린과 조명 아래 펼쳐진 티잉 구역과 중계 카메라를 담은 에디토리얼 일러스트",
+     "en": "Minimal editorial illustration of a glowing indoor golf arena screen, tee box, and broadcast lights"
+    },
+    "credit": {
+     "ko": "AI 생성 일러스트",
+     "en": "AI-generated illustration"
+    }
+   },
+   "body": {
+    "ko": "전통적인 4일 72홀 스트로크 플레이가 주말 낮 시간대를 지키는 사이, 평일 저녁 프라임타임 시장을 겨냥한 실내 아레나 팀 골프 리그 TGL이 미디어 시장에서 확실한 자리를 굳혔다. 10월 1일, TMRW 스포츠와 ESPN은 TGL의 미국 중계권 계약을 다년간 연장한다고 공식 발표했다. 실험적 포맷으로 출발했던 리그가 이제는 방송사와 스폰서가 장기 투자하는 정규 스포츠 자산으로 평가받기 시작했다는 신호다.\n\n## ‘비골프 시청층 30% 이상’이 설득한 방송사\n\n이번 다년 연장의 가장 강력한 근거는 시청자 구성이었다. 양측이 강조한 핵심 지표는 TGL 시청자의 30% 이상이 평소 다른 프로 골프 중계를 정기적으로 보지 않는 비(非)골프 시청층이라는 점이다. 전통 골프 중계의 고령화 문제가 수년째 과제로 지적돼 온 미국 스포츠 미디어 환경에서, 짧은 경기 시간과 팀 대결, 선수 마이크와 첨단 시뮬레이터 연출이 결합된 TGL이 젊은 시청자 유입 통로로 기능하고 있음을 수치로 입증한 셈이다.\n\n## 모터 시티 골프 클럽 합류와 7개 팀 체제 개막\n\n중계권 연장과 맞물려 리그 외연도 커진다. 디트로이트를 연고로 한 첫 확장 구단 ‘모터 시티 골프 클럽’이 합류하면서 TGL은 기존 6개 팀에서 7개 팀 체제로 재편된다. 미국 주요 스포츠 도시 연고 모델을 확장하고, 12월 27일 새 시즌 개막을 ESPN 생중계로 열기로 하면서 실내 아레나 골프는 겨울 오프시즌의 단발성 이벤트를 넘어 연례 프라임타임 리그로 진화하고 있다. 전통 투어와 경쟁하기보다 새로운 팬층을 골프 생태계로 끌어들이는 관문 역할이 한층 또렷해졌다.",
+    "en": "While traditional 72-hole stroke play anchors weekend afternoons, primetime indoor arena golf has officially graduated from experiment to long-term media property. On October 1, TMRW Sports and ESPN announced a multi-year extension keeping ESPN as the U.S. broadcast home of TGL presented by SoFi—a vote of confidence backed by audience numbers traditional golf rarely sees.\n\n## Reaching Beyond Golf's Core Audience\n\nAt the heart of the renewal is demographic reach. Both partners highlighted that more than 30 percent of TGL viewers say they do not regularly watch other professional golf broadcasts. In a U.S. sports media market long focused on lowering golf's median viewer age, TGL's brisk two-hour team format, live player audio, and stadium-scale simulator presentation have proven effective at drawing younger, non-traditional fans into primetime television.\n\n## Seven Franchises and a Winter Launchpad\n\nThe broadcast commitment arrives alongside league expansion. With Detroit's Motor City Golf Club entering as TGL's first expansion franchise, the league grows from six to seven teams ahead of its December 27 season opener on ESPN. Rather than competing head-on with four-day tour events, TGL is cementing its role as an off-season gateway—expanding the overall footprint of televised golf and giving networks a fresh live-sports engine during the heart of winter."
+   },
+   "event_ids": [],
+   "player_ids": [],
+   "charts": [],
+   "sources": [
+    {
+     "outlet": "TGL",
+     "title": "ESPN to Remain U.S. Media Home of TGL Presented by SoFi",
+     "date": "2026-10-01",
+     "url": "https://tglgolf.com/articles/2026/09/espn-to-remain-u-s--media-home-of-tgl-presented-by-sofi",
+     "image": "https://res.cloudinary.com/dettuon1j/image/upload/v1/content/dam/tgl/assets/league/articles/2026/october/TGL_ESPN_Announcement_16x9?_a=DATAiZkSZAA0"
+    },
+    {
+     "outlet": "Sportcal",
+     "title": "ESPN seals multi-year TGL extension in the US",
+     "date": "2026-10-02",
+     "url": "https://www.sportcal.com/media/espn-seals-multi-year-tgl-extension-in-the-us/"
+    },
+    {
+     "outlet": "PGA TOUR",
+     "title": "TGL 2027 schedule released: Dec. 27 opening-day doubleheader",
+     "date": "2026-10-27",
+     "url": "https://www.pgatour.com/article/news/tgl/2026/10/27/tgl-2027-schedule-released-dec-27-opening-day-double-header",
+     "image": "https://res.cloudinary.com/pgatour-prod/w_1200,h_628,c_fill,f_auto,q_auto/pgatour/news/editorial/2026/10/27/TGL_schedule_topper.jpg"
+    }
+   ],
+   "hero_photo": {
+    "src": "https://res.cloudinary.com/dettuon1j/image/upload/v1/content/dam/tgl/assets/league/articles/2026/october/TGL_ESPN_Announcement_16x9?_a=DATAiZkSZAA0",
+    "outlet": "TGL",
+    "url": "https://tglgolf.com/articles/2026/09/espn-to-remain-u-s--media-home-of-tgl-presented-by-sofi"
+   }
+  },
+  {
+   "id": "2026-10-industry-equipment",
+   "section": "industry",
+   "order": 9,
+   "tour": "PGA",
+   "title": {
+    "ko": "요코하마에서 시작된 세대교체: 타이틀리스트 차세대 Pro V1·Pro V1x 투어 검증",
+    "en": "Next-Generation Ball Cycle Begins in Yokohama: Titleist Seeds 2027 Pro V1 and Pro V1x on Tour"
+   },
+   "dek": {
+    "ko": "타이틀리스트가 일본 베이커런트 클래식 주간에 15세대 Pro V1과 13세대 Pro V1x의 글로벌 투어 검증을 개시했다. 현장에서 선수 12명이 새 볼을 실전 투입하며 2027년 정식 출시를 향한 막바지 시험에 들어갔다.",
+    "en": "Titleist kicked off global tour validation for its 15th-generation Pro V1 and 13th-generation Pro V1x at Japan's Baycurrent Classic, where 12 players put the new prototypes straight into tournament play."
+   },
+   "byline": {
+    "ko": "페어웨이 편집부 · AI 작성",
+    "en": "Fairway Editors · AI-written"
+   },
+   "date": "2026-10-31",
+   "read_min": 2,
+   "hero": {
+    "src": "assets/img/2026-10/2026-10-industry-equipment.png",
+    "alt": {
+     "ko": "미니멀한 스튜디오 조명 아래 놓인 흰색 골프공의 딤플 질감과 비행 궤적 선을 표현한 정물 일러스트",
+     "en": "Minimal studio still-life illustration of a white dimpled golf ball with subtle aerodynamic trajectory arcs"
+    },
+    "credit": {
+     "ko": "AI 생성 일러스트",
+     "en": "AI-generated illustration"
+    }
+   },
+   "body": {
+    "ko": "골프 용품 업계에서 2년 주기의 가장 큰 변곡점은 언제나 타이틀리스트의 차세대 Pro V1 시딩(Seeding) 시점이다. 10월 초 일본 요코하마 컨트리클럽에서 열린 PGA 투어 베이커런트 클래식 주간, 타이틀리스트가 15세대 Pro V1과 13세대 Pro V1x의 글로벌 투어 검증 단계에 공식 돌입했다. 내년 일반 소비자 출시를 앞두고 세계 최정상 선수들의 실전 대회에서 최종 성능을 검증하는 핵심 관문이 열린 것이다.\n\n## 요코하마 현장 12명 실전 투입의 의미\n\n골프공은 드라이버나 아이언과 달리 14개 클럽 전체의 탄도·스핀·거리 컨트롤과 직결돼 있어, 투어 프로들이 가장 보수적으로 교체하는 장비다. 그럼에도 베이커런트 클래식 첫 검증 주간에 곧바로 12명의 선수가 새 모델을 실전 라운드에 투입했다는 점은 의미가 크다. 타이틀리스트 투어 리서치·검증 팀이 3월 아널드 파머 인비테이셔널부터 투어 연습 라운드 테스트를 통해 선수 피드백을 촘촘히 반영해 왔기에 가능한 초기 전환율이다.\n\n## 2027년 볼 시장 재편의 신호탄\n\n전 세계 투어 사용률 1위 브랜드가 10월 가을 시리즈를 기점으로 15세대 Pro V1·13세대 Pro V1x 실전 투입을 시작하면서, 2027년 글로벌 골프공 시장의 경쟁 시계도 본격적으로 빨라졌다. 앞으로 투어 대회에서 쌓일 실전 데이터와 선수 피드백은 2027년으로 예상되는 일반 출시의 완성도를 좌우할 최종 검증 자료가 된다. 화려한 광고보다 투어 현장의 즉각적인 채택으로 차기작의 신뢰를 증명하는 타이틀리스트 특유의 정공법이 올해 10월에도 요코하마 페어웨이 위에서 재현됐다.",
+    "en": "In the golf equipment calendar, few milestones carry more weight than the biennial arrival of a new Titleist Pro V1 cycle. During the first full week of October at the PGA Tour's Baycurrent Classic at Yokohama Country Club, Titleist officially opened the global tour validation phase for its 15th-generation Pro V1 and 13th-generation Pro V1x—launching the final competitive proving ground ahead of an expected 2027 retail release.\n\n## Twelve Players Switch Immediately in Japan\n\nBecause the golf ball governs launch, spin, and feel across all fourteen clubs in the bag, tour professionals are notoriously cautious about switching models mid-competition. Seeing twelve players put the new prototypes directly into tournament play during the debut seeding week in Yokohama underscores how thoroughly Titleist's research and tour validation team refined the designs through on-course tour testing since the Arnold Palmer Invitational in March.\n\n## Setting the Pace for 2027\n\nWith the tour's most-played ball franchise transitioning into its next generation during the autumn swing, the broader 2027 equipment race is officially underway. Competitive feedback gathered at upcoming tour events will serve as the final real-world checkpoint before retail shelves stock the new models next year—once again proving that for Titleist, validation starts inside the ropes."
+   },
+   "event_ids": [
+    "pga-2026-baycurrent-classic"
+   ],
+   "player_ids": [],
+   "charts": [],
+   "sources": [
+    {
+     "outlet": "Golf Monthly",
+     "title": "Titleist Pro V1 and Pro V1x 2027 tour validation begins at Baycurrent Classic",
+     "date": "2026-10-04",
+     "url": "https://www.golfmonthly.com/news/titleist-pro-v1-and-pro-v1x-2027-baycurrent-classic",
+     "image": "https://cdn.mos.cms.futurecdn.net/N9dfrPETapjfAyhZ4KGaTW-1600-80.jpg"
+    },
+    {
+     "outlet": "Golf Business News",
+     "title": "Tour validation process in play for new Titleist Pro V1 golf balls",
+     "date": "2026-10-05",
+     "url": "https://golfbusinessnews.com/news/new-products/tour-validation-process-in-play-for-new-titleist-pro-v1-golf-balls/",
+     "image": "https://cdn.golfbusinessnews.com/wp-content/uploads/2026/10/pro-v1-ball.jpg"
+    }
+   ],
+   "hero_photo": {
+    "src": "https://cdn.mos.cms.futurecdn.net/N9dfrPETapjfAyhZ4KGaTW-1600-80.jpg",
+    "outlet": "Golf Monthly",
+    "url": "https://www.golfmonthly.com/news/titleist-pro-v1-and-pro-v1x-2027-baycurrent-classic"
+   }
+  },
+  {
+   "id": "2026-10-player",
+   "section": "player",
+   "order": 10,
+   "tour": "KLPGA",
+   "title": {
+    "ko": "이달의 선수 · 유해란: 난코스 메이저 제패부터 해남 1타 차 접전까지",
+    "en": "Player of the Month · Haeran Ryu: A Brutal Home Major Triumph and a One-Shot Thriller in Haenam"
+   },
+   "dek": {
+    "ko": "2년여 만의 국내 복귀전인 하이트진로 챔피언십에서 유일한 언더파로 국내 메이저 첫 승(KLPGA 통산 6승)을 거둔 유해란은 3주 뒤 해남 BMW 레이디스 챔피언십에서도 공동 2위에 오르며 10월 한국 골프 팬들의 시선을 사로잡았다.",
+    "en": "Returning to Korea to win the Hite Jinro Championship as the sole player under par—her sixth KLPGA win and first domestic major—Haeran Ryu followed up with a one-stroke runner-up finish at the BMW Ladies Championship."
+   },
+   "byline": {
+    "ko": "페어웨이 편집부 · AI 작성",
+    "en": "Fairway Editors · AI-written"
+   },
+   "date": "2026-10-31",
+   "read_min": 3,
+   "hero": {
+    "src": "assets/img/2026-10/2026-10-player.png",
+    "alt": {
+     "ko": "가을 블루헤런 숲길과 해남 해안 바람을 배경으로 우승 트로피와 골프백 실루엣을 담은 이달의 선수 일러스트",
+     "en": "Minimal editorial illustration of a championship trophy and tour golf bag framed by autumn woods and southern Korean coastal cliffs"
+    },
+    "credit": {
+     "ko": "AI 생성 일러스트",
+     "en": "AI-generated illustration"
+    }
+   },
+   "body": {
+    "ko": "10월 한 달 동안 한국 골프 팬들 앞에서 가장 강한 존재감을 남긴 이름은 단연 유해란이었다. 투어 무대를 미국 LPGA로 옮긴 뒤 오랜만에 찾은 국내 무대에서 그는 첫 주 메이저 트로피를 들어 올렸고, 마지막 주에는 남해안 링크스 코스에서 마지막 홀까지 우승 경쟁을 펼치며 세계 정상급 기량을 고스란히 증명했다.\n\n## 블루헤런 유일의 언더파: 국내 메이저 첫 승과 KLPGA 통산 6승\n\n10월 1~4일 여주 블루헤런 골프클럽에서 열린 제26회 하이트진로 챔피언십(총상금 15억 원)은 깊은 러프와 단단한 그린으로 출전 선수 전원을 시험에 들게 했다. 대다수 선수가 오버파에 묶인 난코스 속에서 유해란은 나흘 합계 4언더파 284타를 기록하며 대회 유일한 언더파 스코어로 정상에 섰다. 공동 2위 김민솔과 김민주(이븐파)를 무려 4타 차로 따돌린 완벽한 승리였다. 이 우승으로 유해란은 우승 상금 2억 7,000만 원과 함께 KLPGA 투어 통산 6승, 그리고 기다려 온 생애 첫 국내 메이저 타이틀을 손에 넣었다.\n\n## 해남 파인비치의 1타 차 공동 2위: 끝까지 빛난 경쟁력\n\n3주 뒤 전남 해남 파인비치 골프 링크스에서 열린 LPGA 투어 BMW 레이디스 챔피언십(총상금 235만 달러)에서도 유해란은 한국 팬들의 기대를 한 몸에 받았다. 사흘 동안 날카로운 샷 감각으로 4타 차 선두까지 치달으며 한 달 새 국내 개최 2개 대회 석권을 눈앞에 뒀다. 최종일 타수를 줄이지 못해 16언더파 272타로 요시다 유리(-17, 271타)에게 1타 차 역전을 허용하며 최혜진과 공동 2위에 머물렀지만, 메이저 우승에 이은 LPGA 1타 차 준우승은 그의 견고한 기량을 확인시키기에 충분했다. 여주의 숲과 해남의 바닷바람을 모두 지배한 유해란의 10월은 한국 여자 골프의 현재 수준을 보여 준 한 달이었다.",
+    "en": "No player commanded the spotlight in South Korea throughout October quite like Haeran Ryu. Returning home from the LPGA Tour, she conquered Korea's toughest major venue in the opening week, then battled down to the final hole on the southern coast three weeks later—reminding home fans why she stands among the world's elite.\n\n## Standing Alone Under Par at Blue Heron\n\nThe 26th Hite Jinro Championship at Blue Heron Golf Club in Yeoju (KRW 1.5 billion purse) lived up to its reputation as the KLPGA's most punishing test. While thick autumn rough and firm greens pushed the rest of the field to even par or worse, Ryu posted 4-under 284 to finish as the lone player in red numbers. Winning by four strokes over co-runners-up Minsol Kim and Minju Kim, she collected KRW 270 million, her sixth career KLPGA Tour title, and her first domestic major trophy.\n\n## One Stroke Shy in Haenam\n\nThree weeks later at Pine Beach Golf Links in Haenam, Ryu nearly completed an unforgettable Korean double at the LPGA's BMW Ladies Championship ($2.35 million purse). Powered by three blistering rounds that built a four-shot cushion heading into Sunday, she fought through a difficult closing 18 to finish at 16-under 272—sharing second place with Hye-Jin Choi, just a single stroke behind champion Yuri Yoshida (-17, 271). Pairing a dominant major victory with a runner-up finish on home soil made Haeran Ryu the unmistakable Player of the Month for October."
+   },
+   "event_ids": [
+    "klpga-2026-hite-jinro-championship",
+    "lpga-2026-bmw-ladies-championship"
+   ],
+   "player_ids": [
+    "haeran-ryu"
+   ],
+   "charts": [],
+   "sources": [
+    {
+     "outlet": "KLPGA",
+     "title": "제26회 하이트진로 챔피언십 유해란 우승 공식 보도자료",
+     "date": "2026-10-04",
+     "url": "https://klpga.co.kr/web/media/newsDetail?sn=131743"
+    },
+    {
+     "outlet": "헤럴드경제",
+     "title": "유해란, 하이트진로 챔피언십 유일 언더파 우승",
+     "date": "2026-10-04",
+     "url": "https://biz.heraldcorp.com/article/10892974",
+     "image": "https://wimg.heraldcorp.com/news/cms/2026/10/04/news-p.v1.20261004.10eb2e27ae1342b59a7380e1ec7dead6_P1.jpg"
+    },
+    {
+     "outlet": "LPGA",
+     "title": "Yuri Yoshida Wins in Republic of Korea for Her First LPGA Tour Victory",
+     "date": "2026-10-25",
+     "url": "https://www.lpga.com/news/2026/yuri-yoshida-wins-in-republic-of-korea-for-her-first-lpga-tour-victory",
+     "image": "https://www.lpga.com/-/media/images/lpga/tournaments/bmw-ladies-championship/2026/rd4/yoshiday-2301875561-2000x1125.png"
+    }
+   ],
+   "hero_photo": {
+    "src": "https://wimg.heraldcorp.com/news/cms/2026/10/04/news-p.v1.20261004.10eb2e27ae1342b59a7380e1ec7dead6_P1.jpg",
+    "outlet": "헤럴드경제",
+    "url": "https://biz.heraldcorp.com/article/10892974"
+   }
+  },
+  {
+   "id": "2026-10-numbers",
+   "section": "numbers",
+   "order": 11,
+   "title": {
+    "ko": "숫자로 보는 10월: 13개 대회, 4명의 투어 첫 승, 그리고 258타",
+    "en": "October by the Numbers: 13 Events, Four First-Time Tour Winners, and 258"
+   },
+   "dek": {
+    "ko": "10월 한 달 동안 4개 투어 13개 대회와 산업계 주요 발표에서 집계된 핵심 기록을 8개의 숫자로 압축했다.",
+    "en": "Eight verified figures capturing October's 13 tournaments across four tours and the month's defining industry announcements."
+   },
+   "byline": {
+    "ko": "페어웨이 편집부 · AI 작성",
+    "en": "Fairway Editors · AI-written"
+   },
+   "date": "2026-10-31",
+   "read_min": 1,
+   "hero": {
+    "src": "assets/img/2026-10/2026-10-numbers.png",
+    "alt": {
+     "ko": "스코어카드 격자와 추상적인 막대·꺾은선 그래프 도형을 딥그린과 크림 톤으로 구성한 인포그래픽 일러스트",
+     "en": "Minimal infographic editorial illustration of abstract scorecard grids, bars, and trajectory curves in deep green and cream"
+    },
+    "credit": {
+     "ko": "AI 생성 일러스트",
+     "en": "AI-generated illustration"
+    }
+   },
+   "body": {
+    "ko": "2026년 10월은 4개 정규 투어에서 모두 13개 대회가 치러지며 가을 시즌의 정점을 찍었다. 가장 눈에 띄는 대목은 PGA·LPGA·KPGA·KLPGA 네 개 투어에서 나란히 1명씩, 모두 4명의 투어 생애 첫 우승자가 탄생했다는 사실이다. 오스틴 스모더먼(100번째 출전)과 마서영(83번째 출전)이 오랜 기다림을 끝냈고, 버뮤다와 이천에서는 연장 승부가 펼쳐졌다. 뱅크 오브 유타의 258타 신기록부터 변형 스테이블포드 52점, KPGA 코스 타이 63타 두 차례까지 숫자가 10월의 밀도를 증명한다.",
+    "en": "Thirteen official tournaments unfolded across the four major tours in October 2026, and four players—Smotherman, Yoshida, Wang and Ma—broke through for their first wins on those tours. Long waits ended for Austin Smotherman (100th start) and Seoyoung Ma (83rd start), two events went to sudden-death playoffs, and record scoring ranged from 258 strokes in Utah to 52 Modified Stableford points in Korea."
+   },
+   "event_ids": [],
+   "player_ids": [
+    "austin-smotherman",
+    "yuri-yoshida",
+    "jeunghun-wang",
+    "seoyoung-ma",
+    "hyunjo-yoo"
+   ],
+   "charts": [],
+   "stats": [
+    {
+     "value": "13",
+     "label": {
+      "ko": "10월 4개 투어 정규 대회 수 (PGA 3·LPGA 3·KPGA 4·KLPGA 3)",
+      "en": "Official October tournaments (PGA 3, LPGA 3, KPGA 4, KLPGA 3)"
+     }
+    },
+    {
+     "value": "4명",
+     "label": {
+      "ko": "투어 첫 승 선수 (스모더먼 PGA·요시다 LPGA·왕정훈 KPGA·마서영 KLPGA)",
+      "en": "First wins on tour (Smotherman PGA, Yoshida LPGA, Wang KPGA, Ma KLPGA)"
+     }
+    },
+    {
+     "value": "-26 (258)",
+     "label": {
+      "ko": "10월 최저타 우승 기록 (스모더먼, 뱅크 오브 유타 63-62-65-68)",
+      "en": "Lowest winning total of October (Smotherman, Bank of Utah, 63-62-65-68)"
+     }
+    },
+    {
+     "value": "2회",
+     "label": {
+      "ko": "연장전 승부 (버뮤다 월요일 3차 연장 · 아이스버그·서울신문 2차 연장)",
+      "en": "Playoff finishes (Bermuda 3rd extra hole; Iceberg·Seoul 2nd extra hole)"
+     }
+    },
+    {
+     "value": "100 / 83",
+     "label": {
+      "ko": "첫 승까지 출전 수 (스모더먼 PGA 100번째 · 마서영 KLPGA 83번째)",
+      "en": "Starts to first win (Smotherman's 100th PGA start; Ma's 83rd KLPGA start)"
+     }
+    },
+    {
+     "value": "52점",
+     "label": {
+      "ko": "변형 스테이블포드 우승 점수 (유현조, HJ중공업·동부건설 1점 차 승)",
+      "en": "Modified Stableford winning score (Hyunjo Yoo, 1-point margin)"
+     }
+    },
+    {
+     "value": "63타 × 2",
+     "label": {
+      "ko": "KPGA 10월 코스 타이 기록 (정찬민 서원밸리 1R · 가쓰라가와 우정힐스 3R)",
+      "en": "Course-record-tying 63s on KPGA (Jung R1 Seowon; Katsuragawa R3 Woo Jeong Hills)"
+     }
+    },
+    {
+     "value": "$147M+",
+     "label": {
+      "ko": "LPGA가 10월 7일 발표한 2027시즌 역대 최대 총상금 규모 (33개 대회)",
+      "en": "Record 2027 LPGA Tour total purse announced Oct 7 across 33 events"
+     }
+    }
+   ],
+   "sources": [
+    {
+     "outlet": "Golf Digest",
+     "title": "Austin Smotherman captures first PGA Tour title at 2026 Bank of Utah Championship",
+     "date": "2026-10-04",
+     "url": "https://www.golfdigest.com/story/austin-smotherman-captures-first-pga-tour-title-at-2026-bank-of-utah-championship"
+    },
+    {
+     "outlet": "First Call Golf",
+     "title": "LPGA Tour Announces 2027 Schedule",
+     "date": "2026-10-07",
+     "url": "https://www.firstcallgolf.com/industry-news/release/2026-10-07/lpga-tour-announces-2027-schedule"
+    },
+    {
+     "outlet": "KLPGA",
+     "title": "2026 HJ중공업·동부건설 챔피언십 유현조 우승 공식 보도자료",
+     "date": "2026-10-11",
+     "url": "https://klpga.co.kr/web/media/newsDetail?sn=131936"
+    }
+   ]
+  }
+ ]
+}
