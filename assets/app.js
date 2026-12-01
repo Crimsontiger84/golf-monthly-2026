@@ -355,7 +355,9 @@
   }
 
   // =========================================================================
-  // 이미지 렌더링 + 폴백 체인 (hero_photo → AI 일러스트 .png → .svg → 그라데이션)
+  // 이미지 선택 규칙(REV-013): 한 곳에서 화면별 정책 관리
+  // - 'article-hero': 원문 실제 사진(hero_photo) 우선, 없거나 실패 시 AI 일러스트(hero)
+  // - 'home-cover' | 'toc' | 'player' | 'more-articles': 항상 AI 일러스트(hero)만 사용
   // =========================================================================
   function getValidPhoto(photoObj) {
     if (!photoObj || typeof photoObj.src !== 'string') return null;
@@ -368,15 +370,42 @@
     };
   }
 
-  function renderMediaFrameHtml(hero, fallbackLabel, eager = false, heroPhoto = null, showThumbCredit = false) {
-    const validPhoto = getValidPhoto(heroPhoto);
-    const illustSrc = resolveAssetPath(hero?.src || '');
-    const primarySrc = validPhoto ? validPhoto.src : illustSrc;
-    const alt = validPhoto
-      ? `${fallbackLabel || 'Fairway 2026'} (${validPhoto.outlet})`
-      : pickText(hero?.alt, state.lang) || fallbackLabel || 'Fairway 2026';
-    const fallbackCredit = pickText(hero?.credit, state.lang) || t('aiIllustCredit');
+  function pickImage(article, context) {
+    const title = pickText(article?.title, state.lang) || 'Fairway 2026';
+    const illustSrc = resolveAssetPath(article?.hero?.src || '');
+    const illustAlt = pickText(article?.hero?.alt, state.lang) || title;
+    const illustCredit = pickText(article?.hero?.credit, state.lang) || t('aiIllustCredit');
 
+    if (context === 'article-hero') {
+      const validPhoto = getValidPhoto(article?.hero_photo);
+      if (validPhoto) {
+        return {
+          isPhoto: true,
+          src: validPhoto.src,
+          alt: `${title} (${validPhoto.outlet})`,
+          outlet: validPhoto.outlet,
+          url: validPhoto.url,
+          fallbackSrc: illustSrc,
+          fallbackAlt: illustAlt,
+          fallbackCredit: illustCredit,
+        };
+      }
+    }
+
+    return {
+      isPhoto: false,
+      src: illustSrc,
+      alt: illustAlt,
+      outlet: '',
+      url: '',
+      fallbackSrc: '',
+      fallbackAlt: illustAlt,
+      fallbackCredit: illustCredit,
+    };
+  }
+
+  function renderMediaFrameHtml(article, context, eager = false) {
+    const picked = pickImage(article, context);
     const placeholderHtml = `
       <div class="art-media-placeholder" aria-hidden="true">
         <div class="placeholder-emblem">
@@ -389,29 +418,23 @@
       </div>
     `;
 
-    if (!primarySrc) {
+    if (!picked.src) {
       return `<div class="art-media-frame is-placeholder">${placeholderHtml}</div>`;
     }
 
-    const creditOverlayHtml =
-      validPhoto && showThumbCredit
-        ? `<span class="thumb-credit-badge">${escapeHtml(validPhoto.outlet)}</span>`
-        : '';
-
     return `
-      <div class="art-media-frame ${validPhoto ? 'is-photo' : ''}">
+      <div class="art-media-frame ${picked.isPhoto ? 'is-photo' : ''}">
         <img
           class="art-hero-img"
-          src="${escapeHtml(primarySrc)}"
-          alt="${escapeHtml(alt)}"
+          src="${escapeHtml(picked.src)}"
+          alt="${escapeHtml(picked.alt)}"
           loading="${eager ? 'eager' : 'lazy'}"
           decoding="async"
-          ${validPhoto ? 'data-is-photo="1"' : ''}
-          ${validPhoto && illustSrc ? `data-fallback-illust="${escapeHtml(illustSrc)}"` : ''}
-          ${validPhoto ? `data-fallback-credit="${escapeHtml(fallbackCredit)}"` : ''}
-          ${validPhoto ? `data-fallback-alt="${escapeHtml(pickText(hero?.alt, state.lang) || fallbackLabel || 'Fairway 2026')}"` : ''}
+          ${picked.isPhoto ? 'data-is-photo="1"' : ''}
+          ${picked.isPhoto && picked.fallbackSrc ? `data-fallback-illust="${escapeHtml(picked.fallbackSrc)}"` : ''}
+          ${picked.isPhoto ? `data-fallback-credit="${escapeHtml(picked.fallbackCredit)}"` : ''}
+          ${picked.isPhoto ? `data-fallback-alt="${escapeHtml(picked.fallbackAlt)}"` : ''}
         />
-        ${creditOverlayHtml}
         ${placeholderHtml}
       </div>
     `;
@@ -838,7 +861,8 @@
       .join('');
   }
 
-  function renderEventCardHtml(ev) {
+  function renderEventCardHtml(ev, opts = {}) {
+    const { showPhoto = false } = opts;
     const title = pickText(ev.name, state.lang);
     const venue = pickText(ev.venue, state.lang);
     const loc = pickText(ev.location, state.lang);
@@ -847,7 +871,7 @@
     const purseText = formatMoney(ev.purse, state.lang);
     const prizeText = formatMoney(ev.winner_prize, state.lang);
 
-    const validPhoto = getValidPhoto(ev.photo);
+    const validPhoto = showPhoto ? getValidPhoto(ev.photo) : null;
     const eventPhotoHtml = validPhoto
       ? `
         <div class="event-photo-wrap">
@@ -917,7 +941,7 @@
   }
 
   function renderArticleCardHtml(art, year, month, opts = {}) {
-    const { horizontal = false, showIssueBadge = false } = opts;
+    const { horizontal = false, showIssueBadge = false, context = 'toc' } = opts;
     const href = buildArticleHash(year, month, art.id);
     const title = pickText(art.title, state.lang);
     const dek = pickText(art.dek, state.lang);
@@ -926,7 +950,7 @@
 
     return `
       <a class="article-card ${horizontal ? 'horizontal' : ''}" href="${href}">
-        ${renderMediaFrameHtml(art.hero, title, false, art.hero_photo, true)}
+        ${renderMediaFrameHtml(art, context, false)}
         <div class="article-card-body">
           <div class="article-card-badges">
             ${showIssueBadge ? `<span class="win-month-pill">${escapeHtml(t('monthIssue')(year, month))}</span>` : ''}
@@ -1057,7 +1081,7 @@
       coverHtml = `
         <a class="cover-hero-card" href="${coverHref}" aria-label="${escapeHtml(coverTitle)}">
           <div class="cover-hero-media">
-            ${renderMediaFrameHtml(coverArticle.hero, coverTitle, true, coverArticle.hero_photo, true)}
+            ${renderMediaFrameHtml(coverArticle, 'home-cover', true)}
           </div>
           <div class="cover-hero-body">
             <div class="cover-kicker-row">
@@ -1163,7 +1187,7 @@
         <div class="results-accordion-body">
           ${
             filteredEvents.length
-              ? `<div class="event-grid">${filteredEvents.map(renderEventCardHtml).join('')}</div>`
+              ? `<div class="event-grid">${filteredEvents.map((ev) => renderEventCardHtml(ev, { showPhoto: false })).join('')}</div>`
               : `<div class="empty-card">${escapeHtml(t('noEvents'))}</div>`
           }
         </div>
@@ -1293,12 +1317,12 @@
     const dateText = formatSingleDate(article.date, state.lang);
     const readMinText = article.read_min ? t('readMin')(article.read_min) : '';
     const secLabel = getSectionBadgeText(article.section, month);
-    const heroPhoto = getValidPhoto(article.hero_photo);
-    const heroCreditHtml = heroPhoto
-      ? heroPhoto.url
-        ? `${escapeHtml(t('photoCredit')(heroPhoto.outlet))} · <a class="hero-caption-link" href="${escapeHtml(heroPhoto.url)}" target="_blank" rel="noopener">${escapeHtml(t('readOriginalArticle'))}</a>`
-        : escapeHtml(t('photoCredit')(heroPhoto.outlet))
-      : escapeHtml(pickText(article.hero?.credit, state.lang) || t('aiIllustCredit'));
+    const heroPicked = pickImage(article, 'article-hero');
+    const heroCreditHtml = heroPicked.isPhoto
+      ? heroPicked.url
+        ? `${escapeHtml(t('photoCredit')(heroPicked.outlet))} · <a class="hero-caption-link" href="${escapeHtml(heroPicked.url)}" target="_blank" rel="noopener">${escapeHtml(t('readOriginalArticle'))}</a>`
+        : escapeHtml(t('photoCredit')(heroPicked.outlet))
+      : escapeHtml(heroPicked.fallbackCredit);
 
     document.title = `${title} — ${t('brandTitle')}`;
 
@@ -1356,7 +1380,7 @@
         <section class="article-subblock" aria-label="${escapeHtml(t('resultsBoxTitle'))}">
           <h2 class="article-subblock-title">${escapeHtml(t('resultsBoxTitle'))}</h2>
           <div class="article-results-grid ${linkedEvents.length === 1 ? 'single' : ''}">
-            ${linkedEvents.map(renderEventCardHtml).join('')}
+            ${linkedEvents.map((ev) => renderEventCardHtml(ev, { showPhoto: true })).join('')}
           </div>
         </section>
       `
@@ -1457,7 +1481,7 @@
             <h2 class="section-title">${escapeHtml(t('moreArticlesTitle'))}</h2>
           </div>
           <div class="more-articles-grid">
-            ${others.map((o) => renderArticleCardHtml(o, year, month)).join('')}
+            ${others.map((o) => renderArticleCardHtml(o, year, month, { context: 'more-articles' })).join('')}
           </div>
         </section>
       `
@@ -1517,7 +1541,7 @@
           </header>
 
           <figure class="article-hero-figure">
-            ${renderMediaFrameHtml(article.hero, title, true, article.hero_photo, false)}
+            ${renderMediaFrameHtml(article, 'article-hero', true)}
             ${heroCreditHtml ? `<figcaption class="article-hero-caption">${heroCreditHtml}</figcaption>` : ''}
           </figure>
 
@@ -1645,6 +1669,7 @@
                     renderArticleCardHtml(article, year, month, {
                       horizontal: relatedArticles.length === 1,
                       showIssueBadge: true,
+                      context: 'player',
                     })
                   )
                   .join('')}
@@ -1696,7 +1721,7 @@
               <div class="section-head">
                 <h2 class="section-title">${escapeHtml(t('relatedEventsTitle'))}</h2>
               </div>
-              <div class="event-grid">${wins.map((w) => renderEventCardHtml(w.event)).join('')}</div>
+              <div class="event-grid">${wins.map((w) => renderEventCardHtml(w.event, { showPhoto: false })).join('')}</div>
             </section>
           `
           : ''
