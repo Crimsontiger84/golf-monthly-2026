@@ -24,6 +24,13 @@
   const CHART_COLORS = ['#1b4332', '#b45309', '#1e40af', '#be185d'];
   const SVG_FONT = 'Pretendard Variable, Pretendard, -apple-system, BlinkMacSystemFont, system-ui, sans-serif';
 
+  function getBuildVersion() {
+    const meta = document.querySelector('meta[name="build"]');
+    const val = meta ? (meta.getAttribute('content') || '').trim() : '';
+    return val || 'dev';
+  }
+  const BUILD_VERSION = getBuildVersion();
+
   // 실제 MM.articles.json이 없는 샘플 폴백 환경에서만 사용하는 메모리 상수
   const FALLBACK_SAMPLE_ARTICLES = {
     year: 2026,
@@ -158,10 +165,12 @@
   }
 
   // =========================================================================
-  // 데이터 로딩 (상대경로, index.json 없을 때만 _sample.json 폴백)
+  // 데이터 로딩 (상대경로, ?v=<meta build> 캐시 무효화, index.json 없을 때만 _sample.json 폴백)
   // =========================================================================
   async function fetchJson(relPath) {
-    const res = await fetch(relPath, { cache: 'no-store' });
+    const sep = relPath.includes('?') ? '&' : '?';
+    const url = `${relPath}${sep}v=${encodeURIComponent(BUILD_VERSION)}`;
+    const res = await fetch(url, { cache: 'no-cache' });
     if (!res.ok) throw new Error(`HTTP ${res.status} (${relPath})`);
     return res.json();
   }
@@ -1695,6 +1704,10 @@
     document.getElementById('search-overlay-title').textContent = t('searchTitle');
     document.getElementById('overlay-search-input').placeholder = t('searchPlaceholder');
     document.getElementById('footer-disclaimer').textContent = t('footer');
+    const buildEl = document.getElementById('footer-build');
+    if (buildEl) {
+      buildEl.textContent = `build ${BUILD_VERSION}`;
+    }
 
     const banner = document.getElementById('sample-banner');
     if (state.usingSample) {
