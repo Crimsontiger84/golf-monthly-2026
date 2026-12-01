@@ -355,11 +355,28 @@
   }
 
   // =========================================================================
-  // 이미지 렌더링 + 폴백 체인 (.png → .svg → 그라데이션 플레이스홀더)
+  // 이미지 렌더링 + 폴백 체인 (hero_photo → AI 일러스트 .png → .svg → 그라데이션)
   // =========================================================================
-  function renderMediaFrameHtml(hero, fallbackLabel, eager = false) {
-    const src = resolveAssetPath(hero?.src || '');
-    const alt = pickText(hero?.alt, state.lang) || fallbackLabel || 'Fairway 2026';
+  function getValidPhoto(photoObj) {
+    if (!photoObj || typeof photoObj.src !== 'string') return null;
+    const src = photoObj.src.trim();
+    if (!/^https:\/\//i.test(src)) return null;
+    return {
+      src,
+      outlet: photoObj.outlet || hostLabel(photoObj.url || src),
+      url: typeof photoObj.url === 'string' && /^https?:\/\//i.test(photoObj.url.trim()) ? photoObj.url.trim() : '',
+    };
+  }
+
+  function renderMediaFrameHtml(hero, fallbackLabel, eager = false, heroPhoto = null, showThumbCredit = false) {
+    const validPhoto = getValidPhoto(heroPhoto);
+    const illustSrc = resolveAssetPath(hero?.src || '');
+    const primarySrc = validPhoto ? validPhoto.src : illustSrc;
+    const alt = validPhoto
+      ? `${fallbackLabel || 'Fairway 2026'} (${validPhoto.outlet})`
+      : pickText(hero?.alt, state.lang) || fallbackLabel || 'Fairway 2026';
+    const fallbackCredit = pickText(hero?.credit, state.lang) || t('aiIllustCredit');
+
     const placeholderHtml = `
       <div class="art-media-placeholder" aria-hidden="true">
         <div class="placeholder-emblem">
@@ -372,19 +389,29 @@
       </div>
     `;
 
-    if (!src) {
+    if (!primarySrc) {
       return `<div class="art-media-frame is-placeholder">${placeholderHtml}</div>`;
     }
 
+    const creditOverlayHtml =
+      validPhoto && showThumbCredit
+        ? `<span class="thumb-credit-badge">${escapeHtml(validPhoto.outlet)}</span>`
+        : '';
+
     return `
-      <div class="art-media-frame">
+      <div class="art-media-frame ${validPhoto ? 'is-photo' : ''}">
         <img
           class="art-hero-img"
-          src="${escapeHtml(src)}"
+          src="${escapeHtml(primarySrc)}"
           alt="${escapeHtml(alt)}"
           loading="${eager ? 'eager' : 'lazy'}"
           decoding="async"
+          ${validPhoto ? 'data-is-photo="1"' : ''}
+          ${validPhoto && illustSrc ? `data-fallback-illust="${escapeHtml(illustSrc)}"` : ''}
+          ${validPhoto ? `data-fallback-credit="${escapeHtml(fallbackCredit)}"` : ''}
+          ${validPhoto ? `data-fallback-alt="${escapeHtml(pickText(hero?.alt, state.lang) || fallbackLabel || 'Fairway 2026')}"` : ''}
         />
+        ${creditOverlayHtml}
         ${placeholderHtml}
       </div>
     `;
@@ -395,18 +422,62 @@
     root.querySelectorAll('img.art-hero-img').forEach((img) => {
       const handleErr = () => {
         const currentSrc = img.getAttribute('src') || '';
+        const frame = img.closest('.art-media-frame');
+
+        // 1단계: 원문 실제 사진(hero_photo) 로딩 실패 → AI 일러스트로 자동 대체
+        if (img.dataset.isPhoto === '1' && !img.dataset.triedIllust) {
+          img.dataset.triedIllust = '1';
+          if (frame) {
+            frame.classList.remove('is-photo');
+            const badge = frame.querySelector('.thumb-credit-badge');
+            if (badge) badge.remove();
+          }
+          // 기사 페이지 히어로 캡션도 AI 일러스트 크레딧으로 자동 전환
+          const fig = img.closest('figure.article-hero-figure');
+          if (fig) {
+            const cap = fig.querySelector('.article-hero-caption');
+            if (cap) {
+              cap.textContent = img.dataset.fallbackCredit || t('aiIllustCredit');
+            }
+          }
+          if (img.dataset.fallbackAlt) {
+            img.setAttribute('alt', img.dataset.fallbackAlt);
+          }
+          const illustSrc = img.dataset.fallbackIllust || '';
+          if (illustSrc) {
+            img.setAttribute('src', illustSrc);
+            return;
+          }
+          if (frame) frame.classList.add('is-placeholder');
+          return;
+        }
+
+        // 2단계: 일러스트 .png 실패 → 같은 이름 .svg 시도
         if (!img.dataset.triedSvg && /\.png(\?.*)?$/i.test(currentSrc)) {
           img.dataset.triedSvg = '1';
           img.setAttribute('src', currentSrc.replace(/\.png(\?.*)?$/i, '.svg$1'));
           return;
         }
-        const frame = img.closest('.art-media-frame');
+
+        // 3단계: 모두 실패 → 그라데이션 플레이스홀더
         if (frame) frame.classList.add('is-placeholder');
       };
 
       img.addEventListener('error', handleErr);
       if (img.complete && img.naturalWidth === 0) {
         handleErr();
+      }
+    });
+
+    // 대회 카드(결과 박스·이달의 결과) 외부 사진: 로딩 실패 시 사진 영역 숨기고 기존 카드로 유지
+    root.querySelectorAll('img.event-photo-img').forEach((img) => {
+      const hideEventPhoto = () => {
+        const wrap = img.closest('.event-photo-wrap');
+        if (wrap) wrap.remove();
+      };
+      img.addEventListener('error', hideEventPhoto, { once: true });
+      if (img.complete && img.naturalWidth === 0) {
+        hideEventPhoto();
       }
     });
 
@@ -776,8 +847,33 @@
     const purseText = formatMoney(ev.purse, state.lang);
     const prizeText = formatMoney(ev.winner_prize, state.lang);
 
+    const validPhoto = getValidPhoto(ev.photo);
+    const eventPhotoHtml = validPhoto
+      ? `
+        <div class="event-photo-wrap">
+          <div class="event-photo-frame">
+            <img
+              class="event-photo-img"
+              src="${escapeHtml(validPhoto.src)}"
+              alt="${escapeHtml(title)} (${escapeHtml(validPhoto.outlet)})"
+              loading="lazy"
+              decoding="async"
+            />
+          </div>
+          <div class="event-photo-credit">
+            ${
+              validPhoto.url
+                ? `<a class="event-photo-credit-link" href="${escapeHtml(validPhoto.url)}" target="_blank" rel="noopener">${escapeHtml(t('photoCredit')(validPhoto.outlet))} ↗</a>`
+                : `<span>${escapeHtml(t('photoCredit')(validPhoto.outlet))}</span>`
+            }
+          </div>
+        </div>
+      `
+      : '';
+
     return `
       <article class="event-card" id="event-${escapeHtml(ev.id)}" data-tour="${escapeHtml(ev.tour)}">
+        ${eventPhotoHtml}
         <div class="card-top-badges">
           <div style="display:flex;align-items:center;gap:6px;flex-wrap:wrap;">
             <span class="tour-badge ${escapeHtml(ev.tour)}">${escapeHtml(ev.tour)}</span>
@@ -830,7 +926,7 @@
 
     return `
       <a class="article-card ${horizontal ? 'horizontal' : ''}" href="${href}">
-        ${renderMediaFrameHtml(art.hero, title)}
+        ${renderMediaFrameHtml(art.hero, title, false, art.hero_photo, true)}
         <div class="article-card-body">
           <div class="article-card-badges">
             ${showIssueBadge ? `<span class="win-month-pill">${escapeHtml(t('monthIssue')(year, month))}</span>` : ''}
@@ -961,7 +1057,7 @@
       coverHtml = `
         <a class="cover-hero-card" href="${coverHref}" aria-label="${escapeHtml(coverTitle)}">
           <div class="cover-hero-media">
-            ${renderMediaFrameHtml(coverArticle.hero, coverTitle, true)}
+            ${renderMediaFrameHtml(coverArticle.hero, coverTitle, true, coverArticle.hero_photo, true)}
           </div>
           <div class="cover-hero-body">
             <div class="cover-kicker-row">
@@ -1197,7 +1293,12 @@
     const dateText = formatSingleDate(article.date, state.lang);
     const readMinText = article.read_min ? t('readMin')(article.read_min) : '';
     const secLabel = getSectionBadgeText(article.section, month);
-    const heroCredit = pickText(article.hero?.credit, state.lang);
+    const heroPhoto = getValidPhoto(article.hero_photo);
+    const heroCreditHtml = heroPhoto
+      ? heroPhoto.url
+        ? `${escapeHtml(t('photoCredit')(heroPhoto.outlet))} · <a class="hero-caption-link" href="${escapeHtml(heroPhoto.url)}" target="_blank" rel="noopener">${escapeHtml(t('readOriginalArticle'))}</a>`
+        : escapeHtml(t('photoCredit')(heroPhoto.outlet))
+      : escapeHtml(pickText(article.hero?.credit, state.lang) || t('aiIllustCredit'));
 
     document.title = `${title} — ${t('brandTitle')}`;
 
@@ -1416,8 +1517,8 @@
           </header>
 
           <figure class="article-hero-figure">
-            ${renderMediaFrameHtml(article.hero, title, true)}
-            ${heroCredit ? `<figcaption class="article-hero-caption">${escapeHtml(heroCredit)}</figcaption>` : ''}
+            ${renderMediaFrameHtml(article.hero, title, true, article.hero_photo, false)}
+            ${heroCreditHtml ? `<figcaption class="article-hero-caption">${heroCreditHtml}</figcaption>` : ''}
           </figure>
 
           ${statsHtml}

@@ -183,7 +183,12 @@
      "url": "https://www.aljazeera.com/sports/2026/4/13/rory-mcilroy-wins-masters-to-become-fourth-back-to-back-champion",
      "image": "https://www.aljazeera.com/wp-content/uploads/2026/04/2026-04-13T010105Z_1535550895_MT1USATODAY28717555_RTRMADP_3_PGA-MASTERS-TOURNAMENT-FINAL-ROUND-1776045382_f9cfc9-1776045722.jpg?resize=1200%2C630&quality=80"
     }
-   ]
+   ],
+   "hero_photo": {
+    "src": "https://res.cloudinary.com/pgatour-prod/w_1200,h_628,c_fill,f_auto,q_auto/pgatour/news/editorial/2026/04/12/rory-winner-pics/rory_wins_1.jpg",
+    "outlet": "PGA TOUR",
+    "url": "https://www.pgatour.com/article/news/betting-dfs/2026/04/12/prize-money-purse-payouts-breakdown-fund-masters-2026-augusta-national-rory-mcilroy-scottie-scheffler"
+   }
   },
   {
    "id": "2026-04-tour-pga",
@@ -284,7 +289,12 @@
      "date": "2026-04-26",
      "url": "https://www.foxsports.com/articles/golf/brotherly-boost-a-dramatic-zurich-classic-win-by-the-fitzpatricks-puts-alex-on-the-pga-tour"
     }
-   ]
+   ],
+   "hero_photo": {
+    "src": "https://i.guim.co.uk/img/media/4c5bc8590a4525dae3853e3729490421b4e0b2fb/308_0_3881_3105/master/3881.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=140ac7506317b027c79133681fe17c08",
+    "outlet": "The Guardian",
+    "url": "https://www.theguardian.com/sport/2026/apr/20/matt-fitzpatrick-wins-rbc-heritage-scottie-scheffler-golf"
+   }
   },
   {
    "id": "2026-04-tour-lpga",
@@ -390,7 +400,12 @@
      "date": "2026-04-26",
      "url": "https://www.nbcsports.com/golf/news/nelly-korda-wins-2026-chevron-championship-victory-jump"
     }
-   ]
+   ],
+   "hero_photo": {
+    "src": "https://www.lpga.com/-/media/images/lpga/tournaments/aramco-championship/2026/rd4/coughlinl_2269975186_2000x1125.jpg",
+    "outlet": "LPGA",
+    "url": "https://www.lpga.com/news/2026/icymi-2026-aramco-championship"
+   }
   },
   {
    "id": "2026-04-tour-kpga",
@@ -485,7 +500,12 @@
      "url": "https://programs.sbs.co.kr/sbsgolf/golfnews/article/78652/G20000002340",
      "image": "https://img.medianet.sbs.co.kr/news/2026/04/27/SCl1777255681544-850.jpg"
     }
-   ]
+   ],
+   "hero_photo": {
+    "src": "https://www.chosun.com/resizer/v2/GIZWINBVMVSGCZBRMY2DKNJSMM.jpg?auth=2b304da107c95f9274e5925db73c65b6842de89d0a9dd3855d74d2252ae24e81&width=650&height=341&smart=true",
+    "outlet": "조선일보",
+    "url": "https://www.chosun.com/sports/sports_general/2026/04/19/GAYDIZRYGY3GEMRTMIYDINRVGM/"
+   }
   },
   {
    "id": "2026-04-tour-klpga",
@@ -602,7 +622,12 @@
      "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008533478",
      "image": "https://img.sbs.co.kr/newimg/news/20260426/202178132_1280.jpg"
     }
-   ]
+   ],
+   "hero_photo": {
+    "src": "https://www.chosun.com/resizer/v2/QNW4GVCYDZD37AFL4SKYIYYARI.jpg?auth=a9c6c6e3c5bb8cfc611497254019da334fdf847a7ec3e0109b680701db12183b&width=658&height=345&smart=true",
+    "outlet": "조선일보",
+    "url": "https://www.chosun.com/sports/golf/2026/04/06/RQVER7CLPRDQXIXOSYRCUFX32A/"
+   }
   },
   {
    "id": "2026-04-industry-media",
@@ -667,7 +692,12 @@
      "url": "https://frontofficesports.com/rory-mcilroy-wins-cbs-masters-tiger-woods/",
      "image": "https://frontofficesports.com/wp-content/uploads/2026/04/USATSI_28716426_168416383_lowres-scaled-e1776203174206.jpg?quality=80&w=1024"
     }
-   ]
+   ],
+   "hero_photo": {
+    "src": "https://www.sportspro.com/wp-content/uploads/2026/04/Rory-McIlroy-The-Masters-2026.jpg",
+    "outlet": "SportsPro",
+    "url": "https://www.sportspro.com/news/broadcast-ott/the-masters-rory-mcilroy-cbs-espn-viewership-april-2026/"
+   }
   },
   {
    "id": "2026-04-industry-equipment",
@@ -726,7 +756,12 @@
      "url": "https://mygolfspy.com/news-opinion/is-the-callaway-quantum-mini-driver-the-one-youve-been-waiting-for/",
      "image": "https://uploads.mygolfspy.com/uploads/2026/04/Callaway_Quantum_Mini_Driver-10.jpg"
     }
-   ]
+   ],
+   "hero_photo": {
+    "src": "https://i0.wp.com/golfalot.com/wp-content/uploads/2026/04/Screenshot-2026-04-14-100544.png?fit=1542%2C730&ssl=1",
+    "outlet": "Golfalot",
+    "url": "https://golfalot.com/brand/callaway/callaway-add-mini-driver-to-quantum-lineup"
+   }
   },
   {
    "id": "2026-04-industry-sponsorship",
@@ -784,7 +819,12 @@
      "url": "https://www.thegolftimes.co.kr/news/articleView.html?idxno=80896",
      "image": "https://cdn.thegolftimes.co.kr/news/photo/202604/80896_90790_720.jpg"
     }
-   ]
+   ],
+   "hero_photo": {
+    "src": "https://wimg.heraldcorp.com/news/cms/2026/04/21/news-p.v1.20260421.75fe3d904fbf45848d4f14a8386a5f4b_P1.jpg",
+    "outlet": "헤럴드경제",
+    "url": "https://biz.heraldcorp.com/article/10722196"
+   }
   },
   {
    "id": "2026-04-industry-screen",
@@ -908,7 +948,12 @@
      "date": "2026-04-19",
      "url": "https://www.nbcsports.com/golf/news/2026-rbc-heritage-payout-prize-money-breakdown-and-full-earnings-table-scottie-scheffler-matt-fitzpatrick"
     }
-   ]
+   ],
+   "hero_photo": {
+    "src": "https://images.daznservices.com/di/library/foxtel_news/5b/48/brotherly-love-at-zurich-classic_9dae9f9d5e487a996189d9197a8aca7c.jpg?t=-2110923375",
+    "outlet": "FOX Sports Australia",
+    "url": "https://www.foxsports.com.au/en-AU/news/golf/as-good-as-it-gets-world-no3-gives-brother-life-changing-victory-in-emotional-pga-scenes/cwq1fz8s923pv4rlacej5cn9v"
+   }
   },
   {
    "id": "2026-04-numbers",
