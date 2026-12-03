@@ -1,0 +1,236 @@
+{
+  "month": "2026-12",
+  "items": [
+    {
+      "id": "match-wtgl-2026-12-01-ny-vs-det",
+      "type": "match",
+      "league": "WTGL",
+      "season": "2026",
+      "title": "New York Golf Club 8 - 4 Motor City Golf Club (WTGL 매치 7)",
+      "summary_ko": "뉴욕 골프 클럽이 1번 홀부터 리드를 지켜내며 무패였던 모터 시티 골프 클럽을 8-4로 꺾고 2연승으로 소파이 컵 순위 2위에 올랐습니다.",
+      "summary_en": "New York Golf Club beat Motor City Golf Club 8-4 at SoFi Center. New York won two straight matches and moved into second place.",
+      "source_name": "WTGL Official",
+      "source_url": "https://wtglgolf.com/match/2026/205",
+      "published_at": "2026-12-02T11:53:00+09:00",
+      "collected_at": "2026-12-03T11:33:00+09:00",
+      "match_ref": null,
+      "match": {
+        "home": "Motor City Golf Club",
+        "away": "New York Golf Club",
+        "score_home": 4,
+        "score_away": 8,
+        "winner": "New York Golf Club",
+        "status": "final",
+        "official_url": "https://wtglgolf.com/match/2026/205",
+        "venue": "SoFi Center",
+        "date_local": "2026-12-01 08:00 PM EST",
+        "match_points": "New York Golf Club 2점",
+        "stage": "WTGL 매치 7"
+      }
+    },
+    {
+      "id": "yt-uwM8H8_0K6Q",
+      "type": "video",
+      "league": "WTGL",
+      "season": "2026",
+      "title": "New York Golf Club vs. Motor City Golf Club | Match 7 Highlights",
+      "summary_ko": "뉴욕 골프 클럽이 모터 시티 골프 클럽에 시즌 첫 패배를 안기며 8-4로 승리한 WTGL 매치 7 공식 하이라이트 영상입니다.",
+      "summary_en": "Watch the official highlights from WTGL Match 7. New York beat Motor City 8-4 for its second straight win.",
+      "source_name": "TGL",
+      "source_url": "https://www.youtube.com/watch?v=uwM8H8_0K6Q",
+      "published_at": "2026-12-02T12:46:19+09:00",
+      "collected_at": "2026-12-03T11:33:00+09:00",
+      "match_ref": "match-wtgl-2026-12-01-ny-vs-det",
+      "video_id": "uwM8H8_0K6Q"
+    },
+    {
+      "id": "yt-keWagNxX0Is",
+      "type": "video",
+      "league": "WTGL",
+      "season": "2026",
+      "title": "New York Golf Club | Best Shots | WTGL Match 7 | vs. Motor City Golf Club",
+      "summary_ko": "WTGL 매치 7에서 8-4 승리를 이끈 뉴욕 골프 클럽(로즈 장·린 그랜트·야나 윌슨)의 베스트 샷 모음 영상입니다.",
+      "summary_en": "Watch the best shots from New York Golf Club in WTGL Match 7. The team played strong golf to defeat Motor City 8-4.",
+      "source_name": "TGL",
+      "source_url": "https://www.youtube.com/watch?v=keWagNxX0Is",
+      "published_at": "2026-12-03T05:38:22+09:00",
+      "collected_at": "2026-12-03T11:33:00+09:00",
+      "match_ref": "match-wtgl-2026-12-01-ny-vs-det",
+      "video_id": "keWagNxX0Is"
+    },
+    {
+      "id": "yt-vkU3FaS0PyI",
+      "type": "video",
+      "league": "WTGL",
+      "season": "2026",
+      "title": "Motor City Golf Club | Best Shots | WTGL Match 7 | vs. New York Golf Club",
+      "summary_ko": "WTGL 매치 7 뉴욕전에서 모터 시티 골프 클럽(브룩 헨더슨·렉시 톰슨·알반 발렌주엘라)이 선보인 주요 샷 모음입니다.",
+      "summary_en": "Watch the top shots from Motor City Golf Club in WTGL Match 7. Brooke Henderson and her teammates made key plays against New York.",
+      "source_name": "TGL",
+      "source_url": "https://www.youtube.com/watch?v=vkU3FaS0PyI",
+      "published_at": "2026-12-03T05:37:12+09:00",
+      "collected_at": "2026-12-03T11:33:00+09:00",
+      "match_ref": "match-wtgl-2026-12-01-ny-vs-det",
+      "video_id": "vkU3FaS0PyI"
+    },
+    {
+      "id": "yt-JUcr7tLJMAw",
+      "type": "video",
+      "league": "WTGL",
+      "season": "2026",
+      "title": "Best Drives | WTGL Match 7 | New York Golf Club vs. Motor City Golf Club",
+      "summary_ko": "WTGL 매치 7 뉴욕과 모터 시티의 맞대결에서 터진 장타 드라이브 샷 하이라이트 모음입니다.",
+      "summary_en": "Watch the longest and cleanest tee shots from WTGL Match 7. Both New York and Motor City hit strong drives inside SoFi Center.",
+      "source_name": "TGL",
+      "source_url": "https://www.youtube.com/watch?v=JUcr7tLJMAw",
+      "published_at": "2026-12-03T05:28:53+09:00",
+      "collected_at": "2026-12-03T11:33:00+09:00",
+      "match_ref": "match-wtgl-2026-12-01-ny-vs-det",
+      "video_id": "JUcr7tLJMAw"
+    },
+    {
+      "id": "yt-sSa2EySAK5M",
+      "type": "video",
+      "league": "WTGL",
+      "season": "2026",
+      "title": "Best Putts | WTGL Match 7 | New York Golf Club vs. Motor City Golf Club",
+      "summary_ko": "승부처 홀에서 나온 결정적 퍼트 장면을 모은 WTGL 매치 7 베스트 퍼트 클립입니다.",
+      "summary_en": "Watch the best putts from WTGL Match 7 between New York and Motor City. Players made key putts on the indoor green.",
+      "source_name": "TGL",
+      "source_url": "https://www.youtube.com/watch?v=sSa2EySAK5M",
+      "published_at": "2026-12-03T05:27:54+09:00",
+      "collected_at": "2026-12-03T11:33:00+09:00",
+      "match_ref": "match-wtgl-2026-12-01-ny-vs-det",
+      "video_id": "sSa2EySAK5M"
+    },
+    {
+      "id": "yt-RKqn1RB3CNw",
+      "type": "video",
+      "league": "WTGL",
+      "season": "2026",
+      "title": "Every Shot: Straight Up | WTGL Match 7 | New York Golf Club vs. Motor City Golf Club",
+      "summary_ko": "뉴욕과 모터 시티가 맞붙은 WTGL 매치 7의 모든 샷을 빠르게 이어 볼 수 있는 스트레이트 업 영상입니다.",
+      "summary_en": "Watch every shot from WTGL Match 7 in one fast video. Follow the full battle between New York Golf Club and Motor City.",
+      "source_name": "TGL",
+      "source_url": "https://www.youtube.com/watch?v=RKqn1RB3CNw",
+      "published_at": "2026-12-03T05:27:14+09:00",
+      "collected_at": "2026-12-03T11:33:00+09:00",
+      "match_ref": "match-wtgl-2026-12-01-ny-vs-det",
+      "video_id": "RKqn1RB3CNw"
+    },
+    {
+      "id": "yt-1BqhM8JjZUc",
+      "type": "video",
+      "league": "WTGL",
+      "season": "2026",
+      "title": "Best Approach Shots | WTGL Match 7 | New York Golf Club vs. Motor City Golf Club",
+      "summary_ko": "WTGL 매치 7에서 양 팀 선수들이 핀 가까이 붙인 정교한 어프로치 샷 모음 영상입니다.",
+      "summary_en": "Watch the best approach shots from WTGL Match 7. New York and Motor City players hit sharp iron shots close to the pin.",
+      "source_name": "TGL",
+      "source_url": "https://www.youtube.com/watch?v=1BqhM8JjZUc",
+      "published_at": "2026-12-03T02:29:57+09:00",
+      "collected_at": "2026-12-03T11:33:00+09:00",
+      "match_ref": "match-wtgl-2026-12-01-ny-vs-det",
+      "video_id": "1BqhM8JjZUc"
+    },
+    {
+      "id": "yt-Rk1kUzPC4d0",
+      "type": "video",
+      "league": "WTGL",
+      "season": "2026",
+      "title": "WTGL Match 7 Press Conferences: New York Golf Club vs. Motor City Golf Club",
+      "summary_ko": "뉴욕의 8-4 승리 직후 열린 WTGL 매치 7 양 팀 경기 후 공식 기자회견 전체 영상입니다.",
+      "summary_en": "Watch the full post-match press conferences from WTGL Match 7. Players from New York and Motor City share thoughts on the 8-4 result.",
+      "source_name": "TGL",
+      "source_url": "https://www.youtube.com/watch?v=Rk1kUzPC4d0",
+      "published_at": "2026-12-03T01:22:45+09:00",
+      "collected_at": "2026-12-03T11:33:00+09:00",
+      "match_ref": "match-wtgl-2026-12-01-ny-vs-det",
+      "video_id": "Rk1kUzPC4d0"
+    },
+    {
+      "id": "art-b9be2d2a5677",
+      "type": "article",
+      "league": "WTGL",
+      "season": "2026",
+      "title": "WTGL 2026: New York Hands Detroit First Loss, Moves to Second in SoFi Cup Standings",
+      "summary_ko": "뉴욕 골프 클럽이 1번 홀부터 주도권을 잡으며 모터 시티에 시즌 첫 패배를 안기고 8-4로 승리했습니다. 로즈 장의 14번 홀 파 세이브로 승리를 굳힌 뉴욕은 2승 1패로 소파이 컵 순위 2위에 올라섰습니다.",
+      "summary_en": "New York Golf Club led from the first hole and beat Motor City 8-4. Rose Zhang made par on Hole 14 to win the match. New York improved to 2-1-0 and moved into second place.",
+      "vocab": [
+        {
+          "word": "led",
+          "meaning_ko": "앞섰다, 주도했다"
+        },
+        {
+          "word": "par",
+          "meaning_ko": "파(기준 타수)"
+        },
+        {
+          "word": "improved",
+          "meaning_ko": "성적을 끌어올렸다"
+        }
+      ],
+      "source_name": "LPGA.com",
+      "source_url": "https://www.lpga.com/news/2026/new-york-hands-detroit-first-loss-moves-to-second-in-sofi-cup-standings",
+      "published_at": "2026-12-02T14:00:00+09:00",
+      "collected_at": "2026-12-03T11:33:00+09:00",
+      "match_ref": "match-wtgl-2026-12-01-ny-vs-det"
+    },
+    {
+      "id": "art-4edc1cea1018",
+      "type": "article",
+      "league": "WTGL",
+      "season": "2026",
+      "title": "Justin Ray’s Five Key Takeaways from a Pivotal Week in WTGL",
+      "summary_ko": "통계 전문가 저스틴 레이가 추수감사절 이후 치러진 WTGL 세 경기의 핵심 흐름을 분석했습니다. 화요일 뉴욕전 패배에도 모터 시티가 해머 득점·트리플스 승점·총 퍼트 거리에서 리그 1위를 달리고 있다고 짚었습니다.",
+      "summary_en": "Golf analyst Justin Ray reviewed three big WTGL matches from the past week. Motor City still leads the league in key team stats after the loss. Those include three-player team points and total feet of putts made.",
+      "vocab": [
+        {
+          "word": "analyst",
+          "meaning_ko": "분석가"
+        },
+        {
+          "word": "reviewed",
+          "meaning_ko": "되짚어 보았다, 분석했다"
+        },
+        {
+          "word": "include",
+          "meaning_ko": "포함하다"
+        }
+      ],
+      "source_name": "WTGL.com",
+      "source_url": "https://wtglgolf.com/articles/2026/12/justin-rays-five-key-takeaways-from-a-pivotal-week-in-wtgl",
+      "published_at": "2026-12-03T03:00:00+09:00",
+      "collected_at": "2026-12-03T11:33:00+09:00",
+      "match_ref": null
+    },
+    {
+      "id": "art-b150ad290dda",
+      "type": "article",
+      "league": "WTGL",
+      "season": "2026",
+      "title": "How to Watch WTGL: New York Golf Club vs. Motor City Golf Club",
+      "summary_ko": "플레이오프 경쟁이 달아오른 뉴욕 골프 클럽과 모터 시티 골프 클럽의 매치 7 중계 안내와 출전 라인업을 정리했습니다. 뉴욕은 야나 윌슨·로즈 장·린 그랜트, 모터 시티는 브룩 헨더슨·알반 발렌주엘라·렉시 톰슨이 출전했습니다.",
+      "summary_en": "This guide lists broadcast details and team lineups for WTGL Match 7. New York sent out Yana Wilson, Rose Zhang, and Linn Grant. Motor City played Brooke Henderson, Albane Valenzuela, and Lexi Thompson.",
+      "vocab": [
+        {
+          "word": "guide",
+          "meaning_ko": "안내서"
+        },
+        {
+          "word": "broadcast",
+          "meaning_ko": "중계, 방송"
+        },
+        {
+          "word": "lineups",
+          "meaning_ko": "출전 선수 명단"
+        }
+      ],
+      "source_name": "LPGA.com",
+      "source_url": "https://www.lpga.com/news/2026/how-to-watch-wtgl-new-york-golf-club-vs-motor-city-golf-club",
+      "published_at": "2026-12-01T22:00:00+09:00",
+      "collected_at": "2026-12-03T11:33:00+09:00",
+      "match_ref": "match-wtgl-2026-12-01-ny-vs-det"
+    }
+  ]
+}

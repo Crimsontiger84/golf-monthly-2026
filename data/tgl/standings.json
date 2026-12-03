@@ -1,26 +1,38 @@
 {
-  "updated_at": "2026-11-30T20:55:00+09:00",
+  "updated_at": "2026-12-03T11:33:00+09:00",
   "leagues": {
     "WTGL": {
       "season": "2026",
       "playoff_spots": 4,
-      "note": "진행 중 · Motor City GC 플레이오프 확정",
+      "note": "진행 중 · Motor City GC(3승 1패) 플레이오프 확정 · New York GC(2승 1패) 2위 도약",
       "official_url": "https://wtglgolf.com/standings",
       "rows": [
         {
           "rank": 1,
           "team": "Motor City Golf Club",
           "abbr": "DET",
-          "mp": 3,
+          "mp": 4,
           "w": 3,
-          "l": 0,
+          "l": 1,
           "otl": 0,
           "pts": 6,
-          "hw": 15,
-          "shw": 3
+          "hw": 18,
+          "shw": 4
         },
         {
           "rank": 2,
+          "team": "New York Golf Club",
+          "abbr": "NY",
+          "mp": 3,
+          "w": 2,
+          "l": 1,
+          "otl": 0,
+          "pts": 4,
+          "hw": 13,
+          "shw": 5
+        },
+        {
+          "rank": 3,
           "team": "Boston Common Golf",
           "abbr": "BOS",
           "mp": 3,
@@ -30,18 +42,6 @@
           "pts": 3,
           "hw": 15,
           "shw": 6
-        },
-        {
-          "rank": 3,
-          "team": "New York Golf Club",
-          "abbr": "NY",
-          "mp": 2,
-          "w": 1,
-          "l": 1,
-          "otl": 0,
-          "pts": 2,
-          "hw": 6,
-          "shw": 2
         },
         {
           "rank": 4,
