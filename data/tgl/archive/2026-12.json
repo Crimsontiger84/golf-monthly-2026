@@ -231,6 +231,66 @@
       "published_at": "2026-12-01T22:00:00+09:00",
       "collected_at": "2026-12-03T11:33:00+09:00",
       "match_ref": "match-wtgl-2026-12-01-ny-vs-det"
+    },
+    {
+      "id": "yt-OslUCKsI-fo",
+      "type": "video",
+      "league": "WTGL",
+      "season": "2026",
+      "title": "Press Conference: Motor City Golf Club  | WTGL Match 7 vs. New York Golf Club",
+      "summary_ko": "WTGL 매치 7 뉴욕전 패배 이후 모터 시티 골프 클럽 선수들이 경기를 돌아본 공식 기자회견 영상입니다.",
+      "summary_en": "Watch Motor City Golf Club speak after WTGL Match 7. Players discuss their 8-4 loss to New York.",
+      "source_name": "TGL",
+      "source_url": "https://www.youtube.com/watch?v=OslUCKsI-fo",
+      "published_at": "2026-12-03T01:53:16+09:00",
+      "collected_at": "2026-12-03T13:24:00+09:00",
+      "match_ref": "match-wtgl-2026-12-01-ny-vs-det",
+      "video_id": "OslUCKsI-fo"
+    },
+    {
+      "id": "yt-HvWJOdHYFoQ",
+      "type": "video",
+      "league": "WTGL",
+      "season": "2026",
+      "title": "Press Conference: New York Golf Club | WTGL Match 7 vs. Motor City Golf Club",
+      "summary_ko": "WTGL 매치 7에서 모터 시티를 8-4로 꺾고 2연승을 달린 뉴욕 골프 클럽의 경기 후 공식 기자회견 영상입니다.",
+      "summary_en": "Watch New York Golf Club speak after WTGL Match 7. Players talk about their 8-4 win over Motor City.",
+      "source_name": "TGL",
+      "source_url": "https://www.youtube.com/watch?v=HvWJOdHYFoQ",
+      "published_at": "2026-12-03T01:52:57+09:00",
+      "collected_at": "2026-12-03T13:24:00+09:00",
+      "match_ref": "match-wtgl-2026-12-01-ny-vs-det",
+      "video_id": "HvWJOdHYFoQ"
+    },
+    {
+      "id": "yt-557h7ZvKTp4",
+      "type": "video",
+      "league": "WTGL",
+      "season": "2026",
+      "title": "Incredible shot by Brooke Henderson🤯🤯 #wtgl #golf #golfswing #sports #lpga",
+      "summary_ko": "WTGL 매치 7에서 모터 시티 골프 클럽의 브룩 헨더슨이 선보인 인상적인 샷 하이라이트 클립입니다.",
+      "summary_en": "Brooke Henderson hits a great shot for Motor City in WTGL Match 7.",
+      "source_name": "TGL",
+      "source_url": "https://www.youtube.com/watch?v=557h7ZvKTp4",
+      "published_at": "2026-12-02T12:33:01+09:00",
+      "collected_at": "2026-12-03T13:24:00+09:00",
+      "match_ref": "match-wtgl-2026-12-01-ny-vs-det",
+      "video_id": "557h7ZvKTp4"
+    },
+    {
+      "id": "yt-mNeHEkhRYKQ",
+      "type": "video",
+      "league": "WTGL",
+      "season": "2026",
+      "title": "WTGL Match 7 Preview: New York Golf Club vs. Motor City Golf Club",
+      "summary_ko": "뉴욕 골프 클럽과 모터 시티 골프 클럽의 WTGL 매치 7 관전 포인트를 정리한 공식 프리뷰 영상입니다.",
+      "summary_en": "Preview WTGL Match 7 between New York Golf Club and Motor City Golf Club.",
+      "source_name": "TGL",
+      "source_url": "https://www.youtube.com/watch?v=mNeHEkhRYKQ",
+      "published_at": "2026-12-02T10:06:21+09:00",
+      "collected_at": "2026-12-03T13:24:00+09:00",
+      "match_ref": "match-wtgl-2026-12-01-ny-vs-det",
+      "video_id": "mNeHEkhRYKQ"
     }
   ]
 }
