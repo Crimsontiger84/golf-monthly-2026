@@ -4,7 +4,8 @@
 3) Antigravity에 갱신 위임(bridge, 타임아웃)  4) 경로 가드·검증(실패 시 1회 수정 위임)
 5) 통과하면 deploy.py로 배포, 실패하면 변경 되돌리고 raw/tgl/last_run.json에 기록
    → 08:30 Claude 점검 작업이 실패를 보면 직접 처리(토큰 조율 원칙: Antigravity 기본, 실패 시 Claude)
-사용법: python tools/tgl/daily.py [--no-deploy] [--timeout 초]
+사용법: python tools/tgl/daily.py [--no-deploy] [--timeout 초] [--force]
+시즌 규칙: 한 리그라도 시즌 중(off_season 아님)이면 매일 07:00, 둘 다 비시즌이면 일요일 22:00 실행분만 진행.
 """
 import json
 import re
@@ -133,6 +134,20 @@ def validate():
     r = sh(PY, "tools/tgl/validate.py")
     return r.returncode == 0, (r.stdout + r.stderr)[-3000:]
 
+
+# ── 시즌 판단(대표 지시 2026-12-03): 한 리그라도 시즌 중이면 매일 아침, 둘 다 비시즌이면 일요일 밤에만 갱신
+def in_season():
+    try:
+        st = json.loads((TGL / "status.json").read_text(encoding="utf-8"))["leagues"]
+        return any(v.get("state") != "off_season" for v in st.values())
+    except Exception:  # noqa: BLE001
+        return True
+if "--force" not in ARGS:
+    season, evening = in_season(), NOW.hour >= 12
+    if not evening and not season:
+        print("비시즌: 아침 갱신 생략(일요일 밤 주간 갱신)"); sys.exit(0)
+    if evening and (season or NOW.weekday() != 6):
+        print("시즌 중이거나 일요일이 아님: 밤 갱신 생략"); sys.exit(0)
 
 # ── 0. 시작 전 상태: 웹진 저장소에 다른 미커밋 변경이 있으면 섞이지 않게 중단
 olog("01_director", "WORKING", f"[RUN_START] TGL·WTGL 일일 갱신 {DAY}")
