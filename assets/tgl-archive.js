@@ -37,7 +37,45 @@
     tglSearch: '',
     tglShowAllSchedule: false,
     tglVideoLimit: TGL_VIDEO_PAGE_SIZE,
+
+    lastListHash: '#/tgl',
+    lastListScrollY: 0,
+    pendingRestoreHash: null,
   };
+
+  function isBlockedOfficialUrl(url) {
+    if (!url || typeof url !== 'string') return false;
+    return /^https?:\/\/(www\.)?(tglgolf|wtglgolf)\.com(\/|$)/i.test(url.trim());
+  }
+
+  function isBlockedArticleUrl(url) {
+    if (!url || typeof url !== 'string') return false;
+    return /^https?:\/\/(www\.)?(tglgolf|wtglgolf)\.com\/articles(\/|$)/i.test(url.trim());
+  }
+
+  function buildTglArticleHash(rawId) {
+    return `#/tgl/article/${encodeURIComponent(rawId)}`;
+  }
+
+  function rememberListPosition() {
+    const h = (window.location.hash || '').toLowerCase();
+    if (h.startsWith('#/archive') || h.startsWith('#/tgl') && !h.startsWith('#/tgl/article/')) {
+      viewState.lastListHash = window.location.hash || '#/tgl';
+      viewState.lastListScrollY = window.scrollY || document.documentElement.scrollTop || 0;
+    }
+  }
+
+  function restoreListScrollIfNeeded(currentHash) {
+    if (viewState.pendingRestoreHash && currentHash.toLowerCase().startsWith(viewState.pendingRestoreHash.toLowerCase())) {
+      const y = viewState.lastListScrollY || 0;
+      viewState.pendingRestoreHash = null;
+      requestAnimationFrame(() => {
+        window.scrollTo({ top: y, behavior: 'instant' });
+      });
+      return true;
+    }
+    return false;
+  }
 
   let lightboxBound = false;
 
@@ -220,6 +258,32 @@
         const dateStr = formatDateOnly(it.published_at) || `${ym}-01`;
         const year = dateStr.slice(0, 4) || ym.slice(0, 4);
         const mappedType = it.type === 'match' ? 'event' : (it.type === 'video' ? 'video' : 'article');
+        const isArticle = it.type === 'article';
+        const isVideo = it.type === 'video';
+        const linkedHl = it.type === 'match' ? highlightMap.get(it.id) : null;
+
+        let cardUrl = '';
+        let isInternal = false;
+        if (isArticle) {
+          cardUrl = buildTglArticleHash(it.id);
+          isInternal = true;
+        } else if (isVideo && it.video_id) {
+          cardUrl = `https://www.youtube.com/watch?v=${encodeURIComponent(it.video_id)}`;
+        } else if (it.type === 'match' && linkedHl && linkedHl.youtube_id) {
+          cardUrl = `https://www.youtube.com/watch?v=${encodeURIComponent(linkedHl.youtube_id)}`;
+        } else if (it.source_url && !isBlockedOfficialUrl(it.source_url)) {
+          cardUrl = it.source_url;
+        }
+
+        const safeReadUrl =
+          typeof it.read_url === 'string' && /^https?:\/\//i.test(it.read_url.trim()) && !isBlockedOfficialUrl(it.read_url)
+            ? it.read_url.trim()
+            : null;
+
+        const rawTitle = typeof it.title === 'string' ? it.title.trim() : '';
+        const rawHeadlineKo = typeof it.headline_ko === 'string' ? it.headline_ko.trim() : '';
+        const hasKoHeadline = Boolean(rawHeadlineKo && rawHeadlineKo !== rawTitle);
+
         return {
           id: `tgl-${it.id}`,
           rawId: it.id,
@@ -231,19 +295,32 @@
           month: ym,
           date: dateStr,
           publishedAt: it.published_at || `${dateStr}T00:00:00+09:00`,
-          title: { ko: it.title || '', en: it.title || '' },
+          title: { ko: rawHeadlineKo || rawTitle, en: rawTitle },
+          originalTitle: rawTitle,
+          hasKoHeadline,
           summary: {
             ko: it.summary_ko || '',
             en: it.summary_en || '',
           },
+          dek: {
+            ko: it.dek_ko || '',
+            en: it.dek_en || '',
+          },
+          body: {
+            ko: it.body_ko || '',
+            en: it.body_en || '',
+          },
+          readMin: typeof it.read_min === 'number' ? it.read_min : null,
+          readUrl: safeReadUrl,
+          sources: Array.isArray(it.sources) ? it.sources : [],
           vocab: Array.isArray(it.vocab) && it.vocab.length ? it.vocab : null,
           videoId: it.video_id || null,
           channel: it.source_name || league,
           matchRef: it.match_ref || null,
           matchData: it.match || null,
           sourceName: it.source_name || league,
-          sourceUrl: it.source_url || it.match?.official_url || '#',
-          isInternalLink: false,
+          sourceUrl: cardUrl,
+          isInternalLink: isInternal,
         };
       });
 
@@ -467,12 +544,17 @@
       `;
     }
 
-    const linkLabel = item.type === 'video'
-      ? str(lang, 'watchYoutube')
-      : item.isInternalLink
-        ? str(lang, 'readStoryShort')
+    const hasLink = Boolean(item.sourceUrl && item.sourceUrl !== '#' && !isBlockedArticleUrl(item.sourceUrl));
+    const isYtLink = /youtube\.com\/watch/i.test(item.sourceUrl || '');
+    const linkLabel = item.isInternalLink
+      ? str(lang, 'readStoryShort')
+      : isYtLink || item.type === 'video'
+        ? str(lang, 'watchYoutube')
         : str(lang, 'sourceShort');
-    const linkAttrs = item.isInternalLink ? '' : 'target="_blank" rel="noopener noreferrer"';
+    const linkAttrs = item.isInternalLink ? 'data-tgl-nav="1"' : 'target="_blank" rel="noopener noreferrer"';
+    const titleHtml = item.isInternalLink && hasLink
+      ? `<a class="hub-card-title-link" href="${escapeHtml(item.sourceUrl)}" data-tgl-nav="1">${escapeHtml(titleText)}</a>`
+      : escapeHtml(titleText);
 
     return `
       <article class="hub-card" data-origin="${escapeHtml(item.origin)}" data-tour="${escapeHtml(item.tour)}">
@@ -485,7 +567,7 @@
             </div>
             <span class="hub-card-date">${escapeHtml(item.date)}</span>
           </div>
-          <h3 class="hub-card-title">${escapeHtml(titleText)}</h3>
+          <h3 class="hub-card-title">${titleHtml}</h3>
           ${scoreboardHtml}
           ${eventBoxHtml}
           ${summaryText ? `<p class="hub-card-summary">${escapeHtml(summaryText)}</p>` : ''}
@@ -493,7 +575,7 @@
         </div>
         <div class="hub-card-foot">
           <span class="hub-card-source">${escapeHtml(item.sourceName || '')}</span>
-          <a class="hub-card-link" href="${escapeHtml(item.sourceUrl || '#')}" ${linkAttrs}>${escapeHtml(linkLabel)}</a>
+          ${hasLink ? `<a class="hub-card-link" href="${escapeHtml(item.sourceUrl)}" ${linkAttrs}>${escapeHtml(linkLabel)}</a>` : ''}
         </div>
       </article>
     `;
@@ -525,6 +607,13 @@
       });
     });
 
+    // Save list route & scroll position when clicking into a TGL article
+    root.querySelectorAll('a[data-tgl-nav="1"]').forEach((a) => {
+      a.addEventListener('click', () => {
+        rememberListPosition();
+      });
+    });
+
     // Fairway editorial illustration error hide
     root.querySelectorAll('img.fw-archive-thumb').forEach((img) => {
       img.addEventListener('error', () => {
@@ -553,6 +642,10 @@
       tglCache.tglItems.find((i) => i.rawType === 'video' && i.videoId) ||
       null;
 
+    const latestArticle =
+      tglCache.tglItems.find((i) => i.rawType === 'article') ||
+      null;
+
     const leagueLines = ['WTGL', 'TGL']
       .map((lg) => {
         const info = status.leagues[lg];
@@ -567,6 +660,16 @@
       })
       .filter(Boolean)
       .join('');
+
+    const latestArticleHtml = latestArticle
+      ? `
+        <a class="tgl-strip-article-link" href="${escapeHtml(buildTglArticleHash(latestArticle.rawId))}" data-tgl-nav="1">
+          <span class="fw-type-pill">${escapeHtml(str(lang, 'tglArticleBadge'))}</span>
+          <span class="tgl-strip-article-title">${escapeHtml(pickText(latestArticle.title, lang))}</span>
+          <span class="tgl-strip-article-arrow" aria-hidden="true">→</span>
+        </a>
+      `
+      : '';
 
     const videoHtml = latestVideo
       ? `
@@ -592,6 +695,7 @@
             <a class="tgl-strip-cta" href="#/tgl">${escapeHtml(str(lang, 'tglHomeStripLink'))}</a>
           </div>
           <div class="tgl-strip-lines">${leagueLines}</div>
+          ${latestArticleHtml}
         </div>
         ${videoHtml}
       </section>
@@ -718,6 +822,7 @@
     const hay = [
       item.title?.ko,
       item.title?.en,
+      item.originalTitle,
       item.summary?.ko,
       item.summary?.en,
       item.tour,
@@ -1023,6 +1128,7 @@
     });
 
     paintArchive();
+    restoreListScrollIfNeeded('#/archive');
   }
 
   // =========================================================================
@@ -1413,6 +1519,371 @@
     });
 
     paintTglBody();
+    restoreListScrollIfNeeded('#/tgl');
+  }
+
+  // =========================================================================
+  // 4. TGL·WTGL Magazine Article Detail View (#/tgl/article/<id>)
+  // =========================================================================
+  async function renderTglArticleView(root, articleId, ctx) {
+    const lang = ctx.lang;
+    root.innerHTML = `<div class="loading-state">${escapeHtml(lang === 'en' ? 'Loading story...' : '기사를 불러오는 중...')}</div>`;
+
+    await loadTglData(ctx.fetchJson);
+
+    const tglArticles = tglCache.tglItems.filter((it) => it.rawType === 'article');
+    const currentIndex = tglArticles.findIndex((a) => a.rawId === articleId || a.id === articleId);
+    const article = currentIndex >= 0 ? tglArticles[currentIndex] : null;
+
+    const backHash = viewState.lastListHash && (viewState.lastListHash.startsWith('#/archive') || viewState.lastListHash.startsWith('#/tgl'))
+      ? viewState.lastListHash
+      : '#/tgl';
+    const backLabel = backHash.startsWith('#/archive') ? str(lang, 'tglBackToArchive') : str(lang, 'tglBackToHub');
+
+    if (!article) {
+      root.innerHTML = `
+        <div class="article-page">
+          <div class="article-top-nav">
+            <a class="article-back-link" id="tgl-article-back-link" href="${escapeHtml(backHash)}">${escapeHtml(backLabel)}</a>
+          </div>
+          <div class="empty-card">${escapeHtml(str(lang, 'articleNotFound'))}</div>
+        </div>
+      `;
+      return;
+    }
+
+    const title = pickText(article.title, lang);
+    const dek = lang === 'en'
+      ? (article.dek.en || article.summary.en || article.dek.ko || article.summary.ko)
+      : (article.dek.ko || article.summary.ko || article.dek.en || article.summary.en);
+    const bodyMd = lang === 'en'
+      ? (article.body.en || article.body.ko)
+      : (article.body.ko || article.body.en);
+    const hasFullBody = Boolean(bodyMd && bodyMd.trim());
+    const fallbackSummary = lang === 'en'
+      ? (article.summary.en || article.summary.ko)
+      : (article.summary.ko || article.summary.en);
+    const readMinText = article.readMin ? str(lang, 'readMin')(article.readMin) : '';
+    const tKey = tourKey(article.tour);
+
+    document.title = `${title} — ${str(lang, 'brandTitle')}`;
+
+    // Hero Media (Strict Rule #2: ZERO AI illustrations; match_ref highlight video OR closest official capture)
+    const linkedHighlight = article.matchRef ? tglCache.matchHighlightMap.get(article.matchRef) : null;
+    let heroHtml = '';
+    if (linkedHighlight && linkedHighlight.youtube_id) {
+      const playLabel = str(lang, 'videoPlayLabel')(linkedHighlight.title || title);
+      heroHtml = `
+        <figure class="article-hero-figure">
+          <div class="tgl-article-hero-video">
+            <div
+              class="yt-lite-player"
+              data-yt-id="${escapeHtml(linkedHighlight.youtube_id)}"
+              data-yt-title="${escapeHtml(linkedHighlight.title || title)}"
+              data-yt-channel="${escapeHtml(linkedHighlight.channel || article.tour)}"
+            >
+              <button type="button" class="yt-lite-btn" aria-label="${escapeHtml(playLabel)}">
+                <img
+                  class="yt-lite-thumb"
+                  src="https://i.ytimg.com/vi/${encodeURIComponent(linkedHighlight.youtube_id)}/hqdefault.jpg"
+                  alt="${escapeHtml(linkedHighlight.title || title)}"
+                  loading="eager"
+                  decoding="async"
+                />
+                <span class="yt-lite-scrim" aria-hidden="true"></span>
+                <span class="yt-lite-play" aria-hidden="true">
+                  <svg width="26" height="26" viewBox="0 0 24 24" fill="currentColor">
+                    <path d="M8 5.14v13.72a1 1 0 0 0 1.52.85l10.86-6.86a1 1 0 0 0 0-1.7L9.52 4.29A1 1 0 0 0 8 5.14z" />
+                  </svg>
+                </span>
+              </button>
+            </div>
+          </div>
+          <figcaption class="article-hero-caption">▶ ${escapeHtml(linkedHighlight.channel || article.tour)} · ${escapeHtml(linkedHighlight.title || title)}</figcaption>
+        </figure>
+      `;
+    } else {
+      const cap = pickOfficialCapture(article.tour, article.publishedAt, ['home', 'results', 'schedule']);
+      if (cap && cap.primary) {
+        const primary = cap.primary;
+        const fallback = cap.fallback;
+        const lg = String(primary.league || article.tour).toUpperCase();
+        const hhmm = extractHHMM(primary.captured_at);
+        const credit = str(lang, 'tglCaptureCredit')(lg, hhmm);
+        const shotData = encodeURIComponent(JSON.stringify(primary));
+        heroHtml = `
+          <figure class="article-hero-figure">
+            <div class="tgl-article-hero-capture">
+              <img
+                class="tgl-official-thumb"
+                src="${escapeHtml(resolveRel(primary.path))}"
+                alt="${escapeHtml(`${lg} official site capture`)}"
+                loading="eager"
+                decoding="async"
+                data-fallback-capture="${fallback ? escapeHtml(resolveRel(fallback.path)) : ''}"
+                data-shot="${escapeHtml(shotData)}"
+              />
+            </div>
+            <figcaption class="article-hero-caption">${escapeHtml(credit)}</figcaption>
+          </figure>
+        `;
+      }
+    }
+
+    // Vocab panel in EN mode
+    let vocabPanelHtml = '';
+    if (lang === 'en' && Array.isArray(article.vocab) && article.vocab.length > 0) {
+      vocabPanelHtml = `
+        <div class="tgl-article-vocab-panel">
+          <span class="hub-vocab-label">${escapeHtml(str(lang, 'tglVocabHeading'))}</span>
+          <div class="hub-vocab-chips">
+            ${article.vocab
+              .map(
+                (v) => `
+                  <span class="hub-vocab-chip">
+                    <strong>${escapeHtml(v.word)}</strong>
+                    <span>${escapeHtml(v.meaning_ko)}</span>
+                  </span>
+                `
+              )
+              .join('')}
+          </div>
+        </div>
+      `;
+    }
+
+    // Magazine body (or pending notice + summary)
+    const bodyHtml = hasFullBody
+      ? `<div class="article-body">${ctx.renderSafeMarkdown(bodyMd)}</div>`
+      : `
+        <div class="tgl-article-pending-banner">${escapeHtml(str(lang, 'tglArticlePending'))}</div>
+        ${fallbackSummary ? `<div class="article-body"><p>${escapeHtml(fallbackSummary)}</p></div>` : ''}
+      `;
+
+    // Related Match Scoreboard (if match_ref exists)
+    const relatedMatch = article.matchRef
+      ? tglCache.tglItems.find((it) => it.rawType === 'match' && it.rawId === article.matchRef)
+      : null;
+    let relatedMatchHtml = '';
+    if (relatedMatch && relatedMatch.matchData) {
+      const m = relatedMatch.matchData;
+      const homeWin = m.winner === m.home || Number(m.score_home) > Number(m.score_away);
+      const awayWin = m.winner === m.away || Number(m.score_away) > Number(m.score_home);
+      const subBits = [m.stage, m.venue, m.date_local].filter(Boolean).join(' · ');
+      const matchSummary = lang === 'en'
+        ? (relatedMatch.summary.en || relatedMatch.summary.ko)
+        : (relatedMatch.summary.ko || relatedMatch.summary.en);
+      relatedMatchHtml = `
+        <section class="article-subblock" aria-label="${escapeHtml(str(lang, 'tglRelatedMatchTitle'))}">
+          <h2 class="article-subblock-title">${escapeHtml(str(lang, 'tglRelatedMatchTitle'))}</h2>
+          <div class="hub-scoreboard">
+            <div class="hub-score-row ${homeWin ? 'is-winner' : ''}">
+              <span>${escapeHtml(m.home || 'Home')}</span>
+              <span class="hub-score-num">${escapeHtml(m.score_home ?? '-')}</span>
+            </div>
+            <div class="hub-score-row ${awayWin ? 'is-winner' : ''}">
+              <span>${escapeHtml(m.away || 'Away')}</span>
+              <span class="hub-score-num">${escapeHtml(m.score_away ?? '-')}</span>
+            </div>
+            ${subBits ? `<div class="hub-score-sub">${escapeHtml(subBits)}</div>` : ''}
+            ${matchSummary ? `<p class="hub-card-summary" style="margin-top:6px;-webkit-line-clamp:unset;">${escapeHtml(matchSummary)}</p>` : ''}
+          </div>
+        </section>
+      `;
+    }
+
+    // Related Videos (1~3 videos with same match_ref)
+    let relatedVideosHtml = '';
+    if (article.matchRef) {
+      const sameMatchVideos = tglCache.tglItems.filter(
+        (it) => it.rawType === 'video' && it.matchRef === article.matchRef && it.videoId
+      );
+      const nonHero = linkedHighlight
+        ? sameMatchVideos.filter((v) => v.videoId !== linkedHighlight.youtube_id)
+        : sameMatchVideos;
+      const pickedVideos = (nonHero.length > 0 ? nonHero : sameMatchVideos).slice(0, 3);
+      if (pickedVideos.length > 0) {
+        relatedVideosHtml = `
+          <section class="article-subblock" aria-label="${escapeHtml(str(lang, 'tglRelatedVideosTitle'))}">
+            <h2 class="article-subblock-title">${escapeHtml(str(lang, 'tglRelatedVideosTitle'))}</h2>
+            <div class="tgl-related-videos-grid">
+              ${pickedVideos
+                .map((vid) => {
+                  const vTitle = pickText(vid.title, lang);
+                  const playLabel = str(lang, 'videoPlayLabel')(vTitle);
+                  return `
+                    <div class="tgl-related-video-card">
+                      <div
+                        class="yt-lite-player"
+                        data-yt-id="${escapeHtml(vid.videoId)}"
+                        data-yt-title="${escapeHtml(vTitle)}"
+                        data-yt-channel="${escapeHtml(vid.channel || article.tour)}"
+                      >
+                        <button type="button" class="yt-lite-btn" aria-label="${escapeHtml(playLabel)}">
+                          <img
+                            class="yt-lite-thumb"
+                            src="https://i.ytimg.com/vi/${encodeURIComponent(vid.videoId)}/hqdefault.jpg"
+                            alt="${escapeHtml(vTitle)}"
+                            loading="lazy"
+                            decoding="async"
+                          />
+                          <span class="yt-lite-scrim" aria-hidden="true"></span>
+                          <span class="yt-lite-play" aria-hidden="true">
+                            <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor">
+                              <path d="M8 5.14v13.72a1 1 0 0 0 1.52.85l10.86-6.86a1 1 0 0 0 0-1.7L9.52 4.29A1 1 0 0 0 8 5.14z" />
+                            </svg>
+                          </span>
+                        </button>
+                      </div>
+                      <div class="tgl-related-video-meta">
+                        <span class="tgl-related-video-title">${escapeHtml(vTitle)}</span>
+                      </div>
+                    </div>
+                  `;
+                })
+                .join('')}
+            </div>
+          </section>
+        `;
+      }
+    }
+
+    // Bottom Sources Box + Conditional Read Original Button (ONLY if read_url exists & not blocked)
+    const sourcesRowsHtml = (article.sources || [])
+      .map((s) => {
+        const sName = s.name || article.sourceName;
+        const sUrl = s.url || '';
+        const clickable = Boolean(sUrl && /^https?:\/\//i.test(sUrl) && !isBlockedOfficialUrl(sUrl));
+        return `
+          <li>
+            <span>${escapeHtml(sName)}</span>
+            ${
+              clickable
+                ? `<a class="tgl-source-link" href="${escapeHtml(sUrl)}" target="_blank" rel="noopener noreferrer">${escapeHtml(str(lang, 'viewOriginal'))}</a>`
+                : `<span class="hub-card-date">${escapeHtml(sName)}</span>`
+            }
+          </li>
+        `;
+      })
+      .join('');
+
+    const originFooterHtml = article.readUrl
+      ? `
+        <div class="tgl-origin-footer">
+          <span class="tgl-origin-label">${escapeHtml(str(lang, 'tglOriginalSourceText')(article.sourceName))}</span>
+          <a class="tgl-read-original-btn" href="${escapeHtml(article.readUrl)}" target="_blank" rel="noopener noreferrer">
+            ${escapeHtml(str(lang, 'tglReadOriginalBtn'))}
+          </a>
+        </div>
+      `
+      : `
+        <div class="tgl-origin-footer">
+          <span class="tgl-origin-label">${escapeHtml(str(lang, 'tglOriginalSourceText')(article.sourceName))}</span>
+        </div>
+      `;
+
+    const sourcesBoxHtml = `
+      <section class="article-subblock" aria-label="${escapeHtml(str(lang, 'sourcesCardTitle'))}">
+        <h2 class="article-subblock-title">${escapeHtml(str(lang, 'sourcesCardTitle'))}</h2>
+        <div class="tgl-sources-panel">
+          ${sourcesRowsHtml ? `<ul class="tgl-sources-list">${sourcesRowsHtml}</ul>` : ''}
+          ${originFooterHtml}
+        </div>
+      </section>
+    `;
+
+    // Prev / Next TGL articles
+    const prevArt = currentIndex > 0 ? tglArticles[currentIndex - 1] : null;
+    const nextArt = currentIndex < tglArticles.length - 1 ? tglArticles[currentIndex + 1] : null;
+    const pagerHtml =
+      prevArt || nextArt
+        ? `
+          <nav class="article-pager" aria-label="이전 및 다음 기사">
+            ${
+              prevArt
+                ? `
+                  <a class="pager-card prev" href="${buildTglArticleHash(prevArt.rawId)}">
+                    <span class="pager-dir">← ${escapeHtml(str(lang, 'prevArticle'))}</span>
+                    <span class="pager-title">${escapeHtml(pickText(prevArt.title, lang))}</span>
+                  </a>
+                `
+                : `<div class="pager-card empty" aria-hidden="true"></div>`
+            }
+            ${
+              nextArt
+                ? `
+                  <a class="pager-card next" href="${buildTglArticleHash(nextArt.rawId)}">
+                    <span class="pager-dir">${escapeHtml(str(lang, 'nextArticle'))} →</span>
+                    <span class="pager-title">${escapeHtml(pickText(nextArt.title, lang))}</span>
+                  </a>
+                `
+                : `<div class="pager-card empty" aria-hidden="true"></div>`
+            }
+          </nav>
+        `
+        : '';
+
+    root.innerHTML = `
+      <div class="article-page">
+        <div class="article-top-nav">
+          <a class="article-back-link" id="tgl-article-back-link" href="${escapeHtml(backHash)}">${escapeHtml(backLabel)}</a>
+          <span class="win-month-pill">${escapeHtml(`${article.tour} · ${article.month}`)}</span>
+        </div>
+
+        <article class="article-sheet">
+          <header class="article-header">
+            <div class="article-badges-row">
+              <span class="fw-pill fw-pill--${tKey}">${escapeHtml(article.tour)}</span>
+              <span class="section-pill">${escapeHtml(str(lang, 'tglArticleBadge'))}</span>
+            </div>
+            <h1 class="article-title">${escapeHtml(title)}</h1>
+            ${
+              lang === 'ko' && article.hasKoHeadline && article.originalTitle
+                ? `<p class="tgl-article-orig-title">원제: ${escapeHtml(article.originalTitle)}</p>`
+                : ''
+            }
+            ${dek ? `<p class="article-dek">${escapeHtml(dek)}</p>` : ''}
+            <div class="article-meta-bar">
+              <span>${escapeHtml(str(lang, 'tglByline'))}</span>
+              ${article.date ? `<span class="meta-sep">·</span><span>${escapeHtml(article.date)}</span>` : ''}
+              ${readMinText ? `<span class="meta-sep">·</span><span>${escapeHtml(readMinText)}</span>` : ''}
+            </div>
+          </header>
+
+          ${heroHtml}
+
+          ${vocabPanelHtml}
+
+          ${bodyHtml}
+
+          ${relatedMatchHtml}
+
+          ${relatedVideosHtml}
+
+          ${sourcesBoxHtml}
+        </article>
+
+        ${pagerHtml}
+      </div>
+    `;
+
+    // Safe external links inside rendered markdown body
+    root.querySelectorAll('.article-body a[href]').forEach((a) => {
+      if (/^https?:/i.test(a.getAttribute('href') || '')) {
+        a.setAttribute('target', '_blank');
+        a.setAttribute('rel', 'noopener noreferrer');
+      }
+    });
+
+    // Back button sets scroll restore target
+    const backBtn = document.getElementById('tgl-article-back-link');
+    if (backBtn) {
+      backBtn.addEventListener('click', () => {
+        viewState.pendingRestoreHash = backHash.startsWith('#/archive') ? '#/archive' : '#/tgl';
+      });
+    }
+
+    bindCardInteractions(root, lang, ctx);
   }
 
   global.FairwayTglArchive = {
@@ -1420,5 +1891,7 @@
     renderHomeTglStrip,
     renderArchiveView,
     renderTglHubView,
+    renderTglArticleView,
+    restoreListScrollIfNeeded,
   };
 })(window);

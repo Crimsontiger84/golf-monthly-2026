@@ -302,6 +302,24 @@ def main() -> int:
                         warnings.append(f"summary_en sentence exceeds 20 words ({wc} words) ({item_id})")
 
             if item_type == "article":
+                # 검수 강화(2026-12-03): 기사는 매거진 전문 + 독자가 열 수 있는 원문 링크
+                body_ko = item.get("body_ko") or ""
+                if not body_ko:
+                    errors.append(f"article missing body_ko (magazine full text) ({item_id})")
+                else:
+                    if body_ko.count("## ") < 2:
+                        errors.append(f"body_ko needs >=2 '## ' subheadings ({item_id})")
+                    if not item.get("body_en"):
+                        errors.append(f"article missing body_en ({item_id})")
+                    for k in ("dek_ko", "dek_en", "read_min"):
+                        if not item.get(k):
+                            errors.append(f"article missing {k} ({item_id})")
+                    if not item.get("sources"):
+                        errors.append(f"article missing sources[] ({item_id})")
+                if body_ko and not item.get("headline_ko"):
+                    errors.append(f"article missing headline_ko (Korean magazine headline) ({item_id})")
+                if "read_url" not in item:
+                    errors.append(f"article missing read_url (url or null) ({item_id})")
                 vocab = item.get("vocab")
                 if isinstance(vocab, list) and has_en:
                     for entry in vocab:
@@ -332,6 +350,16 @@ def main() -> int:
                 )
                 if msg:
                     (local_warns if is_warn else local_errs).append(msg)
+            if item_type == "article" and item.get("read_url"):
+                rcode, _rf, rerr = check_http_url(item["read_url"], local_session)
+                if rerr or not rcode or rcode >= 400:
+                    local_errs.append(f"원문보기 링크가 열리지 않음 HTTP {rcode or rerr}: {item['read_url']} ({item_id}) — 접속되는 링크로 바꾸거나 null")
+            for srcd in (item.get("sources") or []) if item_type == "article" else []:
+                scode, _sf, serr = check_http_url(srcd.get("url", ""), local_session)
+                if serr or not scode or scode >= 400:
+                    local_warns.append(f"sources link not reachable HTTP {scode or serr}: {srcd.get('url')} ({item_id})")
+            if item_type == "video" and item.get("video_id"):
+                pass
             elif src_url:
                 code, final_url, net_err = check_http_url(src_url, local_session)
                 if net_err:
@@ -360,6 +388,35 @@ def main() -> int:
         if not args.no_rewrite:
             for af in modified_paths:
                 af.write_text(json.dumps(docs_by_path[af], ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+
+    # 4b. 기사 시점 검사(2026-12-03 검수 강화): 게시일 이후 경기 결과는 본문 끝 "## 그 후"/"## Afterward" 절에서만 언급
+    later_matches = [m for m in all_items if m.get("type") == "match"]
+    for it in all_items:
+        if it.get("type") != "article":
+            continue
+        for fld, mark in (("body_ko", "## 그 후"), ("body_en", "## Afterward")):
+            body = it.get(fld) or ""
+            main_part = body.split(mark)[0]
+            for m in later_matches:
+                if m.get("league") != it.get("league") or m.get("published_at", "") <= it.get("published_at", ""):
+                    continue
+                sc = re.search(r"(\d+)\s*-\s*(\d+)", m.get("title", ""))
+                if not sc:
+                    continue
+                teams = [t.strip() for t in re.split(r"\d+\s*-\s*\d+", m["title"].split("(")[0]) if t.strip()]
+                earlier = {tuple(sorted(re.search(r"(\d+)\s*-\s*(\d+)", e["title"]).groups()))
+                           for e in later_matches if e.get("league") == it.get("league")
+                           and e.get("published_at", "") <= it.get("published_at", "")
+                           and re.search(r"(\d+)\s*-\s*(\d+)", e.get("title", ""))}
+                if tuple(sorted((sc[1], sc[2]))) in earlier:
+                    continue  # 같은 점수의 이전 경기가 있으면 모호 → 통과
+                for a, b in ((sc[1], sc[2]), (sc[2], sc[1])):
+                    for hit in re.finditer(rf"(?<![\d-]){a}-{b}(?![\d-])", main_part):
+                        ctx = main_part[max(0, hit.start() - 160): hit.end() + 60]
+                        names = [w for t in teams for w in t.split()[:1]]
+                        if any(n in ctx for n in names) or fld == "body_ko":
+                            errors.append(f"{fld} 시점 오류: 게시일({it['published_at'][:10]}) 이후 경기 결과 {a}-{b} 언급 — '{mark}' 절로 옮기거나 삭제 ({it.get('id')})")
+                            break
 
     # 5. Cumulative append-only rule vs previous git commit (HEAD)
     prev_by_month, prev_total = load_previous_commit_archive_ids()

@@ -3,7 +3,10 @@
   "$id": "https://crimsontiger84.github.io/tgl-highlights/schema/archive.schema.json",
   "title": "TGL/WTGL Monthly Archive",
   "type": "object",
-  "required": ["month", "items"],
+  "required": [
+    "month",
+    "items"
+  ],
   "additionalProperties": false,
   "properties": {
     "month": {
@@ -12,7 +15,9 @@
     },
     "items": {
       "type": "array",
-      "items": { "$ref": "#/$defs/archiveItem" }
+      "items": {
+        "$ref": "#/$defs/archiveItem"
+      }
     }
   },
   "$defs": {
@@ -40,11 +45,18 @@
         },
         "type": {
           "type": "string",
-          "enum": ["match", "video", "article"]
+          "enum": [
+            "match",
+            "video",
+            "article"
+          ]
         },
         "league": {
           "type": "string",
-          "enum": ["TGL", "WTGL"]
+          "enum": [
+            "TGL",
+            "WTGL"
+          ]
         },
         "season": {
           "type": "string",
@@ -55,21 +67,39 @@
           "minLength": 1
         },
         "summary_ko": {
-          "type": ["string", "null"]
+          "type": [
+            "string",
+            "null"
+          ]
         },
         "summary_en": {
-          "type": ["string", "null"]
+          "type": [
+            "string",
+            "null"
+          ]
         },
         "vocab": {
-          "type": ["array", "null"],
+          "type": [
+            "array",
+            "null"
+          ],
           "maxItems": 3,
           "items": {
             "type": "object",
-            "required": ["word", "meaning_ko"],
+            "required": [
+              "word",
+              "meaning_ko"
+            ],
             "additionalProperties": false,
             "properties": {
-              "word": { "type": "string", "minLength": 1 },
-              "meaning_ko": { "type": "string", "minLength": 1 }
+              "word": {
+                "type": "string",
+                "minLength": 1
+              },
+              "meaning_ko": {
+                "type": "string",
+                "minLength": 1
+              }
             }
           }
         },
@@ -93,7 +123,10 @@
           "pattern": "^\\d{4}-\\d{2}-\\d{2}T\\d{2}:\\d{2}:\\d{2}(\\.\\d+)?(Z|[+-]\\d{2}:\\d{2})$"
         },
         "match_ref": {
-          "type": ["string", "null"]
+          "type": [
+            "string",
+            "null"
+          ]
         },
         "video_id": {
           "type": "string",
@@ -113,48 +146,188 @@
           ],
           "additionalProperties": false,
           "properties": {
-            "home": { "type": "string", "minLength": 1 },
-            "away": { "type": "string", "minLength": 1 },
-            "score_home": { "type": ["integer", "null"], "minimum": 0 },
-            "score_away": { "type": ["integer", "null"], "minimum": 0 },
-            "winner": { "type": ["string", "null"] },
+            "home": {
+              "type": "string",
+              "minLength": 1
+            },
+            "away": {
+              "type": "string",
+              "minLength": 1
+            },
+            "score_home": {
+              "type": [
+                "integer",
+                "null"
+              ],
+              "minimum": 0
+            },
+            "score_away": {
+              "type": [
+                "integer",
+                "null"
+              ],
+              "minimum": 0
+            },
+            "winner": {
+              "type": [
+                "string",
+                "null"
+              ]
+            },
             "status": {
               "type": "string",
-              "enum": ["final", "final_ot", "live", "scheduled", "postponed", "cancelled"]
+              "enum": [
+                "final",
+                "final_ot",
+                "live",
+                "scheduled",
+                "postponed",
+                "cancelled"
+              ]
             },
-            "official_url": { "type": "string", "format": "uri", "pattern": "^https?://" },
-            "venue": { "type": "string", "minLength": 1 },
-            "date_local": { "type": ["string", "null"] },
-            "match_points": { "type": ["string", "null"] },
-            "stage": { "type": ["string", "null"] }
+            "official_url": {
+              "type": "string",
+              "format": "uri",
+              "pattern": "^https?://"
+            },
+            "venue": {
+              "type": "string",
+              "minLength": 1
+            },
+            "date_local": {
+              "type": [
+                "string",
+                "null"
+              ]
+            },
+            "match_points": {
+              "type": [
+                "string",
+                "null"
+              ]
+            },
+            "stage": {
+              "type": [
+                "string",
+                "null"
+              ]
+            }
           }
+        },
+        "dek_ko": {
+          "type": "string",
+          "minLength": 10,
+          "maxLength": 200
+        },
+        "dek_en": {
+          "type": "string",
+          "minLength": 10,
+          "maxLength": 300
+        },
+        "body_ko": {
+          "type": "string",
+          "minLength": 600,
+          "description": "매거진 전문(마크다운, ## 소제목). 원문 복제 금지, 우리 말로 재구성"
+        },
+        "body_en": {
+          "type": "string",
+          "minLength": 400
+        },
+        "read_min": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 20
+        },
+        "read_url": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "format": "uri",
+          "description": "독자가 실제로 열 수 있는 원문 링크(접속 확인됨). 없으면 null → 원문보기 버튼 숨김"
+        },
+        "sources": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": [
+              "name",
+              "url"
+            ],
+            "additionalProperties": false,
+            "properties": {
+              "name": {
+                "type": "string"
+              },
+              "url": {
+                "type": "string",
+                "format": "uri"
+              }
+            }
+          }
+        },
+        "headline_ko": {
+          "type": "string",
+          "minLength": 8,
+          "maxLength": 60,
+          "description": "한국어 매거진 제목(원제 번역이 아닌 우리 편집 제목)"
         }
       },
       "allOf": [
         {
-          "if": { "properties": { "type": { "const": "video" } } },
-          "then": {
-            "required": ["video_id"],
+          "if": {
             "properties": {
-              "id": { "pattern": "^yt-[A-Za-z0-9_-]{11}$" }
+              "type": {
+                "const": "video"
+              }
+            }
+          },
+          "then": {
+            "required": [
+              "video_id"
+            ],
+            "properties": {
+              "id": {
+                "pattern": "^yt-[A-Za-z0-9_-]{11}$"
+              }
             }
           }
         },
         {
-          "if": { "properties": { "type": { "const": "match" } } },
-          "then": {
-            "required": ["match"],
+          "if": {
             "properties": {
-              "id": { "pattern": "^match-(tgl|wtgl)-\\d{4}-\\d{2}-\\d{2}-[a-z0-9-]+$" }
+              "type": {
+                "const": "match"
+              }
+            }
+          },
+          "then": {
+            "required": [
+              "match"
+            ],
+            "properties": {
+              "id": {
+                "pattern": "^match-(tgl|wtgl)-\\d{4}-\\d{2}-\\d{2}-[a-z0-9-]+$"
+              }
             }
           }
         },
         {
-          "if": { "properties": { "type": { "const": "article" } } },
-          "then": {
-            "required": ["vocab"],
+          "if": {
             "properties": {
-              "id": { "pattern": "^art-[a-f0-9]{12}$" }
+              "type": {
+                "const": "article"
+              }
+            }
+          },
+          "then": {
+            "required": [
+              "vocab"
+            ],
+            "properties": {
+              "id": {
+                "pattern": "^art-[a-f0-9]{12}$"
+              }
             }
           }
         }

@@ -277,6 +277,13 @@
     if (cleanPath === 'archive') {
       return { type: 'archive' };
     }
+    const tglArtMatch = pathPart.match(/^tgl\/article\/([^/]+)$/i);
+    if (tglArtMatch) {
+      return {
+        type: 'tgl-article',
+        articleId: decodeURIComponent(tglArtMatch[1]),
+      };
+    }
     if (cleanPath === 'tgl') {
       return { type: 'tgl' };
     }
@@ -353,7 +360,7 @@
   }
 
   function updateReadProgress() {
-    if (state.route.type !== 'article') return;
+    if (state.route.type !== 'article' && state.route.type !== 'tgl-article') return;
     const fill = document.getElementById('read-progress-fill');
     if (!fill) return;
     const docEl = document.documentElement;
@@ -1985,6 +1992,7 @@
       playerMap: state.playerMap,
       ensureAllPublishedMonthsLoaded,
       bindYoutubePlayers,
+      renderSafeMarkdown,
     };
   }
 
@@ -2034,7 +2042,7 @@
     if (navIssue) {
       navIssue.textContent = t('navIssue');
       navIssue.href = defHash;
-      navIssue.classList.toggle('is-active', !['archive', 'tgl'].includes(state.route.type));
+      navIssue.classList.toggle('is-active', !['archive', 'tgl', 'tgl-article'].includes(state.route.type));
     }
     if (navArchive) {
       navArchive.textContent = t('navArchive');
@@ -2042,7 +2050,7 @@
     }
     if (navTgl) {
       navTgl.textContent = t('navTgl');
-      navTgl.classList.toggle('is-active', state.route.type === 'tgl');
+      navTgl.classList.toggle('is-active', state.route.type === 'tgl' || state.route.type === 'tgl-article');
     }
 
     syncThemeUi();
@@ -2050,17 +2058,28 @@
 
   async function handleRoute() {
     const parsed = parseHash();
+    const prevType = state.route?.type;
     state.route = parsed;
     updateChromeText();
 
+    let restoredScroll = false;
     if (parsed.type === 'archive' && window.FairwayTglArchive) {
       setReadProgressVisible(false);
       document.title = `${t('archiveTitle')} — ${t('brandTitle')}`;
       await window.FairwayTglArchive.renderArchiveView(document.getElementById('app-root'), makeTglCtx());
+      restoredScroll = prevType === 'tgl-article';
     } else if (parsed.type === 'tgl' && window.FairwayTglArchive) {
       setReadProgressVisible(false);
       document.title = `${t('tglPageTitle')} — ${t('brandTitle')}`;
       await window.FairwayTglArchive.renderTglHubView(document.getElementById('app-root'), makeTglCtx());
+      restoredScroll = prevType === 'tgl-article';
+    } else if (parsed.type === 'tgl-article' && window.FairwayTglArchive) {
+      await window.FairwayTglArchive.renderTglArticleView(
+        document.getElementById('app-root'),
+        parsed.articleId,
+        makeTglCtx()
+      );
+      setReadProgressVisible(true);
     } else if (parsed.type === 'article') {
       await renderArticleView(parsed.year, parsed.month, parsed.articleId);
     } else if (parsed.type === 'player') {
@@ -2072,7 +2091,9 @@
       }
       await renderMonthView(parsed.year, parsed.month, parsed.tour);
     }
-    window.scrollTo({ top: 0, behavior: 'instant' });
+    if (!restoredScroll) {
+      window.scrollTo({ top: 0, behavior: 'instant' });
+    }
     updateReadProgress();
   }
 
