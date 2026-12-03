@@ -19,6 +19,7 @@
   } = window.FairwayI18n;
 
   const LANG_KEY = 'fairway2026_lang';
+  const THEME_KEY = 'fairway2026_theme';
   const VALID_TOURS = ['PGA', 'LPGA', 'KPGA', 'KLPGA'];
   const TOC_SECTION_ORDER = ['editor', 'tour', 'industry', 'player', 'numbers'];
   const CHART_COLORS = ['#1b4332', '#b45309', '#1e40af', '#be185d'];
@@ -271,6 +272,14 @@
     const raw = (window.location.hash || '').replace(/^#\/?/, '');
     const [pathPart, queryPart] = raw.split('?');
     const params = new URLSearchParams(queryPart || '');
+    const cleanPath = (pathPart || '').replace(/\/+$/, '').toLowerCase();
+
+    if (cleanPath === 'archive') {
+      return { type: 'archive' };
+    }
+    if (cleanPath === 'tgl') {
+      return { type: 'tgl' };
+    }
 
     const articleMatch = pathPart.match(/^(\d{4})-(\d{1,2})\/article\/([^/]+)$/);
     if (articleMatch) {
@@ -1036,6 +1045,8 @@
   function bindYoutubePlayers(root) {
     if (!root) return;
     root.querySelectorAll('.yt-lite-player').forEach((playerEl) => {
+      if (playerEl.dataset.ytBound === '1') return;
+      playerEl.dataset.ytBound = '1';
       bindYtThumbFallback(playerEl);
       playerEl.addEventListener('click', (e) => {
         const btn = e.target.closest('.yt-lite-btn');
@@ -1379,6 +1390,8 @@
         </div>
       </section>
 
+      ${month === getDefaultMonth() ? '<div id="home-tgl-strip-slot"></div>' : ''}
+
       ${tocHtml}
 
       ${resultsHtml}
@@ -1387,6 +1400,13 @@
     `;
 
     bindMediaFallbacks(root);
+
+    if (month === getDefaultMonth() && window.FairwayTglArchive) {
+      const stripSlot = document.getElementById('home-tgl-strip-slot');
+      if (stripSlot) {
+        window.FairwayTglArchive.renderHomeTglStrip(stripSlot, makeTglCtx());
+      }
+    }
 
     document.getElementById('league-chips').addEventListener('click', (e) => {
       const btn = e.target.closest('.league-chip');
@@ -1956,6 +1976,31 @@
   // =========================================================================
   // 정적 헤더/푸터 i18n 동기화 & 라우트 디스패치
   // =========================================================================
+  function makeTglCtx() {
+    return {
+      lang: state.lang,
+      fetchJson,
+      monthCache: state.monthCache,
+      articlesCache: state.articlesCache,
+      playerMap: state.playerMap,
+      ensureAllPublishedMonthsLoaded,
+      bindYoutubePlayers,
+    };
+  }
+
+  function syncThemeUi() {
+    const isDark = document.documentElement.classList.contains('dark');
+    const btn = document.getElementById('theme-toggle-btn');
+    const icon = document.getElementById('theme-toggle-icon');
+    if (icon) icon.textContent = isDark ? '☀' : '☾';
+    if (btn) {
+      const label = isDark ? t('themeLight') : t('themeDark');
+      btn.setAttribute('aria-pressed', isDark ? 'true' : 'false');
+      btn.setAttribute('aria-label', label);
+      btn.setAttribute('title', label);
+    }
+  }
+
   function updateChromeText() {
     document.documentElement.lang = state.lang;
     document.title = t('pageTitle');
@@ -1982,6 +2027,25 @@
 
     const defHash = buildMonthHash(state.index?.year || 2026, getDefaultMonth(), 'ALL');
     document.getElementById('brand-link').href = defHash;
+
+    const navIssue = document.getElementById('nav-issue-link');
+    const navArchive = document.getElementById('nav-archive-link');
+    const navTgl = document.getElementById('nav-tgl-link');
+    if (navIssue) {
+      navIssue.textContent = t('navIssue');
+      navIssue.href = defHash;
+      navIssue.classList.toggle('is-active', !['archive', 'tgl'].includes(state.route.type));
+    }
+    if (navArchive) {
+      navArchive.textContent = t('navArchive');
+      navArchive.classList.toggle('is-active', state.route.type === 'archive');
+    }
+    if (navTgl) {
+      navTgl.textContent = t('navTgl');
+      navTgl.classList.toggle('is-active', state.route.type === 'tgl');
+    }
+
+    syncThemeUi();
   }
 
   async function handleRoute() {
@@ -1989,7 +2053,15 @@
     state.route = parsed;
     updateChromeText();
 
-    if (parsed.type === 'article') {
+    if (parsed.type === 'archive' && window.FairwayTglArchive) {
+      setReadProgressVisible(false);
+      document.title = `${t('archiveTitle')} — ${t('brandTitle')}`;
+      await window.FairwayTglArchive.renderArchiveView(document.getElementById('app-root'), makeTglCtx());
+    } else if (parsed.type === 'tgl' && window.FairwayTglArchive) {
+      setReadProgressVisible(false);
+      document.title = `${t('tglPageTitle')} — ${t('brandTitle')}`;
+      await window.FairwayTglArchive.renderTglHubView(document.getElementById('app-root'), makeTglCtx());
+    } else if (parsed.type === 'article') {
       await renderArticleView(parsed.year, parsed.month, parsed.articleId);
     } else if (parsed.type === 'player') {
       await renderPlayerView(parsed.playerId);
@@ -2017,6 +2089,18 @@
         renderSearchResults(document.getElementById('overlay-search-input').value);
       }
     });
+
+    const themeBtn = document.getElementById('theme-toggle-btn');
+    if (themeBtn) {
+      themeBtn.addEventListener('click', () => {
+        const nextDark = !document.documentElement.classList.contains('dark');
+        document.documentElement.classList.toggle('dark', nextDark);
+        try {
+          localStorage.setItem(THEME_KEY, nextDark ? 'dark' : 'light');
+        } catch (_) {}
+        syncThemeUi();
+      });
+    }
 
     document.getElementById('open-search-btn').addEventListener('click', openSearchOverlay);
     document.getElementById('close-search-btn').addEventListener('click', closeSearchOverlay);
