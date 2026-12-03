@@ -32,8 +32,12 @@ html = re.sub(r'(<meta name="build" content=")[^"]*(")', rf"\g<1>{build}\2", htm
 html = re.sub(r"\?v=[A-Za-z0-9-]+", f"?v={build}", html)
 idx.write_text(html, encoding="utf-8")
 
-run("git", "add", "-A")
-msg = sys.argv[1] if len(sys.argv) > 1 else f"Deploy {build}"
+# --paths a b ...: 지정 경로(+index.html 빌드 도장)만 커밋 (일일 자동 갱신용)
+if "--paths" in sys.argv:
+    run("git", "add", "index.html", *sys.argv[sys.argv.index("--paths") + 1:])
+else:
+    run("git", "add", "-A")
+msg = sys.argv[1] if len(sys.argv) > 1 and sys.argv[1] != "--paths" else f"Deploy {build}"
 run("git", "commit", "-m", f"{msg}\n\nBuild {build}\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>", check=False)
 run("git", "push", "-q")
 head = run("git", "rev-parse", "--short=7", "HEAD")

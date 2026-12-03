@@ -115,10 +115,11 @@ def delegate(prompt, label):
 
 
 def outside_changes():
+    """허용 경로 밖 변경 목록(실행 전부터 있던 PRE 제외)."""
     bad = []
     for line in sh("git", "status", "--porcelain", "-uall").stdout.splitlines():
         p = line[3:].strip().strip('"')
-        if not p.startswith(ALLOWED):
+        if not p.startswith(ALLOWED) and p not in globals().get("PRE", ()):
             bad.append(p)
     return bad
 
@@ -135,10 +136,11 @@ def validate():
 
 # ── 0. 시작 전 상태: 웹진 저장소에 다른 미커밋 변경이 있으면 섞이지 않게 중단
 olog("01_director", "WORKING", f"[RUN_START] TGL·WTGL 일일 갱신 {DAY}")
-pre = outside_changes()
-if pre:
-    finish(False, "사전 점검", "웹진 저장소에 다른 미커밋 변경 있음: " + ", ".join(pre[:5]))
-sh("git", "pull", "-q", "--rebase")
+PRE = set(outside_changes())  # 실행 전부터 있던 다른 작업 변경(사람·다른 작업)은 건드리지도, 배포하지도 않음
+if sh("git", "status", "--porcelain", "--", "data/tgl", "assets/tgl").stdout.strip():
+    finish(False, "사전 점검", "data/tgl·assets/tgl에 미커밋 변경 있음(이전 실행 잔여물?)")
+if not PRE:
+    sh("git", "pull", "-q", "--rebase")
 
 # ── 1. 공식 사이트 캡처
 olog("05_visual_designer", "WORKING", "TGL·WTGL 공식 사이트 캡처")
@@ -182,7 +184,7 @@ if not sh("git", "status", "--porcelain", "--", "data/tgl", "assets/tgl").stdout
     finish(True, "변경 없음")
 if "--no-deploy" in ARGS:
     finish(True, "검증 통과(배포 생략)")
-r = sh(PY, "tools/deploy.py", f"TGL/WTGL daily update {DAY}")
+r = sh(PY, "tools/deploy.py", f"TGL/WTGL daily update {DAY}", "--paths", "data/tgl", "assets/tgl")
 build = re.search(r"build (\d{8}-\d{4})", r.stdout)
 if r.returncode != 0:
     finish(False, "배포 실패", r.stdout + r.stderr)
