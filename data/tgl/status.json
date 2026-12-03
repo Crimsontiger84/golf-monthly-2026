@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-03T13:24:00+09:00",
+  "updated_at": "2026-12-04T07:05:00+09:00",
   "run_ok": true,
-  "last_ok_at": "2026-12-03T13:24:00+09:00",
+  "last_ok_at": "2026-12-04T07:05:00+09:00",
   "leagues": {
     "TGL": {
       "state": "off_season",
@@ -16,9 +16,9 @@
       }
     },
     "WTGL": {
-      "state": "match_day",
-      "message_ko": "WTGL 매치 7이 종료되었습니다. 뉴욕 골프 클럽이 무패였던 모터 시티 골프 클럽을 8-4로 꺾고 2연승으로 소파이 컵 순위 2위에 올랐습니다.",
-      "message_en": "WTGL Match 7 finished at SoFi Center. New York beat Motor City 8-4 to reach second place.",
+      "state": "no_match",
+      "message_ko": "오늘은 WTGL 경기가 없습니다. 다음 경기: 12월 7일(월) 10:30 KST — Los Angeles Golf Club vs Atlanta Drive GC",
+      "message_en": "There is no WTGL match today. Next match: Dec 7 at 10:30 KST — Los Angeles vs Atlanta.",
       "next_match": {
         "date_kst": "12월 7일(월) 10:30 KST",
         "date_local": "2026-12-06 08:30 PM EST",
@@ -29,24 +29,11 @@
     }
   },
   "today_item_ids": [
-    "match-wtgl-2026-12-01-ny-vs-det",
-    "yt-uwM8H8_0K6Q",
-    "yt-keWagNxX0Is",
-    "yt-vkU3FaS0PyI",
-    "yt-JUcr7tLJMAw",
-    "yt-sSa2EySAK5M",
-    "yt-RKqn1RB3CNw",
-    "yt-1BqhM8JjZUc",
-    "yt-Rk1kUzPC4d0",
-    "art-b9be2d2a5677",
-    "art-4edc1cea1018",
-    "art-b150ad290dda",
-    "yt-vopCUOzJ3RU",
-    "art-bb1db991cd8a",
-    "yt-OslUCKsI-fo",
-    "yt-HvWJOdHYFoQ",
-    "yt-557h7ZvKTp4",
-    "yt-mNeHEkhRYKQ"
+    "yt-pvZ-PsV5J5U",
+    "yt-oy-ikSn_pmk",
+    "yt-Jj2zbO5Ka08",
+    "art-1421108b290b",
+    "art-780af77a9a6d"
   ],
   "screenshots": [
     {

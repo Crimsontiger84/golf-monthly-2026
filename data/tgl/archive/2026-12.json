@@ -354,6 +354,51 @@
       "collected_at": "2026-12-03T13:24:00+09:00",
       "match_ref": "match-wtgl-2026-12-01-ny-vs-det",
       "video_id": "mNeHEkhRYKQ"
+    },
+    {
+      "id": "yt-pvZ-PsV5J5U",
+      "type": "video",
+      "league": "WTGL",
+      "season": "2026",
+      "title": "Tapping into some of our players' favorite things about WTGL 🩷",
+      "summary_ko": "WTGL 출전 선수들이 리그의 매력과 소파이 센터 경기에서 가장 좋아하는 순간들을 직접 소개하는 공식 영상입니다.",
+      "summary_en": "WTGL players share their favorite parts of the league in this video. They talk about the fun moments at SoFi Center.",
+      "source_name": "TGL (YouTube)",
+      "source_url": "https://www.youtube.com/watch?v=pvZ-PsV5J5U",
+      "published_at": "2026-12-04T05:00:32+09:00",
+      "collected_at": "2026-12-04T07:05:00+09:00",
+      "video_id": "pvZ-PsV5J5U",
+      "match_ref": null
+    },
+    {
+      "id": "yt-oy-ikSn_pmk",
+      "type": "video",
+      "league": "WTGL",
+      "season": "2026",
+      "title": "This swing 😮‍💨 #wtgl #golf",
+      "summary_ko": "WTGL 소파이 센터 경기 중 포착된 선수의 힘 있고 깔끔한 풀스윙 순간을 담은 공식 쇼츠 클립입니다.",
+      "summary_en": "Watch a clean and powerful golf swing from a WTGL match. This short clip comes from SoFi Center.",
+      "source_name": "TGL (YouTube)",
+      "source_url": "https://www.youtube.com/watch?v=oy-ikSn_pmk",
+      "published_at": "2026-12-01T03:53:21+09:00",
+      "collected_at": "2026-12-04T07:05:00+09:00",
+      "video_id": "oy-ikSn_pmk",
+      "match_ref": null
+    },
+    {
+      "id": "yt-Jj2zbO5Ka08",
+      "type": "video",
+      "league": "WTGL",
+      "season": "2026",
+      "title": "New York gets their first #WTGL win 🤩",
+      "summary_ko": "뉴욕 골프 클럽이 보스턴 커먼 골프를 5-4로 꺾고 WTGL 시즌 첫 승을 확정한 직후의 환호와 하이라이트를 담은 쇼츠 영상입니다.",
+      "summary_en": "New York Golf Club celebrates its first WTGL win against Boston. The short clip shows the joy after the 5-4 victory.",
+      "source_name": "TGL (YouTube)",
+      "source_url": "https://www.youtube.com/watch?v=Jj2zbO5Ka08",
+      "published_at": "2026-12-01T03:00:19+09:00",
+      "collected_at": "2026-12-04T07:05:00+09:00",
+      "video_id": "Jj2zbO5Ka08",
+      "match_ref": "match-wtgl-2026-11-29-bos-vs-ny"
     }
   ]
 }
