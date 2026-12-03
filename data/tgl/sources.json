@@ -1,0 +1,101 @@
+{
+  "verified_at": "2026-11-30T20:35:00+09:00",
+  "official_sites": {
+    "TGL": {
+      "name": "TGL Official",
+      "base_url": "https://tglgolf.com",
+      "pages": {
+        "home": "https://tglgolf.com/",
+        "schedule": "https://tglgolf.com/schedule",
+        "results": "https://tglgolf.com/results",
+        "standings": "https://tglgolf.com/standings",
+        "teams": "https://tglgolf.com/teams",
+        "news": "https://tglgolf.com/news/latest"
+      },
+      "screenshot_pages": ["home", "results", "standings"],
+      "robots_txt": "https://tglgolf.com/robots.txt"
+    },
+    "WTGL": {
+      "name": "WTGL Official",
+      "base_url": "https://wtglgolf.com",
+      "pages": {
+        "home": "https://wtglgolf.com/",
+        "schedule": "https://wtglgolf.com/schedule",
+        "results": "https://wtglgolf.com/results",
+        "standings": "https://wtglgolf.com/standings",
+        "teams": "https://wtglgolf.com/teams",
+        "news": "https://wtglgolf.com/news"
+      },
+      "screenshot_pages": ["home", "schedule", "standings"],
+      "robots_txt": "https://wtglgolf.com/robots.txt"
+    }
+  },
+  "youtube_channels": [
+    {
+      "priority": 1,
+      "league": "BOTH",
+      "name": "TGL",
+      "handle": "@TGL",
+      "channel_id": "UCgk93lGsVvGQrcQ-GHvh9uw",
+      "url": "https://www.youtube.com/@TGL",
+      "notes": "Official shared YouTube channel linked from both tglgolf.com and wtglgolf.com"
+    },
+    {
+      "priority": 2,
+      "league": "BOTH",
+      "name": "ESPN",
+      "handle": "@espn",
+      "channel_id": "UCiWLfSweyRNmLpgEHekhoAg",
+      "url": "https://www.youtube.com/@espn",
+      "notes": "Official broadcast partner"
+    },
+    {
+      "priority": 2,
+      "league": "TGL",
+      "name": "PGA TOUR",
+      "handle": "@PGATOUR",
+      "channel_id": "UCKwGZZMrhNYKzucCtTPY2Nw",
+      "url": "https://www.youtube.com/@PGATOUR",
+      "notes": "Official PGA TOUR channel"
+    },
+    {
+      "priority": 2,
+      "league": "WTGL",
+      "name": "LPGA",
+      "handle": "@LPGA",
+      "channel_id": "UCWZbPo5_riXyCFDyaMl2yRA",
+      "url": "https://www.youtube.com/@LPGA",
+      "notes": "Official LPGA channel"
+    }
+  ],
+  "allowed_article_domains": [
+    "tglgolf.com",
+    "wtglgolf.com",
+    "espn.com",
+    "golfchannel.com",
+    "nbcsports.com",
+    "golfdigest.com",
+    "golf.com",
+    "golfweek.usatoday.com",
+    "usatoday.com",
+    "pgatour.com",
+    "lpga.com",
+    "apnews.com",
+    "reuters.com",
+    "nytimes.com",
+    "theathletic.com",
+    "si.com",
+    "cbssports.com",
+    "skysports.com",
+    "sports.chosun.com",
+    "sports.donga.com",
+    "sports.khan.co.kr",
+    "sportsseoul.com",
+    "golfdigest.co.kr",
+    "jtbcgolf.joins.com",
+    "mk.co.kr",
+    "hankyung.com",
+    "yna.co.kr",
+    "starnewskorea.com"
+  ]
+}

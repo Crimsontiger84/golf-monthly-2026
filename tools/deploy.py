@@ -22,6 +22,8 @@ def run(*a, check=True):
 
 if subprocess.run([sys.executable, "tools/validate.py"], cwd=ROOT).returncode:
     sys.exit("검증 실패 — 배포 중단")
+if subprocess.run([sys.executable, "tools/tgl/validate.py"], cwd=ROOT).returncode:
+    sys.exit("TGL 데이터 검증 실패 — 배포 중단")
 
 build = datetime.now().strftime("%Y%m%d-%H%M")
 idx = ROOT / "index.html"

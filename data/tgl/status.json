@@ -1,0 +1,91 @@
+{
+  "updated_at": "2026-11-30T20:55:00+09:00",
+  "run_ok": true,
+  "last_ok_at": "2026-11-30T20:55:00+09:00",
+  "leagues": {
+    "TGL": {
+      "state": "off_season",
+      "message_ko": "현재 TGL 시즌이 아닙니다. 2027 시즌 개막 예정: 2026년 12월 28일(월) 03:00 KST (현지 12월 27일)",
+      "message_en": "TGL is in the off-season now. The 2027 season starts on Dec 28, 2026 at 03:00 KST.",
+      "next_match": {
+        "date_kst": "12월 28일(월) 03:00 KST",
+        "date_local": "2026-12-27 01:00 PM EST",
+        "home": "Motor City Golf Club",
+        "away": "Boston Common Golf",
+        "official_url": "https://tglgolf.com/schedule"
+      }
+    },
+    "WTGL": {
+      "state": "match_day",
+      "message_ko": "오늘 WTGL 더블헤더 경기가 종료되었습니다. 뉴욕 GC가 보스턴 커먼을 5-4로 꺾고 첫 승을 거뒀고, 모터 시티 GC가 애틀랜타를 7-6으로 제압하며 플레이오프 진출을 확정했습니다.",
+      "message_en": "Two WTGL matches finished today. New York beat Boston 5-4 for its first win. Motor City beat Atlanta 7-6 to reach the playoffs.",
+      "next_match": {
+        "date_kst": "12월 2일(수) 10:00 KST",
+        "date_local": "2026-12-01 08:00 PM EST",
+        "home": "Motor City Golf Club",
+        "away": "New York Golf Club",
+        "official_url": "https://wtglgolf.com/schedule"
+      }
+    }
+  },
+  "today_item_ids": [
+    "match-wtgl-2026-11-29-det-vs-atl",
+    "match-wtgl-2026-11-29-bos-vs-ny",
+    "yt-X9cCIIJVXUQ",
+    "yt-ifz68gO_2Vk",
+    "yt-ZoOj421IE58",
+    "yt-GRwjeaUzxkE",
+    "yt-hmj8g4xYWLk",
+    "art-0638fcdcd269"
+  ],
+  "screenshots": [
+    {
+      "league": "TGL",
+      "page": "home",
+      "path": "assets/tgl/screenshots/2026-12-03/tgl-home.webp",
+      "source_url": "https://tglgolf.com/",
+      "captured_at": "2026-12-03T11:16:27+09:00",
+      "notes": null
+    },
+    {
+      "league": "TGL",
+      "page": "results",
+      "path": "assets/tgl/screenshots/2026-12-03/tgl-results.webp",
+      "source_url": "https://tglgolf.com/results",
+      "captured_at": "2026-12-03T11:17:09+09:00",
+      "notes": null
+    },
+    {
+      "league": "TGL",
+      "page": "standings",
+      "path": "assets/tgl/screenshots/2026-12-03/tgl-standings.webp",
+      "source_url": "https://tglgolf.com/standings",
+      "captured_at": "2026-12-03T11:17:16+09:00",
+      "notes": null
+    },
+    {
+      "league": "WTGL",
+      "page": "home",
+      "path": "assets/tgl/screenshots/2026-12-03/wtgl-home.webp",
+      "source_url": "https://wtglgolf.com/",
+      "captured_at": "2026-12-03T11:17:27+09:00",
+      "notes": null
+    },
+    {
+      "league": "WTGL",
+      "page": "schedule",
+      "path": "assets/tgl/screenshots/2026-12-03/wtgl-schedule.webp",
+      "source_url": "https://wtglgolf.com/schedule",
+      "captured_at": "2026-12-03T11:17:32+09:00",
+      "notes": null
+    },
+    {
+      "league": "WTGL",
+      "page": "standings",
+      "path": "assets/tgl/screenshots/2026-12-03/wtgl-standings.webp",
+      "source_url": "https://wtglgolf.com/standings",
+      "captured_at": "2026-12-03T11:17:37+09:00",
+      "notes": null
+    }
+  ]
+}

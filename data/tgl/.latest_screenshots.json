@@ -1,0 +1,50 @@
+[
+  {
+    "league": "TGL",
+    "page": "home",
+    "path": "assets/tgl/screenshots/2026-12-03/tgl-home.webp",
+    "source_url": "https://tglgolf.com/",
+    "captured_at": "2026-12-03T11:16:27+09:00",
+    "notes": null
+  },
+  {
+    "league": "TGL",
+    "page": "results",
+    "path": "assets/tgl/screenshots/2026-12-03/tgl-results.webp",
+    "source_url": "https://tglgolf.com/results",
+    "captured_at": "2026-12-03T11:17:09+09:00",
+    "notes": null
+  },
+  {
+    "league": "TGL",
+    "page": "standings",
+    "path": "assets/tgl/screenshots/2026-12-03/tgl-standings.webp",
+    "source_url": "https://tglgolf.com/standings",
+    "captured_at": "2026-12-03T11:17:16+09:00",
+    "notes": null
+  },
+  {
+    "league": "WTGL",
+    "page": "home",
+    "path": "assets/tgl/screenshots/2026-12-03/wtgl-home.webp",
+    "source_url": "https://wtglgolf.com/",
+    "captured_at": "2026-12-03T11:17:27+09:00",
+    "notes": null
+  },
+  {
+    "league": "WTGL",
+    "page": "schedule",
+    "path": "assets/tgl/screenshots/2026-12-03/wtgl-schedule.webp",
+    "source_url": "https://wtglgolf.com/schedule",
+    "captured_at": "2026-12-03T11:17:32+09:00",
+    "notes": null
+  },
+  {
+    "league": "WTGL",
+    "page": "standings",
+    "path": "assets/tgl/screenshots/2026-12-03/wtgl-standings.webp",
+    "source_url": "https://wtglgolf.com/standings",
+    "captured_at": "2026-12-03T11:17:37+09:00",
+    "notes": null
+  }
+]

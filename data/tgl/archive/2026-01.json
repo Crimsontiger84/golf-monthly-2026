@@ -1,0 +1,400 @@
+{
+  "month": "2026-01",
+  "items": [
+    {
+      "id": "art-061c23d9678a",
+      "type": "article",
+      "league": "TGL",
+      "season": "2026",
+      "title": "Match Preview: Atlanta Drive GC vs. Jupiter Links Golf Club",
+      "summary_ko": "무패 행진 중인 디펜딩 챔피언 애틀랜타 드라이브 GC와 반드시 승리가 필요한 주피터 링크스 GC의 맞대결 포인트를 정리했습니다.",
+      "summary_en": "Unbeaten champion Atlanta Drive GC faces Jupiter Links GC next. Jupiter Links needs a win to stay in the race.",
+      "vocab": [
+        {
+          "word": "unbeaten",
+          "meaning_ko": "무패의"
+        },
+        {
+          "word": "faces",
+          "meaning_ko": "~와 맞붙다"
+        },
+        {
+          "word": "race",
+          "meaning_ko": "경쟁, 순위 다툼"
+        }
+      ],
+      "source_name": "TGL.com",
+      "source_url": "https://tglgolf.com/articles/2026/01/match-preview/match-preview-atlanta-drive-gc-vs-jupiter-links-golf-club",
+      "published_at": "2026-01-31T01:45:00+09:00",
+      "collected_at": "2026-11-30T20:55:00+09:00",
+      "match_ref": "match-tgl-2026-02-02-atl-vs-jup"
+    },
+    {
+      "id": "yt-STM6ponpj84",
+      "type": "video",
+      "league": "TGL",
+      "season": "2026",
+      "title": "Rory McIlroy | Match No. 6 | Every Shot",
+      "summary_ko": "6차전 대승을 이끈 로리 맥길로이의 전 홀 샷 모음 영상입니다.",
+      "summary_en": "Watch every shot from Rory McIlroy in Match 6. He led Boston Common Golf to a big win.",
+      "source_name": "TGL",
+      "source_url": "https://www.youtube.com/watch?v=STM6ponpj84",
+      "published_at": "2026-01-27T12:30:17+09:00",
+      "collected_at": "2026-11-30T20:55:00+09:00",
+      "match_ref": "match-tgl-2026-01-26-bos-vs-bay",
+      "video_id": "STM6ponpj84"
+    },
+    {
+      "id": "yt-Lmp4SNQ-9fc",
+      "type": "video",
+      "league": "TGL",
+      "season": "2026",
+      "title": "Match No. 6 Highlights | Boston Common Gollf vs. The Bay Golf Club",
+      "summary_ko": "보스턴 커먼 골프가 더 베이 골프 클럽을 9-1로 대파한 6차전 공식 하이라이트입니다.",
+      "summary_en": "Watch the official highlights from Match 6. Boston Common Golf beat The Bay Golf Club 9-1.",
+      "source_name": "TGL",
+      "source_url": "https://www.youtube.com/watch?v=Lmp4SNQ-9fc",
+      "published_at": "2026-01-27T11:42:58+09:00",
+      "collected_at": "2026-11-30T20:55:00+09:00",
+      "match_ref": "match-tgl-2026-01-26-bos-vs-bay",
+      "video_id": "Lmp4SNQ-9fc"
+    },
+    {
+      "id": "match-tgl-2026-01-26-bos-vs-bay",
+      "type": "match",
+      "league": "TGL",
+      "season": "2026",
+      "title": "Boston Common Golf 9 - 1 The Bay Golf Club (정규 시즌 6차전)",
+      "summary_ko": "보스턴 커먼 골프가 더 베이 골프 클럽을 9-1로 대파하며 선두 경쟁에 박차를 가했습니다.",
+      "summary_en": "Boston Common Golf beat The Bay Golf Club 9-1. The big win kept Boston near the top of the standings.",
+      "source_name": "TGL Official",
+      "source_url": "https://tglgolf.com/match/2026/106",
+      "published_at": "2026-01-27T09:00:00+09:00",
+      "collected_at": "2026-11-30T20:55:00+09:00",
+      "match_ref": null,
+      "match": {
+        "home": "The Bay Golf Club",
+        "away": "Boston Common Golf",
+        "score_home": 1,
+        "score_away": 9,
+        "winner": "Boston Common Golf",
+        "status": "final",
+        "official_url": "https://tglgolf.com/match/2026/106",
+        "venue": "SoFi Center",
+        "date_local": "2026-01-26 07:00 PM EST",
+        "match_points": "Boston Common Golf 2점",
+        "stage": "정규 시즌 6차전"
+      }
+    },
+    {
+      "id": "art-10312d076cb5",
+      "type": "article",
+      "league": "TGL",
+      "season": "2026",
+      "title": "Match Preview: Boston Common Golf vs. The Bay Golf Club",
+      "summary_ko": "플레이오프 구도가 윤곽을 드러내는 시점에서 프라임타임 맞대결을 펼치는 보스턴 커먼 골프와 더 베이 골프 클럽의 주요 변수를 소개합니다.",
+      "summary_en": "The playoff picture is becoming clearer in TGL. This article looks at the key factors for Boston Common against The Bay.",
+      "vocab": [
+        {
+          "word": "picture",
+          "meaning_ko": "구도, 상황"
+        },
+        {
+          "word": "clearer",
+          "meaning_ko": "더 분명한"
+        },
+        {
+          "word": "factors",
+          "meaning_ko": "요인, 변수"
+        }
+      ],
+      "source_name": "TGL.com",
+      "source_url": "https://tglgolf.com/articles/2026/01/match-preview/match-preview-boston-common-golf-vs-the-bay-golf-club",
+      "published_at": "2026-01-24T02:00:00+09:00",
+      "collected_at": "2026-11-30T20:55:00+09:00",
+      "match_ref": "match-tgl-2026-01-26-bos-vs-bay"
+    },
+    {
+      "id": "yt-Stnls37dkjs",
+      "type": "video",
+      "league": "TGL",
+      "season": "2026",
+      "title": "Tiger Woods mic'd up for Jupiter vs LA | Jan. 20, 2026",
+      "summary_ko": "1월 20일 주피터 링크스 vs LA 경기에서 마이크를 착용한 타이거 우즈의 현장 음성과 장면 모음입니다.",
+      "summary_en": "Tiger Woods wore a microphone during the Jupiter vs. LA match. Hear his live comments and best moments on the course.",
+      "source_name": "TGL",
+      "source_url": "https://www.youtube.com/watch?v=Stnls37dkjs",
+      "published_at": "2026-01-23T10:00:38+09:00",
+      "collected_at": "2026-11-30T20:55:00+09:00",
+      "match_ref": "match-tgl-2026-01-20-jup-vs-la",
+      "video_id": "Stnls37dkjs"
+    },
+    {
+      "id": "yt-HHvuouPhxeg",
+      "type": "video",
+      "league": "TGL",
+      "season": "2026",
+      "title": "Match No. 5 Highlights | Jupiter Links GC vs. Los Angeles Golf Club",
+      "summary_ko": "로스앤젤레스 골프 클럽이 주피터 링크스 GC를 8-4로 제압한 5차전 공식 하이라이트입니다.",
+      "summary_en": "Watch the official highlights from Match 5. Los Angeles Golf Club beat Jupiter Links GC 8-4.",
+      "source_name": "TGL",
+      "source_url": "https://www.youtube.com/watch?v=HHvuouPhxeg",
+      "published_at": "2026-01-21T11:47:36+09:00",
+      "collected_at": "2026-11-30T20:55:00+09:00",
+      "match_ref": "match-tgl-2026-01-20-jup-vs-la",
+      "video_id": "HHvuouPhxeg"
+    },
+    {
+      "id": "match-tgl-2026-01-20-jup-vs-la",
+      "type": "match",
+      "league": "TGL",
+      "season": "2026",
+      "title": "Jupiter Links GC 4 - 8 Los Angeles Golf Club (정규 시즌 5차전)",
+      "summary_ko": "로스앤젤레스 골프 클럽이 주피터 링크스 GC를 8-4로 꺾고 시즌 첫 승을 올렸습니다.",
+      "summary_en": "Los Angeles Golf Club beat Jupiter Links GC 8-4. It was their first win of the season.",
+      "source_name": "TGL Official",
+      "source_url": "https://tglgolf.com/match/2026/105",
+      "published_at": "2026-01-21T09:00:00+09:00",
+      "collected_at": "2026-11-30T20:55:00+09:00",
+      "match_ref": null,
+      "match": {
+        "home": "Los Angeles Golf Club",
+        "away": "Jupiter Links GC",
+        "score_home": 8,
+        "score_away": 4,
+        "winner": "Los Angeles Golf Club",
+        "status": "final",
+        "official_url": "https://tglgolf.com/match/2026/105",
+        "venue": "SoFi Center",
+        "date_local": "2026-01-20 07:00 PM EST",
+        "match_points": "Los Angeles Golf Club 2점",
+        "stage": "정규 시즌 5차전"
+      }
+    },
+    {
+      "id": "art-f1df8c637aff",
+      "type": "article",
+      "league": "TGL",
+      "season": "2026",
+      "title": "Match Preview: Jupiter Links GC vs. Los Angeles Golf Club",
+      "summary_ko": "플레이오프 4강 진입을 향한 순위 싸움이 본격화되는 가운데 주피터 링크스 GC와 로스앤젤레스 골프 클럽의 대결을 전망했습니다.",
+      "summary_en": "Teams are fighting hard for a top-four playoff spot. This preview covers the match between Jupiter Links and Los Angeles.",
+      "vocab": [
+        {
+          "word": "fighting",
+          "meaning_ko": "싸우다, 경쟁하다"
+        },
+        {
+          "word": "spot",
+          "meaning_ko": "자리, 진출권"
+        },
+        {
+          "word": "covers",
+          "meaning_ko": "다루다"
+        }
+      ],
+      "source_name": "TGL.com",
+      "source_url": "https://tglgolf.com/articles/2026/01/match-preview/match-preview-jupiter-links-vs-los-angeles-golf-club",
+      "published_at": "2026-01-17T02:00:00+09:00",
+      "collected_at": "2026-11-30T20:55:00+09:00",
+      "match_ref": "match-tgl-2026-01-20-jup-vs-la"
+    },
+    {
+      "id": "yt-y7iXUImlVp4",
+      "type": "video",
+      "league": "TGL",
+      "season": "2026",
+      "title": "Match No. 4 Highlights | Jupiter Links GC vs. New York Golf Club",
+      "summary_ko": "뉴욕 골프 클럽이 주피터 링크스 GC를 8-3으로 꺾은 4차전 공식 하이라이트입니다.",
+      "summary_en": "Watch the official highlights from Match 4. New York Golf Club beat Jupiter Links GC 8-3.",
+      "source_name": "TGL",
+      "source_url": "https://www.youtube.com/watch?v=y7iXUImlVp4",
+      "published_at": "2026-01-14T11:44:27+09:00",
+      "collected_at": "2026-11-30T20:55:00+09:00",
+      "match_ref": "match-tgl-2026-01-13-jup-vs-ny",
+      "video_id": "y7iXUImlVp4"
+    },
+    {
+      "id": "match-tgl-2026-01-13-jup-vs-ny",
+      "type": "match",
+      "league": "TGL",
+      "season": "2026",
+      "title": "Jupiter Links GC 3 - 8 New York Golf Club (정규 시즌 4차전)",
+      "summary_ko": "뉴욕 골프 클럽이 주피터 링크스 GC의 시즌 첫 경기를 8-3으로 제압하며 시즌 첫 승을 거뒀습니다.",
+      "summary_en": "New York Golf Club beat Jupiter Links GC 8-3. New York earned its first win of the season.",
+      "source_name": "TGL Official",
+      "source_url": "https://tglgolf.com/match/2026/104",
+      "published_at": "2026-01-14T09:00:00+09:00",
+      "collected_at": "2026-11-30T20:55:00+09:00",
+      "match_ref": null,
+      "match": {
+        "home": "New York Golf Club",
+        "away": "Jupiter Links GC",
+        "score_home": 8,
+        "score_away": 3,
+        "winner": "New York Golf Club",
+        "status": "final",
+        "official_url": "https://tglgolf.com/match/2026/104",
+        "venue": "SoFi Center",
+        "date_local": "2026-01-13 07:00 PM EST",
+        "match_points": "New York Golf Club 2점",
+        "stage": "정규 시즌 4차전"
+      }
+    },
+    {
+      "id": "art-3587c9380e75",
+      "type": "article",
+      "league": "TGL",
+      "season": "2026",
+      "title": "Match Preview: Jupiter Links GC vs. New York Golf Club",
+      "summary_ko": "시즌 2 첫 출전에 나서는 주피터 링크스 GC와 뉴욕 골프 클럽의 맞대결 라인업과 관전 요소를 짚었습니다.",
+      "summary_en": "Jupiter Links GC plays its first Season 2 match against New York. This article shares the lineups and key points to watch.",
+      "vocab": [
+        {
+          "word": "lineups",
+          "meaning_ko": "출전 명단, 라인업"
+        },
+        {
+          "word": "shares",
+          "meaning_ko": "공유하다, 소개하다"
+        },
+        {
+          "word": "against",
+          "meaning_ko": "~에 맞서, ~를 상대로"
+        }
+      ],
+      "source_name": "TGL.com",
+      "source_url": "https://tglgolf.com/articles/2026/01/match-preview/match-preview-jupiter-links-vs-new-york-golf-club",
+      "published_at": "2026-01-10T02:00:00+09:00",
+      "collected_at": "2026-11-30T20:55:00+09:00",
+      "match_ref": "match-tgl-2026-01-13-jup-vs-ny"
+    },
+    {
+      "id": "yt-fRnRrQ0euck",
+      "type": "video",
+      "league": "TGL",
+      "season": "2026",
+      "title": "Match No. 3 Highlights | The Bay Golf Club vs. Atlanta Drive GC",
+      "summary_ko": "애틀랜타 드라이브 GC가 더 베이 골프 클럽을 7-4로 제압한 3차전 공식 하이라이트입니다.",
+      "summary_en": "Watch the official highlights from Match 3. Atlanta Drive GC beat The Bay Golf Club 7-4.",
+      "source_name": "TGL",
+      "source_url": "https://www.youtube.com/watch?v=fRnRrQ0euck",
+      "published_at": "2026-01-07T10:27:39+09:00",
+      "collected_at": "2026-11-30T20:55:00+09:00",
+      "match_ref": "match-tgl-2026-01-06-bay-vs-atl",
+      "video_id": "fRnRrQ0euck"
+    },
+    {
+      "id": "match-tgl-2026-01-06-bay-vs-atl",
+      "type": "match",
+      "league": "TGL",
+      "season": "2026",
+      "title": "The Bay Golf Club 4 - 7 Atlanta Drive GC (정규 시즌 3차전)",
+      "summary_ko": "디펜딩 챔피언 애틀랜타 드라이브 GC가 더 베이 골프 클럽을 7-4로 물리치고 2연승을 달렸습니다.",
+      "summary_en": "Defending champion Atlanta Drive GC beat The Bay Golf Club 7-4. Atlanta started the season with two straight wins.",
+      "source_name": "TGL Official",
+      "source_url": "https://tglgolf.com/match/2026/103",
+      "published_at": "2026-01-07T07:00:00+09:00",
+      "collected_at": "2026-11-30T20:55:00+09:00",
+      "match_ref": null,
+      "match": {
+        "home": "Atlanta Drive GC",
+        "away": "The Bay Golf Club",
+        "score_home": 7,
+        "score_away": 4,
+        "winner": "Atlanta Drive GC",
+        "status": "final",
+        "official_url": "https://tglgolf.com/match/2026/103",
+        "venue": "SoFi Center",
+        "date_local": "2026-01-06 05:00 PM EST",
+        "match_points": "Atlanta Drive GC 2점",
+        "stage": "정규 시즌 3차전"
+      }
+    },
+    {
+      "id": "art-04750f4fe621",
+      "type": "article",
+      "league": "TGL",
+      "season": "2026",
+      "title": "Match Preview: The Bay Golf Club vs. Atlanta Drive GC",
+      "summary_ko": "시즌 2 개막전에서 빌리 호셸의 끝내기 이글로 승리한 디펜딩 챔피언 애틀랜타 드라이브 GC에 맞서는 더 베이 골프 클럽의 경기를 프리뷰합니다.",
+      "summary_en": "Billy Horschel made an eagle on the last hole to win the opener. Now The Bay Golf Club challenges defending champion Atlanta.",
+      "vocab": [
+        {
+          "word": "challenges",
+          "meaning_ko": "도전하다"
+        },
+        {
+          "word": "defending",
+          "meaning_ko": "타이틀을 방어하는, 전 시즌 우승의"
+        },
+        {
+          "word": "opener",
+          "meaning_ko": "개막전"
+        }
+      ],
+      "source_name": "TGL.com",
+      "source_url": "https://tglgolf.com/articles/2026/01/match-preview/match-preview-the-bay-golf-club-vs-atlanta-drive-gc",
+      "published_at": "2026-01-05T01:11:00+09:00",
+      "collected_at": "2026-11-30T20:55:00+09:00",
+      "match_ref": "match-tgl-2026-01-06-bay-vs-atl"
+    },
+    {
+      "id": "yt-OfmiRd17i5Y",
+      "type": "video",
+      "league": "TGL",
+      "season": "2026",
+      "title": "Match No. 2 Highlights | Boston Common Golf vs. Los Angeles GC",
+      "summary_ko": "보스턴 커먼 골프가 로스앤젤레스 골프 클럽을 7-5로 꺾은 2차전 공식 하이라이트입니다.",
+      "summary_en": "Watch the official highlights from Match 2. Boston Common Golf beat Los Angeles Golf Club 7-5.",
+      "source_name": "TGL",
+      "source_url": "https://www.youtube.com/watch?v=OfmiRd17i5Y",
+      "published_at": "2026-01-03T12:30:34+09:00",
+      "collected_at": "2026-11-30T20:55:00+09:00",
+      "match_ref": "match-tgl-2026-01-02-bos-vs-la",
+      "video_id": "OfmiRd17i5Y"
+    },
+    {
+      "id": "yt-7ygB42iR2tc",
+      "type": "video",
+      "league": "TGL",
+      "season": "2026",
+      "title": "Rory McIlroy | Match No. 2 | Shot Recap",
+      "summary_ko": "TGL 2차전에서 펼친 로리 맥길로이의 주요 샷 모음 영상입니다.",
+      "summary_en": "Watch a recap of Rory McIlroy's best shots from Match 2.",
+      "source_name": "TGL",
+      "source_url": "https://www.youtube.com/watch?v=7ygB42iR2tc",
+      "published_at": "2026-01-03T12:27:44+09:00",
+      "collected_at": "2026-11-30T20:55:00+09:00",
+      "match_ref": "match-tgl-2026-01-02-bos-vs-la",
+      "video_id": "7ygB42iR2tc"
+    },
+    {
+      "id": "match-tgl-2026-01-02-bos-vs-la",
+      "type": "match",
+      "league": "TGL",
+      "season": "2026",
+      "title": "Boston Common Golf 7 - 5 Los Angeles Golf Club (정규 시즌 2차전)",
+      "summary_ko": "보스턴 커먼 골프가 로스앤젤레스 골프 클럽을 7-5로 꺾고 시즌 2 첫 승을 기록했습니다.",
+      "summary_en": "Boston Common Golf beat Los Angeles Golf Club 7-5. It was Boston's first win in Season 2.",
+      "source_name": "TGL Official",
+      "source_url": "https://tglgolf.com/match/2026/102",
+      "published_at": "2026-01-03T09:00:00+09:00",
+      "collected_at": "2026-11-30T20:55:00+09:00",
+      "match_ref": null,
+      "match": {
+        "home": "Los Angeles Golf Club",
+        "away": "Boston Common Golf",
+        "score_home": 5,
+        "score_away": 7,
+        "winner": "Boston Common Golf",
+        "status": "final",
+        "official_url": "https://tglgolf.com/match/2026/102",
+        "venue": "SoFi Center",
+        "date_local": "2026-01-02 07:00 PM EST",
+        "match_points": "Boston Common Golf 2점",
+        "stage": "정규 시즌 2차전"
+      }
+    }
+  ]
+}

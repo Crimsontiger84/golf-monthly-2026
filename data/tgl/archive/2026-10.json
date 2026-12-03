@@ -1,0 +1,89 @@
+{
+  "month": "2026-10",
+  "items": [
+    {
+      "id": "art-e4a28cee841c",
+      "type": "article",
+      "league": "TGL",
+      "season": "2027",
+      "title": "TGL 2027 Schedule Release: Matchups, Dates, Times & More",
+      "summary_ko": "2026년 12월 27일(현지) 개막하는 2027 TGL 시즌 전체 경기 일정과 대진, 중계 정보를 공식 발표했습니다.",
+      "summary_en": "TGL announced the full 2027 season schedule, matchups, and TV details. The new season begins on December 27, 2026.",
+      "vocab": [
+        {
+          "word": "announced",
+          "meaning_ko": "발표했다"
+        },
+        {
+          "word": "schedule",
+          "meaning_ko": "일정"
+        },
+        {
+          "word": "details",
+          "meaning_ko": "세부 정보"
+        }
+      ],
+      "source_name": "TGL.com",
+      "source_url": "https://tglgolf.com/articles/2026/10/2027-tgl-presented-by-so-fi-season-schedule",
+      "published_at": "2026-10-28T00:15:00+09:00",
+      "collected_at": "2026-11-30T20:55:00+09:00",
+      "match_ref": null
+    },
+    {
+      "id": "art-7e3098b8b4ad",
+      "type": "article",
+      "league": "TGL",
+      "season": "2027",
+      "title": "TGL presented by SoFi Unveils Five-Player Team Rosters for 2027 Season",
+      "summary_ko": "신규 창단 팀 모터 시티 골프 클럽 합류와 12명의 신규 PGA 투어 선수 데뷔, 팀당 5인 체제로 확대된 2027 TGL 공식 로스터를 공개했습니다.",
+      "summary_en": "TGL revealed five-player rosters for the 2027 season. Motor City Golf Club joins the league along with twelve new PGA TOUR players.",
+      "vocab": [
+        {
+          "word": "revealed",
+          "meaning_ko": "공개했다"
+        },
+        {
+          "word": "joins",
+          "meaning_ko": "합류하다"
+        },
+        {
+          "word": "league",
+          "meaning_ko": "리그"
+        }
+      ],
+      "source_name": "TGL.com",
+      "source_url": "https://tglgolf.com/articles/2026/10/tgl-presented-by-sofi-unveils-five-player-team-rosters-for-2027-season",
+      "published_at": "2026-10-21T00:00:00+09:00",
+      "collected_at": "2026-11-30T20:55:00+09:00",
+      "match_ref": null
+    },
+    {
+      "id": "art-27bf699eca9c",
+      "type": "article",
+      "league": "TGL",
+      "season": "2027",
+      "title": "TGL 2027 Roster Changes Explained: How Teams Built Their Rosters",
+      "summary_ko": "7개 팀·팀당 5인 체제로 확대 개편된 2027 TGL 시즌을 앞두고 각 구단의 선수 이동과 로스터 구성 배경을 해설했습니다.",
+      "summary_en": "TGL expanded to seven teams with five players each for 2027. This article explains the player moves and how teams built their rosters.",
+      "vocab": [
+        {
+          "word": "expanded",
+          "meaning_ko": "확대되었다"
+        },
+        {
+          "word": "moves",
+          "meaning_ko": "이동, 이적"
+        },
+        {
+          "word": "built",
+          "meaning_ko": "구성했다, 만들었다"
+        }
+      ],
+      "source_name": "TGL.com",
+      "source_url": "https://tglgolf.com/articles/2026/10/2027-tgl-roster-changes-explained",
+      "published_at": "2026-10-20T21:00:00+09:00",
+      "collected_at": "2026-11-30T20:55:00+09:00",
+      "match_ref": null
+    }
+  ]
+}

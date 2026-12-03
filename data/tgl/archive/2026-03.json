@@ -1,0 +1,583 @@
+{
+  "month": "2026-03",
+  "items": [
+    {
+      "id": "art-4969cae29936",
+      "type": "article",
+      "league": "TGL",
+      "season": "2026",
+      "title": "2026 Season Recap: Best Shots, Biggest Storylines, and More",
+      "summary_ko": "명장면 샷과 주요 스토리라인, 선수별 활약상을 중심으로 2026 TGL 시즌 2 전체를 되돌아본 공식 결산 기사입니다.",
+      "summary_en": "This official review looks back at the entire 2026 TGL season. It highlights the best shots, biggest stories, and top players.",
+      "vocab": [
+        {
+          "word": "review",
+          "meaning_ko": "결산, 되돌아보기"
+        },
+        {
+          "word": "entire",
+          "meaning_ko": "전체의"
+        },
+        {
+          "word": "highlights",
+          "meaning_ko": "강조하다, 조명하다"
+        }
+      ],
+      "source_name": "TGL.com",
+      "source_url": "https://tglgolf.com/articles/2026/03/tgl-presented-by-sofi-2026-season-recap",
+      "published_at": "2026-03-31T23:52:00+09:00",
+      "collected_at": "2026-11-30T20:55:00+09:00",
+      "match_ref": "match-tgl-2026-03-24-la-vs-jup"
+    },
+    {
+      "id": "art-212e3d82ea78",
+      "type": "article",
+      "league": "TGL",
+      "season": "2026",
+      "title": "5 Reasons Why Los Angeles Golf Club Won the SoFi Cup",
+      "summary_ko": "데이터 분석가 저스틴 레이가 로스앤젤레스 골프 클럽이 2026 SoFi Cup 정상에 오를 수 있었던 5가지 결정적 요인을 짚었습니다.",
+      "summary_en": "Los Angeles Golf Club won the 2026 SoFi Cup. Data analyst Justin Ray lists five main reasons for their championship run.",
+      "vocab": [
+        {
+          "word": "lists",
+          "meaning_ko": "열거하다, 정리하다"
+        },
+        {
+          "word": "reasons",
+          "meaning_ko": "이유, 요인"
+        },
+        {
+          "word": "championship",
+          "meaning_ko": "우승, 챔피언십"
+        }
+      ],
+      "source_name": "TGL.com",
+      "source_url": "https://tglgolf.com/articles/2026/03/betting/5-reasons-why-los-angeles-won-the-so-fi-cup",
+      "published_at": "2026-03-27T02:37:00+09:00",
+      "collected_at": "2026-11-30T20:55:00+09:00",
+      "match_ref": "match-tgl-2026-03-24-la-vs-jup"
+    },
+    {
+      "id": "art-9f78def2e707",
+      "type": "article",
+      "league": "TGL",
+      "season": "2026",
+      "title": "2026 Finals: Best Quotes & Reactions from Los Angeles Golf Club's Win",
+      "summary_ko": "로스앤젤레스 골프 클럽이 주피터 링크스 GC를 꺾고 2026 TGL 결승 우승을 확정한 직후 저스틴 로즈 등 선수들의 소감과 주요 반응을 모았습니다.",
+      "summary_en": "Los Angeles Golf Club beat Jupiter Links GC to win the 2026 title. Read the best quotes and reactions from Justin Rose and his teammates.",
+      "vocab": [
+        {
+          "word": "quotes",
+          "meaning_ko": "발언, 인용구"
+        },
+        {
+          "word": "reactions",
+          "meaning_ko": "반응"
+        },
+        {
+          "word": "teammates",
+          "meaning_ko": "팀 동료들"
+        }
+      ],
+      "source_name": "TGL.com",
+      "source_url": "https://tglgolf.com/articles/2026/03/playoffs/rose-special-night-for-golf",
+      "published_at": "2026-03-26T03:59:00+09:00",
+      "collected_at": "2026-11-30T20:55:00+09:00",
+      "match_ref": "match-tgl-2026-03-24-la-vs-jup"
+    },
+    {
+      "id": "yt-2krRPbV-Wt8",
+      "type": "video",
+      "league": "TGL",
+      "season": "2026",
+      "title": "Finals Match 2 Highlights | Jupiter Links GC vs. Los Angeles GC | TGL",
+      "summary_ko": "로스앤젤레스 골프 클럽이 9-2 승리로 SoFi Cup 우승을 확정한 결승 2차전 공식 하이라이트입니다.",
+      "summary_en": "Watch the official highlights from Finals Match 2. Los Angeles Golf Club won 9-2 to claim the SoFi Cup.",
+      "source_name": "TGL",
+      "source_url": "https://www.youtube.com/watch?v=2krRPbV-Wt8",
+      "published_at": "2026-03-25T10:35:39+09:00",
+      "collected_at": "2026-11-30T20:55:00+09:00",
+      "match_ref": "match-tgl-2026-03-24-la-vs-jup",
+      "video_id": "2krRPbV-Wt8"
+    },
+    {
+      "id": "yt-5PrHVPOHVE4",
+      "type": "video",
+      "league": "TGL",
+      "season": "2026",
+      "title": "Tiger Woods | 2026 TGL Finals Match 2 | Every Shot",
+      "summary_ko": "2026 TGL 결승 2차전에 나선 타이거 우즈의 모든 샷 모음 영상입니다.",
+      "summary_en": "Watch every shot from Tiger Woods in Match 2 of the 2026 TGL Finals.",
+      "source_name": "TGL",
+      "source_url": "https://www.youtube.com/watch?v=5PrHVPOHVE4",
+      "published_at": "2026-03-25T10:12:17+09:00",
+      "collected_at": "2026-11-30T20:55:00+09:00",
+      "match_ref": "match-tgl-2026-03-24-la-vs-jup",
+      "video_id": "5PrHVPOHVE4"
+    },
+    {
+      "id": "match-tgl-2026-03-24-la-vs-jup",
+      "type": "match",
+      "league": "TGL",
+      "season": "2026",
+      "title": "Los Angeles Golf Club 9 - 2 Jupiter Links GC (SoFi Cup 결승 2차전)",
+      "summary_ko": "로스앤젤레스 골프 클럽이 결승 2차전에서 주피터 링크스 GC를 9-2로 대파하며 시리즈 2-0으로 2026 SoFi Cup 우승을 차지했습니다.",
+      "summary_en": "Los Angeles Golf Club beat Jupiter Links GC 9-2 in Finals Match 2. They won the series 2-0 to take the 2026 SoFi Cup.",
+      "source_name": "TGL Official",
+      "source_url": "https://tglgolf.com/match/2026/185",
+      "published_at": "2026-03-25T08:00:00+09:00",
+      "collected_at": "2026-11-30T20:55:00+09:00",
+      "match_ref": null,
+      "match": {
+        "home": "Jupiter Links GC",
+        "away": "Los Angeles Golf Club",
+        "score_home": 2,
+        "score_away": 9,
+        "winner": "Los Angeles Golf Club",
+        "status": "final",
+        "official_url": "https://tglgolf.com/match/2026/185",
+        "venue": "SoFi Center",
+        "date_local": "2026-03-24 07:00 PM EDT",
+        "match_points": "SoFi Cup 결승 2차전 승리",
+        "stage": "SoFi Cup 결승 2차전"
+      }
+    },
+    {
+      "id": "art-6efdde2a0cd3",
+      "type": "article",
+      "league": "TGL",
+      "season": "2026",
+      "title": "Los Angeles vs. Jupiter: Everything You Need to Know for the Finals",
+      "summary_ko": "2026 SoFi Cup 챔피언을 가리는 로스앤젤레스 골프 클럽과 주피터 링크스 GC의 3전 2선승제 결승 시리즈 관전 포인트를 정리했습니다.",
+      "summary_en": "Los Angeles and Jupiter Links meet in a best-of-three Finals series. The winner takes home the 2026 SoFi Cup trophy.",
+      "vocab": [
+        {
+          "word": "series",
+          "meaning_ko": "연전, 시리즈"
+        },
+        {
+          "word": "winner",
+          "meaning_ko": "승자, 우승팀"
+        },
+        {
+          "word": "trophy",
+          "meaning_ko": "트로피, 우승컵"
+        }
+      ],
+      "source_name": "TGL.com",
+      "source_url": "https://tglgolf.com/articles/2026/03/match-preview/finals-series-preview",
+      "published_at": "2026-03-25T02:41:00+09:00",
+      "collected_at": "2026-11-30T20:55:00+09:00",
+      "match_ref": "match-tgl-2026-03-23-jup-vs-la"
+    },
+    {
+      "id": "yt-wnhS7AF-_WE",
+      "type": "video",
+      "league": "TGL",
+      "season": "2026",
+      "title": "Tom Kim | 2026 TGL Finals Match 1 | Every Shot",
+      "summary_ko": "2026 TGL 결승 1차전에서 김주형(톰 킴)이 친 모든 샷 모음 영상입니다.",
+      "summary_en": "Watch every shot from Tom Kim in Match 1 of the 2026 TGL Finals.",
+      "source_name": "TGL",
+      "source_url": "https://www.youtube.com/watch?v=wnhS7AF-_WE",
+      "published_at": "2026-03-24T13:30:43+09:00",
+      "collected_at": "2026-11-30T20:55:00+09:00",
+      "match_ref": "match-tgl-2026-03-23-jup-vs-la",
+      "video_id": "wnhS7AF-_WE"
+    },
+    {
+      "id": "yt-rH1Xfce9hhs",
+      "type": "video",
+      "league": "TGL",
+      "season": "2026",
+      "title": "Finals Match 1 Highlights | Jupiter Links GC vs. Los Angeles GC | TGL",
+      "summary_ko": "로스앤젤레스 골프 클럽이 주피터 링크스 GC를 6-5로 꺾은 2026 결승 1차전 공식 하이라이트입니다.",
+      "summary_en": "Watch the official highlights from Finals Match 1. Los Angeles Golf Club beat Jupiter Links GC 6-5.",
+      "source_name": "TGL",
+      "source_url": "https://www.youtube.com/watch?v=rH1Xfce9hhs",
+      "published_at": "2026-03-24T13:01:29+09:00",
+      "collected_at": "2026-11-30T20:55:00+09:00",
+      "match_ref": "match-tgl-2026-03-23-jup-vs-la",
+      "video_id": "rH1Xfce9hhs"
+    },
+    {
+      "id": "match-tgl-2026-03-23-jup-vs-la",
+      "type": "match",
+      "league": "TGL",
+      "season": "2026",
+      "title": "Jupiter Links GC 5 - 6 Los Angeles Golf Club (SoFi Cup 결승 1차전)",
+      "summary_ko": "3전 2선승제 결승 1차전에서 로스앤젤레스 골프 클럽이 주피터 링크스 GC를 6-5로 꺾고 기선을 제압했습니다.",
+      "summary_en": "Los Angeles Golf Club beat Jupiter Links GC 6-5 in Finals Match 1. Los Angeles took a 1-0 lead in the best-of-three series.",
+      "source_name": "TGL Official",
+      "source_url": "https://tglgolf.com/match/2026/184",
+      "published_at": "2026-03-24T10:00:00+09:00",
+      "collected_at": "2026-11-30T20:55:00+09:00",
+      "match_ref": null,
+      "match": {
+        "home": "Los Angeles Golf Club",
+        "away": "Jupiter Links GC",
+        "score_home": 6,
+        "score_away": 5,
+        "winner": "Los Angeles Golf Club",
+        "status": "final",
+        "official_url": "https://tglgolf.com/match/2026/184",
+        "venue": "SoFi Center",
+        "date_local": "2026-03-23 09:00 PM EDT",
+        "match_points": "SoFi Cup 결승 1차전 승리",
+        "stage": "SoFi Cup 결승 1차전"
+      }
+    },
+    {
+      "id": "yt-uNqKyfjto24",
+      "type": "video",
+      "league": "TGL",
+      "season": "2026",
+      "title": "Rory Mcilroy | Semifinal 2 | Every Shot",
+      "summary_ko": "플레이오프 준결승 2차전에서 로리 맥길로이가 선보인 모든 샷 모음입니다.",
+      "summary_en": "Watch every shot from Rory McIlroy in Playoff Semifinal 2.",
+      "source_name": "TGL",
+      "source_url": "https://www.youtube.com/watch?v=uNqKyfjto24",
+      "published_at": "2026-03-18T22:01:53+09:00",
+      "collected_at": "2026-11-30T20:55:00+09:00",
+      "match_ref": "match-tgl-2026-03-17-jup-vs-bos",
+      "video_id": "uNqKyfjto24"
+    },
+    {
+      "id": "yt-U_aEJxCKwfU",
+      "type": "video",
+      "league": "TGL",
+      "season": "2026",
+      "title": "Semifinal 2 Highlights | Jupiter Links GC vs. Boston Common Golf",
+      "summary_ko": "주피터 링크스 GC가 정규 1위 보스턴 커먼 골프를 9-5로 제압한 준결승 2차전 공식 하이라이트입니다.",
+      "summary_en": "Watch the official highlights from Semifinal 2. Jupiter Links GC beat top-seeded Boston Common Golf 9-5.",
+      "source_name": "TGL",
+      "source_url": "https://www.youtube.com/watch?v=U_aEJxCKwfU",
+      "published_at": "2026-03-18T13:30:31+09:00",
+      "collected_at": "2026-11-30T20:55:00+09:00",
+      "match_ref": "match-tgl-2026-03-17-jup-vs-bos",
+      "video_id": "U_aEJxCKwfU"
+    },
+    {
+      "id": "yt-CDzI5ElAk3g",
+      "type": "video",
+      "league": "TGL",
+      "season": "2026",
+      "title": "Semifinal 1 | Atlanta Drive GC vs. Los Angeles Golf Club",
+      "summary_ko": "로스앤젤레스 골프 클럽이 애틀랜타 드라이브 GC를 6-4로 꺾은 준결승 1차전 공식 하이라이트입니다.",
+      "summary_en": "Watch the official highlights from Semifinal 1. Los Angeles Golf Club beat Atlanta Drive GC 6-4.",
+      "source_name": "TGL",
+      "source_url": "https://www.youtube.com/watch?v=CDzI5ElAk3g",
+      "published_at": "2026-03-18T12:48:16+09:00",
+      "collected_at": "2026-11-30T20:55:00+09:00",
+      "match_ref": "match-tgl-2026-03-17-atl-vs-la",
+      "video_id": "CDzI5ElAk3g"
+    },
+    {
+      "id": "match-tgl-2026-03-17-jup-vs-bos",
+      "type": "match",
+      "league": "TGL",
+      "season": "2026",
+      "title": "Jupiter Links GC 9 - 5 Boston Common Golf (플레이오프 준결승 2)",
+      "summary_ko": "4번 시드 주피터 링크스 GC가 정규 1위 보스턴 커먼 골프를 9-5로 꺾고 결승 무대에 진출했습니다.",
+      "summary_en": "Fourth-seeded Jupiter Links GC beat first-place Boston Common Golf 9-5. Jupiter Links advanced to the TGL Finals.",
+      "source_name": "TGL Official",
+      "source_url": "https://tglgolf.com/match/2026/183",
+      "published_at": "2026-03-18T10:00:00+09:00",
+      "collected_at": "2026-11-30T20:55:00+09:00",
+      "match_ref": null,
+      "match": {
+        "home": "Boston Common Golf",
+        "away": "Jupiter Links GC",
+        "score_home": 5,
+        "score_away": 9,
+        "winner": "Jupiter Links GC",
+        "status": "final",
+        "official_url": "https://tglgolf.com/match/2026/183",
+        "venue": "SoFi Center",
+        "date_local": "2026-03-17 09:00 PM EDT",
+        "match_points": "플레이오프 준결승 2 승리",
+        "stage": "플레이오프 준결승 2"
+      }
+    },
+    {
+      "id": "match-tgl-2026-03-17-atl-vs-la",
+      "type": "match",
+      "league": "TGL",
+      "season": "2026",
+      "title": "Atlanta Drive GC 4 - 6 Los Angeles Golf Club (플레이오프 준결승 1)",
+      "summary_ko": "2번 시드 로스앤젤레스 골프 클럽이 디펜딩 챔피언 애틀랜타 드라이브 GC를 6-4로 제압하고 결승에 선착했습니다.",
+      "summary_en": "Second-seeded Los Angeles Golf Club beat defending champion Atlanta Drive GC 6-4. Los Angeles reached the TGL Finals first.",
+      "source_name": "TGL Official",
+      "source_url": "https://tglgolf.com/match/2026/182",
+      "published_at": "2026-03-18T07:30:00+09:00",
+      "collected_at": "2026-11-30T20:55:00+09:00",
+      "match_ref": null,
+      "match": {
+        "home": "Los Angeles Golf Club",
+        "away": "Atlanta Drive GC",
+        "score_home": 6,
+        "score_away": 4,
+        "winner": "Los Angeles Golf Club",
+        "status": "final",
+        "official_url": "https://tglgolf.com/match/2026/182",
+        "venue": "SoFi Center",
+        "date_local": "2026-03-17 06:30 PM EDT",
+        "match_points": "플레이오프 준결승 1 승리",
+        "stage": "플레이오프 준결승 1"
+      }
+    },
+    {
+      "id": "art-cfda07a1aae2",
+      "type": "article",
+      "league": "TGL",
+      "season": "2026",
+      "title": "2026 Path to the Playoffs: LAGC to face Jupiter Links in Finals",
+      "summary_ko": "사상 첫 포스트시즌에 진출한 주피터 링크스 GC와 준결승을 통과한 로스앤젤레스 골프 클럽이 결승에서 맞붙기까지의 플레이오프 여정을 정리했습니다.",
+      "summary_en": "Jupiter Links GC made the playoffs for the first time. This article traces how Jupiter Links and Los Angeles reached the Finals.",
+      "vocab": [
+        {
+          "word": "traces",
+          "meaning_ko": "추적하다, 되짚다"
+        },
+        {
+          "word": "reached",
+          "meaning_ko": "진출했다, 도달했다"
+        },
+        {
+          "word": "playoffs",
+          "meaning_ko": "플레이오프"
+        }
+      ],
+      "source_name": "TGL.com",
+      "source_url": "https://tglgolf.com/articles/2026/02/playoffs/state-of-the-playoff-race",
+      "published_at": "2026-03-18T01:00:00+09:00",
+      "collected_at": "2026-11-30T20:55:00+09:00",
+      "match_ref": "match-tgl-2026-03-03-bay-vs-jup"
+    },
+    {
+      "id": "art-9b292fbb7ef9",
+      "type": "article",
+      "league": "TGL",
+      "season": "2026",
+      "title": "5 Key Stats to Know Ahead of Semifinals",
+      "summary_ko": "저스틴 레이가 TGL 시즌 2 플레이오프 준결승전을 앞두고 팀별 강점과 승부를 가를 5가지 핵심 지표를 짚었습니다.",
+      "summary_en": "Justin Ray shares five key stats before the TGL Semifinals. He compares each team's strengths ahead of the playoff matches.",
+      "vocab": [
+        {
+          "word": "compares",
+          "meaning_ko": "비교하다"
+        },
+        {
+          "word": "strengths",
+          "meaning_ko": "강점"
+        },
+        {
+          "word": "ahead",
+          "meaning_ko": "앞두고, 앞서"
+        }
+      ],
+      "source_name": "TGL.com",
+      "source_url": "https://tglgolf.com/articles/2026/03/betting/5-key-stats-ahead-of-semifinals",
+      "published_at": "2026-03-17T04:00:00+09:00",
+      "collected_at": "2026-11-30T20:55:00+09:00",
+      "match_ref": "match-tgl-2026-03-17-jup-vs-bos"
+    },
+    {
+      "id": "art-698805d11a87",
+      "type": "article",
+      "league": "TGL",
+      "season": "2026",
+      "title": "Everything You Need to Know for Tuesday's Semifinals",
+      "summary_ko": "개막전 끝내기 이글부터 김주형의 결정적 홀인원까지 극적이었던 정규 시즌을 거쳐 펼쳐지는 화요일 플레이오프 준결승 두 경기를 전망했습니다.",
+      "summary_en": "The regular season had dramatic moments, including Tom Kim's hole-in-one. This guide previews both Tuesday semifinal matches.",
+      "vocab": [
+        {
+          "word": "dramatic",
+          "meaning_ko": "극적인"
+        },
+        {
+          "word": "moments",
+          "meaning_ko": "순간, 장면"
+        },
+        {
+          "word": "semifinal",
+          "meaning_ko": "준결승"
+        }
+      ],
+      "source_name": "TGL.com",
+      "source_url": "https://tglgolf.com/articles/2026/03/match-preview/match-preview-playoff-semifinals",
+      "published_at": "2026-03-17T03:55:00+09:00",
+      "collected_at": "2026-11-30T20:55:00+09:00",
+      "match_ref": "match-tgl-2026-03-17-atl-vs-la"
+    },
+    {
+      "id": "yt-_tdPwK0iqbc",
+      "type": "video",
+      "league": "TGL",
+      "season": "2026",
+      "title": "Match No. 15 Highlights | The Bay Golf Club vs. Jupiter Links GC",
+      "summary_ko": "주피터 링크스 GC가 더 베이 골프 클럽을 9-6으로 꺾고 플레이오프에 오른 15차전 공식 하이라이트입니다.",
+      "summary_en": "Watch the official highlights from Match 15. Jupiter Links GC beat The Bay Golf Club 9-6 to reach the playoffs.",
+      "source_name": "TGL",
+      "source_url": "https://www.youtube.com/watch?v=_tdPwK0iqbc",
+      "published_at": "2026-03-04T14:30:16+09:00",
+      "collected_at": "2026-11-30T20:55:00+09:00",
+      "match_ref": "match-tgl-2026-03-03-bay-vs-jup",
+      "video_id": "_tdPwK0iqbc"
+    },
+    {
+      "id": "yt-wFl5ws-eIDc",
+      "type": "video",
+      "league": "TGL",
+      "season": "2026",
+      "title": "Tom Kim’s CLUTCH Hole In One | Win-or-Go-Home TGL Thriller",
+      "summary_ko": "플레이오프 진출이 걸린 15차전에서 김주형(톰 킴)이 터뜨린 결정적 홀인원 클립입니다.",
+      "summary_en": "Watch Tom Kim's exciting hole-in-one in Match 15. His shot helped Jupiter Links GC reach the playoffs.",
+      "source_name": "TGL",
+      "source_url": "https://www.youtube.com/watch?v=wFl5ws-eIDc",
+      "published_at": "2026-03-04T13:39:11+09:00",
+      "collected_at": "2026-11-30T20:55:00+09:00",
+      "match_ref": "match-tgl-2026-03-03-bay-vs-jup",
+      "video_id": "wFl5ws-eIDc"
+    },
+    {
+      "id": "match-tgl-2026-03-03-bay-vs-jup",
+      "type": "match",
+      "league": "TGL",
+      "season": "2026",
+      "title": "The Bay Golf Club 6 - 9 Jupiter Links GC (정규 시즌 15차전)",
+      "summary_ko": "김주형(톰 킴)의 결정적 홀인원을 앞세운 주피터 링크스 GC가 더 베이 골프 클럽을 9-6으로 꺾고 마지막 플레이오프 티켓을 거머쥐었습니다.",
+      "summary_en": "Tom Kim made a key hole-in-one as Jupiter Links beat The Bay 9-6. Jupiter Links earned the final playoff spot.",
+      "source_name": "TGL Official",
+      "source_url": "https://tglgolf.com/match/2026/115",
+      "published_at": "2026-03-04T11:00:00+09:00",
+      "collected_at": "2026-11-30T20:55:00+09:00",
+      "match_ref": null,
+      "match": {
+        "home": "Jupiter Links GC",
+        "away": "The Bay Golf Club",
+        "score_home": 9,
+        "score_away": 6,
+        "winner": "Jupiter Links GC",
+        "status": "final",
+        "official_url": "https://tglgolf.com/match/2026/115",
+        "venue": "SoFi Center",
+        "date_local": "2026-03-03 09:00 PM EST",
+        "match_points": "Jupiter Links GC 2점",
+        "stage": "정규 시즌 15차전"
+      }
+    },
+    {
+      "id": "art-cca7d46ba94a",
+      "type": "article",
+      "league": "TGL",
+      "season": "2026",
+      "title": "Everything You Need to Know for The Bay Golf Club vs. Jupiter Links",
+      "summary_ko": "TGL 시즌 2 정규 시즌 마지막 주간, 플레이오프 진출 티켓을 두고 펼쳐지는 더 베이 골프 클럽과 주피터 링크스 GC의 최종전을 조명했습니다.",
+      "summary_en": "The regular season ends with one playoff spot left. This article previews the final match between The Bay and Jupiter Links.",
+      "vocab": [
+        {
+          "word": "regular",
+          "meaning_ko": "정규의"
+        },
+        {
+          "word": "left",
+          "meaning_ko": "남은"
+        },
+        {
+          "word": "between",
+          "meaning_ko": "~사이에"
+        }
+      ],
+      "source_name": "TGL.com",
+      "source_url": "https://tglgolf.com/articles/2026/02/match-preview/match-preview-final-regular-season-matches",
+      "published_at": "2026-03-04T01:45:00+09:00",
+      "collected_at": "2026-11-30T20:55:00+09:00",
+      "match_ref": "match-tgl-2026-03-01-jup-vs-bos"
+    },
+    {
+      "id": "yt-03hSoSBJI5U",
+      "type": "video",
+      "league": "TGL",
+      "season": "2026",
+      "title": "Match No. 14 Highlights | Los Angeles Golf Club vs. New York Golf Club",
+      "summary_ko": "로스앤젤레스 골프 클럽이 뉴욕 골프 클럽을 6-3으로 제압한 14차전 공식 하이라이트입니다.",
+      "summary_en": "Watch the official highlights from Match 14. Los Angeles Golf Club beat New York Golf Club 6-3.",
+      "source_name": "TGL",
+      "source_url": "https://www.youtube.com/watch?v=03hSoSBJI5U",
+      "published_at": "2026-03-03T11:48:40+09:00",
+      "collected_at": "2026-11-30T20:55:00+09:00",
+      "match_ref": "match-tgl-2026-03-02-la-vs-ny",
+      "video_id": "03hSoSBJI5U"
+    },
+    {
+      "id": "match-tgl-2026-03-02-la-vs-ny",
+      "type": "match",
+      "league": "TGL",
+      "season": "2026",
+      "title": "Los Angeles Golf Club 6 - 3 New York Golf Club (정규 시즌 14차전)",
+      "summary_ko": "로스앤젤레스 골프 클럽이 뉴욕 골프 클럽을 6-3으로 꺾고 2번 시드로 플레이오프 진출을 확정했습니다.",
+      "summary_en": "Los Angeles Golf Club beat New York Golf Club 6-3. Los Angeles secured the No. 2 seed for the playoffs.",
+      "source_name": "TGL Official",
+      "source_url": "https://tglgolf.com/match/2026/114",
+      "published_at": "2026-03-03T09:00:00+09:00",
+      "collected_at": "2026-11-30T20:55:00+09:00",
+      "match_ref": null,
+      "match": {
+        "home": "New York Golf Club",
+        "away": "Los Angeles Golf Club",
+        "score_home": 3,
+        "score_away": 6,
+        "winner": "Los Angeles Golf Club",
+        "status": "final",
+        "official_url": "https://tglgolf.com/match/2026/114",
+        "venue": "SoFi Center",
+        "date_local": "2026-03-02 07:00 PM EST",
+        "match_points": "Los Angeles Golf Club 2점",
+        "stage": "정규 시즌 14차전"
+      }
+    },
+    {
+      "id": "yt-15saICfDuKY",
+      "type": "video",
+      "league": "TGL",
+      "season": "2026",
+      "title": "Match No. 13 Highlights | Jupiter Links GC vs. Boston Common Golf",
+      "summary_ko": "보스턴 커먼 골프가 주피터 링크스 GC를 7-6으로 꺾은 13차전 공식 하이라이트입니다.",
+      "summary_en": "Watch the official highlights from Match 13. Boston Common Golf beat Jupiter Links GC 7-6 in overtime.",
+      "source_name": "TGL",
+      "source_url": "https://www.youtube.com/watch?v=15saICfDuKY",
+      "published_at": "2026-03-02T14:23:15+09:00",
+      "collected_at": "2026-11-30T20:55:00+09:00",
+      "match_ref": "match-tgl-2026-03-01-jup-vs-bos",
+      "video_id": "15saICfDuKY"
+    },
+    {
+      "id": "match-tgl-2026-03-01-jup-vs-bos",
+      "type": "match",
+      "league": "TGL",
+      "season": "2026",
+      "title": "Jupiter Links GC 6 - 7 Boston Common Golf (정규 시즌 13차전)",
+      "summary_ko": "보스턴 커먼 골프가 주피터 링크스 GC와 연장 접전 끝에 7-6으로 승리하며 정규 시즌 1위를 확정했습니다.",
+      "summary_en": "Boston Common Golf beat Jupiter Links GC 7-6 in overtime. Boston finished first in the regular season standings.",
+      "source_name": "TGL Official",
+      "source_url": "https://tglgolf.com/match/2026/113",
+      "published_at": "2026-03-02T11:00:00+09:00",
+      "collected_at": "2026-11-30T20:55:00+09:00",
+      "match_ref": null,
+      "match": {
+        "home": "Boston Common Golf",
+        "away": "Jupiter Links GC",
+        "score_home": 7,
+        "score_away": 6,
+        "winner": "Boston Common Golf",
+        "status": "final_ot",
+        "official_url": "https://tglgolf.com/match/2026/113",
+        "venue": "SoFi Center",
+        "date_local": "2026-03-01 09:00 PM EST",
+        "match_points": "Boston Common Golf 2점 / 패자 1점(연장)",
+        "stage": "정규 시즌 13차전"
+      }
+    }
+  ]
+}

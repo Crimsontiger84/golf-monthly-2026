@@ -1,0 +1,131 @@
+{
+  "month": "2025-12",
+  "items": [
+    {
+      "id": "art-3957053cab7f",
+      "type": "article",
+      "league": "TGL",
+      "season": "2026",
+      "title": "Match Preview: Boston Common Golf vs. Los Angeles Golf Club",
+      "summary_ko": "TGL 시즌 2 프라임타임 동·서부 맞대결인 보스턴 커먼 골프와 로스앤젤레스 골프 클럽의 대진과 핵심 포인트를 소개합니다.",
+      "summary_en": "Boston Common Golf plays Los Angeles Golf Club in a big TGL Season 2 match. This preview shares key points for the matchup.",
+      "vocab": [
+        {
+          "word": "preview",
+          "meaning_ko": "경기 예고, 미리보기"
+        },
+        {
+          "word": "key",
+          "meaning_ko": "핵심적인, 중요한"
+        },
+        {
+          "word": "matchup",
+          "meaning_ko": "대진, 맞대결"
+        }
+      ],
+      "source_name": "TGL.com",
+      "source_url": "https://tglgolf.com/articles/2025/12/match-preview-boston-common-golf-vs-los-angeles-golf-club",
+      "published_at": "2025-12-31T01:43:00+09:00",
+      "collected_at": "2026-11-30T20:55:00+09:00",
+      "match_ref": "match-tgl-2026-01-02-bos-vs-la"
+    },
+    {
+      "id": "yt-9IKbXWtUDGw",
+      "type": "video",
+      "league": "TGL",
+      "season": "2026",
+      "title": "Match No. 1 Highlights | New York Golf Club vs. Atlanta Drive GC",
+      "summary_ko": "TGL 시즌 2 개막전, 뉴욕 골프 클럽과 애틀랜타 드라이브 GC의 공식 경기 하이라이트입니다.",
+      "summary_en": "Watch the official highlights from the TGL Season 2 opening match. Atlanta Drive GC played New York Golf Club.",
+      "source_name": "TGL",
+      "source_url": "https://www.youtube.com/watch?v=9IKbXWtUDGw",
+      "published_at": "2025-12-29T08:39:22+09:00",
+      "collected_at": "2026-11-30T20:55:00+09:00",
+      "match_ref": "match-tgl-2025-12-28-ny-vs-atl",
+      "video_id": "9IKbXWtUDGw"
+    },
+    {
+      "id": "match-tgl-2025-12-28-ny-vs-atl",
+      "type": "match",
+      "league": "TGL",
+      "season": "2026",
+      "title": "New York Golf Club 4 - 6 Atlanta Drive GC (정규 시즌 1차전)",
+      "summary_ko": "시즌 2 개막전(전 시즌 결승 리매치)에서 애틀랜타 드라이브 GC가 뉴욕 골프 클럽을 6-4로 제압했습니다.",
+      "summary_en": "Atlanta Drive GC beat New York Golf Club 6-4 in the Season 2 opener. It was a rematch of last season's final.",
+      "source_name": "TGL Official",
+      "source_url": "https://tglgolf.com/match/2026/101",
+      "published_at": "2025-12-29T05:00:00+09:00",
+      "collected_at": "2026-11-30T20:55:00+09:00",
+      "match_ref": null,
+      "match": {
+        "home": "Atlanta Drive GC",
+        "away": "New York Golf Club",
+        "score_home": 6,
+        "score_away": 4,
+        "winner": "Atlanta Drive GC",
+        "status": "final",
+        "official_url": "https://tglgolf.com/match/2026/101",
+        "venue": "SoFi Center",
+        "date_local": "2025-12-28 03:00 PM EST",
+        "match_points": "Atlanta Drive GC 2점",
+        "stage": "정규 시즌 1차전"
+      }
+    },
+    {
+      "id": "art-1a8e73f8fbcc",
+      "type": "article",
+      "league": "TGL",
+      "season": "2026",
+      "title": "Ultimate Guide to TGL Season 2: Everything You Need to Know",
+      "summary_ko": "TGL 시즌 2 개막을 앞두고 경기 방식, 새 코스 디자인, 팀별 로스터와 주요 관전 포인트를 총정리한 공식 가이드입니다.",
+      "summary_en": "This official guide introduces TGL Season 2 before opening day. It explains the rules, new hole designs, and team rosters.",
+      "vocab": [
+        {
+          "word": "guide",
+          "meaning_ko": "안내서, 가이드"
+        },
+        {
+          "word": "explains",
+          "meaning_ko": "설명하다"
+        },
+        {
+          "word": "rosters",
+          "meaning_ko": "선수 명단, 로스터"
+        }
+      ],
+      "source_name": "TGL.com",
+      "source_url": "https://tglgolf.com/articles/2025/12/tgl-ultimate-season-2-preview",
+      "published_at": "2025-12-27T01:00:00+09:00",
+      "collected_at": "2026-11-30T20:55:00+09:00",
+      "match_ref": null
+    },
+    {
+      "id": "art-1e115af7201c",
+      "type": "article",
+      "league": "TGL",
+      "season": "2026",
+      "title": "Match Preview: New York Golf Club vs. Atlanta Drive GC in Finals Rematch",
+      "summary_ko": "지난 시즌 결승전 승리 이후 9개월 만에 SoFi 센터로 돌아온 애틀랜타 드라이브 GC와 뉴욕 골프 클럽의 시즌 2 개막 리매치 관전 포인트를 정리했습니다.",
+      "summary_en": "Atlanta Drive GC returns to SoFi Center nine months after winning the title. This article previews their opening rematch against New York.",
+      "vocab": [
+        {
+          "word": "returns",
+          "meaning_ko": "돌아오다"
+        },
+        {
+          "word": "title",
+          "meaning_ko": "우승, 타이틀"
+        },
+        {
+          "word": "rematch",
+          "meaning_ko": "재대결, 리매치"
+        }
+      ],
+      "source_name": "TGL.com",
+      "source_url": "https://tglgolf.com/articles/2025/12/match-preview-new-york-golf-club-vs-atlanta-drive-gc",
+      "published_at": "2025-12-24T03:00:00+09:00",
+      "collected_at": "2026-11-30T20:55:00+09:00",
+      "match_ref": "match-tgl-2025-12-28-ny-vs-atl"
+    }
+  ]
+}

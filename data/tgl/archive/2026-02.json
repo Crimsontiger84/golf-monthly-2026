@@ -1,0 +1,399 @@
+{
+  "month": "2026-02",
+  "items": [
+    {
+      "id": "yt-vP8a8lhO2gA",
+      "type": "video",
+      "league": "TGL",
+      "season": "2026",
+      "title": "Match No. 12 Highlights | Boston Common Golf vs. New York Golf Club",
+      "summary_ko": "보스턴 커먼 골프가 뉴욕 골프 클럽을 9-2로 완파한 12차전 공식 하이라이트입니다.",
+      "summary_en": "Watch the official highlights from Match 12. Boston Common Golf beat New York Golf Club 9-2.",
+      "source_name": "TGL",
+      "source_url": "https://www.youtube.com/watch?v=vP8a8lhO2gA",
+      "published_at": "2026-02-25T13:41:25+09:00",
+      "collected_at": "2026-11-30T20:55:00+09:00",
+      "match_ref": "match-tgl-2026-02-24-bos-vs-ny",
+      "video_id": "vP8a8lhO2gA"
+    },
+    {
+      "id": "match-tgl-2026-02-24-bos-vs-ny",
+      "type": "match",
+      "league": "TGL",
+      "season": "2026",
+      "title": "Boston Common Golf 9 - 2 New York Golf Club (정규 시즌 12차전)",
+      "summary_ko": "보스턴 커먼 골프가 뉴욕 골프 클럽을 9-2로 완파하며 상위 시드 확보에 유리한 고지를 점했습니다.",
+      "summary_en": "Boston Common Golf beat New York Golf Club 9-2. The win put Boston in a strong position for a top seed.",
+      "source_name": "TGL Official",
+      "source_url": "https://tglgolf.com/match/2026/112",
+      "published_at": "2026-02-25T11:00:00+09:00",
+      "collected_at": "2026-11-30T20:55:00+09:00",
+      "match_ref": null,
+      "match": {
+        "home": "New York Golf Club",
+        "away": "Boston Common Golf",
+        "score_home": 2,
+        "score_away": 9,
+        "winner": "Boston Common Golf",
+        "status": "final",
+        "official_url": "https://tglgolf.com/match/2026/112",
+        "venue": "SoFi Center",
+        "date_local": "2026-02-24 09:00 PM EST",
+        "match_points": "Boston Common Golf 2점",
+        "stage": "정규 시즌 12차전"
+      }
+    },
+    {
+      "id": "yt-E9DnV7lsUCU",
+      "type": "video",
+      "league": "TGL",
+      "season": "2026",
+      "title": "Match No. 11 Highlights | New York Golf Club vs. The Bay Golf Club",
+      "summary_ko": "더 베이 골프 클럽이 뉴욕 골프 클럽을 5-3으로 꺾은 11차전 공식 하이라이트입니다.",
+      "summary_en": "Watch the official highlights from Match 11. The Bay Golf Club beat New York Golf Club 5-3.",
+      "source_name": "TGL",
+      "source_url": "https://www.youtube.com/watch?v=E9DnV7lsUCU",
+      "published_at": "2026-02-25T09:33:06+09:00",
+      "collected_at": "2026-11-30T20:55:00+09:00",
+      "match_ref": "match-tgl-2026-02-24-ny-vs-bay",
+      "video_id": "E9DnV7lsUCU"
+    },
+    {
+      "id": "match-tgl-2026-02-24-ny-vs-bay",
+      "type": "match",
+      "league": "TGL",
+      "season": "2026",
+      "title": "New York Golf Club 3 - 5 The Bay Golf Club (정규 시즌 11차전)",
+      "summary_ko": "화요일 더블헤더 첫 경기에서 더 베이 골프 클럽이 뉴욕 골프 클럽을 5-3으로 꺾고 플레이오프 희망을 이어갔습니다.",
+      "summary_en": "The Bay Golf Club beat New York Golf Club 5-3. The win kept The Bay's playoff hopes alive.",
+      "source_name": "TGL Official",
+      "source_url": "https://tglgolf.com/match/2026/111",
+      "published_at": "2026-02-25T07:00:00+09:00",
+      "collected_at": "2026-11-30T20:55:00+09:00",
+      "match_ref": null,
+      "match": {
+        "home": "The Bay Golf Club",
+        "away": "New York Golf Club",
+        "score_home": 5,
+        "score_away": 3,
+        "winner": "The Bay Golf Club",
+        "status": "final",
+        "official_url": "https://tglgolf.com/match/2026/111",
+        "venue": "SoFi Center",
+        "date_local": "2026-02-24 05:00 PM EST",
+        "match_points": "The Bay Golf Club 2점",
+        "stage": "정규 시즌 11차전"
+      }
+    },
+    {
+      "id": "yt-hiB5QkvCLL8",
+      "type": "video",
+      "league": "TGL",
+      "season": "2026",
+      "title": "Match No. 10 Highlights | Los Angeles Golf Club vs. Atlanta Drive GC",
+      "summary_ko": "로스앤젤레스 골프 클럽이 애틀랜타 드라이브 GC를 7-3으로 제압한 10차전 공식 하이라이트입니다.",
+      "summary_en": "Watch the official highlights from Match 10. Los Angeles Golf Club beat Atlanta Drive GC 7-3.",
+      "source_name": "TGL",
+      "source_url": "https://www.youtube.com/watch?v=hiB5QkvCLL8",
+      "published_at": "2026-02-24T13:43:02+09:00",
+      "collected_at": "2026-11-30T20:55:00+09:00",
+      "match_ref": "match-tgl-2026-02-23-la-vs-atl",
+      "video_id": "hiB5QkvCLL8"
+    },
+    {
+      "id": "match-tgl-2026-02-23-la-vs-atl",
+      "type": "match",
+      "league": "TGL",
+      "season": "2026",
+      "title": "Los Angeles Golf Club 7 - 3 Atlanta Drive GC (정규 시즌 10차전)",
+      "summary_ko": "더블헤더 두 번째 경기에서 로스앤젤레스 골프 클럽이 애틀랜타 드라이브 GC를 7-3으로 제압했습니다.",
+      "summary_en": "Los Angeles Golf Club beat Atlanta Drive GC 7-3. It was the second match of Monday's doubleheader.",
+      "source_name": "TGL Official",
+      "source_url": "https://tglgolf.com/match/2026/110",
+      "published_at": "2026-02-24T11:00:00+09:00",
+      "collected_at": "2026-11-30T20:55:00+09:00",
+      "match_ref": null,
+      "match": {
+        "home": "Atlanta Drive GC",
+        "away": "Los Angeles Golf Club",
+        "score_home": 3,
+        "score_away": 7,
+        "winner": "Los Angeles Golf Club",
+        "status": "final",
+        "official_url": "https://tglgolf.com/match/2026/110",
+        "venue": "SoFi Center",
+        "date_local": "2026-02-23 09:00 PM EST",
+        "match_points": "Los Angeles Golf Club 2점",
+        "stage": "정규 시즌 10차전"
+      }
+    },
+    {
+      "id": "yt-NWneBxbpqog",
+      "type": "video",
+      "league": "TGL",
+      "season": "2026",
+      "title": "Match No. 9 Highlights | Atlanta Drive GC vs. Boston Common Golf",
+      "summary_ko": "애틀랜타 드라이브 GC가 보스턴 커먼 골프를 5-2로 꺾은 9차전 공식 하이라이트입니다.",
+      "summary_en": "Watch the official highlights from Match 9. Atlanta Drive GC beat Boston Common Golf 5-2.",
+      "source_name": "TGL",
+      "source_url": "https://www.youtube.com/watch?v=NWneBxbpqog",
+      "published_at": "2026-02-24T10:36:39+09:00",
+      "collected_at": "2026-11-30T20:55:00+09:00",
+      "match_ref": "match-tgl-2026-02-23-atl-vs-bos",
+      "video_id": "NWneBxbpqog"
+    },
+    {
+      "id": "match-tgl-2026-02-23-atl-vs-bos",
+      "type": "match",
+      "league": "TGL",
+      "season": "2026",
+      "title": "Atlanta Drive GC 5 - 2 Boston Common Golf (정규 시즌 9차전)",
+      "summary_ko": "월요일 더블헤더 첫 경기에서 애틀랜타 드라이브 GC가 보스턴 커먼 골프를 5-2로 꺾었습니다.",
+      "summary_en": "Atlanta Drive GC beat Boston Common Golf 5-2. It was the first match of Monday's doubleheader.",
+      "source_name": "TGL Official",
+      "source_url": "https://tglgolf.com/match/2026/109",
+      "published_at": "2026-02-24T07:00:00+09:00",
+      "collected_at": "2026-11-30T20:55:00+09:00",
+      "match_ref": null,
+      "match": {
+        "home": "Boston Common Golf",
+        "away": "Atlanta Drive GC",
+        "score_home": 2,
+        "score_away": 5,
+        "winner": "Atlanta Drive GC",
+        "status": "final",
+        "official_url": "https://tglgolf.com/match/2026/109",
+        "venue": "SoFi Center",
+        "date_local": "2026-02-23 05:00 PM EST",
+        "match_points": "Atlanta Drive GC 2점",
+        "stage": "정규 시즌 9차전"
+      }
+    },
+    {
+      "id": "art-b988cd21a575",
+      "type": "article",
+      "league": "TGL",
+      "season": "2026",
+      "title": "5 Key Stats To Know Ahead of Monday & Tuesday Doubleheaders",
+      "summary_ko": "데이터 전문가 저스틴 레이가 월·화 연속 더블헤더를 앞두고 주목해야 할 5가지 핵심 통계와 스토리라인을 분석했습니다.",
+      "summary_en": "Golf data analyst Justin Ray shares five important numbers before the doubleheaders. He explains what to watch on Monday and Tuesday.",
+      "vocab": [
+        {
+          "word": "analyst",
+          "meaning_ko": "분석가"
+        },
+        {
+          "word": "important",
+          "meaning_ko": "중요한"
+        },
+        {
+          "word": "doubleheaders",
+          "meaning_ko": "하루에 연달아 열리는 두 경기"
+        }
+      ],
+      "source_name": "TGL.com",
+      "source_url": "https://tglgolf.com/articles/2026/02/betting/5-key-stats-storylines-ahead-of-double-doubleheader",
+      "published_at": "2026-02-22T14:00:00+09:00",
+      "collected_at": "2026-11-30T20:55:00+09:00",
+      "match_ref": "match-tgl-2026-02-23-la-vs-atl"
+    },
+    {
+      "id": "art-18a2bba3ce80",
+      "type": "article",
+      "league": "TGL",
+      "season": "2026",
+      "title": "Everything You Need to Know for Monday's Doubleheader",
+      "summary_ko": "이틀간 4경기가 이어지는 더블헤더 주간의 첫날, 순위표 최상위권 맞대결을 포함한 월요일 두 경기의 핵심 포인트를 짚었습니다.",
+      "summary_en": "TGL holds four matches over two days this week. This guide previews Monday's two games, including a clash of top teams.",
+      "vocab": [
+        {
+          "word": "holds",
+          "meaning_ko": "개최하다, 열다"
+        },
+        {
+          "word": "including",
+          "meaning_ko": "~를 포함하여"
+        },
+        {
+          "word": "clash",
+          "meaning_ko": "격돌, 맞대결"
+        }
+      ],
+      "source_name": "TGL.com",
+      "source_url": "https://tglgolf.com/articles/2026/02/match-preview/match-preview-atl-vs-bos-la-vs-atl",
+      "published_at": "2026-02-21T01:45:00+09:00",
+      "collected_at": "2026-11-30T20:55:00+09:00",
+      "match_ref": "match-tgl-2026-02-23-atl-vs-bos"
+    },
+    {
+      "id": "art-9985f22abb94",
+      "type": "article",
+      "league": "TGL",
+      "season": "2026",
+      "title": "Everything You Need to Know for Tuesday's Doubleheader",
+      "summary_ko": "하위권 탈출과 플레이오프 희망을 노리는 뉴욕 골프 클럽과 더 베이 골프 클럽의 맞대결 등 화요일 더블헤더 일정을 프리뷰했습니다.",
+      "summary_en": "New York and The Bay both need a win to reach the playoffs. This article previews Tuesday's two matches.",
+      "vocab": [
+        {
+          "word": "both",
+          "meaning_ko": "둘 다"
+        },
+        {
+          "word": "reach",
+          "meaning_ko": "도달하다, 진출하다"
+        },
+        {
+          "word": "previews",
+          "meaning_ko": "미리 살펴보다, 예고하다"
+        }
+      ],
+      "source_name": "TGL.com",
+      "source_url": "https://tglgolf.com/articles/2026/02/match-preview/match-preview-ny-vs-bay-bos-vs-ny",
+      "published_at": "2026-02-21T01:45:00+09:00",
+      "collected_at": "2026-11-30T20:55:00+09:00",
+      "match_ref": "match-tgl-2026-02-24-ny-vs-bay"
+    },
+    {
+      "id": "yt-H8farIujsKg",
+      "type": "video",
+      "league": "TGL",
+      "season": "2026",
+      "title": "Tommy Fleetwood | Match No. 8 | Every Shot",
+      "summary_ko": "8차전에 출전한 토미 플리트우드의 모든 샷 모음 영상입니다.",
+      "summary_en": "Watch every shot from Tommy Fleetwood in Match 8.",
+      "source_name": "TGL",
+      "source_url": "https://www.youtube.com/watch?v=H8farIujsKg",
+      "published_at": "2026-02-11T02:00:19+09:00",
+      "collected_at": "2026-11-30T20:55:00+09:00",
+      "match_ref": "match-tgl-2026-02-09-bay-vs-la",
+      "video_id": "H8farIujsKg"
+    },
+    {
+      "id": "yt-GFFaot4EplE",
+      "type": "video",
+      "league": "TGL",
+      "season": "2026",
+      "title": "Match No. 8 Highlights | The Bay Golf Club vs. Los Angeles Golf Club",
+      "summary_ko": "더 베이 골프 클럽이 로스앤젤레스 골프 클럽을 11-5로 제압한 8차전 공식 하이라이트입니다.",
+      "summary_en": "Watch the official highlights from Match 8. The Bay Golf Club beat Los Angeles Golf Club 11-5.",
+      "source_name": "TGL",
+      "source_url": "https://www.youtube.com/watch?v=GFFaot4EplE",
+      "published_at": "2026-02-10T11:46:09+09:00",
+      "collected_at": "2026-11-30T20:55:00+09:00",
+      "match_ref": "match-tgl-2026-02-09-bay-vs-la",
+      "video_id": "GFFaot4EplE"
+    },
+    {
+      "id": "match-tgl-2026-02-09-bay-vs-la",
+      "type": "match",
+      "league": "TGL",
+      "season": "2026",
+      "title": "The Bay Golf Club 11 - 5 Los Angeles Golf Club (정규 시즌 8차전)",
+      "summary_ko": "더 베이 골프 클럽이 로스앤젤레스 골프 클럽을 11-5로 제압하며 시즌 첫 승을 신고했습니다.",
+      "summary_en": "The Bay Golf Club beat Los Angeles Golf Club 11-5. It was The Bay's first win of the season.",
+      "source_name": "TGL Official",
+      "source_url": "https://tglgolf.com/match/2026/108",
+      "published_at": "2026-02-10T09:00:00+09:00",
+      "collected_at": "2026-11-30T20:55:00+09:00",
+      "match_ref": null,
+      "match": {
+        "home": "Los Angeles Golf Club",
+        "away": "The Bay Golf Club",
+        "score_home": 5,
+        "score_away": 11,
+        "winner": "The Bay Golf Club",
+        "status": "final",
+        "official_url": "https://tglgolf.com/match/2026/108",
+        "venue": "SoFi Center",
+        "date_local": "2026-02-09 07:00 PM EST",
+        "match_points": "The Bay Golf Club 2점",
+        "stage": "정규 시즌 8차전"
+      }
+    },
+    {
+      "id": "art-2bd29517d36e",
+      "type": "article",
+      "league": "TGL",
+      "season": "2026",
+      "title": "Match Preview: The Bay Golf Club vs. Los Angeles Golf Club",
+      "summary_ko": "정규 시즌 반환점을 돌아 후반기 순위 도약을 노리는 더 베이 골프 클럽과 로스앤젤레스 골프 클럽의 맞대결을 분석했습니다.",
+      "summary_en": "The regular season has passed the halfway mark. Both The Bay and Los Angeles want to move up in the standings.",
+      "vocab": [
+        {
+          "word": "halfway",
+          "meaning_ko": "절반의, 반환점의"
+        },
+        {
+          "word": "mark",
+          "meaning_ko": "지점, 기준점"
+        },
+        {
+          "word": "standings",
+          "meaning_ko": "순위표"
+        }
+      ],
+      "source_name": "TGL.com",
+      "source_url": "https://tglgolf.com/articles/2026/02/match-preview/match-preview-the-bay-golf-club-vs-los-angeles-golf-club",
+      "published_at": "2026-02-07T01:45:00+09:00",
+      "collected_at": "2026-11-30T20:55:00+09:00",
+      "match_ref": "match-tgl-2026-02-09-bay-vs-la"
+    },
+    {
+      "id": "yt-uTerU8ANeNI",
+      "type": "video",
+      "league": "TGL",
+      "season": "2026",
+      "title": "Jupiter Links GC | Match No. 7 | Shot Recap",
+      "summary_ko": "7차전 승리를 거둔 주피터 링크스 GC의 주요 샷 리캡 영상입니다.",
+      "summary_en": "Watch the best shots from Jupiter Links GC in their Match 7 victory.",
+      "source_name": "TGL",
+      "source_url": "https://www.youtube.com/watch?v=uTerU8ANeNI",
+      "published_at": "2026-02-04T02:01:23+09:00",
+      "collected_at": "2026-11-30T20:55:00+09:00",
+      "match_ref": "match-tgl-2026-02-02-atl-vs-jup",
+      "video_id": "uTerU8ANeNI"
+    },
+    {
+      "id": "yt-bsuMjDBNLeM",
+      "type": "video",
+      "league": "TGL",
+      "season": "2026",
+      "title": "Match No. 7 Highlights | Atlanta Drive GC vs. Jupiter Links GC",
+      "summary_ko": "주피터 링크스 GC가 애틀랜타 드라이브 GC를 8-6으로 꺾은 7차전 공식 하이라이트입니다.",
+      "summary_en": "Watch the official highlights from Match 7. Jupiter Links GC beat Atlanta Drive GC 8-6.",
+      "source_name": "TGL",
+      "source_url": "https://www.youtube.com/watch?v=bsuMjDBNLeM",
+      "published_at": "2026-02-03T09:59:43+09:00",
+      "collected_at": "2026-11-30T20:55:00+09:00",
+      "match_ref": "match-tgl-2026-02-02-atl-vs-jup",
+      "video_id": "bsuMjDBNLeM"
+    },
+    {
+      "id": "match-tgl-2026-02-02-atl-vs-jup",
+      "type": "match",
+      "league": "TGL",
+      "season": "2026",
+      "title": "Atlanta Drive GC 6 - 8 Jupiter Links GC (정규 시즌 7차전)",
+      "summary_ko": "주피터 링크스 GC가 무패 행진 중이던 애틀랜타 드라이브 GC를 8-6으로 꺾는 이변을 일으켰습니다.",
+      "summary_en": "Jupiter Links GC surprised unbeaten Atlanta Drive GC with an 8-6 win. It was Atlanta's first loss of the season.",
+      "source_name": "TGL Official",
+      "source_url": "https://tglgolf.com/match/2026/107",
+      "published_at": "2026-02-03T07:00:00+09:00",
+      "collected_at": "2026-11-30T20:55:00+09:00",
+      "match_ref": null,
+      "match": {
+        "home": "Jupiter Links GC",
+        "away": "Atlanta Drive GC",
+        "score_home": 8,
+        "score_away": 6,
+        "winner": "Jupiter Links GC",
+        "status": "final",
+        "official_url": "https://tglgolf.com/match/2026/107",
+        "venue": "SoFi Center",
+        "date_local": "2026-02-02 05:00 PM EST",
+        "match_points": "Jupiter Links GC 2점",
+        "stage": "정규 시즌 7차전"
+      }
+    }
+  ]
+}

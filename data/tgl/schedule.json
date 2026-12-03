@@ -1,0 +1,337 @@
+{
+  "updated_at": "2026-11-30T20:55:00+09:00",
+  "upcoming": [
+    {
+      "league": "WTGL",
+      "match_id": "205",
+      "home": "Motor City Golf Club",
+      "away": "New York Golf Club",
+      "start_iso": "2026-12-02T10:00:00+09:00",
+      "date_kst": "12월 2일(수) 10:00 KST",
+      "date_local": "2026-12-01 08:00 PM EST",
+      "broadcast": "ION",
+      "official_url": "https://wtglgolf.com/schedule"
+    },
+    {
+      "league": "WTGL",
+      "match_id": "206",
+      "home": "Los Angeles Golf Club",
+      "away": "Atlanta Drive GC",
+      "start_iso": "2026-12-07T10:30:00+09:00",
+      "date_kst": "12월 7일(월) 10:30 KST",
+      "date_local": "2026-12-06 08:30 PM EST",
+      "broadcast": "ESPN2 / ESPN App",
+      "official_url": "https://wtglgolf.com/schedule"
+    },
+    {
+      "league": "WTGL",
+      "match_id": "207",
+      "home": "Atlanta Drive GC",
+      "away": "New York Golf Club",
+      "start_iso": "2026-12-09T10:00:00+09:00",
+      "date_kst": "12월 9일(수) 10:00 KST",
+      "date_local": "2026-12-08 08:00 PM EST",
+      "broadcast": "ION",
+      "official_url": "https://wtglgolf.com/schedule"
+    },
+    {
+      "league": "WTGL",
+      "match_id": "208",
+      "home": "Boston Common Golf",
+      "away": "Los Angeles Golf Club",
+      "start_iso": "2026-12-16T10:00:00+09:00",
+      "date_kst": "12월 16일(수) 10:00 KST",
+      "date_local": "2026-12-15 08:00 PM EST",
+      "broadcast": "ION",
+      "official_url": "https://wtglgolf.com/schedule"
+    },
+    {
+      "league": "TGL",
+      "match_id": "265",
+      "home": "Motor City Golf Club",
+      "away": "Boston Common Golf",
+      "start_iso": "2026-12-28T03:00:00+09:00",
+      "date_kst": "12월 28일(월) 03:00 KST",
+      "date_local": "2026-12-27 01:00 PM EST",
+      "broadcast": "ESPN / ESPN App",
+      "official_url": "https://tglgolf.com/schedule"
+    },
+    {
+      "league": "TGL",
+      "match_id": "266",
+      "home": "Los Angeles Golf Club",
+      "away": "Jupiter Links GC",
+      "start_iso": "2026-12-28T05:00:00+09:00",
+      "date_kst": "12월 28일(월) 05:00 KST",
+      "date_local": "2026-12-27 03:00 PM EST",
+      "broadcast": "ABC / ESPN App",
+      "official_url": "https://tglgolf.com/schedule"
+    },
+    {
+      "league": "TGL",
+      "match_id": "267",
+      "home": "New York Golf Club",
+      "away": "The Bay Golf Club",
+      "start_iso": "2027-01-04T03:00:00+09:00",
+      "date_kst": "1월 4일(월) 03:00 KST",
+      "date_local": "2027-01-03 01:00 PM EST",
+      "broadcast": "ESPN / ESPN App",
+      "official_url": "https://tglgolf.com/schedule"
+    },
+    {
+      "league": "TGL",
+      "match_id": "268",
+      "home": "The Bay Golf Club",
+      "away": "Atlanta Drive GC",
+      "start_iso": "2027-01-06T11:00:00+09:00",
+      "date_kst": "1월 6일(수) 11:00 KST",
+      "date_local": "2027-01-05 09:00 PM EST",
+      "broadcast": "ESPN2 / ESPN App",
+      "official_url": "https://tglgolf.com/schedule"
+    },
+    {
+      "league": "TGL",
+      "match_id": "269",
+      "home": "Atlanta Drive GC",
+      "away": "New York Golf Club",
+      "start_iso": "2027-01-10T02:00:00+09:00",
+      "date_kst": "1월 10일(일) 02:00 KST",
+      "date_local": "2027-01-09 12:00 PM EST",
+      "broadcast": "ABC / ESPN App",
+      "official_url": "https://tglgolf.com/schedule"
+    },
+    {
+      "league": "TGL",
+      "match_id": "270",
+      "home": "Jupiter Links GC",
+      "away": "Motor City Golf Club",
+      "start_iso": "2027-01-11T06:00:00+09:00",
+      "date_kst": "1월 11일(월) 06:00 KST",
+      "date_local": "2027-01-10 04:00 PM EST",
+      "broadcast": "ABC / ESPN App",
+      "official_url": "https://tglgolf.com/schedule"
+    },
+    {
+      "league": "TGL",
+      "match_id": "271",
+      "home": "Boston Common Golf",
+      "away": "Jupiter Links GC",
+      "start_iso": "2027-01-13T09:00:00+09:00",
+      "date_kst": "1월 13일(수) 09:00 KST",
+      "date_local": "2027-01-12 07:00 PM EST",
+      "broadcast": "ESPN / ESPN App",
+      "official_url": "https://tglgolf.com/schedule"
+    },
+    {
+      "league": "TGL",
+      "match_id": "273",
+      "home": "Motor City Golf Club",
+      "away": "The Bay Golf Club",
+      "start_iso": "2027-01-17T23:59:00+09:00",
+      "date_kst": "2027-01-17 (시간 미정)",
+      "date_local": "2027-01-17",
+      "broadcast": "ESPN / ESPN App",
+      "official_url": "https://tglgolf.com/schedule"
+    },
+    {
+      "league": "TGL",
+      "match_id": "272",
+      "home": "New York Golf Club",
+      "away": "Los Angeles Golf Club",
+      "start_iso": "2027-01-17T23:59:00+09:00",
+      "date_kst": "2027-01-17 (시간 미정)",
+      "date_local": "2027-01-17",
+      "broadcast": "ESPN / ESPN App",
+      "official_url": "https://tglgolf.com/schedule"
+    },
+    {
+      "league": "TGL",
+      "match_id": "274",
+      "home": "Boston Common Golf",
+      "away": "Atlanta Drive GC",
+      "start_iso": "2027-02-01T09:00:00+09:00",
+      "date_kst": "2월 1일(월) 09:00 KST",
+      "date_local": "2027-01-31 07:00 PM EST",
+      "broadcast": "ESPN2 / ESPN App",
+      "official_url": "https://tglgolf.com/schedule"
+    },
+    {
+      "league": "TGL",
+      "match_id": "275",
+      "home": "Jupiter Links GC",
+      "away": "New York Golf Club",
+      "start_iso": "2027-02-10T11:00:00+09:00",
+      "date_kst": "2월 10일(수) 11:00 KST",
+      "date_local": "2027-02-09 09:00 PM EST",
+      "broadcast": "ESPN2 / ESPN App",
+      "official_url": "https://tglgolf.com/schedule"
+    },
+    {
+      "league": "TGL",
+      "match_id": "276",
+      "home": "Los Angeles Golf Club",
+      "away": "Motor City Golf Club",
+      "start_iso": "2027-02-23T10:00:00+09:00",
+      "date_kst": "2월 23일(화) 10:00 KST",
+      "date_local": "2027-02-22 08:00 PM EST",
+      "broadcast": "ESPN2 / ESPN App",
+      "official_url": "https://tglgolf.com/schedule"
+    },
+    {
+      "league": "TGL",
+      "match_id": "277",
+      "home": "The Bay Golf Club",
+      "away": "Boston Common Golf",
+      "start_iso": "2027-02-24T07:00:00+09:00",
+      "date_kst": "2월 24일(수) 07:00 KST",
+      "date_local": "2027-02-23 05:00 PM EST",
+      "broadcast": "ESPN / ESPN App",
+      "official_url": "https://tglgolf.com/schedule"
+    },
+    {
+      "league": "TGL",
+      "match_id": "278",
+      "home": "Atlanta Drive GC",
+      "away": "Los Angeles Golf Club",
+      "start_iso": "2027-02-24T09:00:00+09:00",
+      "date_kst": "2월 24일(수) 09:00 KST",
+      "date_local": "2027-02-23 07:00 PM EST",
+      "broadcast": "ESPN / ESPN App",
+      "official_url": "https://tglgolf.com/schedule"
+    }
+  ],
+  "teams": [
+    {
+      "league": "WTGL",
+      "name": "Atlanta Drive GC",
+      "players": [
+        "Nataliya Guseva",
+        "Charley Hull",
+        "Andrea Lee",
+        "Minjee Lee",
+        "Yuka Saso"
+      ]
+    },
+    {
+      "league": "WTGL",
+      "name": "Boston Common Golf",
+      "players": [
+        "Céline Boutier",
+        "Chizzy Iwai",
+        "Megan Khang",
+        "Lottie Woad",
+        "Ina Yoon"
+      ]
+    },
+    {
+      "league": "WTGL",
+      "name": "Los Angeles Golf Club",
+      "players": [
+        "Aki Iwai",
+        "Alison Lee",
+        "Gaby López",
+        "Kiara Romero",
+        "Michelle Wie West"
+      ]
+    },
+    {
+      "league": "WTGL",
+      "name": "Motor City Golf Club",
+      "players": [
+        "Brooke M. Henderson",
+        "Jeeno Thitikul",
+        "Lexi Thompson",
+        "Albane Valenzuela",
+        "Ronni Yin"
+      ]
+    },
+    {
+      "league": "WTGL",
+      "name": "New York Golf Club",
+      "players": [
+        "Linn Grant",
+        "Danielle Kang",
+        "Lydia Ko",
+        "Yana Wilson",
+        "Rose Zhang"
+      ]
+    },
+    {
+      "league": "TGL",
+      "name": "Atlanta Drive GC",
+      "players": [
+        "Billy Horschel",
+        "Justin Thomas",
+        "Patrick Cantlay",
+        "Michael Brennan",
+        "Chris Gotterup"
+      ]
+    },
+    {
+      "league": "TGL",
+      "name": "Boston Common Golf",
+      "players": [
+        "Rory McIlroy",
+        "Hideki Matsuyama",
+        "Keegan Bradley",
+        "Shane Lowry",
+        "Michael Thorbjornsen"
+      ]
+    },
+    {
+      "league": "TGL",
+      "name": "Jupiter Links Golf Club",
+      "players": [
+        "Tiger Woods",
+        "Max Homa",
+        "Tom Kim",
+        "Keith Mitchell",
+        "Akshay Bhatia"
+      ]
+    },
+    {
+      "league": "TGL",
+      "name": "Los Angeles Golf Club",
+      "players": [
+        "Collin Morikawa",
+        "Sahith Theegala",
+        "Justin Rose",
+        "Tommy Fleetwood",
+        "Ben James"
+      ]
+    },
+    {
+      "league": "TGL",
+      "name": "Motor City Golf Club",
+      "players": [
+        "Brooks Koepka",
+        "Jackson Koivun",
+        "Si Woo Kim",
+        "Bud Cauley",
+        "Jake Knapp"
+      ]
+    },
+    {
+      "league": "TGL",
+      "name": "New York Golf Club",
+      "players": [
+        "Matt Fitzpatrick",
+        "Rickie Fowler",
+        "Cameron Young",
+        "Alex Fitzpatrick",
+        "Ben Griffin"
+      ]
+    },
+    {
+      "league": "TGL",
+      "name": "The Bay Golf Club",
+      "players": [
+        "Ludvig Åberg",
+        "Wyndham Clark",
+        "Min Woo Lee",
+        "Blades Brown",
+        "Ryan Fox"
+      ]
+    }
+  ]
+}

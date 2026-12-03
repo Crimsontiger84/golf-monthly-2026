@@ -1,0 +1,90 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://crimsontiger84.github.io/tgl-highlights/schema/status.schema.json",
+  "title": "TGL/WTGL Daily Status",
+  "type": "object",
+  "required": ["updated_at", "run_ok", "leagues", "today_item_ids", "screenshots"],
+  "additionalProperties": false,
+  "properties": {
+    "updated_at": {
+      "type": "string",
+      "format": "date-time",
+      "pattern": "^\\d{4}-\\d{2}-\\d{2}T\\d{2}:\\d{2}:\\d{2}(\\.\\d+)?(Z|[+-]\\d{2}:\\d{2})$"
+    },
+    "run_ok": {
+      "type": "boolean"
+    },
+    "last_ok_at": {
+      "type": ["string", "null"],
+      "pattern": "^\\d{4}-\\d{2}-\\d{2}T\\d{2}:\\d{2}:\\d{2}(\\.\\d+)?(Z|[+-]\\d{2}:\\d{2})$"
+    },
+    "leagues": {
+      "type": "object",
+      "required": ["TGL", "WTGL"],
+      "additionalProperties": false,
+      "properties": {
+        "TGL": { "$ref": "#/$defs/leagueStatus" },
+        "WTGL": { "$ref": "#/$defs/leagueStatus" }
+      }
+    },
+    "today_item_ids": {
+      "type": "array",
+      "items": { "type": "string", "minLength": 1 },
+      "uniqueItems": true
+    },
+    "screenshots": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["league", "page", "path", "source_url", "captured_at", "notes"],
+        "additionalProperties": false,
+        "properties": {
+          "league": { "type": "string", "enum": ["TGL", "WTGL"] },
+          "page": { "type": "string", "minLength": 1 },
+          "path": { "type": "string", "pattern": "^assets/tgl/screenshots/\\d{4}-\\d{2}-\\d{2}/[a-z0-9-]+\\.webp$" },
+          "source_url": { "type": "string", "format": "uri", "pattern": "^https?://" },
+          "captured_at": {
+            "type": "string",
+            "format": "date-time",
+            "pattern": "^\\d{4}-\\d{2}-\\d{2}T\\d{2}:\\d{2}:\\d{2}(\\.\\d+)?(Z|[+-]\\d{2}:\\d{2})$"
+          },
+          "notes": { "type": ["string", "null"] },
+          "archived": { "type": "boolean" }
+        }
+      }
+    }
+  },
+  "$defs": {
+    "leagueStatus": {
+      "type": "object",
+      "required": ["state", "message_ko", "message_en", "next_match"],
+      "additionalProperties": false,
+      "properties": {
+        "state": {
+          "type": "string",
+          "enum": ["match_day", "no_match", "off_season"]
+        },
+        "message_ko": {
+          "type": "string",
+          "minLength": 1
+        },
+        "message_en": {
+          "type": "string",
+          "minLength": 1
+        },
+        "next_match": {
+          "type": ["object", "null"],
+          "required": ["date_kst", "home", "away", "official_url"],
+          "additionalProperties": false,
+          "properties": {
+            "date_kst": { "type": "string", "minLength": 1 },
+            "date_local": { "type": ["string", "null"] },
+            "home": { "type": "string", "minLength": 1 },
+            "away": { "type": "string", "minLength": 1 },
+            "official_url": { "type": "string", "format": "uri", "pattern": "^https?://" }
+          }
+        }
+      }
+    }
+  }
+}
