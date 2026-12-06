@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" width="1600" height="900">
+  <defs>
+    <linearGradient id="duskSky" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#F7F3EA"/>
+      <stop offset="55%" stop-color="#EFE3CF"/>
+      <stop offset="100%" stop-color="#E4CBA8"/>
+    </linearGradient>
+    <linearGradient id="seaGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#4A6B67"/>
+      <stop offset="100%" stop-color="#294842"/>
+    </linearGradient>
+    <linearGradient id="fairwayR" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#2D5A43"/>
+      <stop offset="100%" stop-color="#163829"/>
+    </linearGradient>
+  </defs>
+  <rect width="1600" height="900" fill="url(#duskSky)"/>
+  <!-- Warm dusk sun -->
+  <circle cx="490" cy="370" r="105" fill="#C96A3B" opacity="0.82"/>
+  <!-- Left calm coastal sea horizon (Songdo links) -->
+  <rect x="0" y="420" width="1600" height="220" fill="url(#seaGrad)"/>
+  <g stroke="#F7F3EA" stroke-opacity="0.35" stroke-width="3" stroke-linecap="round">
+    <line x1="360" y1="455" x2="610" y2="455"/>
+    <line x1="405" y1="480" x2="575" y2="480"/>
+    <line x1="435" y1="505" x2="545" y2="505"/>
+  </g>
+  <!-- Right inland autumn mountain ridge (Gumi hills) cleanly overlapping sea -->
+  <path d="M560,465 Q820,295 1120,385 T1600,320 L1600,900 L560,900 Z" fill="#D4C3A3"/>
+  <path d="M650,535 Q960,365 1290,445 T1600,415 L1600,900 L650,900 Z" fill="#3B624C"/>
+  <!-- Coastal dunes & links grass left -->
+  <path d="M0,545 C220,500 440,540 720,605 L720,900 L0,900 Z" fill="#E5D8C0"/>
+  <path d="M0,615 C250,555 520,585 840,655 L840,900 L0,900 Z" fill="#234C39"/>
+  <!-- Inland sweeping fairway & green right -->
+  <path d="M360,900 C590,715 920,575 1600,545 L1600,900 Z" fill="url(#fairwayR)"/>
+  <path d="M560,900 C770,745 1040,645 1600,620 L1600,900 Z" fill="#3D6E52" opacity="0.72"/>
+  <!-- Bunker contour -->
+  <path d="M740,745 C830,700 980,705 1055,750 C1000,795 820,798 740,745 Z" fill="#E5D8C0"/>
+  <!-- Playoff twin arcs meeting at the pin -->
+  <path d="M310,775 Q740,420 1235,648" fill="none" stroke="#F7F3EA" stroke-width="3.5" stroke-dasharray="9 11" opacity="0.85"/>
+  <path d="M420,820 Q820,505 1235,648" fill="none" stroke="#C96A3B" stroke-width="3.5" stroke-dasharray="9 11" opacity="0.9"/>
+  <!-- Flagstick -->
+  <ellipse cx="1235" cy="650" rx="18" ry="6" fill="#0F261C"/>
+  <line x1="1235" y1="650" x2="1235" y2="390" stroke="#F7F3EA" stroke-width="5.5" stroke-linecap="round"/>
+  <polygon points="1238,394 1345,424 1238,454" fill="#C96A3B"/>
+  <!-- Breezy coastal fescue blades foreground left -->
+  <g fill="none" stroke="#E5D8C0" stroke-width="4" stroke-linecap="round" opacity="0.85">
+    <path d="M85,900 Q95,770 155,705"/>
+    <path d="M120,900 Q132,760 205,695"/>
+    <path d="M165,900 Q170,785 230,725"/>
+    <path d="M210,900 Q222,800 280,748"/>
+  </g>
+  <rect x="28" y="28" width="1544" height="844" fill="none" stroke="#1B4332" stroke-opacity="0.14" stroke-width="2"/>
+</svg>

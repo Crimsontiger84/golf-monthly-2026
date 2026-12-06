@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" width="1600" height="900">
+  <defs>
+    <linearGradient id="bgN" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#F7F3EA"/>
+      <stop offset="100%" stop-color="#EFE6D5"/>
+    </linearGradient>
+  </defs>
+  <rect width="1600" height="900" fill="url(#bgN)"/>
+  <!-- Bauhaus architectural color blocks (ZERO numbers or text) -->
+  <rect x="0" y="0" width="460" height="900" fill="#1B4332"/>
+  <rect x="460" y="560" width="1140" height="340" fill="#E5D8C0"/>
+  <circle cx="460" cy="450" r="245" fill="#B85D3B" opacity="0.9"/>
+  <circle cx="460" cy="450" r="165" fill="#F7F3EA"/>
+  <!-- Blank minimalist scorecard grid (strictly empty lines, zero digits/letters) -->
+  <g transform="translate(650,140)">
+    <rect x="0" y="0" width="540" height="350" rx="10" fill="#F7F3EA" stroke="#1B4332" stroke-width="4"/>
+    <rect x="0" y="0" width="540" height="58" rx="8" fill="#1B4332"/>
+    <g stroke="#1B4332" stroke-opacity="0.28" stroke-width="2">
+      <line x1="0" y1="116" x2="540" y2="116"/>
+      <line x1="0" y1="174" x2="540" y2="174"/>
+      <line x1="0" y1="232" x2="540" y2="232"/>
+      <line x1="0" y1="290" x2="540" y2="290"/>
+      <line x1="120" y1="58" x2="120" y2="350"/>
+      <line x1="204" y1="58" x2="204" y2="350"/>
+      <line x1="288" y1="58" x2="288" y2="350"/>
+      <line x1="372" y1="58" x2="372" y2="350"/>
+      <line x1="456" y1="58" x2="456" y2="350"/>
+    </g>
+    <!-- Pure geometric dot markers (no numbers) -->
+    <circle cx="162" cy="145" r="11" fill="#B85D3B"/>
+    <circle cx="246" cy="203" r="11" fill="#1B4332"/>
+    <circle cx="330" cy="145" r="11" fill="#1B4332"/>
+    <circle cx="414" cy="261" r="11" fill="#B85D3B"/>
+    <circle cx="498" cy="203" r="11" fill="#1B4332"/>
+  </g>
+  <!-- Abstract bar-graph pillars in deep green & burnt sienna -->
+  <g>
+    <rect x="650" y="650" width="76" height="170" rx="4" fill="#1B4332"/>
+    <rect x="756" y="600" width="76" height="220" rx="4" fill="#2D5A43"/>
+    <rect x="862" y="680" width="76" height="140" rx="4" fill="#B85D3B"/>
+    <rect x="968" y="545" width="76" height="275" rx="4" fill="#1B4332"/>
+    <rect x="1074" y="625" width="76" height="195" rx="4" fill="#2D5A43"/>
+  </g>
+  <!-- Putting trajectory arc + pin flag on right -->
+  <path d="M460,450 C780,760 1120,795 1375,695" fill="none" stroke="#1B4332" stroke-width="4" stroke-dasharray="10 12"/>
+  <ellipse cx="1375" cy="695" rx="26" ry="9" fill="#1B4332"/>
+  <line x1="1375" y1="695" x2="1375" y2="255" stroke="#1B4332" stroke-width="6" stroke-linecap="round"/>
+  <polygon points="1378,260 1500,300 1378,340" fill="#B85D3B"/>
+  <!-- Three crisp white golf balls -->
+  <g>
+    <circle cx="460" cy="450" r="46" fill="#F7F3EA" stroke="#1B4332" stroke-width="3"/>
+    <circle cx="445" cy="436" r="4" fill="#D5C8B2"/>
+    <circle cx="465" cy="432" r="4" fill="#D5C8B2"/>
+    <circle cx="455" cy="452" r="4" fill="#D5C8B2"/>
+    <circle cx="476" cy="450" r="4" fill="#D5C8B2"/>
+    <circle cx="442" cy="462" r="4" fill="#D5C8B2"/>
+    <circle cx="205" cy="710" r="34" fill="#F7F3EA"/>
+    <circle cx="295" cy="765" r="24" fill="#E5D8C0"/>
+  </g>
+  <rect x="28" y="28" width="1544" height="844" fill="none" stroke="#1B4332" stroke-opacity="0.16" stroke-width="2"/>
+</svg>

@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" width="1600" height="900">
+  <defs>
+    <linearGradient id="kSky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#F7F3EA"/>
+      <stop offset="100%" stop-color="#ECE0CA"/>
+    </linearGradient>
+    <linearGradient id="ribbon1" x1="0" y1="0" x2="1" y2="0.5">
+      <stop offset="0%" stop-color="#2D5A43"/>
+      <stop offset="100%" stop-color="#1B4332"/>
+    </linearGradient>
+    <linearGradient id="ribbon2" x1="0" y1="0" x2="1" y2="0.4">
+      <stop offset="0%" stop-color="#407155"/>
+      <stop offset="100%" stop-color="#234F3A"/>
+    </linearGradient>
+  </defs>
+  <rect width="1600" height="900" fill="url(#kSky)"/>
+  <!-- Glowing autumn horizon sun -->
+  <circle cx="800" cy="315" r="118" fill="#E5D8C0"/>
+  <circle cx="800" cy="315" r="78" fill="#B0413E" opacity="0.22"/>
+  <!-- Layered Korean mountain silhouettes -->
+  <path d="M0,445 Q220,295 470,385 T990,340 T1410,385 L1600,345 L1600,900 L0,900 Z" fill="#D5C5A7"/>
+  <path d="M0,505 Q310,375 640,455 T1220,415 T1600,465 L1600,900 L0,900 Z" fill="#5D7E67" opacity="0.72"/>
+  <!-- Three graceful overlapping fairway ribbons representing 3-week KLPGA swing -->
+  <path d="M0,575 C320,490 640,520 960,575 C1220,620 1440,585 1600,535 L1600,900 L0,900 Z" fill="url(#ribbon1)"/>
+  <path d="M0,670 C360,570 760,605 1120,675 C1350,720 1490,700 1600,665 L1600,900 L0,900 Z" fill="#E5D8C0"/>
+  <path d="M0,705 C380,610 770,645 1140,715 C1360,758 1495,738 1600,702 L1600,900 L0,900 Z" fill="url(#ribbon2)"/>
+  <path d="M0,805 C420,725 840,750 1240,805 C1420,830 1525,825 1600,805 L1600,900 L0,900 Z" fill="#143325"/>
+  <!-- Three delicate flagsticks spaced rhythmically across the 3 fairways -->
+  <g>
+    <ellipse cx="420" cy="542" rx="13" ry="4.5" fill="#0F261C"/>
+    <line x1="420" y1="542" x2="420" y2="395" stroke="#F7F3EA" stroke-width="4.5"/>
+    <polygon points="422,398 494,418 422,438" fill="#B0413E"/>
+  </g>
+  <g>
+    <ellipse cx="835" cy="642" rx="15" ry="5" fill="#0F261C"/>
+    <line x1="835" y1="642" x2="835" y2="455" stroke="#F7F3EA" stroke-width="5"/>
+    <polygon points="838,458 925,483 838,508" fill="#B0413E"/>
+  </g>
+  <g>
+    <ellipse cx="1225" cy="755" rx="18" ry="6" fill="#0F261C"/>
+    <line x1="1225" y1="755" x2="1225" y2="510" stroke="#F7F3EA" stroke-width="5.5"/>
+    <polygon points="1228,514 1338,545 1228,576" fill="#B0413E"/>
+  </g>
+  <!-- Subtle crimson autumn leaves drifting -->
+  <g fill="#B0413E" opacity="0.72">
+    <ellipse cx="265" cy="245" rx="14" ry="6" transform="rotate(-24 265 245)"/>
+    <ellipse cx="1075" cy="225" rx="12" ry="5" transform="rotate(18 1075 225)"/>
+    <ellipse cx="1365" cy="295" rx="15" ry="6" transform="rotate(-32 1365 295)"/>
+  </g>
+  <rect x="28" y="28" width="1544" height="844" fill="none" stroke="#1B4332" stroke-opacity="0.14" stroke-width="2"/>
+</svg>

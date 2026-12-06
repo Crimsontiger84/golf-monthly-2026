@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" width="1600" height="900">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#F7F3EA"/>
+      <stop offset="65%" stop-color="#F1E5CF"/>
+      <stop offset="100%" stop-color="#E7D4B3"/>
+    </linearGradient>
+    <linearGradient id="hillFar" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#C8B99B"/>
+      <stop offset="100%" stop-color="#B09F7F"/>
+    </linearGradient>
+    <linearGradient id="hillMid" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#2D5A43"/>
+      <stop offset="100%" stop-color="#1B4332"/>
+    </linearGradient>
+    <linearGradient id="greenGrad" x1="0" y1="0" x2="1" y2="0.4">
+      <stop offset="0%" stop-color="#3A6B4F"/>
+      <stop offset="55%" stop-color="#2B593F"/>
+      <stop offset="100%" stop-color="#1E4633"/>
+    </linearGradient>
+    <radialGradient id="sunGlow" cx="72%" cy="28%" r="32%">
+      <stop offset="0%" stop-color="#F6CE82" stop-opacity="0.7"/>
+      <stop offset="55%" stop-color="#E5B869" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#F7F3EA" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="1600" height="900" fill="url(#sky)"/>
+  <rect width="1600" height="900" fill="url(#sunGlow)"/>
+  <circle cx="1152" cy="245" r="88" fill="#E9B85B" opacity="0.88"/>
+  <!-- Ozark autumn rolling hills -->
+  <path d="M0,455 Q240,350 510,415 T1040,390 T1600,435 L1600,900 L0,900 Z" fill="url(#hillFar)" opacity="0.72"/>
+  <path d="M0,515 Q320,410 680,470 T1320,445 T1600,485 L1600,900 L0,900 Z" fill="#4E6F57" opacity="0.82"/>
+  <!-- Stylized autumn tree silhouettes along ridge -->
+  <g fill="#D4882A" opacity="0.88">
+    <ellipse cx="185" cy="452" rx="34" ry="52"/>
+    <ellipse cx="242" cy="462" rx="26" ry="42"/>
+    <ellipse cx="1415" cy="442" rx="36" ry="54"/>
+    <ellipse cx="1475" cy="458" rx="28" ry="40"/>
+  </g>
+  <g fill="#1B4332">
+    <ellipse cx="132" cy="462" rx="32" ry="56"/>
+    <ellipse cx="298" cy="468" rx="30" ry="48"/>
+    <ellipse cx="1352" cy="454" rx="32" ry="52"/>
+    <ellipse cx="1526" cy="468" rx="36" ry="56"/>
+  </g>
+  <!-- Sweeping fairway -->
+  <path d="M0,585 C290,520 620,535 940,565 C1240,595 1440,565 1600,530 L1600,900 L0,900 Z" fill="url(#hillMid)"/>
+  <!-- Sand bunker -->
+  <path d="M980,665 C1065,615 1285,610 1395,655 C1465,684 1430,742 1320,750 C1190,760 1020,730 980,665 Z" fill="#E5D8C0"/>
+  <path d="M1000,668 C1085,634 1275,630 1375,665 C1300,655 1110,652 1000,668 Z" fill="#CBB896"/>
+  <!-- Sculptural foreground putting green -->
+  <path d="M0,710 C220,640 590,625 910,685 C1120,725 1350,765 1600,745 L1600,900 L0,900 Z" fill="url(#greenGrad)"/>
+  <ellipse cx="620" cy="760" rx="520" ry="118" fill="#467A5B" opacity="0.65"/>
+  <!-- Curved putting line (wire-to-wire precision) -->
+  <path d="M235,815 Q510,725 896,728" fill="none" stroke="#F7F3EA" stroke-width="4" stroke-dasharray="10 12" stroke-linecap="round" opacity="0.88"/>
+  <!-- Cup and flagstick -->
+  <ellipse cx="905" cy="728" rx="22" ry="8" fill="#10291E"/>
+  <line x1="905" y1="728" x2="905" y2="415" stroke="#F7F3EA" stroke-width="6" stroke-linecap="round"/>
+  <path d="M908,420 L1022,452 Q975,470 908,484 Z" fill="#D4882A"/>
+  <!-- Crisp white golf ball rolling on green -->
+  <ellipse cx="242" cy="827" rx="26" ry="8" fill="#133123" opacity="0.45"/>
+  <circle cx="236" cy="806" r="22" fill="#F7F3EA"/>
+  <path d="M222,821 A22,22 0 0,0 256,800 A22,22 0 0,1 222,821 Z" fill="#D9D2C5"/>
+  <!-- Subtle editorial border frame -->
+  <rect x="28" y="28" width="1544" height="844" fill="none" stroke="#1B4332" stroke-opacity="0.14" stroke-width="2"/>
+</svg>

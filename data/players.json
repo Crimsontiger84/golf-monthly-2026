@@ -515,5 +515,97 @@
    "Ma Seo-young",
    "Seoyoung MA"
   ]
+ },
+ {
+  "id": "yerim-choi",
+  "name": {
+   "ko": "최예림",
+   "en": "Yerim Choi"
+  },
+  "country": "KOR",
+  "tours": [
+   "KLPGA"
+  ],
+  "aliases": [
+   "Choi Ye-rim",
+   "Yerim CHOI",
+   "Ye Rim Choi"
+  ]
+ },
+ {
+  "id": "bokyeom-park",
+  "name": {
+   "ko": "박보겸",
+   "en": "Bokyeom Park"
+  },
+  "country": "KOR",
+  "tours": [
+   "KLPGA"
+  ],
+  "aliases": [
+   "Park Bo-kyeom",
+   "Bokyeom PARK",
+   "Bo Kyeom Park"
+  ]
+ },
+ {
+  "id": "kosuke-sunagawa",
+  "name": {
+   "ko": "스나가와 고스케",
+   "en": "Kosuke Sunagawa"
+  },
+  "country": "JPN",
+  "tours": [
+   "KPGA"
+  ],
+  "aliases": [
+   "스나가와 코우스케",
+   "Kosuke SUNAGAWA"
+  ]
+ },
+ {
+  "id": "jacob-bridgeman",
+  "name": {
+   "ko": "제이콥 브리지먼",
+   "en": "Jacob Bridgeman"
+  },
+  "country": "USA",
+  "tours": [
+   "PGA"
+  ],
+  "aliases": [
+   "제이컵 브리지먼",
+   "Jacob Bridgeman"
+  ]
+ },
+ {
+  "id": "sanghun-shin",
+  "name": {
+   "ko": "신상훈",
+   "en": "Sanghun Shin"
+  },
+  "country": "KOR",
+  "tours": [
+   "KPGA"
+  ],
+  "aliases": [
+   "Shin Sang-hun",
+   "Sanghun SHIN"
+  ]
+ },
+ {
+  "id": "yuna-nishimura",
+  "name": {
+   "ko": "니시무라 유나",
+   "en": "Yuna Nishimura"
+  },
+  "country": "JPN",
+  "tours": [
+   "LPGA"
+  ],
+  "aliases": [
+   "유나 니시무라",
+   "Yuna Nishimura"
+  ]
  }
 ]

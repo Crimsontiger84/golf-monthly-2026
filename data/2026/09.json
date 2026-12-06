@@ -1,0 +1,432 @@
+{
+ "year": 2026,
+ "month": 9,
+ "status": "published",
+ "summary": {
+  "ko": "가을 시즌 개막과 첫 승의 드라마 — 박보겸 생애 첫 메이저 정상, 제이콥 브리지먼 61타 대역전, 니시무라 유나·최예림·스나가와 고스케 첫 승 행진",
+  "en": "Autumn breakthroughs — Bokyeom Park claims her first major title, Jacob Bridgeman fires a closing 61, and Yuna Nishimura, Yerim Choi, and Kosuke Sunagawa break through"
+ },
+ "cover": {
+  "event_id": "klpga-2026-kb-financial-golden-life-championship",
+  "story": {
+   "ko": "박보겸이 KLPGA 시즌 세 번째 메이저 대회 KB금융 골든라이프 챔피언십에서 5언더파 283타로 1타 차 우승을 거두며 생애 첫 메이저 타이틀을 품에 안았다. 같은 달 제이콥 브리지먼의 최종일 61타 대역전과 니시무라 유나·최예림의 첫 승까지 가을 투어를 수놓았다.",
+   "en": "Bokyeom Park captured her maiden major championship at the KB Financial Golden Life Championship by one stroke at 5-under 283. Across September's four tours, Jacob Bridgeman's closing 61 and maiden victories by Yuna Nishimura and Yerim Choi headlined the autumn swing."
+  }
+ },
+ "events": [
+  {
+   "id": "klpga-2026-ok-savings-bank-okman-open",
+   "tour": "KLPGA",
+   "name": {
+    "ko": "OK저축은행 읏맨 오픈",
+    "en": "OK Savings Bank OKMAN Open"
+   },
+   "start": "2026-09-04",
+   "end": "2026-09-06",
+   "venue": {
+    "ko": "포천아도니스 CC",
+    "en": "Pocheon Adonis CC"
+   },
+   "location": {
+    "ko": "대한민국 경기도 포천시",
+    "en": "Pocheon, Gyeonggi, South Korea"
+   },
+   "major": false,
+   "winner_id": "yerim-choi",
+   "score": "-10 (206)",
+   "purse": {
+    "amount": 1000000000,
+    "currency": "KRW"
+   },
+   "winner_prize": {
+    "amount": 180000000,
+    "currency": "KRW"
+   },
+   "sources": [
+    "https://klpga.co.kr/web/media/newsDetail?sn=131505",
+    "https://www.hani.co.kr/arti/sports/golf/1276475.html"
+   ],
+   "verified": true,
+   "notes": {
+    "ko": "9차례 준우승 끝에 정규투어 239번째 출전 대회에서 70-65-71타(54홀)를 기록, 임희정(-9, 207타)을 1타 차로 따돌리고 생애 첫 KLPGA 투어 우승 달성.",
+    "en": "After nine career runner-up finishes, claimed her maiden KLPGA Tour title in her 239th start with rounds of 70-65-71 (54 holes), edging Hee Jeong Lim (-9, 207) by one stroke."
+   },
+   "video": {
+    "youtube_id": "rHWP74Q9lkw",
+    "title": "[2026 KLPGA] 긴장의 끈을 놓칠 수 없었던 우승 경쟁 끝에 트로피를 들어 올릴 선수는? 👉40분 몰아보기 쌩쌩 하이라이트_OK저축은행 FR",
+    "channel": "SBS Golf",
+    "kind": "final_round",
+    "url": "https://www.youtube.com/watch?v=rHWP74Q9lkw"
+   }
+  },
+  {
+   "id": "klpga-2026-kb-financial-golden-life-championship",
+   "tour": "KLPGA",
+   "name": {
+    "ko": "KB금융 골든라이프 챔피언십",
+    "en": "KB Financial Golden Life Championship"
+   },
+   "start": "2026-09-10",
+   "end": "2026-09-13",
+   "venue": {
+    "ko": "블랙스톤 골프클럽 이천",
+    "en": "Blackstone Golf Club Icheon"
+   },
+   "location": {
+    "ko": "대한민국 경기도 이천시",
+    "en": "Icheon, Gyeonggi, South Korea"
+   },
+   "major": true,
+   "winner_id": "bokyeom-park",
+   "score": "-5 (283)",
+   "purse": {
+    "amount": 1500000000,
+    "currency": "KRW"
+   },
+   "winner_prize": {
+    "amount": 270000000,
+    "currency": "KRW"
+   },
+   "sources": [
+    "https://klpga.co.kr/web/media/newsDetail?sn=131565",
+    "https://www.hani.co.kr/arti/sports/golf/1277550.html"
+   ],
+   "verified": true,
+   "notes": {
+    "ko": "2026시즌부터 'KB금융 스타챔피언십'에서 명칭이 변경된 KLPGA 시즌 세 번째 메이저 대회. 공동 2위 박예지·방신실·유서연(-4, 284타)을 1타 차로 제치고 개인 통산 4승이자 생애 첫 메이저 우승 달성.",
+    "en": "Renamed from the KB Financial Star Championship for 2026 as the KLPGA's third major of the season. Closed with a 71 to edge co-runners-up Yeji Park, Shinsil Bang, and Seoyeon Yoo (-4, 284) by one shot for her fourth career win and first major."
+   },
+   "video": {
+    "youtube_id": "CRzKQ0kzQEM",
+    "title": "[2026 KLPGA] 새로운 트로피, 새로운 주인공을 향한 뜨거운 경쟁 👉 56분 몰아보기 쌩쌩 하이라이트_KB금융 골든라이프 챔피언십 FR",
+    "channel": "SBS Golf",
+    "kind": "final_round",
+    "url": "https://www.youtube.com/watch?v=CRzKQ0kzQEM"
+   }
+  },
+  {
+   "id": "kpga-2026-shinhan-donghae-open",
+   "tour": "KPGA",
+   "name": {
+    "ko": "제42회 신한동해오픈",
+    "en": "42nd Shinhan Donghae Open"
+   },
+   "start": "2026-09-10",
+   "end": "2026-09-13",
+   "venue": {
+    "ko": "잭 니클라우스 골프클럽 코리아 (어반·링크스 코스)",
+    "en": "Jack Nicklaus Golf Club Korea (Urban & Links Courses)"
+   },
+   "location": {
+    "ko": "대한민국 인천 송도",
+    "en": "Songdo, Incheon, South Korea"
+   },
+   "major": false,
+   "winner_id": "kosuke-sunagawa",
+   "score": "-16 (272)",
+   "purse": {
+    "amount": 1500000000,
+    "currency": "KRW"
+   },
+   "winner_prize": {
+    "amount": 270000000,
+    "currency": "KRW"
+   },
+   "sources": [
+    "https://www.kpga.co.kr/tours/game/game/?tourId=11&year=2026&gameId=202611000018M",
+    "http://shinhanopen.com/information/",
+    "https://www.thegolftimes.co.kr/news/articleView.html?idxno=81963"
+   ],
+   "verified": true,
+   "notes": {
+    "ko": "KPGA 투어·일본프로골프투어(JGTO) 공동 주관 대회. 일본의 스나가와 고스케가 최종합계 16언더파 272타로 문도엽·장유빈·이상희·오호리 유지로(공동 2위)를 따돌리고 우승.",
+    "en": "Co-sanctioned by the KPGA Tour and Japan Golf Tour Organization (JGTO). Japan's Kosuke Sunagawa won at 16-under 272 ahead of co-runners-up Doyeob Mun, Yubin Jang, Sanghee Lee, and Yujiro Ohori."
+   },
+   "video": {
+    "youtube_id": "OMRpkIZ9rD8",
+    "title": "[2026 KPGA] 최고의 선수들이 만들어낸 최고의 대회 그 마지막! 👉47분 몰아보기 쌩쌩 하이라이트_제42회 신한동해오픈 FR",
+    "channel": "SBS Golf",
+    "kind": "final_round",
+    "url": "https://www.youtube.com/watch?v=OMRpkIZ9rD8"
+   }
+  },
+  {
+   "id": "pga-2026-biltmore-championship-asheville",
+   "tour": "PGA",
+   "name": {
+    "ko": "빌트모어 챔피언십 애슈빌",
+    "en": "Biltmore Championship Asheville"
+   },
+   "start": "2026-09-17",
+   "end": "2026-09-20",
+   "venue": {
+    "ko": "더 클리프스 앳 월넛 코브",
+    "en": "The Cliffs at Walnut Cove"
+   },
+   "location": {
+    "ko": "미국 노스캐롤라이나주 애슈빌",
+    "en": "Asheville, NC, USA"
+   },
+   "major": false,
+   "winner_id": "jacob-bridgeman",
+   "score": "-26 (258)",
+   "purse": {
+    "amount": 5000000,
+    "currency": "USD"
+   },
+   "winner_prize": {
+    "amount": 900000,
+    "currency": "USD"
+   },
+   "sources": [
+    "https://www.pgatour.com/tournaments/2026/biltmore-championship-asheville/R2026557",
+    "https://www.firstcallgolf.com/release/2026-09-21/superstroke-congratulates-jacob-bridgeman-on-second-career-win-at-the-biltmore-championship-asheville",
+    "https://www.thescore.com/pga/events/2026-09"
+   ],
+   "verified": true,
+   "notes": {
+    "ko": "2026 PGA 투어 페덱스컵 가을 시리즈 신설 초대 대회. 최종 라운드 보기 프리 10언더파 61타(66-67-64-61)를 몰아쳐 5타 차 열세를 뒤집고 2위 벤저민 제임스(-24)를 2타 차로 제치며 시즌 2승 달성.",
+    "en": "Inaugural 2026 PGA TOUR FedExCup Fall event. Fired a bogey-free closing 10-under 61 (66-67-64-61) to erase a five-shot deficit and beat runner-up Benjamin James (-24) by two strokes for his second PGA TOUR win."
+   },
+   "video": {
+    "youtube_id": "SwVHCOFT7Wc",
+    "title": "PGA Tour Highlights | Final Round | Biltmore Championship | 2026",
+    "channel": "PGA Tour",
+    "kind": "final_round",
+    "url": "https://www.youtube.com/watch?v=SwVHCOFT7Wc"
+   }
+  },
+  {
+   "id": "kpga-2026-golfzon-open",
+   "tour": "KPGA",
+   "name": {
+    "ko": "골프존 오픈",
+    "en": "Golfzon Open"
+   },
+   "start": "2026-09-17",
+   "end": "2026-09-20",
+   "venue": {
+    "ko": "골프존카운티 선산 (OUT·IN 코스)",
+    "en": "Golfzon County Seonsan (OUT & IN Courses)"
+   },
+   "location": {
+    "ko": "대한민국 경상북도 구미시",
+    "en": "Gumi, North Gyeongsang, South Korea"
+   },
+   "major": false,
+   "winner_id": "sanghun-shin",
+   "score": "-16 (268)",
+   "purse": {
+    "amount": 1000000000,
+    "currency": "KRW"
+   },
+   "winner_prize": {
+    "amount": 200000000,
+    "currency": "KRW"
+   },
+   "sources": [
+    "https://www.kpga.co.kr/tours/game/game/?tourId=11&year=2026&gameId=202611000017M",
+    "https://mobile.newsis.com/view/NISX20260920_0003797237",
+    "http://www.hansbiz.co.kr/news/articleView.html?idxno=866919"
+   ],
+   "verified": true,
+   "notes": {
+    "ko": "파71 코스에서 정찬민과 최종합계 16언더파 268타 동타 후 18번 홀(파5) 2차 연장전 버디로 우승(연장). 군 전역 복귀 첫 승이자 KPGA 투어 통산 3승 달성.",
+    "en": "Finished tied at 16-under 268 on the par-71 layout with Chanmin Jung before birdieing the second playoff hole on the par-5 18th (playoff) for his first win since military service and third career KPGA Tour title."
+   },
+   "video": {
+    "youtube_id": "vBcEbXQVJOg",
+    "title": "[2026 KPGA] 마지막까지 손에 땀을 쥘 정도로 긴장감 꽉꽉 채웠던 경기!👉59분 몰아보기 쌩쌩 하이라이트_골프존 FR",
+    "channel": "SBS Golf",
+    "kind": "final_round",
+    "url": "https://www.youtube.com/watch?v=vBcEbXQVJOg"
+   }
+  },
+  {
+   "id": "klpga-2026-hana-financial-group-championship",
+   "tour": "KLPGA",
+   "name": {
+    "ko": "하나금융그룹 챔피언십",
+    "en": "Hana Financial Group Championship"
+   },
+   "start": "2026-09-17",
+   "end": "2026-09-20",
+   "venue": {
+    "ko": "더헤븐 컨트리클럽 (West·South 코스)",
+    "en": "The Heaven Country Club (West & South Courses)"
+   },
+   "location": {
+    "ko": "대한민국 경기도 안산시",
+    "en": "Ansan, Gyeonggi, South Korea"
+   },
+   "major": false,
+   "winner_id": "min-sun-kim-7",
+   "score": "-12 (276)",
+   "purse": {
+    "amount": 1500000000,
+    "currency": "KRW"
+   },
+   "winner_prize": {
+    "amount": 270000000,
+    "currency": "KRW"
+   },
+   "sources": [
+    "https://klpga.co.kr/web/tourInfo/tourInfo?gameCode=2026090002",
+    "https://www.newsprime.co.kr/news/article/?no=748491"
+   ],
+   "verified": true,
+   "notes": {
+    "ko": "1~4라운드 71-70-67-68타로 최종합계 12언더파 276타를 적어내며 2위 장은수를 4타 차로 따돌리고 2026시즌 2승·KLPGA 정규투어 통산 3승 달성.",
+    "en": "Posted rounds of 71-70-67-68 for 12-under 276 to defeat runner-up Eunsoo Jang by four strokes for her second win of 2026 and third career KLPGA Tour victory."
+   },
+   "video": {
+    "youtube_id": "DR5x7nhBYa4",
+    "title": "[2026 KLPGA] 가장 관대해진 코스! 그만큼 치열해진 우승 경쟁! 👉57분 몰아보기 쌩쌩 하이라이트_하나금융그룹 FR",
+    "channel": "SBS Golf",
+    "kind": "final_round",
+    "url": "https://www.youtube.com/watch?v=DR5x7nhBYa4"
+   }
+  },
+  {
+   "id": "lpga-2026-walmart-nw-arkansas-championship",
+   "tour": "LPGA",
+   "name": {
+    "ko": "월마트 NW 아칸소 챔피언십",
+    "en": "Walmart NW Arkansas Championship presented by P&G"
+   },
+   "start": "2026-09-25",
+   "end": "2026-09-27",
+   "venue": {
+    "ko": "피너클 컨트리클럽",
+    "en": "Pinnacle Country Club"
+   },
+   "location": {
+    "ko": "미국 아칸소주 로저스",
+    "en": "Rogers, AR, USA"
+   },
+   "major": false,
+   "winner_id": "yuna-nishimura",
+   "score": "-21 (192)",
+   "purse": {
+    "amount": 3000000,
+    "currency": "USD"
+   },
+   "winner_prize": {
+    "amount": 450000,
+    "currency": "USD"
+   },
+   "sources": [
+    "https://www.lpga.com/tournaments/walmartnwarkansaschampionshippresentedbypg/results",
+    "https://www.lpga.com/news/2026/yuna-nishimura-goes-wire-to-wire-to-win-the-walmart-nw-arkansas-championship",
+    "https://thegolfwire.com/yuna-nishimura-walmart-championship-elite-grips/"
+   ],
+   "verified": true,
+   "notes": {
+    "ko": "54홀 대회에서 63-63-66타로 와이어 투 와이어 우승을 완성하며 공동 2위 이와이 아키·차네티 완나센·전인지(-16)를 5타 차로 따돌리고 LPGA 투어 생애 첫 승 달성.",
+    "en": "Went wire-to-wire with rounds of 63-63-66 (54 holes) to beat co-runners-up Aki Iwai, Chanettee Wannasaen, and In Gee Chun (-16) by five strokes for her maiden LPGA Tour title."
+   },
+   "video": {
+    "youtube_id": "ANyYL5oS844",
+    "title": "Round 3 Highlights presented by SERVPRO | 2026 Walmart NW Arkansas Championship",
+    "channel": "LPGA",
+    "kind": "final_round",
+    "url": "https://www.youtube.com/watch?v=ANyYL5oS844"
+   }
+  }
+ ],
+ "issues": [
+  {
+   "id": "2026-09-issue-1",
+   "category": "media",
+   "tours": [
+    "LPGA"
+   ],
+   "title": {
+    "ko": "TMRW 스포츠·LPGA, 여자 실내 골프 리그 'WTGL' 미국 중계권 ESPN·ION 다년 계약",
+    "en": "TMRW Sports and LPGA Sign Multiyear U.S. Media Deals With ESPN and ION for WTGL"
+   },
+   "summary": {
+    "ko": "TMRW 스포츠와 LPGA가 9월 2일 신설 여자 실내 팀 골프 리그 'WTGL'의 미국 내 다년 중계권 계약을 ESPN 및 스크립스 스포츠(ION)와 체결했다고 발표했다. 11월 8일 플로리다 소파이 센터 개막 시즌을 앞두고, 기존 남자 TGL 중계사이자 여성 스포츠 최강 채널인 ESPN의 도달력에 미국 전역 무료 지상파·멀티플랫폼을 보유한 ION을 결합해 전국 단위 노출 기반을 확보했다. 여자 골프의 프라임타임 TV·디지털 확장 전략이 본격 궤도에 올랐다는 평가다.",
+    "en": "On September 2, TMRW Sports and the LPGA announced multiyear U.S. media rights agreements with ESPN and Scripps Sports/ION ahead of WTGL's inaugural season launching November 8 at Florida's SoFi Center. The deal pairs ESPN's flagship sports and women's-sports reach with ION's free over-the-air and multi-platform nationwide footprint. By combining cable sports leadership with broadcast accessibility, the league aims to build a national prime-time stage for women's team golf."
+   },
+   "date": "2026-09-02",
+   "sources": [
+    "https://www.lpga.com/news/2026/espn-and-ion-to-bring-wtgl-the-new-womens-team-golf-league-from-tmrw-sports-and-lpga-to-fans-across-the-us"
+   ]
+  },
+  {
+   "id": "2026-09-issue-2",
+   "category": "sponsorship",
+   "tours": [
+    "PGA"
+   ],
+   "title": {
+    "ko": "애브비, PGA 투어·2026 프레지던츠컵 공식 제약 스폰서 체결 및 '뇌 건강 버디' 캠페인 출범",
+    "en": "AbbVie Named Official Pharmaceutical Sponsor of PGA TOUR and 2026 Presidents Cup"
+   },
+   "summary": {
+    "ko": "글로벌 제약사 애브비(AbbVie)가 9월 15일 PGA 투어와 다년 마케팅 파트너십을 맺고 PGA 투어 및 2026 프레지던츠컵 공식 제약 스폰서로 합류했다. 애브비는 편두통·정신건강·파킨슨병 등 뇌 건강 질환 인식 제고를 위한 '버디 포 브레인 헬스(Birdies for Brain Health)' 캠페인을 출범해 6개 환자 옹호 단체를 지원한다. 캠페인은 2026 프레지던츠컵에서 첫선을 보인 뒤 2027년부터 PGA 투어 시그니처 대회와 페덱스컵 플레이오프 전역으로 확대된다.",
+    "en": "On September 15, global biopharmaceutical company AbbVie announced a multi-year partnership naming it Official Pharmaceutical Sponsor of the PGA TOUR and the 2026 Presidents Cup. Alongside the deal, AbbVie launched its 'Birdies for Brain Health' campaign turning player birdies into donations for six patient advocacy organizations covering migraine, mental health, and Parkinson's disease. After debuting at the 2026 Presidents Cup, the initiative will expand across PGA TOUR Signature Events and the FedExCup Playoffs in 2027."
+   },
+   "date": "2026-09-15",
+   "sources": [
+    "https://news.abbvie.com/2026-09-15-AbbVie-Named-Official-Pharmaceutical-Sponsor-of-the-PGA-TOUR-and-2026-Presidents-Cup,-Launches-Birdies-for-Brain-Health-Campaign",
+    "https://www.prnewswire.com/news-releases/abbvie-named-official-pharmaceutical-sponsor-of-the-pga-tour-and-2026-presidents-cup-launches-birdies-for-brain-health-campaign-302878405.html"
+   ]
+  },
+  {
+   "id": "2026-09-issue-3",
+   "category": "course_travel",
+   "tours": [
+    "KPGA"
+   ],
+   "title": {
+    "ko": "포스코그룹, 송도 잭니클라우스GC 매각 본격 착수… 국내 골프장 최고가 경신 관심",
+    "en": "POSCO Group Launches Sale Process for Songdo's Jack Nicklaus Golf Club Korea"
+   },
+   "summary": {
+    "ko": "포스코그룹이 비핵심 자산 구조개편의 일환으로 딜로이트안진을 매각자문사로 선정하고 인천 송도 잭니클라우스 골프클럽 코리아(18홀 회원제) 매각 절차에 본격 착수했다. 포스코와이드가 보유한 이 골프장은 2015년 아시아 최초 프레지던츠컵 개최지이자 2022년 거래 당시 국내 홀당 최고가를 기록한 명문 코스다. 투자설명서(IM)가 주요 인수 후보에 배포되면서 국내 프리미엄 골프장 M&A 시장의 최고가 경신 여부에 이목이 쏠렸다.",
+    "en": "POSCO Group appointed Deloitte Anjin as advisor and distributed investment memorandums to begin selling Jack Nicklaus Golf Club Korea, an 18-hole private course in Songdo held by affiliate POSCO Wide, as part of non-core asset restructuring. Home to Asia's first Presidents Cup in 2015, the club set South Korea's record per-hole golf course valuation when acquired in 2022. The launch of the sale process immediately drew market scrutiny over whether a trophy domestic course could set a new price benchmark."
+   },
+   "date": "2026-09-23",
+   "sources": [
+    "https://www.donga.com/news/Economy/article/all/20260923/134726481/1"
+   ]
+  },
+  {
+   "id": "2026-09-issue-4",
+   "category": "equipment",
+   "tours": [],
+   "title": {
+    "ko": "스릭슨, VR-티타늄 'RKT 페이스' 적용 신형 메탈우드 'ZXi RKT' 시리즈 공개",
+    "en": "Srixon Unveils All-New ZXi RKT Metalwood Family Featuring VR-Titanium RKT Face"
+   },
+   "summary": {
+    "ko": "스릭슨이 9월 자체 신소재 VR-티타늄 기반의 'RKT 페이스' 기술을 적용한 신형 메탈우드 'ZXi RKT' 시리즈(LS·기본·MAX 드라이버 및 페어웨이우드·하이브리드)를 공식 공개했다. 새 라인업은 미스샷 방향성을 보정하는 가변 롤 설계와 반발력을 높인 리바운드 프레임, AI 최적화 어쿠스티코어(ACOUSTICORE) 섀시를 결합해 볼 스피드와 타구음을 동시에 개선했다. 국내에서도 던롭스포츠코리아가 가을 필드 성수기를 겨냥해 ZXi 로켓(RKT) 드라이버를 출시하며 하반기 클럽 경쟁에 합류했다.",
+    "en": "Srixon unveiled its all-new ZXi RKT range of drivers (LS, standard, and MAX), fairway woods, and hybrids powered by proprietary VR-Titanium RKT Face technology. Engineered alongside Tour staff, the family combines Variable Roll Design, Rebound Frame energy transfer, and an AI-optimized ACOUSTICORE chassis for faster ball speeds, tighter dispersion, and refined acoustics. In South Korea, Dunlop Sports Korea rolled out the ZXi RKT driver to capture peak autumn golf demand."
+   },
+   "date": "2026-09-25",
+   "sources": [
+    "https://golfbusinessnews.com/news/new-products/srixon-introduces-zxi-rkt-woods/",
+    "https://www.golfjournal.co.kr/news/articleView.html?idxno=11057"
+   ]
+  },
+  {
+   "id": "2026-09-issue-5",
+   "category": "policy",
+   "tours": [],
+   "title": {
+    "ko": "한국골프장경영협회, 회원제 재산세 중과 우려 대응 및 우천 취소 표준약관 개선 건의",
+    "en": "Korea Golf Course Business Association Mobilizes Over Property Tax Hike Risk and Rainout Rules"
+   },
+   "summary": {
+    "ko": "한국골프장경영협회가 9월 한 달간 전국 8개 지역협의회 순회 회의를 마치고 회원제 골프장 재산세 중과세 및 소비자 분쟁 기준 개선 등 업계 현안 대응 방안을 9월 30일 발표했다. 시행령 개정으로 토지 공정시장가액비율이 70%에서 100%로 오를 경우 재산세 부담이 약 42.9% 급증할 수 있다는 우려에 법무법인 율촌과 반대 의견서 제출을 준비하기로 했다. 아울러 기상청 특보·강수량 등 객관적 지표를 우천 취소 면책 기준에 명문화할 것을 공정거래위원회에 건의하고 노무·안전 규제 점검을 강화했다.",
+    "en": "Following a month-long tour of all eight regional councils in September, the Korea Golf Course Business Association announced on September 30 a coordinated policy push addressing taxation, labor compliance, and consumer disputes. Warning that raising the fair-market-value ratio on private-course land from 70% to 100% could lift property tax burdens by roughly 42.9%, the group partnered with law firm Yulchon to prepare a formal objection. It also resolved to petition the Fair Trade Commission to codify objective weather-alert and rainfall criteria for rainout cancellations."
+   },
+   "date": "2026-09-30",
+   "sources": [
+    "https://www.chosun.com/sports/golf/2026/10/01/G42DCNJXMRSDGM3DMZSDKNZWMY/"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,911 @@
+{
+ "year": 2026,
+ "month": 9,
+ "articles": [
+  {
+   "id": "2026-09-editor",
+   "section": "editor",
+   "order": 1,
+   "title": {
+    "ko": "에디터 노트: 기다림이 트로피로 바뀐 9월의 그린",
+    "en": "Editor's Note: Breakthroughs and Bold Finishes Across September"
+   },
+   "dek": {
+    "ko": "4대 투어 7개 정규 대회가 펼쳐진 2026년 9월, 첫 메이저 정상과 생애 첫 승, 최종일 61타 대역전극이 가을 시즌의 문을 열었습니다.",
+    "en": "Across seven September events on four major tours, a maiden major crown, long-awaited first wins, and a closing 61 ignited the autumn swing."
+   },
+   "byline": {
+    "ko": "페어웨이 편집부 · AI 작성",
+    "en": "Fairway Editors · AI-written"
+   },
+   "date": "2026-09-27",
+   "read_min": 1,
+   "hero": {
+    "src": "assets/img/2026-09/2026-09-editor.png",
+    "alt": {
+     "ko": "초가을 햇살이 비추는 그린 위 깃대와 펼쳐진 월간 매거진을 담은 미니멀 에디토리얼 일러스트",
+     "en": "Minimal editorial illustration of an open magazine beside a sunlit early-autumn golf green and flagstick"
+    },
+    "credit": {
+     "ko": "AI 생성 일러스트",
+     "en": "AI-generated illustration"
+    }
+   },
+   "body": {
+    "ko": "초가을 바람이 페어웨이를 스치기 시작한 9월은 기다림 끝에 찾아온 돌파구의 달이었다. 이천과 포천, 송도와 구미, 애슈빌과 아칸소까지 4대 정규 투어 7개 무대에서 어느 때보다 극적인 서사가 쏟아졌다.\n\n표지 스토리에서는 KLPGA 시즌 세 번째 메이저 KB금융 골든라이프 챔피언십에서 생애 첫 메이저 트로피를 들어 올린 박보겸의 집념을 조명했다. 239번째 출전 만에 첫 승을 신고한 최예림, 최종일 보기 프리 61타로 5타 차를 뒤집은 제이콥 브리지먼, 아칸소에서 와이어 투 와이어 첫 승을 완성한 니시무라 유나, 그리고 한일 교류전과 2차 연장이 빛난 KPGA 9월 2연전까지 이달의 명승부를 한 권에 담았다.",
+    "en": "As early autumn winds swept across the fairways, September became a month of long-awaited breakthroughs. Across seven official tournaments spanning Icheon, Pocheon, Songdo, Gumi, Asheville, and Rogers, golf delivered drama on every continent.\n\nOur cover story chronicles Bokyeom Park's breakthrough major triumph at the KB Financial Golden Life Championship. Inside, we revisit Yerim Choi's maiden title in her 239th KLPGA start, Jacob Bridgeman's bogey-free closing 61 in Asheville, Yuna Nishimura's wire-to-wire first LPGA win in Arkansas, and KPGA's memorable two-week run in Songdo and Gumi."
+   },
+   "event_ids": [
+    "klpga-2026-kb-financial-golden-life-championship",
+    "pga-2026-biltmore-championship-asheville"
+   ],
+   "player_ids": [
+    "bokyeom-park",
+    "jacob-bridgeman",
+    "yuna-nishimura",
+    "yerim-choi"
+   ],
+   "charts": [],
+   "sources": [
+    {
+     "outlet": "KLPGA",
+     "title": "[KB금융 골든라이프 챔피언십 FR] 박보겸, 생애 첫 메이저 정상",
+     "date": "2026-09-13",
+     "url": "https://klpga.co.kr/web/media/newsDetail?sn=131565"
+    },
+    {
+     "outlet": "LPGA",
+     "title": "Yuna Nishimura Goes Wire-to-Wire to Win the Walmart NW Arkansas Championship",
+     "date": "2026-09-27",
+     "url": "https://www.lpga.com/news/2026/yuna-nishimura-goes-wire-to-wire-to-win-the-walmart-nw-arkansas-championship",
+     "image": "https://www.lpga.com/-/media/images/lpga/tournaments/walmart-nw-arkansas-championship/2026/rd3/nishimuray_2297446838_2000x1125.jpg"
+    }
+   ]
+  },
+  {
+   "id": "2026-09-cover",
+   "section": "cover",
+   "order": 2,
+   "tour": "KLPGA",
+   "title": {
+    "ko": "블랙스톤의 인내: 박보겸, 1타 차 승부 끝에 생애 첫 메이저 왕관을 쓰다",
+    "en": "Patience at Blackstone: Bokyeom Park Edges a Three-Way Chase for Her First Major Title"
+   },
+   "dek": {
+    "ko": "나흘 합계 5언더파 283타. 단 한 타가 갈라놓은 KLPGA 시즌 세 번째 메이저 KB금융 골든라이프 챔피언십에서 박보겸이 데뷔 5년 만에 첫 메이저 트로피와 통산 4승을 동시에 거머쥐었다.",
+    "en": "At 5-under 283 on one of Korea's toughest tests, Bokyeom Park held off three challengers by a single stroke to win the KB Financial Golden Life Championship—her fourth KLPGA title and maiden major."
+   },
+   "byline": {
+    "ko": "페어웨이 편집부 · AI 작성",
+    "en": "Fairway Editors · AI-written"
+   },
+   "date": "2026-09-27",
+   "read_min": 5,
+   "hero": {
+    "src": "assets/img/2026-09/2026-09-cover.png",
+    "alt": {
+     "ko": "깊은 숲과 바위 능선으로 둘러싸인 초가을 이천의 산악 골프 코스 그린과 황금빛 트로피 실루엣을 담은 미니멀 에디토리얼 일러스트",
+     "en": "Minimal editorial illustration of a golden trophy silhouette beside a forested mountain-course green in early-autumn Icheon"
+    },
+    "credit": {
+     "ko": "AI 생성 일러스트",
+     "en": "AI-generated illustration"
+    }
+   },
+   "body": {
+    "ko": "9월 13일 경기도 이천 블랙스톤 골프클럽 이천(파72·6,837야드)의 마지막 18번 홀. 우승을 눈앞에 둔 박보겸이 최종 퍼트를 마무리하고 두 팔을 들어 올렸을 때, 전광판 맨 윗줄에 새겨진 스코어는 5언더파 283타였다. 바로 아래 공동 2위 그룹과의 격차는 단 한 타. 2026시즌부터 'KB금융 스타챔피언십'에서 이름을 바꾼 KLPGA 시즌 세 번째 메이저 대회 'KB금융 골든라이프 챔피언십'(총상금 15억 원·우승 상금 2억 7,000만 원)의 새 트로피는 그렇게 가장 차분하게 버틴 선수의 품으로 돌아갔다.\n\n## 메이저 코스의 변별력, 70-69-73-71의 리듬으로 버티다\n\n블랙스톤 이천은 해마다 선수들에게 가장 까다로운 시험대로 악명이 높다. 좁은 페어웨이와 깊은 러프, 경사가 심한 빠른 그린이 결합해 무리한 공격을 곧장 대가로 되돌려 주기 때문이다. 박보겸의 나흘 스코어카드(70-69-73-71)는 이 코스를 어떻게 공략해야 하는지 보여주는 교과서 같은 기록이었다.\n\n1라운드 2언더파 70타로 무난하게 출발한 박보겸은 2라운드에서 3언더파 69타를 몰아치며 중간합계 5언더파로 선두권에 올라섰다. 고비는 3라운드였다. 1·2라운드보다 한층 딱딱하고 빨라진 그린 탓에 1오버파 73타로 한 타를 잃으며 중간합계 4언더파로 주춤했다. 그러나 무너지지 않았다. 타수를 크게 잃는 선수들이 속출한 무빙 데이를 최소 실점으로 넘긴 덕분에 최종 라운드 우승 경쟁의 발판을 고스란히 지켜냈다.\n\n## 1타 차 살얼음판, 마지막까지 흔들리지 않은 집중력\n\n최종 4라운드는 말 그대로 살얼음판이었다. 박보겸이 버디 3개와 보기 2개를 묶어 1언더파 71타로 먼저 리드를 지키며 전진하는 사이, 추격자들의 발걸음도 매서웠다. 장타자 방신실과 신예 박예지, 그리고 생애 첫 투어 우승을 노리던 유서연이 끝까지 선두권을 압박했다. 특히 유서연은 우승 경쟁 한복판에 섰으나 후반 14번과 16번 홀에서 뼈아픈 보기를 범하며 한 발 물러섰고, 결국 박예지·방신실·유서연 세 명이 나란히 4언더파 284타 공동 2위로 대회를 마쳤다. 서교림은 3언더파 285타 단독 5위에 자리했다.\n\n선두권 타수 차가 촘촘한 상황에서 박보겸 역시 경기 초반부터 긴장감을 피하기 어려웠다. 경기 후 그는 첫 홀부터 불안한 마음이 있었지만 다른 선수의 스코어에 흔들리기보다 자신이 하고 싶은 골프를 후회 없이 펼치는 데 집중했다고 돌아봤다. 극도의 압박감이 몰려든 최종 18번 홀까지 평정심을 놓지 않은 끝내기 운영이 결국 1타 차 우승이라는 값진 결실로 이어졌다.\n\n## 21개 대회의 침묵을 깬 변화, 그리고 데뷔 5년 만의 첫 메이저\n\n이번 우승이 유독 값진 이유는 박보겸이 2026시즌 내내 겪어온 기다림 때문이다. 그는 KB금융 골든라이프 챔피언십 이전까지 올 시즌 21개 대회에 출전해 톱10에 6차례 들었으나 좀처럼 우승 문턱을 넘지 못했다. 자칫 조바심이 커질 수 있는 시점이었지만, 박보겸은 멈춰 서는 대신 변화를 택했다. 흔들리던 아이언 샷을 가다듬고 코스 특성에 맞춰 클럽 구성을 손보는 등 과감한 조정을 이어간 끝에 시즌 마수걸이 우승을 가장 무거운 무대인 메이저 대회에서 신고했다.\n\n2021년 KLPGA 정규투어에 데뷔한 박보겸에게 이번 트로피는 개인 통산 4번째 우승이자 데뷔 5년 만에 처음 들어 올린 메이저 왕관이다. 대회 명칭이 새롭게 바뀐 첫해 초대 챔피언이라는 상징성까지 더해지며 그의 커리어는 한 단계 더 높은 궤도로 올라섰다.\n\n## 9월 KLPGA를 관통한 '인내'의 서사\n\n박보겸의 메이저 제패는 2026년 9월 KLPGA 투어 전체를 관통한 흐름과도 맞닿아 있다. 일주일 앞서 최예림이 9차례 준우승 끝에 239번째 출전 대회에서 생애 첫 승을 거뒀고, 일주일 뒤에는 김민선7이 하나금융그룹 챔피언십에서 4타 차 완승으로 시즌 다승 반열에 올랐다. 화려한 버디 쇼보다 코스 난도와 압박감을 끝까지 견뎌낸 선수들이 9월의 트로피를 나눠 가졌다.\n\n15억 원 규모 메이저 무대에서 5언더파 283타라는 숫자로 증명된 박보겸의 인내와 변화. 이천의 초가을 그린 위에서 완성된 첫 메이저 우승은 남은 2026시즌 후반기 판도에도 묵직한 울림을 남겼다.",
+    "en": "On September 13 at Blackstone Golf Club Icheon (par 72, 6,837 yards), Bokyeom Park tapped in on the 18th green and raised both arms to a scoreboard defined by razor-thin margins. Her four-round total of 5-under 283 stood just a single stroke ahead of three pursuers. In the first edition of the rebranded KB Financial Golden Life Championship—formerly the KB Financial Star Championship and the KLPGA's third major of 2026, carrying a KRW 1.5 billion purse and a KRW 270 million winner's check—patience proved decisive.\n\n## Mastering Blackstone Through 70-69-73-71\n\nBlackstone Icheon is widely feared as one of the KLPGA's most demanding examinations, where narrow fairways, penal rough, and fast, undulating greens punish impatience. Park's card across four days—70, 69, 73, and 71—read like a blueprint for major survival.\n\nAfter opening with a steady 2-under 70, she climbed into contention with a crisp 3-under 69 on Friday to reach 5-under par. Saturday brought the sternest test as greens firmed up and sped up; Park slipped to a 1-over 73, yet limiting the damage on moving day kept her squarely inside the title hunt at 4-under while rivals tumbled around her.\n\n## Holding Off a Three-Way Charge by One Stroke\n\nSunday unfolded on a knife's edge. Park mixed three birdies with two bogeys for a composed 1-under 71, refusing to blink as heavy hitters Shinsil Bang, rising challenger Yeji Park, and maiden-title seeker Seoyeon Yoo pressed relentlessly. Yoo threatened deep into the back nine before costly bogeys on the 14th and 16th holes dropped her back into a three-way tie for second at 4-under 284 alongside Bang and Yeji Park, while Kyorim Seo finished solo fifth at 3-under 285.\n\nPark later acknowledged feeling nerves from the very first tee given how tightly packed the leaderboard was. Rather than scoreboard-watching, she committed to playing her own golf without regret—a mindset that carried her calmly through the nerve-jangling 18th hole.\n\n## Breaking a 21-Start Drought With Bold Adjustments\n\nThe triumph rewarded a season of quiet perseverance. Entering the week with six top-10 finishes in 21 starts but no victory in 2026, Park refused to stand still. By refining her iron play and adjusting her club setup to fit course conditions, she turned a patient rebuild into her first victory of the season on the grandest stage.\n\nFor a player who debuted on the KLPGA Tour in 2021, the victory delivered her fourth career title and her very first major championship—cementing her place as the inaugural champion under the tournament's new Golden Life banner.\n\n## A September Defined by Grit\n\nPark's major breakthrough mirrored the broader spirit of KLPGA's September swing. One week earlier, Yerim Choi ended a nine-runner-up drought in her 239th start; one week later, Min Sun7 Kim powered to a four-shot triumph at the Hana Financial Group Championship. On Blackstone's punishing autumn greens, Bokyeom Park's 5-under 283 stood as the month's defining monument to composure and resilience."
+   },
+   "pull_quote": {
+    "ko": "다른 선수들은 크게 신경 쓰지 않으려 했고, 내가 하고 싶은 것을 후회 없이 하자는 것이 마음속 목표였다.",
+    "en": "I tried not to focus on the other players—my goal inside was simply to play the golf I wanted without regret.",
+    "by": {
+     "ko": "박보겸, 2026 KB금융 골든라이프 챔피언십 우승 직후",
+     "en": "Bokyeom Park, after winning the 2026 KB Financial Golden Life Championship"
+    }
+   },
+   "event_ids": [
+    "klpga-2026-kb-financial-golden-life-championship"
+   ],
+   "player_ids": [
+    "bokyeom-park"
+   ],
+   "charts": [
+    {
+     "type": "line",
+     "title": {
+      "ko": "2026 KB금융 골든라이프 챔피언십 박보겸 라운드별 누적 스코어 (파72 기준)",
+      "en": "Bokyeom Park Cumulative Score to Par by Round at 2026 KB Financial Golden Life Championship"
+     },
+     "unit": {
+      "ko": "언더파",
+      "en": "To Par"
+     },
+     "labels": [
+      "R1 (70)",
+      "R2 (69)",
+      "R3 (73)",
+      "R4 (71)"
+     ],
+     "series": [
+      {
+       "name": {
+        "ko": "누적 스코어",
+        "en": "Cumulative Score"
+       },
+       "values": [
+        -2,
+        -5,
+        -4,
+        -5
+       ]
+      }
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "outlet": "KLPGA",
+     "title": "[KB금융 골든라이프 챔피언십 FR] 박보겸, 생애 첫 메이저 정상",
+     "date": "2026-09-13",
+     "url": "https://klpga.co.kr/web/media/newsDetail?sn=131565"
+    },
+    {
+     "outlet": "한겨레",
+     "title": "박보겸, KB금융 골든라이프 챔피언십 우승…메이저 첫 정상",
+     "date": "2026-09-13",
+     "url": "https://www.hani.co.kr/arti/sports/golf/1277550.html",
+     "image": "https://flexible.img.hani.co.kr/flexible/normal/970/699/imgdb/original/2026/0913/20260913501681.webp"
+    },
+    {
+     "outlet": "뉴시스",
+     "title": "박보겸, 생애 첫 메이저대회 우승…\"심장이 귀에서 뛰는 줄 알았다\"",
+     "date": "2026-09-13",
+     "url": "https://mobile.newsis.com/view/NISX20260913_0003787405",
+     "image": "https://img1.newsis.com/2026/09/13/NISI20260913_0002237798_web.jpg"
+    }
+   ]
+  },
+  {
+   "id": "2026-09-tour-pga",
+   "section": "tour",
+   "order": 3,
+   "tour": "PGA",
+   "title": {
+    "ko": "PGA 9월: 제이콥 브리지먼의 61타 대역전, 신설 애슈빌 무대를 뒤흔들다",
+    "en": "PGA in September: Jacob Bridgeman's Closing 61 Ignites the Inaugural Biltmore Championship"
+   },
+   "dek": {
+    "ko": "페덱스컵 가을 시리즈 첫 주 신설 대회 빌트모어 챔피언십 애슈빌. 제이콥 브리지먼이 최종 라운드 보기 없는 10언더파 61타로 5타 차 열세를 뒤집으며 시즌 2승을 완성했다.",
+    "en": "Opening the 2026 FedExCup Fall at The Cliffs at Walnut Cove, Jacob Bridgeman fired a bogey-free 10-under 61 to overcome a five-shot deficit and win the inaugural Biltmore Championship Asheville."
+   },
+   "byline": {
+    "ko": "페어웨이 편집부 · AI 작성",
+    "en": "Fairway Editors · AI-written"
+   },
+   "date": "2026-09-27",
+   "read_min": 3,
+   "hero": {
+    "src": "assets/img/2026-09/2026-09-tour-pga.png",
+    "alt": {
+     "ko": "노스캐롤라이나 블루리지 산맥의 푸른 능선과 안개 낀 페어웨이, 황금빛 깃발을 그린 미니멀 에디토리얼 일러스트",
+     "en": "Minimal editorial illustration of misty Blue Ridge Mountain ridges framing a deep-green fairway and golden pin"
+    },
+    "credit": {
+     "ko": "AI 생성 일러스트",
+     "en": "AI-generated illustration"
+    }
+   },
+   "body": {
+    "ko": "2026년 9월 PGA 투어 정규 일정은 단 한 번의 무대였지만, 그 폭발력은 한 달을 통째로 채우고도 남았다. 9월 17일부터 20일까지 미국 노스캐롤라이나주 애슈빌 더 클리프스 앳 월넛 코브에서 처음 막을 올린 페덱스컵 가을 시리즈 신설 대회 '빌트모어 챔피언십 애슈빌'(총상금 500만 달러·우승 상금 90만 달러)에서 제이콥 브리지먼이 믿기 힘든 61타 대역전극을 연출했다.\n\n## 주말 17언더파 폭격, 5타 차를 지운 완벽한 일요일\n\n1·2라운드 66타와 67타로 차분하게 예열한 브리지먼의 샷은 주말 들어 완전히 불이 붙었다. 3라운드에서 64타를 몰아치며 추격권에 진입한 그는 최종 라운드 시작 시점에 선두에 5타 뒤져 있었다. 그러나 일요일 오후 월넛 코브의 그린은 온전히 브리지먼의 무대였다.\n\n브리지먼은 최종 라운드에서 보기 없이 버디 8개와 이글 1개를 쓸어 담으며 개인 최저타인 10언더파 61타를 작성했다. 주말 이틀 동안만 무려 17언더파(64-61)를 몰아친 끝에 최종합계 26언더파 258타를 완성했다. 특히 마지막 6개 홀 가운데 4개 홀에서 버디를 낚아채는 폭발적인 클러치 능력으로, 같은 날 똑같이 10언더파 61타로 맹추격한 벤저민 제임스(24언더파 2위)를 2타 차로 따돌렸고 리키 카스티요(23언더파)가 3위에 올랐다.\n\n## 퍼팅 이득 타수 +8.132, 데이터로 증명된 시즌 2승\n\n세부 지표는 이번 우승이 단순한 행운이 아니었음을 웅변한다. 브리지먼은 나흘 동안 전체 이득 타수(Strokes Gained: Total) 15.893타, 퍼팅 이득 타수(Strokes Gained: Putting) 8.132타, 버디 28개로 세 부문 모두 출전 선수 중 1위를 석권했다. 전반기 시그니처 대회 제네시스 인비테이셔널에서 생애 첫 PGA 투어 우승을 신고했던 사우스캐롤라이나 인먼 출신 신예는 고향 인근 노스캐롤라이나 팬들과 가족 앞에서 시즌 2승째를 거두며 투어 정상급 반열에 올라섰음을 입증했다.\n\n이 우승으로 우승 상금 90만 달러와 페덱스컵 가을 포인트 500점을 챙긴 브리지먼은 곧바로 다음 주 메디나 컨트리클럽에서 열린 프레지던츠컵 미국 대표팀(단장 추천 선수)에 합류했다. 9월의 유일한 PGA 투어 정규 대회는 신설 대회의 성공적인 안착과 함께 새로운 스타의 도약을 알린 완벽한 가을 개막전이었다.",
+    "en": "September featured just one official regular-season stop on the PGA TOUR calendar, yet it delivered enough fireworks to define the opening of the FedExCup Fall. At the inaugural Biltmore Championship Asheville (September 17–20 at The Cliffs at Walnut Cove in North Carolina, $5 million purse), Jacob Bridgeman authored a jaw-dropping 10-under 61 comeback to claim his second career PGA TOUR victory and the $900,000 first prize.\n\n## A 17-Under Weekend Surge Erases a Five-Shot Deficit\n\nAfter steady opening rounds of 66 and 67, the Inman, South Carolina native caught fire over the weekend. A Saturday 64 moved him within striking distance, though he still began Sunday five strokes off the pace. On a scoring day across the Blue Ridge foothills, Bridgeman was untouchable.\n\nCarding eight birdies and an eagle without a single bogey, Bridgeman posted a torrid 61—completing a 17-under weekend (64-61) to finish at 26-under 258. Crucially, he birdied four of his final six holes to fend off runner-up Benjamin James, who matched his Sunday 61 to finish two shots back at 24-under, while Ricky Castillo took third at 23-under.\n\n## Dominant Putting Metrics and Home-Region Glory\n\nThe underlying numbers underscored Bridgeman's command. He led the entire field in Strokes Gained: Total (+15.893), Strokes Gained: Putting (+8.132), and total birdies (28). Having earned his maiden PGA TOUR triumph earlier in 2026 at the signature Genesis Invitational, claiming title No. 2 just up the road from home in front of family and friends marked a genuine coming-of-age moment.\n\nBanking $900,000 and 500 FedExCup Fall points, Bridgeman headed straight to the following week's Presidents Cup as a U.S. captain's pick—giving the PGA TOUR's newest autumn stop an unforgettable debut."
+   },
+   "event_ids": [
+    "pga-2026-biltmore-championship-asheville"
+   ],
+   "player_ids": [
+    "jacob-bridgeman"
+   ],
+   "charts": [
+    {
+     "type": "bar",
+     "title": {
+      "ko": "2026 빌트모어 챔피언십 애슈빌 상위 3명 최종 스코어 비교",
+      "en": "2026 Biltmore Championship Asheville Top-3 Final Scores"
+     },
+     "unit": {
+      "ko": "언더파",
+      "en": "Under Par"
+     },
+     "labels": [
+      "제이콥 브리지먼 (1위)",
+      "벤저민 제임스 (2위)",
+      "리키 카스티요 (3위)"
+     ],
+     "series": [
+      {
+       "name": {
+        "ko": "최종 스코어",
+        "en": "Final Score"
+       },
+       "values": [
+        -26,
+        -24,
+        -23
+       ]
+      }
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "outlet": "PGA TOUR",
+     "title": "Biltmore Championship Asheville 2026 Leaderboard",
+     "date": "2026-09-20",
+     "url": "https://www.pgatour.com/tournaments/2026/biltmore-championship-asheville/R2026557"
+    },
+    {
+     "outlet": "Field Level Media",
+     "title": "Jacob Bridgeman fires 61 at Biltmore for second win of '26",
+     "date": "2026-09-20",
+     "url": "https://fieldlevelmedia.com/pga_tour/jacob-bridgeman-fires-61-at-biltmore-for-second-win-of-26/",
+     "image": "https://fieldlevelmedia.com/wp-content/uploads/2026/09/29672464-1024x683.jpg"
+    },
+    {
+     "outlet": "First Call Golf",
+     "title": "SuperStroke congratulates Jacob Bridgeman on second career win at the Biltmore Championship Asheville",
+     "date": "2026-09-21",
+     "url": "https://www.firstcallgolf.com/release/2026-09-21/superstroke-congratulates-jacob-bridgeman-on-second-career-win-at-the-biltmore-championship-asheville"
+    }
+   ]
+  },
+  {
+   "id": "2026-09-tour-lpga",
+   "section": "tour",
+   "order": 4,
+   "tour": "LPGA",
+   "title": {
+    "ko": "LPGA 9월: 니시무라 유나, 63-63-66 완승으로 아칸소에서 생애 첫 트로피를 들다",
+    "en": "LPGA in September: Yuna Nishimura Goes 63-63-66 Wire-to-Wire for Maiden Title in Arkansas"
+   },
+   "dek": {
+    "ko": "솔하임컵 휴식기 직후 열린 9월 유일한 LPGA 정규 대회 월마트 NW 아칸소 챔피언십. 일본의 니시무라 유나가 사흘 합계 21언더파 192타 5타 차 완승으로 데뷔 첫 우승을 거머쥐었다.",
+    "en": "In the lone official LPGA Tour stop of September, Japan's Yuna Nishimura posted 63-63-66 for 21-under 192 to capture the Walmart NW Arkansas Championship by five strokes for her first career victory."
+   },
+   "byline": {
+    "ko": "페어웨이 편집부 · AI 작성",
+    "en": "Fairway Editors · AI-written"
+   },
+   "date": "2026-09-27",
+   "read_min": 3,
+   "hero": {
+    "src": "assets/img/2026-09/2026-09-tour-lpga.svg",
+    "alt": {
+     "ko": "초가을 아칸소 구릉지 코스의 완만한 페어웨이와 세 개의 타수 곡선을 상징하는 미니멀 에디토리얼 일러스트",
+     "en": "Minimal editorial illustration of rolling early-autumn Arkansas fairways under warm golden skies"
+    },
+    "credit": {
+     "ko": "AI 생성 일러스트",
+     "en": "AI-generated illustration"
+    }
+   },
+   "body": {
+    "ko": "2026년 9월 LPGA 투어는 중순 네덜란드에서 치러진 팀 대항전 솔하임컵 휴식기를 거친 뒤, 9월 25일부터 27일까지 미국 아칸소주 로저스 피너클 컨트리클럽에서 열린 '월마트 NW 아칸소 챔피언십'(총상금 300만 달러·우승 상금 45만 달러)으로 정규 일정을 재개했다. 54홀 단기전 특유의 화끈한 버디 전쟁 속에서 끝까지 선두를 한 번도 내주지 않은 주인공은 일본의 니시무라 유나였다.\n\n## 이틀 연속 63타, 시작부터 승부를 갈라놓은 폭발력\n\n니시무라 유나의 샷 감각은 첫날부터 압도적이었다. 1라운드에서 8언더파 63타를 적어내며 선두로 치고 나간 그는 2라운드에서도 다시 한번 63타를 몰아치며 사흘 대회 이틀 만에 16언더파라는 놀라운 스코어를 쌓았다. 최종 라운드 출발 시점에 2위권과의 격차는 이미 5타. 그러나 5타 차 선두를 지키는 일은 생각보다 까다로운 심리전이었다.\n\n최종 3라운드에서 니시무라는 버디 5개와 보기 2개를 기록하는 와중에도 흔들리지 않았고, 파5 14번 홀에서 결정적인 이글을 낚아채며 추격자들의 추격 의지를 완전히 꺾었다. 마지막 날 5언더파 66타를 보탠 니시무라는 사흘 합계 21언더파 192타(63-63-66)로 와이어 투 와이어 우승을 완성했다.\n\n## 컷 탈락의 부진을 씻은 5타 차 첫 승, 아시안 스윙을 향한 탄력\n\n추격 그룹 역시 만만치 않았다. 일본의 이와이 아키, 태국의 차네티 완나센, 그리고 한국의 전인지가 나란히 16언더파로 공동 2위를 형성하며 리더보드를 달궜지만, 니시무라가 쌓아 올린 5타의 벽을 넘기에는 역부족이었다.\n\n올 시즌 잦은 컷 탈락으로 어려움을 겪었던 니시무라는 이번 우승으로 LPGA 투어 생애 첫 트로피와 우승 상금 45만 달러를 동시에 품에 안았다. 경기 후 그는 5타 차 선두가 쉽지 않은 상황이었지만 끝까지 자신을 믿고 밀어붙여 꿈을 이뤘다고 소회를 밝혔다. 10월 아시안 스윙을 앞두고 치러진 9월의 유일한 정규 무대에서 니시무라 유나의 완벽한 와이어 투 와이어 우승은 하반기 LPGA 판도에 신선한 변수를 던졌다.",
+    "en": "Following the mid-month Solheim Cup break in the Netherlands, the LPGA Tour returned to official stroke-play competition on September 25–27 at Pinnacle Country Club in Rogers, Arkansas. In the 54-hole sprint of the Walmart NW Arkansas Championship presented by P&G ($3 million purse), Japan's Yuna Nishimura delivered a clinic from start to finish, capturing her maiden LPGA Tour crown at 21-under 192.\n\n## Twin 63s Set an Untouchable Pace\n\nNishimura seized control immediately with back-to-back rounds of 63 on Friday and Saturday, storming to 16-under par and carrying a commanding five-stroke cushion into Sunday. Even with breathing room, protecting a big lead on a low-scoring venue tested her nerve.\n\nOn the final day, Nishimura mixed five birdies with two bogeys before delivering the knockout blow on the par-5 14th hole, where an aggressive approach set up a decisive eagle. Closing with a 5-under 66, she completed a wire-to-wire triumph at 21-under 192—five shots clear of co-runners-up Aki Iwai, Chanettee Wannasaen, and In Gee Chun at 16-under.\n\n## Turning a Difficult Season Into a Dream Breakthrough\n\nThe victory carried special emotional weight for Nishimura after a challenging campaign marked by multiple missed cuts. Collecting $450,000 alongside her first LPGA trophy, she credited self-belief for seeing out the five-shot lead down the stretch.\n\nAs the tour prepared for October's Asian Swing, Nishimura's dominant 63-63-66 performance stood out as one of the cleanest wire-to-wire breakthroughs of the 2026 season."
+   },
+   "pull_quote": {
+    "ko": "5타 차 선두는 꽤 까다로운 상황이었지만, 나 자신을 믿고 끝까지 밀어붙였다.",
+    "en": "A five-shot lead is a pretty tough situation, but I believed in myself and just kept going until the end.",
+    "by": {
+     "ko": "니시무라 유나, 2026 월마트 NW 아칸소 챔피언십 우승 직후",
+     "en": "Yuna Nishimura, after winning the 2026 Walmart NW Arkansas Championship"
+    }
+   },
+   "event_ids": [
+    "lpga-2026-walmart-nw-arkansas-championship"
+   ],
+   "player_ids": [
+    "yuna-nishimura"
+   ],
+   "charts": [
+    {
+     "type": "bar",
+     "title": {
+      "ko": "2026 월마트 NW 아칸소 챔피언십 최종 스코어 비교",
+      "en": "2026 Walmart NW Arkansas Championship Final Scores"
+     },
+     "unit": {
+      "ko": "언더파",
+      "en": "Under Par"
+     },
+     "labels": [
+      "니시무라 유나 (1위)",
+      "이와이 아키 (T2)",
+      "차네티 완나센 (T2)",
+      "전인지 (T2)"
+     ],
+     "series": [
+      {
+       "name": {
+        "ko": "최종 스코어",
+        "en": "Final Score"
+       },
+       "values": [
+        -21,
+        -16,
+        -16,
+        -16
+       ]
+      }
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "outlet": "LPGA",
+     "title": "Yuna Nishimura Goes Wire-to-Wire to Win the Walmart NW Arkansas Championship",
+     "date": "2026-09-27",
+     "url": "https://www.lpga.com/news/2026/yuna-nishimura-goes-wire-to-wire-to-win-the-walmart-nw-arkansas-championship",
+     "image": "https://www.lpga.com/-/media/images/lpga/tournaments/walmart-nw-arkansas-championship/2026/rd3/nishimuray_2297446838_2000x1125.jpg"
+    },
+    {
+     "outlet": "LPGA",
+     "title": "2026 Walmart NW Arkansas Championship presented by P&G Results",
+     "date": "2026-09-27",
+     "url": "https://www.lpga.com/tournaments/walmartnwarkansaschampionshippresentedbypg/results",
+     "image": "https://www.lpga.com/-/media/images/lpga/tournaments/website-background---topo---web.jpg"
+    },
+    {
+     "outlet": "The Golf Wire",
+     "title": "Yuna Nishimura Wins Walmart NW Arkansas Championship Playing Elite Grips",
+     "date": "2026-09-29",
+     "url": "https://thegolfwire.com/yuna-nishimura-walmart-championship-elite-grips/"
+    }
+   ]
+  },
+  {
+   "id": "2026-09-tour-kpga",
+   "section": "tour",
+   "order": 5,
+   "tour": "KPGA",
+   "title": {
+    "ko": "KPGA 9월: 송도의 일본 3연패와 구미 2차 연장전, 두 번의 16언더파 명승부",
+    "en": "KPGA in September: Sunagawa's Breakthrough in Songdo and Shin's Playoff Return in Gumi"
+   },
+   "dek": {
+    "ko": "9월 KPGA 투어는 제42회 신한동해오픈과 골프존 오픈 2연전으로 달아올랐다. 스나가와 고스케의 데뷔 첫 승과 전역 복귀생 신상훈의 2차 연장전 우승이 나란히 16언더파로 완성됐다.",
+    "en": "Across two September stops in Songdo and Gumi, both KPGA champions finished at 16-under par—Japan's Kosuke Sunagawa breaking through at the 42nd Shinhan Donghae Open and Sanghun Shin winning a Gumi playoff."
+   },
+   "byline": {
+    "ko": "페어웨이 편집부 · AI 작성",
+    "en": "Fairway Editors · AI-written"
+   },
+   "date": "2026-09-27",
+   "read_min": 3,
+   "hero": {
+    "src": "assets/img/2026-09/2026-09-tour-kpga.svg",
+    "alt": {
+     "ko": "송도 해안 링크스 스타일 코스와 구미 내륙 코스의 초가을 노을 아래 그린 깃대를 그린 미니멀 에디토리얼 일러스트",
+     "en": "Minimal editorial illustration blending Songdo coastal fairways and Gumi autumn hills at dusk"
+    },
+    "credit": {
+     "ko": "AI 생성 일러스트",
+     "en": "AI-generated illustration"
+    }
+   },
+   "body": {
+    "ko": "2026년 9월 KPGA 투어는 하반기 판도를 가른 두 차례 빅매치로 채워졌다. 인천 송도에서 열린 한일 공동 주관 대회 '제42회 신한동해오픈'과 경북 구미에서 펼쳐진 '골프존 오픈'에서 공교롭게도 두 우승자 모두 최종합계 16언더파를 적어내며 강렬한 인상을 남겼다.\n\n## 송도에서 이어진 일본 강세, 스나가와 고스케의 3라운드 65타 결승타\n\n9월 10일부터 13일까지 인천 송도 잭 니클라우스 골프클럽 코리아(어반·링크스 코스, 파72·7,502야드)에서 열린 제42회 신한동해오픈(총상금 15억 원·우승 상금 2억 7,000만 원)은 KPGA 투어와 일본프로골프투어(JGTO)가 공동 주관한 한일 교류전이었다. 1라운드 70타, 2라운드 68타로 조용히 순위를 끌어올린 일본의 스나가와 고스케는 3라운드에서 보기 없이 버디만 7개를 뽑아내는 7언더파 65타의 맹타로 단숨에 단독 선두로 치솟았다.\n\n최종 4라운드에서도 스나가와는 버디 4개와 보기 1개로 3언더파 69타를 기록하며 최종합계 16언더파 272타(70-68-65-69)로 우승 트로피를 들어 올렸다. 문도엽·장유빈·이상희·오호리 유지로가 공동 2위로 추격했지만 흔들리지 않았다. 이로써 스나가와는 프로 데뷔 첫 승을 한국 무대에서 장식했고, 신한동해오픈은 2024년 히라타 겐세이, 2025년 히가 가즈키에 이어 3년 연속 일본 선수가 우승하는 기록을 남겼다.\n\n## 구미 18번 홀 2차 연장, '예비역 병장' 신상훈의 복귀 첫 승\n\n일주일 뒤인 9월 17일부터 20일 경북 구미 골프존카운티 선산(파71)에서 열린 골프존 오픈(총상금 10억 원·우승 상금 2억 원)에서는 한국 선수들의 짜릿한 연장 혈투가 벌어졌다. 군 복무를 마치고 투어에 복귀한 신상훈이 최종 4라운드에서 보기 없이 버디 2개로 2언더파 69타를 적어내며 장타자 정찬민과 나란히 최종합계 16언더파 268타 동타를 이뤘다.\n\n파5 18번 홀에서 펼쳐진 연장전은 숨 막히는 접전이었다. 1차 연장에서 두 선수 모두 파로 비긴 뒤 이어진 2차 연장에서 정찬민이 파에 그친 사이 신상훈이 침착하게 버디를 낚으며 승부에 마침표를 찍었다. 2022년 제65회 KPGA 선수권대회와 2023년 LG 시그니처 플레이어스 챔피언십에 이어 약 3년 만에 거둔 통산 3승이자 전역 복귀 첫 승이었다. 공동 3위(12언더파 272타)에는 전재한·김찬우·김영수·황도연이 이름을 올렸고, 신상훈은 이 우승을 기점으로 하반기 제네시스 포인트 레이스의 강력한 주역으로 올라섰다.",
+    "en": "Two marquee events anchored the KPGA Tour's September calendar—and both champions needed 16-under par to claim their trophies. Across Songdo's international showcase and Gumi's playoff thriller, the autumn stretch delivered contrasting stories of breakthrough and comeback.\n\n## Sunagawa's Moving-Day 65 Extends Japan's Streak at Shinhan Donghae Open\n\nPlayed September 10–13 at Jack Nicklaus Golf Club Korea in Songdo (par 72, 7,502 yards) with a KRW 1.5 billion purse and KRW 270 million winner's share, the 42nd Shinhan Donghae Open once again pitted KPGA stars against JGTO contenders. After opening 70-68, Japan's Kosuke Sunagawa erupted on Saturday with a bogey-free 7-under 65 to seize the solo lead.\n\nSunagawa closed calmly with four birdies against one bogey for a 69, sealing victory at 16-under 272 ahead of co-runners-up Doyeob Mun, Yubin Jang, Sanghee Lee, and Yujiro Ohori. The win gave Sunagawa his maiden professional title and marked a third straight Japanese triumph in the tournament following Kensei Hirata (2024) and Kazuki Higa (2025).\n\n## Shin Edges Jung in Extra Holes at Golfzon Open\n\nOne week later (September 17–20) at Golfzon County Seonsan in Gumi (par 71, KRW 1 billion purse), Sanghun Shin delivered a memorable return from military service. Closing with a bogey-free 2-under 69, Shin matched big-hitting Chanmin Jung at 16-under 268 to force a sudden-death playoff on the par-5 18th.\n\nAfter both players traded pars on the first extra hole, Shin drained a decisive birdie on the second playoff hole while Jung settled for par. The KRW 200 million triumph ended a nearly three-year winless gap since his 2023 LG Signature Players Championship win, giving Shin his third career KPGA title and propelling him squarely into the autumn Genesis Points race, while Jaehan Jeon, Chanwoo Kim, Youngsoo Kim, and Doyeon Hwang shared third at 12-under 272."
+   },
+   "event_ids": [
+    "kpga-2026-shinhan-donghae-open",
+    "kpga-2026-golfzon-open"
+   ],
+   "player_ids": [
+    "kosuke-sunagawa",
+    "sanghun-shin"
+   ],
+   "charts": [
+    {
+     "type": "bar",
+     "title": {
+      "ko": "2026년 9월 KPGA 투어 우승 스코어 비교",
+      "en": "September 2026 KPGA Tour Winning Scores"
+     },
+     "unit": {
+      "ko": "언더파",
+      "en": "Under Par"
+     },
+     "labels": [
+      "제42회 신한동해오픈",
+      "골프존 오픈"
+     ],
+     "series": [
+      {
+       "name": {
+        "ko": "우승 스코어",
+        "en": "Winning Score"
+       },
+       "values": [
+        -16,
+        -16
+       ]
+      }
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "outlet": "KPGA",
+     "title": "제42회 신한동해오픈 공식 대회 정보",
+     "date": "2026-09-13",
+     "url": "https://www.kpga.co.kr/tours/game/game/?tourId=11&year=2026&gameId=202611000018M"
+    },
+    {
+     "outlet": "골프타임즈",
+     "title": "[KPGA] 신한동해오픈 역대 우승자...42회 스나가와 고스케 우승",
+     "date": "2026-09-14",
+     "url": "https://www.thegolftimes.co.kr/news/articleView.html?idxno=81963",
+     "image": "https://cdn.thegolftimes.co.kr/news/photo/202609/81963_92522_291.jpg"
+    },
+    {
+     "outlet": "뉴시스",
+     "title": "신상훈, KPGA 골프존 오픈서 연장 끝 우승…3년 만에 통산 3승",
+     "date": "2026-09-20",
+     "url": "https://mobile.newsis.com/view/NISX20260920_0003797237",
+     "image": "https://img1.newsis.com/2026/09/20/NISI20260920_0002244535_web.jpg"
+    }
+   ]
+  },
+  {
+   "id": "2026-09-tour-klpga",
+   "section": "tour",
+   "order": 6,
+   "tour": "KLPGA",
+   "title": {
+    "ko": "KLPGA 9월: 최예림의 239전 1승, 박보겸 첫 메이저, 김민선7 시즌 2승",
+    "en": "KLPGA in September: Choi's 239-Start Breakthrough, Park's First Major, and Kim's Second Win"
+   },
+   "dek": {
+    "ko": "포천·이천·안산으로 이어진 KLPGA 9월 3연전. 9차례 준우승을 딛고 일어선 최예림, 메이저 왕관의 박보겸, 4타 차 완승의 김민선7까지 매주 새로운 감동이 쏟아졌다.",
+    "en": "Across three consecutive September stops in Pocheon, Icheon, and Ansan, Yerim Choi ended a 239-start wait, Bokyeom Park won her first major, and Min Sun7 Kim cruised by four shots for win No. 2."
+   },
+   "byline": {
+    "ko": "페어웨이 편집부 · AI 작성",
+    "en": "Fairway Editors · AI-written"
+   },
+   "date": "2026-09-27",
+   "read_min": 3,
+   "hero": {
+    "src": "assets/img/2026-09/2026-09-tour-klpga.svg",
+    "alt": {
+     "ko": "경기도 포천과 이천, 안산 해안 코스로 이어지는 초가을 KLPGA 3연전의 여정을 표현한 미니멀 에디토리얼 일러스트",
+     "en": "Minimal editorial illustration capturing the autumn journey across Pocheon hills, Icheon forests, and Ansan coastal fairways"
+    },
+    "credit": {
+     "ko": "AI 생성 일러스트",
+     "en": "AI-generated illustration"
+    }
+   },
+   "body": {
+    "ko": "2026년 9월 KLPGA 투어는 추석 연휴 휴식기 직전까지 3주 연속 경기도 일대에서 숨 가쁜 승부를 펼쳤다. 포천에서 시작해 이천 메이저를 거쳐 안산까지 이어진 3개 대회(총상금 합계 40억 원)는 간절한 기다림의 해소와 가을 다승 경쟁의 서막을 동시에 알렸다.\n\n## 9차례 준우승 딛고 239번째 출전 만에 핀 꽃, 최예림의 감격 첫 승\n\n9월의 포문은 9월 4일부터 6일 포천아도니스 CC(파72)에서 열린 54홀 대회 'OK저축은행 읏맨 오픈'(총상금 10억 원·우승 상금 1억 8,000만 원)이 열었다. 주인공은 2018년 정규투어 데뷔 후 9차례나 준우승 문턱에서 눈물을 삼켰던 최예림이었다.\n\n3타 차 단독 선두로 최종 3라운드에 나선 최예림은 전반 3타를 줄이며 여유 있게 앞서갔지만, 14번과 16번 홀 보기로 잠시 위기를 맞았다. 그 사이 6타를 몰아친 임희정이 9언더파 207타로 먼저 경기를 마치며 1타 차까지 쫓아왔다. 그러나 최예림은 17번 홀(파3) 파 세이브에 이어 18번 홀(파4) 러프에서 정확한 어프로치로 투 퍼트 파를 지켜내며 최종합계 10언더파 206타(70-65-71) 1타 차 우승을 확정했다. 239번째 정규투어 출전 만에 거둔 감격의 생애 첫 승이었다. 같은 대회에서 김민솔은 8언더파 208타 3위로 상금 1위 자리를 되찾았다.\n\n## 블랙스톤 메이저 박보겸, 더헤븐 4타 차 완승 김민선7\n\n둘째 주(9월 10~13일) 블랙스톤 골프클럽 이천에서 열린 시즌 세 번째 메이저 'KB금융 골든라이프 챔피언십'(총상금 15억 원·우승 상금 2억 7,000만 원)에서는 박보겸이 5언더파 283타(70-69-73-71)로 공동 2위 박예지·방신실·유서연(-4, 284타)을 1타 차로 따돌리고 생애 첫 메이저 정상(통산 4승)에 올랐다.\n\n9월의 대미는 9월 17일부터 20일 안산 더헤븐 컨트리클럽(West·South 코스, 파72)에서 치러진 '하나금융그룹 챔피언십'(총상금 15억 원·우승 상금 2억 7,000만 원)이 장식했다. 1라운드 71타, 2라운드 70타로 예열한 김민선7은 주말 3·4라운드에서 67타와 68타를 몰아치는 안정적인 상승 곡선으로 최종합계 12언더파 276타를 완성했다. 2위 장은수를 무려 4타 차로 따돌린 완벽한 승리이자 2026시즌 2승(KLPGA 정규투어 통산 3승)째였다. 9월 3연전을 마친 KLPGA 투어는 상금·대상 경쟁의 열기를 품은 채 10월 가을 하이라이트로 향했다.",
+    "en": "Before breaking for the Chuseok holiday, the KLPGA Tour staged three riveting consecutive weeks across Gyeonggi Province—totaling KRW 4 billion in combined purses—that delivered an emotional maiden win, a major triumph, and an emphatic four-shot victory.\n\n## Yerim Choi Ends a 239-Start Wait in Pocheon\n\nSeptember opened at the 54-hole OK Savings Bank OKMAN Open (September 4–6, Pocheon Adonis CC, KRW 1 billion purse). Having endured nine career runner-up finishes since her 2018 tour debut, Yerim Choi began Sunday with a three-shot lead and stretched it with three front-nine birdies before bogeys on the 14th and 16th suddenly opened the door.\n\nWith Hee Jeong Lim already in the clubhouse at 9-under 207 after a closing 66, Choi steadied herself with a par on the par-3 17th and recovered cleanly from the 18th rough for a two-putt par. Her 10-under 206 (70-65-71) secured a one-stroke victory, KRW 180 million, and a long-overdue first KLPGA title in her 239th start, while Minsol Kim finished third at 8-under 208.\n\n## Bokyeom Park's First Major and Min Sun7 Kim's Four-Shot Cruise\n\nIn week two (September 10–13), Bokyeom Park conquered the demanding Blackstone Golf Club Icheon at the KB Financial Golden Life Championship (KRW 1.5 billion purse), finishing 5-under 283 (70-69-73-71) to edge Yeji Park, Shinsil Bang, and Seoyeon Yoo by one shot for her fourth career win and first major crown.\n\nClosing the month's three-week run at the Hana Financial Group Championship (September 17–20, The Heaven CC in Ansan, KRW 1.5 billion purse), Min Sun7 Kim accelerated every single day. Following rounds of 71 and 70 with weekend scores of 67 and 68, she posted 12-under 276 to defeat runner-up Eunsoo Jang by four strokes—claiming KRW 270 million, her second title of 2026, and her third career KLPGA victory heading into October."
+   },
+   "pull_quote": {
+    "ko": "이전에도 우승을 놓친 기억이 있어서 긴장이 많이 됐지만, 타수 차이를 생각하지 않고 내 플레이만 했다.",
+    "en": "Having come up short before made me nervous, but I ignored the margin and focused solely on playing my own game.",
+    "by": {
+     "ko": "최예림, 2026 OK저축은행 읏맨 오픈 생애 첫 우승 직후",
+     "en": "Yerim Choi, after winning the 2026 OK Savings Bank OKMAN Open"
+    }
+   },
+   "event_ids": [
+    "klpga-2026-ok-savings-bank-okman-open",
+    "klpga-2026-kb-financial-golden-life-championship",
+    "klpga-2026-hana-financial-group-championship"
+   ],
+   "player_ids": [
+    "yerim-choi",
+    "bokyeom-park",
+    "min-sun-kim-7"
+   ],
+   "charts": [
+    {
+     "type": "bar",
+     "title": {
+      "ko": "2026년 9월 KLPGA 투어 우승 스코어 비교",
+      "en": "September 2026 KLPGA Tour Winning Scores"
+     },
+     "unit": {
+      "ko": "언더파",
+      "en": "Under Par"
+     },
+     "labels": [
+      "OK저축은행 읏맨 오픈",
+      "KB금융 골든라이프",
+      "하나금융그룹 챔피언십"
+     ],
+     "series": [
+      {
+       "name": {
+        "ko": "우승 스코어",
+        "en": "Winning Score"
+       },
+       "values": [
+        -10,
+        -5,
+        -12
+       ]
+      }
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "outlet": "KLPGA",
+     "title": "[OK저축은행 읏맨 오픈 FR] '9전 10기' 최예림, KLPGA 읏맨 오픈에서 첫 우승",
+     "date": "2026-09-06",
+     "url": "https://klpga.co.kr/web/media/newsDetail?sn=131505"
+    },
+    {
+     "outlet": "한겨레",
+     "title": "최예림, 239번째 경기 만에 생애 첫 우승…\"꾸준함이 목표\"",
+     "date": "2026-09-06",
+     "url": "https://www.hani.co.kr/arti/sports/golf/1276475.html",
+     "image": "https://flexible.img.hani.co.kr/flexible/normal/600/414/imgdb/original/2026/0906/20260906501574.webp"
+    },
+    {
+     "outlet": "프라임경제",
+     "title": "김민선7, 하나금융그룹 챔피언십 우승",
+     "date": "2026-09-21",
+     "url": "https://www.newsprime.co.kr/news/article/?no=748491",
+     "image": "https://www.newsprime.co.kr/data/photos/cdn/20260939/art_748491_1789953969.jpg"
+    }
+   ]
+  },
+  {
+   "id": "2026-09-industry-media",
+   "section": "industry",
+   "order": 7,
+   "tour": "LPGA",
+   "title": {
+    "ko": "WTGL, ESPN·ION과 미국 다년 중계권 체결… 여자 실내 골프 프라임타임 시동",
+    "en": "WTGL Locks In Multiyear U.S. Media Deals With ESPN and ION Ahead of Launch"
+   },
+   "dek": {
+    "ko": "TMRW 스포츠와 LPGA가 9월 2일 여자 실내 팀 골프 리그 'WTGL'의 미국 중계 파트너로 ESPN과 스크립스 스포츠(ION)를 확정하며 전국 단위 방영망을 완성했다.",
+    "en": "On September 2, TMRW Sports and the LPGA unveiled multiyear U.S. broadcast deals with ESPN and Scripps Sports' ION, pairing cable leadership with free over-the-air reach for women's indoor team golf."
+   },
+   "byline": {
+    "ko": "페어웨이 편집부 · AI 작성",
+    "en": "Fairway Editors · AI-written"
+   },
+   "date": "2026-09-27",
+   "read_min": 2,
+   "hero": {
+    "src": "assets/img/2026-09/2026-09-industry-media.png",
+    "alt": {
+     "ko": "대형 실내 스크린 아레나와 방송 전파 파동을 미니멀한 딥그린·크림·샌드 톤으로 표현한 에디토리얼 일러스트",
+     "en": "Minimal editorial illustration of an indoor golf arena screen and broadcast waves in deep green, cream, and sand"
+    },
+    "credit": {
+     "ko": "AI 생성 일러스트",
+     "en": "AI-generated illustration"
+    }
+   },
+   "body": {
+    "ko": "9월 2일 미국 여자 골프 미디어 지형에 굵직한 이정표가 세워졌다. TMRW 스포츠와 LPGA가 올가을 플로리다 팜비치가든스 소파이 센터에서 출범하는 여자 실내 팀 골프 리그 'WTGL'의 미국 내 다년 중계권 계약을 ESPN 및 스크립스 스포츠(ION)와 체결했다고 공식 발표한 것이다. 11월 8일 개막을 두 달여 앞두고 양대 전국 네트워크를 동시에 확보하며 흥행 발판을 다졌다.\n\n## 케이블 스포츠 강자 ESPN과 무료 지상파 ION의 결합\n\n이번 중계권 계약의 핵심은 성격이 다른 두 플랫폼의 보완적 결합이다. 먼저 ESPN은 이미 남자 리그 TGL의 미국 중계 파트너로 기술 융합 실내 골프 중계 노하우를 쌓았고, 여성 스포츠 중계와 오리지널 프로그램 분야에서 가장 넓은 시청 기반을 보유한 채널이다. ESPN은 ABC·ESPN·ESPN2와 스트리밍·디지털 플랫폼을 아울러 경기와 관련 콘텐츠를 폭넓게 편성한다.\n\n여기에 가세한 ION은 미국 전역 1억 2,800만 가구 이상에 도달하는 무료 지상파·멀티플랫폼 네트워크다. WNBA, NWSL 등 북미 주요 여자 프로스포츠 중계 라인업을 공격적으로 키워온 ION이 WTGL까지 품으면서, 유료 케이블을 구독하지 않는 일반 시청자까지 무료로 여자 실내 골프를 접할 수 있는 통로가 열렸다.\n\n## 여자 골프의 프라임타임 확장 시험대\n\n전통적인 야외 72홀 스트로크 플레이가 주말 낮 시간대에 집중되는 것과 달리, WTGL은 첨단 시뮬레이터와 실내 쇼트게임 아레나를 결합해 빠른 템포의 팀 매치플레이를 선보인다. 9월의 이번 다년 중계권 타결은 여자 골프가 프라임타임 TV 편성과 젊은 디지털 시청층을 동시에 겨냥할 수 있는 상업적 잠재력을 방송 시장으로부터 인정받았다는 점에서 의미가 크다.",
+    "en": "On September 2, women's golf took a major leap in the U.S. broadcast market. TMRW Sports and the LPGA announced multiyear U.S. media rights agreements with ESPN and Scripps Sports' ION for WTGL, the new women's indoor team golf league set to debut November 8 at SoFi Center in Palm Beach Gardens, Florida. Securing two complementary national networks two months before launch gave the startup league immediate scale.\n\n## Pairing ESPN's Cable Reach With ION's Free Over-the-Air Access\n\nThe partnership deliberately blends two distinct distribution strengths. ESPN already served as the U.S. media partner for the first two seasons of TGL presented by SoFi and leads the industry in live women's sports coverage and shoulder programming across ABC, ESPN, ESPN2, and digital streaming.\n\nION adds consistent, free over-the-air and multi-platform reach into more than 128 million U.S. television households. Having built a premier women's sports portfolio featuring the WNBA and NWSL, ION ensures that fans without cable subscriptions can tune in seamlessly.\n\n## Testing Women's Golf in Prime Time\n\nUnlike traditional 72-hole outdoor stroke play anchored to daytime weekend windows, WTGL compresses team match play into a fast-paced indoor arena format. September's multiyear deal confirms broadcasters' growing appetite for prime-time women's golf built for both linear television and younger digital audiences."
+   },
+   "event_ids": [],
+   "player_ids": [],
+   "charts": [],
+   "sources": [
+    {
+     "outlet": "LPGA",
+     "title": "ESPN & ION to Bring WTGL, The New Women's Team Golf League From TMRW Sports and LPGA, To Fans Across the U.S.",
+     "date": "2026-09-02",
+     "url": "https://www.lpga.com/news/2026/espn-and-ion-to-bring-wtgl-the-new-womens-team-golf-league-from-tmrw-sports-and-lpga-to-fans-across-the-us",
+     "image": "https://www.lpga.com/-/media/images/lpga/news-article/2026/wtgl/crowd-pov-inside-sofi-center---match-1_-nygc-vs-tbgc---season-1_original-image_m611_2000x1125.jpg"
+    },
+    {
+     "outlet": "E.W. Scripps",
+     "title": "ESPN & ION to Bring WTGL to Fans Across the U.S.",
+     "date": "2026-09-02",
+     "url": "https://scripps.com/press-releases/espn-ion-to-bring-wtgl-the-new-womens-team-golf-league-from-tmrw-sports-and-lpga-to-fans-across-the-u-s/",
+     "image": "https://scripps.com/wp-content/uploads/2025/11/scripps_og_image.jpg"
+    }
+   ]
+  },
+  {
+   "id": "2026-09-industry-policy",
+   "section": "industry",
+   "order": 8,
+   "title": {
+    "ko": "회원제 재산세 42.9% 급증 우려와 우천 취소 기준… 골프장 업계, 9월 총력 대응 나서",
+    "en": "Korean Golf Courses Mobilize Against 42.9% Property Tax Risk and Seek Clear Rainout Rules"
+   },
+   "dek": {
+    "ko": "한국골프장경영협회가 9월 전국 8개 지역협의회 순회 회의를 마치고 회원제 토지 공정시장가액비율 100% 상향 반대와 객관적 우천 취소 약관 명문화 건의를 공식화했다.",
+    "en": "After touring all eight regional councils in September, the Korea Golf Course Business Association launched a legal push against higher private-course land taxes while seeking weather-based rainout standards."
+   },
+   "byline": {
+    "ko": "페어웨이 편집부 · AI 작성",
+    "en": "Fairway Editors · AI-written"
+   },
+   "date": "2026-09-27",
+   "read_min": 2,
+   "hero": {
+    "src": "assets/img/2026-09/2026-09-industry-policy.png",
+    "alt": {
+     "ko": "가을비가 내리는 골프 코스 그린과 저울·우산 모티프를 절제된 에디토리얼 스타일로 그린 일러스트",
+     "en": "Minimal editorial illustration of a rain-kissed fairway with subtle balance and policy motifs in deep green and cream"
+    },
+    "credit": {
+     "ko": "AI 생성 일러스트",
+     "en": "AI-generated illustration"
+    }
+   },
+   "body": {
+    "ko": "세제 개편 우려와 노무·소비자 분쟁 이슈가 한꺼번에 겹치면서 국내 골프장 업계가 9월 내내 긴박하게 움직였다. 한국골프장경영협회는 9월 한 달간 경기남부·동부·북부, 영남, 호남, 충청, 강원, 제주 등 전국 8개 지역협의회를 순회하며 회원사들과 핵심 현안을 점검하고 공동 대응 방향을 도출했다.\n\n## 공정시장가액비율 70%→100% 상향 시 재산세 42.9% 급증 경고\n\n지역회의에서 가장 무겁게 다뤄진 쟁점은 회원제 골프장 재산세 중과세 문제였다. 행정안전부 시행령 개정 과정에서 회원제 골프장 토지에 적용되는 공정시장가액비율이 현행 70%에서 100%로 상향될 가능성이 제기되자 업계의 위기감이 커졌다. 협회 추산에 따르면 비율이 100%로 오를 경우 회원제 골프장의 재산세 부담은 단숨에 약 42.9% 늘어난다.\n\n이에 협회는 법무법인 율촌과 손잡고 절차상 하자 및 위임범위 초과 여부 등 법리 검토를 진행해 정부에 반대 의견서를 제출하기로 뜻을 모았다. 아울러 노동 관계 법령 변화에 따른 외주·캐디 운영 계약 정합성 점검과 지자체 하반기 안전 점검, 홈페이지 해킹·개인정보 유출 방지 자율규제 참여도 함께 당부했다.\n\n## '우천 취소' 갈등 줄일까… 객관적 기상 지표 명문화 추진\n\n골퍼들과 현장에서 가장 잦은 마찰을 빚어온 '우천 취소 분쟁'에 대한 제도 개선 움직임도 눈에 띈다. 현재 표준약관상 사업자의 임시휴장 시에만 면책이 인정돼 비 오는 날 위약금 여부를 두고 갈등이 반복돼 왔다. 협회는 기상청 특보와 실제 강수량 등 객관적 지표를 취소 면책 기준에 명문화해 줄 것을 공정거래위원회에 건의하기로 했다. 9월 업계가 꺼내 든 세제 방어와 약관 정비 카드는 향후 국내 골프장 경영 환경과 소비자 신뢰를 가를 분수령이 될 전망이다.",
+    "en": "Facing overlapping pressures from taxation, labor compliance, and golfer disputes, South Korea's golf course industry spent September coordinating a unified response. The Korea Golf Course Business Association (KGBA) toured all eight regional councils—spanning Gyeonggi, Yeongnam, Honam, Chungcheong, Gangwon, and Jeju—to align operators on regulatory and operational priorities.\n\n## Legal Push Against a Potential 42.9% Property Tax Surge\n\nAt the center of the meetings was a looming tax shock for private membership courses. With the Ministry of the Interior and Safety potentially amending Enforcement Decree rules to lift the fair-market-value ratio on private-course land from 70% to 100%, the association warned that property tax burdens would jump by roughly 42.9%.\n\nIn response, KGBA partnered with law firm Yulchon to prepare formal legal objections examining procedural defects and statutory scope. Operators also reviewed caddie and outsourcing contract compliance amid evolving labor legislation, alongside mandatory safety inspections and cybersecurity safeguards against website breaches.\n\n## Seeking Objective Weather Standards for Rainout Cancellations\n\nThe association also addressed one of Korean golf's most frequent consumer flashpoints: rainout cancellation fees. Under current standard terms, fee waivers hinge largely on an operator's temporary closure, sparking recurring friction on rainy mornings. KGBA resolved to petition the Fair Trade Commission to codify objective criteria—such as Korea Meteorological Administration advisories and measured rainfall—into standard cancellation rules, aiming to reduce disputes across domestic courses."
+   },
+   "event_ids": [],
+   "player_ids": [],
+   "charts": [],
+   "sources": [
+    {
+     "outlet": "스포츠조선",
+     "title": "세제 개편·규제 폭풍 속 골프장업계, 한국골프장경영협회, 9월 전국 순회 회의서 대응에 총력",
+     "date": "2026-10-01",
+     "url": "https://www.chosun.com/sports/golf/2026/10/01/G42DCNJXMRSDGM3DMZSDKNZWMY/",
+     "image": "https://www.chosun.com/resizer/v2/GNSDEMLFGM4WMOBQHA4TSOBVGU.jpg?auth=90985ff502b9d9a67503b987b6f1fcef513fbb998839d6cb813ab18466bcdf83&width=700&height=367&smart=true"
+    },
+    {
+     "outlet": "주간골프",
+     "title": "재산세 42.9% 늘어날 수도…골프장 업계, 세제·우천 취소 기준 대응 나섰다",
+     "date": "2026-10-01",
+     "url": "https://www.weeklygolf.org/news/articleView.html?idxno=1081",
+     "image": "https://cdn.weeklygolf.org/news/photo/202610/1081_1413_87.jpg"
+    }
+   ]
+  },
+  {
+   "id": "2026-09-industry-equipment",
+   "section": "industry",
+   "order": 9,
+   "title": {
+    "ko": "스릭슨 'ZXi RKT' 출격… VR-티타늄 페이스와 AI 타구음 설계로 가을 시장 정조준",
+    "en": "Srixon Launches ZXi RKT Metalwoods With VR-Titanium Face and AI-Tuned Acoustics"
+   },
+   "dek": {
+    "ko": "스릭슨이 신소재 VR-티타늄 기반 'RKT 페이스'와 어쿠스티코어 섀시를 앞세운 ZXi RKT 메탈우드 시리즈를 9월 공개하며 글로벌·국내 가을 성수기 드라이버 경쟁에 불을 붙였다.",
+    "en": "Srixon rolled out its ZXi RKT driver, fairway, and hybrid lineup in September, pairing proprietary VR-Titanium RKT Face engineering with AI-tuned acoustics for the autumn equipment cycle."
+   },
+   "byline": {
+    "ko": "페어웨이 편집부 · AI 작성",
+    "en": "Fairway Editors · AI-written"
+   },
+   "date": "2026-09-27",
+   "read_min": 2,
+   "hero": {
+    "src": "assets/img/2026-09/2026-09-industry-equipment.png",
+    "alt": {
+     "ko": "미니멀한 티타늄 드라이버 헤드 실루엣과 공기역학적 속도 궤적을 딥그린·크림·버건디 포인트로 그린 에디토리얼 일러스트",
+     "en": "Minimal editorial illustration of a sculpted titanium driver head silhouette with aerodynamic speed arcs"
+    },
+    "credit": {
+     "ko": "AI 생성 일러스트",
+     "en": "AI-generated illustration"
+    }
+   },
+   "body": {
+    "ko": "무더위가 물러나고 가을 골프 성수기가 시작된 9월, 클럽 제조사들의 하반기 신제품 경쟁이 본격 점화됐다. 그 중심에 선 브랜드는 스릭슨이다. 스릭슨은 9월 25일 기존 세대의 단순 부분 개선이 아닌 백지상태에서 재설계한 신형 메탈우드 'ZXi RKT' 시리즈를 글로벌 시장에 공개했고, 국내에서도 던롭스포츠코리아가 ZXi 로켓(RKT) 드라이버를 출시하며 가을 필드 수요 공략에 나섰다.\n\n## VR-티타늄 'RKT 페이스'와 어쿠스티코어 섀시의 결합\n\nZXi RKT 시리즈는 저스핀 성향의 'ZXi RKT LS', 표준형 'ZXi RKT', 고관용성 'ZXi RKT MAX' 드라이버 3종과 페어웨이우드·하이브리드로 라인업을 짰다. 기술의 핵심은 독자 개발 합금 VR-티타늄을 적용한 'RKT 페이스'다. 페이스 넓은 영역에서 빠른 볼 스피드를 끌어내면서도, 빗맞은 샷의 방향 이탈을 줄여주는 가변 롤 설계(Variable Roll Design)와 임팩트 에너지 전달을 극대화하는 리바운드 프레임 기술을 결합해 비거리와 일관성을 함께 잡았다.\n\n스릭슨 엔지니어들은 타구음 설계에도 공을 들였다. 경량 카본 크라운으로 확보한 여유 무게를 재배치하는 동시에, AI로 내부 리브 구조를 최적화한 '어쿠스티코어(ACOUSTICORE)' 섀시를 도입해 골퍼에게 자신감을 주는 경쾌한 타구음을 구현했다.\n\n## 가을 성수기, 기술 차별화로 승부하는 용품 시장\n\n9월 한국 용품 시장에서는 스릭슨 ZXi RKT 외에도 마제스티골프의 3D 프린팅 적용 55주년 한정판, 브리지스톤골프의 한국 골퍼 맞춤형 BX1·BX2 드라이버가 잇따라 선보였다. 소비심리가 신중해진 시장일수록 '확실한 소재 혁신과 체감 성능'이 선택의 기준이 되는 흐름이 가을 신제품 러시에서 선명하게 드러났다.",
+    "en": "As summer heat faded into peak autumn golf, equipment makers ignited the fall release cycle—with Srixon leading the charge. Unveiled globally on September 25 as a ground-up redesign rather than an incremental refresh, the all-new ZXi RKT metalwood family simultaneously rolled out in South Korea through Dunlop Sports Korea to capture autumn demand.\n\n## VR-Titanium RKT Face Meets AI-Tuned Acoustics\n\nThe ZXi RKT lineup spans three distinct driver profiles—ZXi RKT LS, ZXi RKT, and ZXi RKT MAX—alongside matching fairway woods and hybrids. At the heart of the head sits Srixon's new RKT Face built from proprietary VR-Titanium, engineered with Tour staff feedback to boost ball speed across a wider impact zone. Pairing Variable Roll Design to keep off-center strikes on line with Rebound Frame energy transfer, the platform targets both speed and consistency.\n\nEngineers also prioritized sound and feel. Weight saved via a lightweight carbon crown supports optimal mass placement, while an AI-optimized internal rib structure called the ACOUSTICORE chassis tunes impact acoustics for a crisp, confidence-inspiring strike.\n\n## Standing Out in a Selective Autumn Market\n\nIn South Korea, Srixon's launch landed alongside Majesty Golf's 3D-printed 55th-anniversary limited edition and Bridgestone Golf's Korea-tuned BX1 and BX2 drivers. In a more value-conscious retail environment, clear material innovation and measurable performance differentiation emerged as the defining battleground of September's equipment rush."
+   },
+   "event_ids": [],
+   "player_ids": [],
+   "charts": [],
+   "sources": [
+    {
+     "outlet": "Golf Business News",
+     "title": "Srixon introduces ZXI RKT Woods",
+     "date": "2026-09-25",
+     "url": "https://golfbusinessnews.com/news/new-products/srixon-introduces-zxi-rkt-woods/",
+     "image": "https://cdn.golfbusinessnews.com/wp-content/uploads/2026/09/srixon-rckt-range-.jpg"
+    },
+    {
+     "outlet": "골프저널",
+     "title": "2026.9·10월 골프용품 & 골프웨어 동향 : 가을 성수기 겨냥한 신제품 러시",
+     "date": "2026-09-20",
+     "url": "https://www.golfjournal.co.kr/news/articleView.html?idxno=11057",
+     "image": "https://cdn.golfjournal.co.kr/news/photo/202609/11057_22888_2829.png"
+    }
+   ]
+  },
+  {
+   "id": "2026-09-player",
+   "section": "player",
+   "order": 10,
+   "tour": "KLPGA",
+   "title": {
+    "ko": "이달의 선수: 최예림 — 9번의 준우승, 239번째 무대에서 마침내 깬 첫 승의 벽",
+    "en": "Player of the Month: Yerim Choi — Ending Nine Runner-Up Heartbreaks in Her 239th Start"
+   },
+   "dek": {
+    "ko": "2018년 정규투어 데뷔 이후 9차례 준우승 문턱에서 멈춰 섰던 최예림이 OK저축은행 읏맨 오픈에서 239경기 만에 생애 첫 우승을 거두며 9월 최고의 감동을 선사했다.",
+    "en": "After nine runner-up finishes since her 2018 KLPGA debut, Yerim Choi held her nerve on the 18th green at Pocheon Adonis CC to claim her maiden victory in her 239th tour start."
+   },
+   "byline": {
+    "ko": "페어웨이 편집부 · AI 작성",
+    "en": "Fairway Editors · AI-written"
+   },
+   "date": "2026-09-27",
+   "read_min": 2,
+   "hero": {
+    "src": "assets/img/2026-09/2026-09-player.png",
+    "alt": {
+     "ko": "포천의 초가을 햇살 아래 18번 홀 그린을 향해 걸어가는 여성 골퍼의 뒷모습 실루엣을 그린 미니멀 에디토리얼 일러스트",
+     "en": "Minimal editorial illustration of a female golfer silhouette walking toward a sunlit autumn 18th green in Pocheon"
+    },
+    "credit": {
+     "ko": "AI 생성 일러스트",
+     "en": "AI-generated illustration"
+    }
+   },
+   "body": {
+    "ko": "골프에서 가장 잔인한 숫자는 종종 '2위'다. 우승을 코앞에 두고 아홉 번이나 돌아서야 했던 선수에게 열 번째 기회는 축복이자 시험대다. 9월 6일 경기도 포천아도니스 CC 18번 홀 그린에서 두 번째 퍼트를 홀에 떨어뜨린 순간, 최예림은 239번째 KLPGA 정규투어 출전 만에 그 길고 무거웠던 '무관의 꼬리표'를 마침내 떼어냈다.\n\n## 아홉 번의 준우승, 흔들리던 후반을 이겨낸 18번 홀 파 세이브\n\n2017년 프로에 입문해 2018년 정규투어에 데뷔한 최예림은 꾸준한 경기력으로 늘 상위권에 이름을 올렸지만 유독 우승 운이 따르지 않았다. 올해 6월 맥콜·모나 용평 오픈 연장전에서도 김민솔에게 패하며 아홉 번째 준우승에 머물렀다.\n\n54홀 대회로 치러진 OK저축은행 읏맨 오픈(총상금 10억 원·우승 상금 1억 8,000만 원)에서도 마지막 고비는 어김없이 찾아왔다. 1라운드 70타, 2라운드 65타로 3타 차 단독 선두에 오른 최예림은 최종 3라운드 전반 버디 3개로 멀찌감치 달아났다. 그러나 후반 14번과 16번 홀에서 잇따라 보기를 적으며 흔들렸고, 그사이 6타를 줄인 임희정이 9언더파 207타로 경기를 마쳐 격차는 단 1타로 줄어들었다.\n\n한 타만 더 잃으면 연장전으로 끌려가는 벼랑 끝. 최예림은 17번 홀(파3)을 침착하게 파로 넘겼고, 18번 홀(파4)에서 티샷이 러프에 빠진 위기마저 정확한 어프로치와 안정적인 투 퍼트 파로 막아내며 최종합계 10언더파 206타(70-65-71) 우승을 완성했다.\n\n## '꾸준함'이 만든 반전, 상금·대상 3위 도약\n\n우승 직후 최예림은 타수 차이를 의식하지 않고 자신의 플레이에만 집중한 것이 주효했다며, 앞으로도 꾸준한 톱10을 목표로 삼겠다고 밝혔다. 이 우승으로 상금 랭킹과 대상 포인트 모두 3위까지 뛰어오른 최예림은 포기하지 않는 성실함이 결국 어떤 보상으로 돌아오는지 9월의 모든 골프 팬에게 증명해 보였다.",
+    "en": "In golf, few labels weigh heavier than perennial runner-up. For a player who had walked off the 18th green in second place nine times, a tenth chance is equal parts blessing and ordeal. On September 6 at Pocheon Adonis CC, Yerim Choi rolled in her closing par putt to shed that weight forever—capturing her first KLPGA Tour victory in her 239th career start.\n\n## Surviving Late Pressure After Nine Near-Misses\n\nSince turning pro in 2017 and debuting on the KLPGA Tour in 2018, Choi built a reputation for steady contention without a trophy, including an agonizing playoff loss to Minsol Kim in June for her ninth runner-up finish.\n\nAt the 54-hole OK Savings Bank OKMAN Open (KRW 1 billion purse), rounds of 70 and 65 gave her a three-stroke cushion entering Sunday. Three front-nine birdies looked decisive until bogeys on the 14th and 16th holes tightened the script. With Hee Jeong Lim already finished at 9-under 207 after a closing 66, one more mistake meant another playoff.\n\nThis time, Choi refused to fold. She saved par on the par-3 17th, then recovered smoothly from the 18th rough for a composed two-putt par and a 10-under 206 total—securing a one-shot triumph and KRW 180 million.\n\n## Rewarding Relentless Consistency\n\nVaulting to third in both the KLPGA money list and Player of the Year standings, Choi emphasized afterward that staying true to her own game—and maintaining consistency—remained her guiding goal. Her 239-start breakthrough stood as September's purest testament to perseverance."
+   },
+   "pull_quote": {
+    "ko": "꾸준함이 목표다. 남은 시즌에도 톱10에 많이 들고 싶다.",
+    "en": "Consistency is my goal—I want to keep piling up top-10 finishes through the rest of the season.",
+    "by": {
+     "ko": "최예림, 2026 OK저축은행 읏맨 오픈 우승 인터뷰",
+     "en": "Yerim Choi, following her 2026 OK Savings Bank OKMAN Open victory"
+    }
+   },
+   "event_ids": [
+    "klpga-2026-ok-savings-bank-okman-open"
+   ],
+   "player_ids": [
+    "yerim-choi"
+   ],
+   "charts": [],
+   "sources": [
+    {
+     "outlet": "KLPGA",
+     "title": "[OK저축은행 읏맨 오픈 FR] '9전 10기' 최예림, KLPGA 읏맨 오픈에서 첫 우승",
+     "date": "2026-09-06",
+     "url": "https://klpga.co.kr/web/media/newsDetail?sn=131505"
+    },
+    {
+     "outlet": "한겨레",
+     "title": "최예림, 239번째 경기 만에 생애 첫 우승…\"꾸준함이 목표\"",
+     "date": "2026-09-06",
+     "url": "https://www.hani.co.kr/arti/sports/golf/1276475.html",
+     "image": "https://flexible.img.hani.co.kr/flexible/normal/600/414/imgdb/original/2026/0906/20260906501574.webp"
+    }
+   ]
+  },
+  {
+   "id": "2026-09-numbers",
+   "section": "numbers",
+   "order": 11,
+   "title": {
+    "ko": "숫자로 보는 9월: 61타의 역전, 239전 1승, 그리고 7개의 트로피",
+    "en": "September by the Numbers: A Closing 61, 239 Starts, and Seven Trophies"
+   },
+   "dek": {
+    "ko": "4대 투어 7개 정규 대회와 메이저 1개, 총상금 800만 달러·65억 원이 걸린 2026년 9월을 핵심 숫자로 정리했습니다.",
+    "en": "Seven official events, one major, $8 million and KRW 6.5 billion in purses—here is September 2026 told through its defining figures."
+   },
+   "byline": {
+    "ko": "페어웨이 편집부 · AI 작성",
+    "en": "Fairway Editors · AI-written"
+   },
+   "date": "2026-09-27",
+   "read_min": 1,
+   "hero": {
+    "src": "assets/img/2026-09/2026-09-numbers.svg",
+    "alt": {
+     "ko": "글자 없는 스코어카드와 깃발, 초가을 단풍빛 골프공을 기하학적 색면으로 구성한 미니멀 에디토리얼 일러스트",
+     "en": "Minimal geometric editorial illustration of blank scorecards, flagsticks, and autumn-accented golf balls"
+    },
+    "credit": {
+     "ko": "AI 생성 일러스트",
+     "en": "AI-generated illustration"
+    }
+   },
+   "body": {
+    "ko": "2026년 9월은 4대 정규 투어 7개 대회(PGA 1 · LPGA 1 · KPGA 2 · KLPGA 3)가 가을 시즌의 포문을 연 돌파구의 달이었다. 해외 2개 대회 총상금 800만 달러, 국내 5개 대회 총상금 65억 원의 무대에서 제이콥 브리지먼의 최종일 61타(-26/258) 대역전, 최예림의 239번째 출전 첫 승, 니시무라 유나의 54홀 21언더파 와이어 투 와이어 첫 승, 그리고 박보겸의 1타 차 첫 메이저 정상이 숫자로 선명한 발자취를 남겼다.",
+    "en": "September opened golf's autumn swing across seven official events on four major tours (PGA 1, LPGA 1, KPGA 2, KLPGA 3) offering $8 million and KRW 6.5 billion in combined purses. From Jacob Bridgeman's closing 61 (-26, 258) and Yerim Choi's 239-start breakthrough to Yuna Nishimura's 21-under wire-to-wire sprint and Bokyeom Park's one-shot major title, the numbers capture a month of unforgettable milestones."
+   },
+   "event_ids": [
+    "klpga-2026-kb-financial-golden-life-championship",
+    "pga-2026-biltmore-championship-asheville",
+    "lpga-2026-walmart-nw-arkansas-championship",
+    "klpga-2026-ok-savings-bank-okman-open"
+   ],
+   "player_ids": [
+    "bokyeom-park",
+    "jacob-bridgeman",
+    "yuna-nishimura",
+    "yerim-choi"
+   ],
+   "charts": [],
+   "stats": [
+    {
+     "value": "7",
+     "label": {
+      "ko": "9월 4대 투어 정규 대회 (PGA 1 · LPGA 1 · KPGA 2 · KLPGA 3)",
+      "en": "Verified September Events (PGA 1 · LPGA 1 · KPGA 2 · KLPGA 3)"
+     }
+    },
+    {
+     "value": "$8M",
+     "label": {
+      "ko": "PGA·LPGA 9월 2개 대회 총상금 합계",
+      "en": "Combined September Purse Across PGA & LPGA ($5M + $3M)"
+     }
+    },
+    {
+     "value": "65억 원",
+     "label": {
+      "ko": "KPGA·KLPGA 9월 5개 대회 총상금 합계",
+      "en": "Combined September Purse Across 5 KPGA & KLPGA Events (KRW 6.5B)"
+     }
+    },
+    {
+     "value": "-26 (258)",
+     "label": {
+      "ko": "9월 최저 72홀 우승 스코어 (제이콥 브리지먼, 빌트모어 챔피언십)",
+      "en": "Lowest 72-Hole Winning Score (Jacob Bridgeman, Biltmore Championship)"
+     }
+    },
+    {
+     "value": "61타",
+     "label": {
+      "ko": "9월 우승자 최종 라운드 최저타 (제이콥 브리지먼, 보기 프리 10언더파)",
+      "en": "Lowest Final Round by a Champion (Jacob Bridgeman, Bogey-Free 61)"
+     }
+    },
+    {
+     "value": "239경기",
+     "label": {
+      "ko": "최예림 생애 첫 승까지 걸린 KLPGA 정규투어 출전 수 (9차례 준우승 뒤 돌파)",
+      "en": "KLPGA Starts Before Yerim Choi's Maiden Win (After 9 Runner-Ups)"
+     }
+    },
+    {
+     "value": "4명",
+     "label": {
+      "ko": "생애 첫 승·첫 메이저 돌파 주인공 (최예림·니시무라 유나·스나가와 고스케·박보겸)",
+      "en": "First-Time Tour or Major Champions in September"
+     }
+    }
+   ],
+   "sources": [
+    {
+     "outlet": "PGA TOUR",
+     "title": "Biltmore Championship Asheville 2026 Leaderboard",
+     "date": "2026-09-20",
+     "url": "https://www.pgatour.com/tournaments/2026/biltmore-championship-asheville/R2026557"
+    },
+    {
+     "outlet": "LPGA",
+     "title": "2026 Walmart NW Arkansas Championship presented by P&G Results",
+     "date": "2026-09-27",
+     "url": "https://www.lpga.com/tournaments/walmartnwarkansaschampionshippresentedbypg/results",
+     "image": "https://www.lpga.com/-/media/images/lpga/tournaments/website-background---topo---web.jpg"
+    },
+    {
+     "outlet": "KLPGA",
+     "title": "[KB금융 골든라이프 챔피언십 FR] 박보겸, 생애 첫 메이저 정상",
+     "date": "2026-09-13",
+     "url": "https://klpga.co.kr/web/media/newsDetail?sn=131565"
+    }
+   ]
+  }
+ ]
+}
