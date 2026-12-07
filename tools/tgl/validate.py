@@ -6,10 +6,10 @@ from __future__ import annotations
 import argparse
 from concurrent.futures import ThreadPoolExecutor
 import json
-from urllib.parse import urlparse
 import re
 import subprocess
 import sys
+import threading
 from pathlib import Path
 from urllib.parse import parse_qsl, urlencode, urlparse, urlunparse
 
@@ -17,10 +17,16 @@ import requests
 from jsonschema import Draft202012Validator, FormatChecker
 
 ROOT = Path(__file__).resolve().parent.parent.parent
+TOOLS_DIR = ROOT / "tools"
+if str(TOOLS_DIR) not in sys.path:
+    sys.path.insert(0, str(TOOLS_DIR))
+from url_cache import UrlCache, fetch_youtube_videos_batch, load_youtube_api_key  # noqa: E402
+
 DATA_DIR = ROOT / "data" / "tgl"
 ARCHIVE_DIR = DATA_DIR / "archive"
 SCHEMA_DIR = Path(__file__).resolve().parent / "schema"
 CONFIG_PATH = ROOT / "data" / "tgl" / "sources.json"
+CACHE_PATH = ROOT / "raw" / "url_cache.json"
 
 MAX_SHOT_BYTES = 300 * 1024
 TRACKING_PARAMS = {
@@ -87,8 +93,8 @@ def count_english_words(sentence: str) -> int:
     return len(re.findall(r"[A-Za-z0-9]+(?:['’-][A-Za-z0-9]+)*", sentence))
 
 
-def load_previous_commit_archive_ids() -> tuple[dict[str, set[str]], int]:
-    """Return ({month: set(ids)}, total_count) from HEAD commit if git history exists."""
+def load_previous_commit_snapshot() -> tuple[dict[str, set[str]], int, set[str]]:
+    """Return ({month: set(ids)}, total_count, normalized_urls) from HEAD commit if git history exists."""
     try:
         res = subprocess.run(
             ["git", "ls-tree", "-r", "--name-only", "HEAD", "data/tgl/archive"],
@@ -98,8 +104,9 @@ def load_previous_commit_archive_ids() -> tuple[dict[str, set[str]], int]:
             check=False,
         )
         if res.returncode != 0:
-            return {}, 0
+            return {}, 0, set()
         prev_by_month: dict[str, set[str]] = {}
+        prev_urls: set[str] = set()
         total = 0
         for rel in [line.strip() for line in res.stdout.splitlines() if line.strip().endswith(".json")]:
             show = subprocess.run(
@@ -114,12 +121,28 @@ def load_previous_commit_archive_ids() -> tuple[dict[str, set[str]], int]:
                 continue
             doc = json.loads(show.stdout)
             month = doc.get("month", Path(rel).stem)
-            ids = {item["id"] for item in doc.get("items", []) if "id" in item}
+            items = doc.get("items", [])
+            ids = {item["id"] for item in items if "id" in item}
             prev_by_month[month] = ids
             total += len(ids)
-        return prev_by_month, total
+            for item in items:
+                for key in ("source_url", "read_url"):
+                    u = item.get(key)
+                    if isinstance(u, str) and u.strip():
+                        prev_urls.add(normalize_url(u))
+                for srcd in item.get("sources") or []:
+                    su = srcd.get("url") if isinstance(srcd, dict) else None
+                    if isinstance(su, str) and su.strip():
+                        prev_urls.add(normalize_url(su))
+        return prev_by_month, total, prev_urls
     except Exception:
-        return {}, 0
+        return {}, 0, set()
+
+
+def load_previous_commit_archive_ids() -> tuple[dict[str, set[str]], int]:
+    """Return ({month: set(ids)}, total_count) from HEAD commit if git history exists."""
+    prev_by_month, total, _ = load_previous_commit_snapshot()
+    return prev_by_month, total
 
 
 def check_youtube_oembed(
@@ -166,8 +189,10 @@ def check_http_url(url: str, session: requests.Session) -> tuple[int | None, str
 def main() -> int:
     parser = argparse.ArgumentParser(description="Validate TGL/WTGL Highlights Hub data")
     parser.add_argument("--check", action="store_true", help="Output compact <=20 line summary for Claude")
-    parser.add_argument("--no-network", action="store_true", help="Skip live HTTP/YouTube oEmbed checks")
+    parser.add_argument("--no-network", action="store_true", help="Skip live HTTP/YouTube checks")
     parser.add_argument("--no-rewrite", action="store_true", help="Do not rewrite redirected URLs in place")
+    parser.add_argument("--no-cache", action="store_true", help="Bypass local URL cache and 24h 403/429 cooldown")
+    parser.add_argument("--no-yt-api", action="store_true", help="Force YouTube oEmbed fallback instead of Data API v3")
     args = parser.parse_args()
 
     errors: list[str] = []
@@ -186,12 +211,15 @@ def main() -> int:
         if cfg.get("base_url")
     }
     allowed_yt_handles = set()
+    allowed_yt_channel_ids = set()
     allowed_yt_names = set()
     for ch in sources.get("youtube_channels", []):
         if ch.get("handle"):
             allowed_yt_handles.add(ch["handle"].lower())
         if ch.get("channel_id"):
-            allowed_yt_handles.add(ch["channel_id"].lower())
+            cid_low = ch["channel_id"].lower()
+            allowed_yt_handles.add(cid_low)
+            allowed_yt_channel_ids.add(cid_low)
         if ch.get("name"):
             allowed_yt_names.add(ch["name"].lower())
 
@@ -352,11 +380,104 @@ def main() -> int:
 
             all_items.append(item)
 
+    prev_by_month, prev_total, prev_urls = load_previous_commit_snapshot()
+
+    net_stats = {
+        "http_live": 0,
+        "cached_2xx": 0,
+        "cooldown_403": 0,
+        "dedup_live": 0,
+        "read_url_live": 0,
+        "read_url_total": 0,
+        "yt_mode": "skip",
+        "yt_calls": 0,
+        "yt_videos": 0,
+    }
+
     if network_tasks:
+        url_cache = UrlCache(CACHE_PATH, enabled=not args.no_cache)
+        stats_lock = threading.Lock()
+        url_locks_guard = threading.Lock()
+        url_locks: dict[str, threading.Lock] = {}
+        live_memo: dict[str, tuple[int | None, str, str | None]] = {}
+        tls = threading.local()
+
+        def get_session() -> requests.Session:
+            sess = getattr(tls, "session", None)
+            if sess is None:
+                sess = requests.Session()
+                sess.headers.update(HEADERS)
+                tls.session = sess
+            return sess
+
+        def get_url_lock(u: str) -> threading.Lock:
+            with url_locks_guard:
+                lk = url_locks.get(u)
+                if lk is None:
+                    lk = threading.Lock()
+                    url_locks[u] = lk
+                return lk
+
+        def resolve_http_url(url: str, *, force_live: bool = False) -> tuple[int | None, str, str | None]:
+            if not url:
+                return None, "", "EmptyURL"
+            is_new_or_changed = bool(prev_urls) and (normalize_url(url) not in prev_urls)
+            must_live = force_live or args.no_cache or is_new_or_changed
+
+            with get_url_lock(url):
+                if url in live_memo:
+                    with stats_lock:
+                        net_stats["dedup_live"] += 1
+                    return live_memo[url]
+
+                if not must_live:
+                    cached = url_cache.get(url, allow_ok=True, allow_cooldown=True)
+                    if cached is not None:
+                        with stats_lock:
+                            if cached["kind"] == "ok":
+                                net_stats["cached_2xx"] += 1
+                            else:
+                                net_stats["cooldown_403"] += 1
+                        return cached["status"], cached.get("final_url") or url, None
+
+                res = check_http_url(url, get_session())
+                live_memo[url] = res
+                with stats_lock:
+                    net_stats["http_live"] += 1
+                code, final_url, net_err = res
+                if net_err is None:
+                    url_cache.record(url, code, final_url)
+                else:
+                    url_cache.record(url, None)
+                return res
+
+        # Batch-verify YouTube videos via YouTube Data API v3 (50 IDs/call), auto-fallback to oEmbed
+        yt_video_ids = [
+            it["video_id"]
+            for _, _, it in network_tasks
+            if it.get("type") == "video" and it.get("video_id")
+        ]
+        net_stats["yt_videos"] = len(dict.fromkeys(yt_video_ids))
+        yt_batch_data: dict[str, dict] = {}
+        yt_use_api = False
+        if yt_video_ids:
+            api_key = "" if args.no_yt_api else load_youtube_api_key(ROOT.parents[1])
+            if api_key:
+                yt_batch_data, yt_api_calls, yt_api_ok, yt_err_reason = fetch_youtube_videos_batch(
+                    yt_video_ids, api_key
+                )
+                if yt_api_ok:
+                    yt_use_api = True
+                    net_stats["yt_mode"] = "api"
+                    net_stats["yt_calls"] = yt_api_calls
+                else:
+                    warnings.append(f"YouTube Data API v3 unavailable ({yt_err_reason}); fell back to oEmbed")
+                    net_stats["yt_mode"] = "oembed(fallback)"
+            else:
+                net_stats["yt_mode"] = "oembed"
+
         def run_net_check(task: tuple[Path, dict, dict]):
             af, _doc, item = task
-            local_session = requests.Session()
-            local_session.headers.update(HEADERS)
             item_id = item.get("id", "")
             item_type = item.get("type", "")
             src_url = item.get("source_url", "")
@@ -365,23 +486,54 @@ def main() -> int:
             rewritten = False
 
             if item_type == "video" and item.get("video_id"):
-                _ok, msg, is_warn = check_youtube_oembed(
-                    item["video_id"], allowed_yt_handles, allowed_yt_names, local_session
-                )
-                if msg:
-                    (local_warns if is_warn else local_errs).append(msg)
+                vid = item["video_id"]
+                if yt_use_api:
+                    meta = yt_batch_data.get(vid)
+                    if meta is None:
+                        local_errs.append(f"YouTube video not found or private ({vid})")
+                    elif meta.get("privacy_status") != "public":
+                        local_errs.append(f"YouTube video not public ({meta.get('privacy_status')}) for {vid}")
+                    elif meta.get("embeddable") is False:
+                        local_errs.append(f"YouTube video not embeddable for {vid}")
+                    else:
+                        ch_id = (meta.get("channel_id") or "").lower()
+                        ch_title = (meta.get("channel_title") or "").lower().strip()
+                        if not (ch_id in allowed_yt_channel_ids or ch_title in allowed_yt_names):
+                            local_errs.append(
+                                f"YouTube channel not in allowlist: {meta.get('channel_title')} ({meta.get('channel_id')}) for {vid}"
+                            )
+                        elif not (meta.get("title") or "").strip():
+                            local_warns.append(f"YouTube video missing title for {vid}")
+                else:
+                    with stats_lock:
+                        net_stats["yt_calls"] += 1
+                    _ok, msg, is_warn = check_youtube_oembed(
+                        vid, allowed_yt_handles, allowed_yt_names, get_session()
+                    )
+                    if msg:
+                        (local_warns if is_warn else local_errs).append(msg)
+
             if item_type == "article" and item.get("read_url"):
-                rcode, _rf, rerr = check_http_url(item["read_url"], local_session)
+                with stats_lock:
+                    net_stats["read_url_total"] += 1
+                # Always live-check read_url every run (never skip via 7d 2xx cache)
+                rcode, _rf, rerr = resolve_http_url(item["read_url"], force_live=True)
+                with stats_lock:
+                    net_stats["read_url_live"] += 1
                 if rerr or not rcode or rcode >= 400:
-                    local_errs.append(f"원문보기 링크가 열리지 않음 HTTP {rcode or rerr}: {item['read_url']} ({item_id}) — 접속되는 링크로 바꾸거나 null")
+                    local_errs.append(
+                        f"원문보기 링크가 열리지 않음 HTTP {rcode or rerr}: {item['read_url']} ({item_id}) — 접속되는 링크로 바꾸거나 null"
+                    )
+
             for srcd in (item.get("sources") or []) if item_type == "article" else []:
-                scode, _sf, serr = check_http_url(srcd.get("url", ""), local_session)
+                scode, _sf, serr = resolve_http_url(srcd.get("url", ""), force_live=False)
                 if serr or not scode or scode >= 400:
                     local_warns.append(f"sources link not reachable HTTP {scode or serr}: {srcd.get('url')} ({item_id})")
+
             if item_type == "video" and item.get("video_id"):
                 pass
             elif src_url:
-                code, final_url, net_err = check_http_url(src_url, local_session)
+                code, final_url, net_err = resolve_http_url(src_url, force_live=False)
                 if net_err:
                     local_warns.append(f"HTTP check error ({net_err}): {src_url}")
                 elif code in (404, 410):
@@ -404,6 +556,8 @@ def main() -> int:
                 warnings.extend(lw)
                 if rw:
                     modified_paths.add(af)
+
+        url_cache.save()
 
         if not args.no_rewrite:
             for af in modified_paths:
@@ -439,7 +593,6 @@ def main() -> int:
                             break
 
     # 5. Cumulative append-only rule vs previous git commit (HEAD)
-    prev_by_month, prev_total = load_previous_commit_archive_ids()
     prev_all_ids = set().union(*prev_by_month.values()) if prev_by_month else set()
     if prev_all_ids:
         missing_ids = sorted(prev_all_ids - seen_ids)
@@ -487,6 +640,13 @@ def main() -> int:
     tgl_state = status_data.get("leagues", {}).get("TGL", {}).get("state", "unknown")
     wtgl_state = status_data.get("leagues", {}).get("WTGL", {}).get("state", "unknown")
 
+    net_summary = (
+        f"net_stats: http_live={net_stats['http_live']} cached_2xx={net_stats['cached_2xx']} "
+        f"cooldown_403={net_stats['cooldown_403']} dedup_live={net_stats['dedup_live']} "
+        f"read_url_live={net_stats['read_url_live']}/{net_stats['read_url_total']} | "
+        f"yt={net_stats['yt_mode']} calls={net_stats['yt_calls']} videos={net_stats['yt_videos']}"
+    )
+
     if args.check:
         print(f"RESULT: {result}")
         print(f"updated_at: {updated_at}")
@@ -495,6 +655,7 @@ def main() -> int:
             f"new_items: video {new_counts['video']}, article {new_counts['article']}, match {new_counts['match']} | total: {len(all_items)}"
         )
         print(f"external_ratio: {new_article_external}/{new_article_total}")
+        print(net_summary)
         if errors:
             print("errors:")
             for e in errors[:10]:
@@ -510,6 +671,7 @@ def main() -> int:
             f"new_items: video {new_counts['video']}, article {new_counts['article']}, match {new_counts['match']} | total: {len(all_items)}"
         )
         print(f"external_ratio: {new_article_external}/{new_article_total}")
+        print(net_summary)
         if errors:
             print("ERRORS:")
             for e in errors:

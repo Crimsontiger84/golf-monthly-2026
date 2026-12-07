@@ -1,15 +1,25 @@
-"""페어웨이 2026 데이터 검증기. 사용법: python tools/validate.py [--urls]
---urls: 출처 URL 접속 확인(느림)
+"""페어웨이 2026 데이터 검증기. 사용법: python tools/validate.py [--urls] [--no-cache]
+--urls: 출처 URL 접속 확인(로컬 캐시 7일 2xx/3xx, 24시간 403/429 쿨다운)
+--no-cache: 캐시를 무시하고 모든 URL을 새로 확인
 """
+from concurrent.futures import ThreadPoolExecutor
 import json
 import re
+import subprocess
 import sys
+import urllib.error
 import urllib.request
 from datetime import date
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
+TOOLS_DIR = ROOT / "tools"
+if str(TOOLS_DIR) not in sys.path:
+    sys.path.insert(0, str(TOOLS_DIR))
+from url_cache import UrlCache  # noqa: E402
+
 DATA = ROOT / "data"
+CACHE_PATH = ROOT / "raw" / "url_cache.json"
 TOURS = {"PGA", "LPGA", "KPGA", "KLPGA"}
 CATS = {"equipment", "media", "sponsorship", "screen_tech", "course_travel", "policy"}
 errors, warns = [], []
@@ -178,15 +188,92 @@ for m in index["months"]:
 for p in pids - used_players:
     warn("players.json", f"{p}: 우승 기록 없는 선수")
 
+def load_prev_monthly_urls():
+    """HEAD 커밋의 data/2026/*.json 에서 기존 출처 URL 집합을 수집한다(신규·변경 URL 감지용)."""
+    prev = set()
+    try:
+        res = subprocess.run(
+            ["git", "ls-tree", "-r", "--name-only", "HEAD", "data/2026"],
+            cwd=ROOT,
+            capture_output=True,
+            text=True,
+            check=False,
+        )
+        if res.returncode != 0:
+            return prev
+        for rel in [ln.strip() for ln in res.stdout.splitlines() if ln.strip().endswith(".json")]:
+            show = subprocess.run(
+                ["git", "show", f"HEAD:{rel}"],
+                cwd=ROOT,
+                capture_output=True,
+                text=True,
+                encoding="utf-8",
+                check=False,
+            )
+            if show.returncode != 0:
+                continue
+            doc = json.loads(show.stdout)
+            for ev in doc.get("events", []):
+                prev.update(u for u in ev.get("sources", []) if isinstance(u, str))
+            for it in doc.get("issues", []):
+                prev.update(u for u in it.get("sources", []) if isinstance(u, str))
+            for art in doc.get("articles", []):
+                for s in art.get("sources", []):
+                    if isinstance(s, dict) and isinstance(s.get("url"), str):
+                        prev.add(s["url"])
+    except Exception:
+        return set()
+    return prev
+
+
 if "--urls" in sys.argv:
-    for u in sorted(set(urls)):
+    no_cache = "--no-cache" in sys.argv
+    cache = UrlCache(CACHE_PATH, enabled=not no_cache)
+    prev_urls = load_prev_monthly_urls()
+    unique_urls = sorted(u for u in set(urls) if u)
+    stats = {"live": 0, "cached_2xx": 0, "cooldown_403": 0}
+
+    def check_one_url(u):
+        is_new = bool(prev_urls) and (u not in prev_urls)
+        if not no_cache and not is_new:
+            hit = cache.get(u, allow_ok=True, allow_cooldown=True)
+            if hit is not None:
+                if hit["kind"] == "ok":
+                    return "cached_2xx", None
+                return "cooldown_403", f"접속 실패 {u} (HTTP Error {hit['status']} [24h cooldown])"
         try:
             req = urllib.request.Request(u, method="GET", headers={"User-Agent": "Mozilla/5.0"})
-            code = urllib.request.urlopen(req, timeout=15).status
-            if code >= 400:
-                warn("url", f"{code} {u}")
+            with urllib.request.urlopen(req, timeout=15) as resp:
+                code = resp.status
+                final_u = resp.geturl()
+            if code < 400:
+                cache.record(u, code, final_u)
+                return "live", None
+            if code in (403, 429):
+                cache.record(u, code, final_u)
+            else:
+                cache.record(u, None)
+            return "live", f"{code} {u}"
+        except urllib.error.HTTPError as ex:
+            if ex.code in (403, 429):
+                cache.record(u, ex.code, ex.geturl() or u)
+            else:
+                cache.record(u, None)
+            return "live", f"접속 실패 {u} ({str(ex)[:60]})"
         except Exception as ex:
-            warn("url", f"접속 실패 {u} ({str(ex)[:60]})")
+            cache.record(u, None)
+            return "live", f"접속 실패 {u} ({str(ex)[:60]})"
+
+    with ThreadPoolExecutor(max_workers=8) as pool:
+        for kind, msg in pool.map(check_one_url, unique_urls):
+            stats[kind] += 1
+            if msg:
+                warn("url", msg)
+    cache.save()
+    print(
+        f"URL 점검: 총 {len(unique_urls)}건 "
+        f"(실제 요청 {stats['live']}건, 2xx 캐시 {stats['cached_2xx']}건, 403/429 쿨다운 {stats['cooldown_403']}건)"
+    )
 
 print("\n".join(errors + warns) or "문제 없음")
 print(f"\n결과: 오류 {len(errors)}건, 경고 {len(warns)}건, 대회 {len(event_ids)}개, 선수 {len(pids)}명")

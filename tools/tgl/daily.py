@@ -4,8 +4,9 @@
 3) Antigravity에 갱신 위임(bridge, 타임아웃)  4) 경로 가드·검증(실패 시 1회 수정 위임)
 5) 통과하면 deploy.py로 배포, 실패하면 변경 되돌리고 raw/tgl/last_run.json에 기록
    → 08:30 Claude 점검 작업이 실패를 보면 직접 처리(토큰 조율 원칙: Antigravity 기본, 실패 시 Claude)
-사용법: python tools/tgl/daily.py [--no-deploy] [--timeout 초] [--force]
+사용법: python tools/tgl/daily.py [--no-deploy] [--timeout 초] [--force] [--dry] [--dry-date YYYY-MM-DD]
 시즌 규칙: 한 리그라도 시즌 중(off_season 아님)이면 매일 07:00, 둘 다 비시즌이면 일요일 22:00 실행분만 진행.
+조기 종료: 공식 유튜브 RSS 새 후보 0건 AND schedule.json 기준 어제·오늘 경기가 없으면 위임 생략(--force 제외).
 """
 import json
 import re
@@ -14,7 +15,7 @@ import sys
 import time
 import urllib.request
 import xml.etree.ElementTree as ET
-from datetime import datetime, timedelta, timezone
+from datetime import date, datetime, timedelta, timezone
 from pathlib import Path
 
 sys.stdout.reconfigure(encoding="utf-8")
@@ -135,6 +136,42 @@ def validate():
     return r.returncode == 0, (r.stdout + r.stderr)[-3000:]
 
 
+def has_match_yesterday_or_today(target_day_str):
+    """data/tgl/schedule.json 기준 어제·오늘(KST) 경기가 있는지 확인한다.
+
+    schedule.json 을 읽지 못하면 안전하게 True(위임 진행)를 돌려준다.
+    """
+    sched_path = TGL / "schedule.json"
+    try:
+        target = date.fromisoformat(target_day_str)
+        window = {target - timedelta(days=1), target}
+        sched = json.loads(sched_path.read_text(encoding="utf-8"))
+    except Exception as exc:  # noqa: BLE001
+        return True, [f"schedule.json 읽기 실패({type(exc).__name__}) — 안전상 위임"]
+
+    hits = []
+    for key in ("upcoming", "recent", "matches"):
+        for item in sched.get(key, []) or []:
+            if not isinstance(item, dict):
+                continue
+            raw_dt = item.get("start_iso") or item.get("date") or ""
+            if not raw_dt:
+                continue
+            try:
+                if "T" in raw_dt:
+                    dt = datetime.fromisoformat(raw_dt.replace("Z", "+00:00"))
+                    match_day = dt.astimezone(KST).date() if dt.tzinfo else dt.date()
+                else:
+                    match_day = date.fromisoformat(raw_dt[:10])
+            except ValueError:
+                continue
+            if match_day in window:
+                league = item.get("league", "")
+                mid = item.get("match_id", "?")
+                hits.append(f"{league}#{mid} ({match_day.isoformat()})")
+    return bool(hits), hits
+
+
 # ── 시즌 판단(대표 지시 2026-12-03): 한 리그라도 시즌 중이면 매일 아침, 둘 다 비시즌이면 일요일 밤에만 갱신
 def in_season():
     try:
@@ -142,6 +179,28 @@ def in_season():
         return any(v.get("state") != "off_season" for v in st.values())
     except Exception:  # noqa: BLE001
         return True
+
+
+if "--dry" in ARGS:
+    check_day = ARGS[ARGS.index("--dry-date") + 1] if "--dry-date" in ARGS else DAY
+    force_flag = "--force" in ARGS
+    cands = [] if "--dry-no-rss" in ARGS else rss_candidates()
+    has_match, match_hits = has_match_yesterday_or_today(check_day)
+    early_exit = (not force_flag) and (len(cands) == 0) and (not has_match)
+    verdict = {
+        "dry": True,
+        "date": check_day,
+        "in_season": in_season(),
+        "force": force_flag,
+        "rss_candidates": len(cands),
+        "has_match_yesterday_or_today": has_match,
+        "matches": match_hits,
+        "early_exit": early_exit,
+        "stage": "변동 없음(조기 종료)" if early_exit else "Antigravity 위임 진행",
+    }
+    print(json.dumps(verdict, ensure_ascii=False, indent=2))
+    sys.exit(0)
+
 if "--force" not in ARGS:
     season, evening = in_season(), NOW.hour >= 12
     if not evening and not season:
@@ -167,6 +226,21 @@ olog("05_visual_designer", "DONE" if r.returncode == 0 else "REJECTED",
 cands = rss_candidates()
 (RAW / f"candidates_{DAY}.json").write_text(json.dumps(cands, ensure_ascii=False, indent=1), encoding="utf-8")
 olog("02_research_lead", "DONE", f"공식 유튜브 새 영상 후보 {len(cands)}건")
+
+# ── 2b. 변동 없는 날 조기 종료(대표 결정 2026-12-07): RSS 0건 & 어제·오늘 경기 없음 → 위임 생략
+has_match, match_hits = has_match_yesterday_or_today(DAY)
+if "--force" not in ARGS and len(cands) == 0 and not has_match:
+    if r.returncode != 0:
+        # 캡처 실패로 생긴 잔여 파일(.latest_screenshots.json 등)을 되돌려 다음 날 사전 점검 실패를 방지
+        rollback()
+    elif sh("git", "status", "--porcelain", "--", "data/tgl", "assets/tgl").stdout.strip():
+        if "--no-deploy" not in ARGS:
+            ok_shot, _ = validate()
+            if ok_shot:
+                sh(PY, "tools/deploy.py", f"TGL/WTGL screenshot update {DAY}", "--paths", "data/tgl", "assets/tgl")
+            else:
+                rollback()
+    finish(True, "변동 없음(조기 종료)", "공식 유튜브 RSS 새 후보 0건 · schedule.json 기준 어제·오늘 경기 없음")
 
 # ── 3. Antigravity 위임
 prompt = (ROOT / "tools" / "tgl" / "daily_prompt.md").read_text(encoding="utf-8")
