@@ -24,6 +24,8 @@ if subprocess.run([sys.executable, "tools/validate.py"], cwd=ROOT).returncode:
     sys.exit("검증 실패 — 배포 중단")
 if subprocess.run([sys.executable, "tools/tgl/validate.py"], cwd=ROOT).returncode:
     sys.exit("TGL 데이터 검증 실패 — 배포 중단")
+if subprocess.run([sys.executable, "tools/generate_feeds.py"], cwd=ROOT).returncode:
+    sys.exit("sitemap/RSS 생성 실패 — 배포 중단")
 
 build = datetime.now().strftime("%Y%m%d-%H%M")
 idx = ROOT / "index.html"
@@ -32,9 +34,9 @@ html = re.sub(r'(<meta name="build" content=")[^"]*(")', rf"\g<1>{build}\2", htm
 html = re.sub(r"\?v=[A-Za-z0-9-]+", f"?v={build}", html)
 idx.write_text(html, encoding="utf-8")
 
-# --paths a b ...: 지정 경로(+index.html 빌드 도장)만 커밋 (일일 자동 갱신용)
+# --paths a b ...: 지정 경로(+index.html 빌드 도장 + sitemap/rss)만 커밋 (일일 자동 갱신용)
 if "--paths" in sys.argv:
-    run("git", "add", "index.html", *sys.argv[sys.argv.index("--paths") + 1:])
+    run("git", "add", "index.html", "sitemap.xml", "rss.xml", *sys.argv[sys.argv.index("--paths") + 1:])
 else:
     run("git", "add", "-A")
 msg = sys.argv[1] if len(sys.argv) > 1 and sys.argv[1] != "--paths" else f"Deploy {build}"

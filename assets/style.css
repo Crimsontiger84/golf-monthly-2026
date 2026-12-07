@@ -2084,6 +2084,22 @@ html, body {
   margin: 0;
 }
 
+.footer-crosslink {
+  margin-top: 8px !important;
+  font-size: 12.5px;
+}
+
+.footer-crosslink a {
+  color: var(--primary);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+  font-weight: 600;
+}
+
+.footer-crosslink a:hover {
+  opacity: 0.85;
+}
+
 .footer-build {
   margin-top: 6px !important;
   font-size: 11px;

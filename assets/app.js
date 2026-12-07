@@ -269,7 +269,17 @@
   // 해시 라우팅 (#/2026-04?tour=KLPGA, #/2026-04/article/<id>, #/player/<id>)
   // =========================================================================
   function parseHash() {
-    const raw = (window.location.hash || '').replace(/^#\/?/, '');
+    let raw = (window.location.hash || '').replace(/^#\/?/, '');
+    if (!raw && window.location.search) {
+      const sp = new URLSearchParams(window.location.search);
+      const qView = (sp.get('view') || '').toLowerCase();
+      const qIssue = (sp.get('issue') || '').trim();
+      if (qView === 'archive' || qView === 'tgl') {
+        raw = qView;
+      } else if (/^\d{4}-\d{1,2}$/.test(qIssue)) {
+        raw = qIssue;
+      }
+    }
     const [pathPart, queryPart] = raw.split('?');
     const params = new URLSearchParams(queryPart || '');
     const cleanPath = (pathPart || '').replace(/\/+$/, '').toLowerCase();
@@ -2046,6 +2056,10 @@
     document.getElementById('search-overlay-title').textContent = t('searchTitle');
     document.getElementById('overlay-search-input').placeholder = t('searchPlaceholder');
     document.getElementById('footer-disclaimer').textContent = t('footer');
+    const sisterEl = document.getElementById('footer-sister-link');
+    if (sisterEl) {
+      sisterEl.textContent = t('sisterLink');
+    }
     const buildEl = document.getElementById('footer-build');
     if (buildEl) {
       buildEl.textContent = `build ${BUILD_VERSION}`;

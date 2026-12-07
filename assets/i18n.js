@@ -142,6 +142,7 @@
       winsCount: (n) => `${n}승`,
       coWinTag: '팀 공동 우승',
       footer: '비공식 팬 웹진 · 기록 출처는 각 카드의 링크 참조 · 선수 사진·투어 로고 미사용',
+      sisterLink: '자매 브리핑: 데일리 브리프 (매일 아침 골프테크·AI·거시경제) ↗',
       loadError: '데이터를 불러오는 중 오류가 발생했습니다.',
       sections: {
         cover: '커버 스토리',
@@ -319,6 +320,7 @@
       winsCount: (n) => `${n} Win${n === 1 ? '' : 's'}`,
       coWinTag: 'Team Co-Win',
       footer: 'Unofficial fan webzine · See card links for official record sources · No player photos or tour logos used',
+      sisterLink: 'Sister Briefing: The Daily Brief (Daily Golf Tech, AI & Macro) ↗',
       loadError: 'Failed to load webzine data.',
       sections: {
         cover: 'Cover Story',
