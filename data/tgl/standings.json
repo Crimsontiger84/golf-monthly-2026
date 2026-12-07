@@ -1,10 +1,10 @@
 {
-  "updated_at": "2026-12-07T07:03:00+09:00",
+  "updated_at": "2026-12-08T07:04:00+09:00",
   "leagues": {
     "WTGL": {
       "season": "2026",
       "playoff_spots": 4,
-      "note": "진행 중 · Motor City GC(3승 1패) 플레이오프 확정 · New York GC(2승 1패) 2위 도약",
+      "note": "진행 중 · Motor City GC(3승 1패) 4강 확정 · Atlanta Drive GC(6-2 첫 승) 승리 홀 앞서 4위 도약",
       "official_url": "https://wtglgolf.com/standings",
       "rows": [
         {
@@ -45,27 +45,27 @@
         },
         {
           "rank": 4,
-          "team": "Los Angeles Golf Club",
-          "abbr": "LA",
-          "mp": 2,
+          "team": "Atlanta Drive GC",
+          "abbr": "ATL",
+          "mp": 3,
           "w": 1,
-          "l": 1,
+          "l": 2,
           "otl": 0,
           "pts": 2,
-          "hw": 5,
-          "shw": 4
+          "hw": 12,
+          "shw": 6
         },
         {
           "rank": 5,
-          "team": "Atlanta Drive GC",
-          "abbr": "ATL",
-          "mp": 2,
-          "w": 0,
+          "team": "Los Angeles Golf Club",
+          "abbr": "LA",
+          "mp": 3,
+          "w": 1,
           "l": 2,
           "otl": 0,
-          "pts": 0,
+          "pts": 2,
           "hw": 6,
-          "shw": 3
+          "shw": 4
         }
       ]
     },

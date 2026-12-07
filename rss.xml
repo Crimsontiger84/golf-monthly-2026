@@ -6,7 +6,15 @@
     <description>PGA·LPGA·KPGA·KLPGA 월간 골프 웹진과 TGL·WTGL 데일리 하이라이트</description>
     <language>ko</language>
     <atom:link href="https://crimsontiger84.github.io/golf-monthly-2026/rss.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Thu, 03 Dec 2026 03:00:00 +0900</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 14:00:00 +0900</lastBuildDate>
+    <item>
+      <title>첫 6홀 6언더파 신기록…애틀랜타, LA 꺾고 첫 승으로 4강 불씨 살렸다</title>
+      <link>https://crimsontiger84.github.io/golf-monthly-2026/#/tgl/article/art-b3509100fdc9</link>
+      <guid isPermaLink="false">fairway:tgl:art-b3509100fdc9</guid>
+      <pubDate>Mon, 07 Dec 2026 14:00:00 +0900</pubDate>
+      <category>WTGL</category>
+      <description>탈락 벼랑 끝에 몰렸던 애틀랜타가 TGL·WTGL 통틀어 첫 6홀 6언더파 신기록으로 LA를 6-2로 완파하고 4강 진출권 4위로 올라섰다.</description>
+    </item>
     <item>
       <title>첫 패배에도 지표는 1위 모터 시티, WTGL 분수령 주간 5대 포인트</title>
       <link>https://crimsontiger84.github.io/golf-monthly-2026/#/tgl/article/art-4edc1cea1018</link>
@@ -238,14 +246,6 @@
       <pubDate>Sat, 31 Oct 2026 09:00:00 +0900</pubDate>
       <category>페어웨이 2026년 10월호</category>
       <description>왕정훈의 국내 투어 첫 승, 이대한의 신설 대회 초대 우승, 정찬민의 와이어 투 와이어 수성, 그리고 가쓰라가와 유토의 제네시스 챔피언십 제패까지 4주 내내 굵직한 승부가 이어졌다.</description>
-    </item>
-    <item>
-      <title>메이저의 유일한 언더파, 52점의 공세, 83번째 출전의 기적: KLPGA 10월</title>
-      <link>https://crimsontiger84.github.io/golf-monthly-2026/#/2026-10/article/2026-10-tour-klpga</link>
-      <guid isPermaLink="false">fairway:monthly:2026-10-tour-klpga</guid>
-      <pubDate>Sat, 31 Oct 2026 09:00:00 +0900</pubDate>
-      <category>페어웨이 2026년 10월호</category>
-      <description>유해란이 하이트진로 챔피언십에서 유일한 언더파로 국내 메이저 첫 승을 올렸고, 유현조는 변형 스테이블포드 52점으로 1점 차 우승, 마서영은 신설 대회 연장 2차전 끝에 83번째 출전 첫 우승을 일궜다.</description>
     </item>
   </channel>
 </rss>

@@ -455,6 +455,211 @@
       "collected_at": "2026-12-06T07:05:00+09:00",
       "video_id": "_TNiCTcmfWU",
       "match_ref": null
+    },
+    {
+      "id": "match-wtgl-2026-12-06-atl-vs-la",
+      "type": "match",
+      "league": "WTGL",
+      "season": "2026",
+      "title": "Atlanta Drive GC 6 - 2 Los Angeles Golf Club (WTGL 매치 8)",
+      "summary_ko": "애틀랜타 드라이브 GC가 첫 6홀 6언더파 리그 신기록을 앞세워 로스앤젤레스 골프 클럽을 6-2로 꺾고 시즌 첫 승과 함께 4위로 도약했습니다.",
+      "summary_en": "Atlanta Drive GC beat Los Angeles Golf Club 6-2 at SoFi Center. Atlanta started six under through six holes and moved into fourth place.",
+      "source_name": "WTGL Official",
+      "source_url": "https://wtglgolf.com/match/2026/206",
+      "published_at": "2026-12-07T12:30:00+09:00",
+      "collected_at": "2026-12-08T07:04:00+09:00",
+      "match_ref": null,
+      "match": {
+        "home": "Los Angeles Golf Club",
+        "away": "Atlanta Drive GC",
+        "score_home": 2,
+        "score_away": 6,
+        "winner": "Atlanta Drive GC",
+        "status": "final",
+        "official_url": "https://wtglgolf.com/match/2026/206",
+        "venue": "SoFi Center",
+        "date_local": "2026-12-06 08:30 PM EST",
+        "match_points": "Atlanta Drive GC 2점",
+        "stage": "WTGL 매치 8"
+      }
+    },
+    {
+      "id": "yt-EAR87SLrpJQ",
+      "type": "video",
+      "league": "WTGL",
+      "season": "2026",
+      "title": "Atlanta Drive Golf Club vs. Los Angeles Golf Club | Match 8 Highlights",
+      "summary_ko": "애틀랜타 드라이브 GC가 첫 6홀 6언더파 신기록을 세우며 로스앤젤레스 골프 클럽을 6-2로 제압한 WTGL 매치 8 공식 하이라이트 영상입니다.",
+      "summary_en": "Watch the official highlights from WTGL Match 8 at SoFi Center. Atlanta Drive GC beat Los Angeles Golf Club 6-2 for its first win.",
+      "source_name": "TGL",
+      "source_url": "https://www.youtube.com/watch?v=EAR87SLrpJQ",
+      "published_at": "2026-12-07T11:33:02+09:00",
+      "collected_at": "2026-12-08T07:04:00+09:00",
+      "match_ref": "match-wtgl-2026-12-06-atl-vs-la",
+      "video_id": "EAR87SLrpJQ"
+    },
+    {
+      "id": "yt-cLM-_ujEPJ4",
+      "type": "video",
+      "league": "WTGL",
+      "season": "2026",
+      "title": "Extended Highlights | WTGL Match 8 | Atlanta Drive Golf Club vs. Los Angeles Golf Club",
+      "summary_ko": "애틀랜타(이민지·찰리 헐·나탈리야 구세바)와 LA(앨리슨 리·가비 로페스·키아라 로메로)가 맞붙은 WTGL 매치 8 확장 하이라이트 영상입니다.",
+      "summary_en": "Watch extended highlights from WTGL Match 8 between Atlanta and Los Angeles. Atlanta controlled the match early and won 6-2.",
+      "source_name": "TGL",
+      "source_url": "https://www.youtube.com/watch?v=cLM-_ujEPJ4",
+      "published_at": "2026-12-07T12:22:22+09:00",
+      "collected_at": "2026-12-08T07:04:00+09:00",
+      "match_ref": "match-wtgl-2026-12-06-atl-vs-la",
+      "video_id": "cLM-_ujEPJ4"
+    },
+    {
+      "id": "yt-GXPMX9Meh3I",
+      "type": "video",
+      "league": "WTGL",
+      "season": "2026",
+      "title": "Atlanta Drive Golf Club | Best Shots | WTGL Match 8 | vs. Los Angeles Golf Club",
+      "summary_ko": "시즌 첫 승을 일군 애틀랜타 드라이브 GC의 6번 홀 이글 퍼트와 싱글스 결정타 등 매치 8 베스트 샷 모음입니다.",
+      "summary_en": "Watch the best shots from Atlanta Drive GC in WTGL Match 8. Minjee Lee, Charley Hull, and Nataliya Guseva powered a 6-2 win.",
+      "source_name": "TGL",
+      "source_url": "https://www.youtube.com/watch?v=GXPMX9Meh3I",
+      "published_at": "2026-12-07T11:55:27+09:00",
+      "collected_at": "2026-12-08T07:04:00+09:00",
+      "match_ref": "match-wtgl-2026-12-06-atl-vs-la",
+      "video_id": "GXPMX9Meh3I"
+    },
+    {
+      "id": "yt-2AwdK9en9cY",
+      "type": "video",
+      "league": "WTGL",
+      "season": "2026",
+      "title": "Los Angeles Golf Club | Best Shots | WTGL Match 8 | vs. Atlanta Drive Golf Club",
+      "summary_ko": "WTGL 매치 8에서 8번 홀 2점 해머 추격을 만든 로스앤젤레스 골프 클럽의 주요 샷 하이라이트 영상입니다.",
+      "summary_en": "Watch the top shots from Los Angeles Golf Club in WTGL Match 8. Los Angeles won a two-point Hammer hole on Hole 8.",
+      "source_name": "TGL",
+      "source_url": "https://www.youtube.com/watch?v=2AwdK9en9cY",
+      "published_at": "2026-12-07T11:55:18+09:00",
+      "collected_at": "2026-12-08T07:04:00+09:00",
+      "match_ref": "match-wtgl-2026-12-06-atl-vs-la",
+      "video_id": "2AwdK9en9cY"
+    },
+    {
+      "id": "yt-sgqd5TgHy-Q",
+      "type": "video",
+      "league": "WTGL",
+      "season": "2026",
+      "title": "ICYMI: the best putts from LA vs. Atlanta. #golf  #wtgl #golfer #lpga",
+      "summary_ko": "나탈리야 구세바의 6번 홀 이글 퍼트와 13번 홀 파 세이브 등 WTGL 매치 8 최고의 퍼트 장면을 모은 공식 영상입니다.",
+      "summary_en": "Watch the best putts from WTGL Match 8 between Los Angeles and Atlanta. Key putts decided the momentum on the indoor green.",
+      "source_name": "TGL",
+      "source_url": "https://www.youtube.com/watch?v=sgqd5TgHy-Q",
+      "published_at": "2026-12-07T11:40:27+09:00",
+      "collected_at": "2026-12-08T07:04:00+09:00",
+      "match_ref": "match-wtgl-2026-12-06-atl-vs-la",
+      "video_id": "sgqd5TgHy-Q"
+    },
+    {
+      "id": "yt-8Es1uUUd-h0",
+      "type": "video",
+      "league": "WTGL",
+      "season": "2026",
+      "title": "ICYMI: the best drives from LA vs. Atlanta. #golf  #wtgl #golfer #lpga",
+      "summary_ko": "찰리 헐의 265야드 6번 홀 원온 드라이브를 포함해 매치 8에서 나온 장타 티샷 모음 영상입니다.",
+      "summary_en": "Watch the best tee shots from WTGL Match 8 between Los Angeles and Atlanta. Players hit strong drives inside SoFi Center.",
+      "source_name": "TGL",
+      "source_url": "https://www.youtube.com/watch?v=8Es1uUUd-h0",
+      "published_at": "2026-12-07T11:36:59+09:00",
+      "collected_at": "2026-12-08T07:04:00+09:00",
+      "match_ref": "match-wtgl-2026-12-06-atl-vs-la",
+      "video_id": "8Es1uUUd-h0"
+    },
+    {
+      "id": "yt-gOy_ABntQ7Y",
+      "type": "video",
+      "league": "WTGL",
+      "season": "2026",
+      "title": "ICYMI: Best approach shots from LA vs. Atlanta. #golf  #wtgl #golfswing #golfer",
+      "summary_ko": "이민지의 1번·11번 홀 핀하이 어프로치와 찰리 헐의 12번 홀 티샷 등 매치 8 정교한 아이언 샷 모음입니다.",
+      "summary_en": "Watch the sharpest approach shots from WTGL Match 8 at SoFi Center. Minjee Lee and Charley Hull set up several birdie chances.",
+      "source_name": "TGL",
+      "source_url": "https://www.youtube.com/watch?v=gOy_ABntQ7Y",
+      "published_at": "2026-12-07T11:33:41+09:00",
+      "collected_at": "2026-12-08T07:04:00+09:00",
+      "match_ref": "match-wtgl-2026-12-06-atl-vs-la",
+      "video_id": "gOy_ABntQ7Y"
+    },
+    {
+      "id": "yt-LUPiFYjAZ_Q",
+      "type": "video",
+      "league": "WTGL",
+      "season": "2026",
+      "title": "WTGL Match 8 Press Conferences: Atlanta Drive Golf Club vs. Los Angeles Golf Club",
+      "summary_ko": "애틀랜타의 6-2 시즌 첫 승 직후 양 팀 선수들이 경기 전략과 4강 경쟁 각오를 밝힌 매치 8 공식 기자회견 영상입니다.",
+      "summary_en": "Watch the post-match press conferences from WTGL Match 8. Players from Atlanta and Los Angeles react to the 6-2 result.",
+      "source_name": "TGL",
+      "source_url": "https://www.youtube.com/watch?v=LUPiFYjAZ_Q",
+      "published_at": "2026-12-07T23:12:53+09:00",
+      "collected_at": "2026-12-08T07:04:00+09:00",
+      "match_ref": "match-wtgl-2026-12-06-atl-vs-la",
+      "video_id": "LUPiFYjAZ_Q"
+    },
+    {
+      "id": "art-b3509100fdc9",
+      "type": "article",
+      "league": "WTGL",
+      "season": "2026",
+      "title": "Atlanta Beats LAGC, Keeps Playoff Hopes Alive",
+      "headline_ko": "첫 6홀 6언더파 신기록…애틀랜타, LA 꺾고 첫 승으로 4강 불씨 살렸다",
+      "summary_ko": "애틀랜타 드라이브 GC가 찰리 헐·이민지·나탈리야 구세바의 맹활약으로 첫 6홀 6언더파 리그 신기록을 세우며 LA를 6-2로 제압했습니다. 시즌 첫 승을 거둔 애틀랜타는 1승 2패(승점 2·12승리 홀)로 LA를 제치고 플레이오프 커트라인인 4위로 올라섰습니다.",
+      "summary_en": "Atlanta Drive GC beat Los Angeles Golf Club 6-2 for its first WTGL victory. Atlanta set a league record at six under through six holes. The win lifted Atlanta into fourth place ahead of Los Angeles.",
+      "vocab": [
+        {
+          "word": "victory",
+          "meaning_ko": "승리"
+        },
+        {
+          "word": "record",
+          "meaning_ko": "기록"
+        },
+        {
+          "word": "lifted",
+          "meaning_ko": "끌어올렸다"
+        }
+      ],
+      "source_name": "LPGA.com",
+      "source_url": "https://www.lpga.com/news/2026/atlanta-beats-lagc-keeps-playoff-hopes-alive",
+      "published_at": "2026-12-07T14:00:00+09:00",
+      "collected_at": "2026-12-08T07:04:00+09:00",
+      "match_ref": "match-wtgl-2026-12-06-atl-vs-la",
+      "dek_ko": "탈락 벼랑 끝에 몰렸던 애틀랜타가 TGL·WTGL 통틀어 첫 6홀 6언더파 신기록으로 LA를 6-2로 완파하고 4강 진출권 4위로 올라섰다.",
+      "dek_en": "Facing elimination, Atlanta Drive GC opens six under through six holes to defeat Los Angeles Golf Club 6-2 and climb into the fourth WTGL playoff spot.",
+      "body_ko": "## TGL·WTGL 역대 최초 첫 6홀 6언더파, 벼랑 끝에서 터진 화력\n\n개막 2연패로 정규경기 패배 시 곧장 탈락하는 벼랑 끝에 섰던 애틀랜타 드라이브 GC가 올 시즌 가장 완벽한 초반 스퍼트로 기사회생했다. 필스타와 와이드스포츠, ASAP 스포츠 기자회견 기록을 종합하면 애틀랜타는 12월 6일(한국시간 7일) 플로리다주 팜비치가든스 소파이 센터에서 열린 WTGL 매치 8에서 로스앤젤레스 골프 클럽(LA)을 6-2로 제압하고 시즌 첫 승을 신고했다.\n\n이민지·찰리 헐·나탈리야 구세바 조합을 내세운 애틀랜타는 앨리슨 리·가비 로페스·키아라 로메로가 출전한 LA를 상대로 전반 트리플스 첫 6개 홀에서 버디 4개와 이글 1개를 몰아치며 합계 6언더파를 기록했다. 남녀 실내 리그인 TGL과 WTGL을 통틀어 첫 6홀에서 4언더파보다 좋은 성적을 낸 팀은 애틀랜타가 사상 최초다. 1번 홀(파4)에서 이민지가 두 번째 샷을 홀 약 1.6m에 붙여 헐이 버디로 선취점을 뽑았고, 5번 홀(파3) 헐의 약 7.3m 버디에 이어 6번 홀(파4·265야드)에서는 헐의 원온 티샷을 구세바가 약 7.3m 이글 퍼트로 마무리하며 순식간에 3-0까지 달아났다.\n\n## 싱글스 해머 승부수와 12승리 홀 타이브레이커로 4위 도약\n\nLA도 8번 홀(파4)에서 배점을 두 배로 늘리는 해머를 던져 2점을 만회하며 3-2까지 턱밑 추격했지만, 후반 싱글스에서 애틀랜타의 집중력이 다시 빛났다. 11번 홀(파4)에서 이민지가 9번 아이언으로 홀 약 2m(6피트)에 붙인 뒤 애틀랜타가 해머를 꺼내 들자 LA가 이를 거절하며 4-2로 격차가 벌어졌다. 이어 12번 홀(파3)에서 헐이 티샷을 홀 1m 안쪽에 붙여 5-2를 만들었고, 13번 홀에서는 LA의 해머 도전에 맞선 구세바가 7피트 파 퍼트를 침착하게 넣으며 승기를 굳혔다. 14번 홀에서 로페스의 버디 퍼트가 빗나가며 승리를 확정한 애틀랜타는 290야드 원온 가능 홀로 첫선을 보인 15번 홀(파4)에서도 헐의 버디로 6-2 완승을 매조지었다.\n\n경기 후 이민지는 필스타에 전해진 인터뷰에서 해머가 있는 경기 방식에서는 빠른 출발이 좋은 결과의 열쇠라며 팀워크에 만족감을 드러냈다. 이날 승리로 나란히 1승 2패(승점 2)가 된 두 팀 가운데 애틀랜타는 누적 승리 홀에서 12대 6으로 크게 앞서며 LA를 5위로 밀어내고 4강 커트라인인 4위에 올라섰다. 애틀랜타는 한국시간 9일 오전 10시 2위 뉴욕 골프 클럽과 정규리그 최종전을, LA는 16일 오전 10시 3위 보스턴 커먼 골프와 마지막 승부를 치르며 남은 플레이오프 티켓의 주인을 가린다.",
+      "body_en": "## A Record Six-Under Opening Keeps Atlanta Alive\n\nWinless through two outings and needing at least a regulation tie to keep its postseason hopes intact, Atlanta Drive GC delivered the sharpest fast start in indoor league history. Synthesizing reports from Philstar, WideSports, and official ASAP Sports press transcripts, Atlanta defeated Los Angeles Golf Club 6-2 on December 6 at SoFi Center in Palm Beach Gardens to earn its first WTGL victory.\n\nPairing Minjee Lee, Charley Hull, and Nataliya Guseva against Los Angeles' trio of Alison Lee, Gaby Lopez, and Kiara Romero, Atlanta tore through the opening six Triples holes with four birdies and an eagle to sit at six under par—becoming the first club across both TGL and WTGL to beat four under through six holes. Lee set up Hull's opening-hole birdie from five feet, Hull drained a 24-foot birdie on the fifth, and after Hull drove the 265-yard par-4 sixth green, Guseva rolled in a 24-foot eagle putt for a commanding 3-0 cushion.\n\n## Singles Composure and Playoff Math Heading Into the Final Week\n\nLos Angeles briefly swung momentum on Hole 8 by deploying a Hammer for two points to close within 3-2, yet Atlanta controlled Singles from start to finish. On Hole 11, Lee stuck a nine-iron to six feet against Lopez and forced Los Angeles to decline Atlanta's Hammer for a 4-2 lead. Hull then flagged the par-3 12th to three feet against Romero to push the margin to 5-2, and Guseva answered a Los Angeles Hammer on Hole 13 with a clutch seven-foot par putt to hold serve. After Lopez missed her birdie bid on the 14th to seal the outcome, Hull added one final birdie on the drivable 290-yard 15th to close out the 6-2 triumph.\n\nLee noted afterward in remarks reported by Philstar that a fast start is the key in a Hammer-driven format. With both clubs now level at one win, two losses, and two points, Atlanta vaulted past Los Angeles into the fourth and final playoff spot via a 12-to-6 edge in total holes won. Regular-season drama now shifts to December 8 (December 9 KST) when Atlanta faces second-place New York Golf Club, followed by Los Angeles meeting third-place Boston Common Golf on December 15.",
+      "read_min": 3,
+      "read_url": "https://www.philstar.com/sports/2026/12/07/2575209/minjeen-lee-shines-atlanta-drives-first-wtgl-win-stay-playoff-race",
+      "sources": [
+        {
+          "name": "Philstar (Atlanta 6-2 Win, 6-Under Start & Minjee Lee Quote)",
+          "url": "https://www.philstar.com/sports/2026/12/07/2575209/minjeen-lee-shines-atlanta-drives-first-wtgl-win-stay-playoff-race"
+        },
+        {
+          "name": "WideSports (WTGL 매치 8 홀별 기록 및 이민지·찰리 헐 활약)",
+          "url": "https://www.widesports.co.kr/news/articleView.html?idxno=31640"
+        },
+        {
+          "name": "ASAP Sports (WTGL Match 8 Official Post-Match Transcript)",
+          "url": "http://www.asapsports.com/show_event.php?category=4&date=2026-12-6&title=WTGL%3A+ATLANTA+DRIVE+GC+VS.+LOS+ANGELES+GOLF+CLUB"
+        },
+        {
+          "name": "LPGA.com (Official WTGL Match 8 Recap & Standings)",
+          "url": "https://www.lpga.com/news/2026/atlanta-beats-lagc-keeps-playoff-hopes-alive"
+        }
+      ],
+      "media_image": {
+        "url": "https://media.philstar.com/photos/2026/12/07/minjee-lee-wtgl-golf_2026-12-07_13-32-13.jpg",
+        "credit": "Philstar",
+        "link": "https://www.philstar.com/sports/2026/12/07/2575209/minjeen-lee-shines-atlanta-drives-first-wtgl-win-stay-playoff-race"
+      }
     }
   ]
 }

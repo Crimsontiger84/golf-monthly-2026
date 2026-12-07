@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-07T07:04:00+09:00",
+  "updated_at": "2026-12-08T07:04:00+09:00",
   "run_ok": true,
-  "last_ok_at": "2026-12-07T07:04:00+09:00",
+  "last_ok_at": "2026-12-08T07:04:00+09:00",
   "leagues": {
     "TGL": {
       "state": "off_season",
@@ -16,19 +16,30 @@
       }
     },
     "WTGL": {
-      "state": "no_match",
-      "message_ko": "오늘은 WTGL 경기가 없습니다. 다음 경기: 12월 7일(월) 10:30 KST — Los Angeles Golf Club vs Atlanta Drive GC",
-      "message_en": "There is no WTGL match today. Next match: Dec 7 at 10:30 KST — Los Angeles vs Atlanta.",
+      "state": "match_day",
+      "message_ko": "WTGL 매치 8 종료: Atlanta Drive GC가 Los Angeles Golf Club을 6-2로 꺾고 시즌 첫 승으로 4위에 올랐습니다. 다음 경기: 12월 9일(수) 10:00 KST — Atlanta Drive GC vs New York Golf Club",
+      "message_en": "WTGL Match 8 final: Atlanta Drive GC beat Los Angeles Golf Club 6-2 for its first win. Next match: Dec 9 at 10:00 KST — Atlanta vs New York.",
       "next_match": {
-        "date_kst": "12월 7일(월) 10:30 KST",
-        "date_local": "2026-12-06 08:30 PM EST",
-        "home": "Los Angeles Golf Club",
-        "away": "Atlanta Drive GC",
+        "date_kst": "12월 9일(수) 10:00 KST",
+        "date_local": "2026-12-08 08:00 PM EST",
+        "home": "Atlanta Drive GC",
+        "away": "New York Golf Club",
         "official_url": "https://wtglgolf.com/schedule"
       }
     }
   },
-  "today_item_ids": [],
+  "today_item_ids": [
+    "match-wtgl-2026-12-06-atl-vs-la",
+    "yt-EAR87SLrpJQ",
+    "yt-cLM-_ujEPJ4",
+    "yt-GXPMX9Meh3I",
+    "yt-2AwdK9en9cY",
+    "yt-sgqd5TgHy-Q",
+    "yt-8Es1uUUd-h0",
+    "yt-gOy_ABntQ7Y",
+    "yt-LUPiFYjAZ_Q",
+    "art-b3509100fdc9"
+  ],
   "screenshots": [
     {
       "league": "TGL",
