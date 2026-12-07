@@ -6,6 +6,7 @@ from __future__ import annotations
 import argparse
 from concurrent.futures import ThreadPoolExecutor
 import json
+from urllib.parse import urlparse
 import re
 import subprocess
 import sys
@@ -40,6 +41,15 @@ TRACKING_PARAMS = {
 HEADERS = {
     "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
 }
+
+
+
+NON_MEDIA = ("tglgolf.com", "wtglgolf.com", "lpga.com", "pgatour.com", "youtube.com", "youtu.be")
+
+
+def is_non_media(url):
+    host = urlparse(url).netloc.lower().removeprefix("www.")
+    return any(host == d or host.endswith("." + d) for d in NON_MEDIA)
 
 
 def normalize_url(url: str) -> str:
@@ -318,8 +328,18 @@ def main() -> int:
                         errors.append(f"article missing sources[] ({item_id})")
                 if body_ko and not item.get("headline_ko"):
                     errors.append(f"article missing headline_ko (Korean magazine headline) ({item_id})")
-                if "read_url" not in item:
-                    errors.append(f"article missing read_url (url or null) ({item_id})")
+                # 대표 지시(2026-12-07): 글은 타 언론 기사 종합, 원문 보기는 반드시 공식 사이트가 아닌 언론 기사
+                ru = item.get("read_url")
+                if not ru:
+                    errors.append(f"article read_url 필수(공식 사이트가 아닌 언론 기사 URL) ({item_id})")
+                elif is_non_media(ru):
+                    errors.append(f"read_url이 공식·투어·영상 사이트임 — 언론 기사로 교체: {ru} ({item_id})")
+                mi = item.get("media_image")
+                if mi and ("github.io" in mi.get("url", "") or not mi.get("url", "").startswith("https://")):
+                    errors.append(f"media_image는 언론사 서버 주소만(우리 사이트 저장 금지) ({item_id})")
+                media = [s for s in (item.get("sources") or []) if s.get("url") and not is_non_media(s["url"])]
+                if len({urlparse(s["url"]).netloc.lower().removeprefix("www.") for s in media}) < 2:
+                    errors.append(f"sources에 서로 다른 언론 매체 기사 2곳 이상 필요(공식·투어·유튜브 제외) ({item_id})")
                 vocab = item.get("vocab")
                 if isinstance(vocab, list) and has_en:
                     for entry in vocab:

@@ -197,26 +197,35 @@
       "published_at": "2026-02-22T14:00:00+09:00",
       "collected_at": "2026-11-30T20:55:00+09:00",
       "match_ref": "match-tgl-2026-02-23-la-vs-atl",
-      "dek_ko": "이틀간 4경기가 몰린 월·화 연속 더블헤더를 앞두고 순위표·홀승·연속 경기 변수 등 5가지 핵심 통계를 분석했다.",
-      "dek_en": "Ahead of TGL Season 2's Monday and Tuesday doubleheaders on February 23–24, five statistical storylines highlight how holes won and back-to-back fatigue could swing the playoff race.",
-      "body_ko": "## 이틀 4경기, 데이터가 주목하는 순위 격변 주간\n\n2026년 2월 23~24일(현지 시간) 소파이 센터에서 펼쳐지는 월·화 연속 더블헤더는 정규 시즌 15경기 가운데 4경기가 이틀 만에 몰려 있는 시즌 최대 승부처다. 8차전까지 마친 현재 순위표는 보스턴(2승, 승점 4)과 애틀랜타(2승 1패, 승점 4)가 선두를 달리고, 뉴욕(1승 1패)·LA(1승 1패→1승 2패)·더 베이(1승 2패)·주피터(1승 2패)가 모두 승점 2점으로 뒤엉켜 있다.\n\n데이터 분석가 저스틴 레이가 더블헤더를 앞두고 짚은 5가지 핵심 지표는 이 혼전 속에서 어떤 팀이 웃을지 가늠하는 나침반 역할을 한다.\n\n## 연속 경기 체력, 홀승 화력, 후반 싱글스 집중력\n\n첫째는 하루 두 경기를 치르는 애틀랜타(월요일)와 뉴욕(화요일)의 체력·집중력 관리다. 짧은 휴식 후 바로 두 번째 15홀 승부에 나설 때 초반 트리플스 실수를 얼마나 억제하느냐가 관건이다.\n\n둘째는 동률 시 핵심 타이브레이커인 홀승(HW) 지표다. 보스턴은 단 2경기 만에 16개 홀을 따내는 압도적 효율을 보였고, 더 베이도 8차전 11득점으로 단숨에 화력을 끌어올렸다. 셋째는 후반 6홀 싱글스 승률, 넷째는 해머 수락·거절 판단의 기대 득점 차이, 다섯째는 1~2점 차 접전에서의 그린존 퍼트 성공률이다.\n\n## 3월 최종 주간을 앞두고 갈릴 4강 윤곽\n\n승점 2점 팀이 네 곳이나 몰려 있는 만큼 이번 이틀간 4경기의 결과에 따라 4강 진출 확정 팀과 탈락 위기 팀이 뚜렷하게 갈릴 전망이다.\n\n## 그 후\n\n실제 더블헤더에서는 월요일 애틀랜타가 보스턴을 5-2로 꺾은 뒤 LA에 3-7로 패했고, 화요일에는 더 베이가 뉴욕을 5-3으로, 보스턴이 뉴욕을 9-2로 제압했다. 결국 홀승 상위 4팀(보스턴·LA·애틀랜타·주피터)이 3월 플레이오프에 올랐다.",
-      "body_en": "## Four Matches in Two Nights Put Key Metrics in Focus\n\nScheduled for February 23–24, 2026, TGL's back-to-back doubleheaders pack four of the regular season's 15 matches into 48 hours. Entering the week, Boston (2-0-0, 4 points) and Atlanta (2-1-0, 4 points) sit atop the table while four teams—New York (1-1-0), Los Angeles (1-2-0), The Bay (1-2-0), and Jupiter Links (1-2-0)—are jammed together at two points apiece.\n\nAnalyst Justin Ray highlighted five key statistical angles to watch as the standings brace for major movement.\n\n## Fatigue, Holes Won, and Late-Match Putting\n\nFirst is back-to-back stamina for Atlanta on Monday and New York on Tuesday; maintaining crisp Triples execution in the second match of an evening will be a steep test. Second is total holes won, a crucial tiebreaker where Boston (16 holes won in just two matches) and a freshly awakened Bay offense carry real upside.\n\nThird is head-to-head Singles efficiency across Holes 10–15, fourth is expected-point discipline on Hammer decisions, and fifth is GreenZone putting conversion inside tight one- and two-point contests.\n\n## Clarity Ahead of March\n\nWith four clubs locked on two points, these four primetime games will separate true playoff contenders from teams fighting for survival on the final week.\n\n## Afterward\n\nMonday saw Atlanta beat Boston 5-2 before falling 7-3 to Los Angeles; Tuesday saw The Bay edge New York 5-3 before Boston routed New York 9-2. By regular season's end, the league's top four clubs in holes won all advanced to the playoffs.",
-      "read_min": 3,
-      "read_url": null,
+      "dek_ko": "36시간 동안 4경기가 몰린 월·화 더블헤더를 앞두고 연승·초반 기선·대체 선수 활약·해머 효율 등 5대 핵심 지표를 짚었다.",
+      "dek_en": "Ahead of four matches in 36 hours across TGL's Monday and Tuesday doubleheaders, five key performance indicators frame the playoff race.",
+      "body_ko": "## 36시간 4연전을 지배할 초반 3홀과 해머 지표\n\n2월 23~24일 이틀 동안 네 경기가 연달아 치러지는 더블헤더 주간은 2026 TGL 정규리그의 최대 분수령이다. 프로 골프 나우와 디 언드래프티드의 경기 데이터를 종합하면 승패를 가르는 첫 번째 핵심 지표는 초반 3홀 장악력이다. TGL 역사상 경기 시작 직후 첫 3개 홀을 연달아 따낸 팀은 단 한 번도 패하지 않았을 만큼, 9홀 트리플스 초반 기선 제압은 승률과 직결된다.\n\n두 번째 지표는 해머의 수비적·공격적 효율이다. 애틀랜타 드라이브는 불리한 상황에서 무리하게 수락하지 않고 과감히 홀을 내주며 대형 실점을 차단하는 전략으로 상위권을 지켜온 반면, 성급한 해머 투척으로 카드를 소진한 팀들은 후반 싱글스에서 반격 수단을 잃곤 했다.\n\n## 대체 선수 화력, 타이브레이커 홀 수, 로테이션 체력\n\n세 번째로 주목할 수치는 대체 선수와 신예의 생산성이다. 시즌 2 들어 보스턴의 마이클 토르비욘센, 애틀랜타의 크리스 고터럽, 더 베이의 닐 시플리·루크 클랜턴이 잇따라 주전 못지않은 득점력을 뽐내며 팀 로스터 깊이가 곧 승점으로 이어지고 있다.\n\n네 번째는 동률 시 순위를 가르는 총 승리 홀 수(HW)다. 5경기 단기전에서는 승점이 같은 팀이 속출할 수밖에 없어 이미 승부가 기운 후반 홀에서도 1점을 더 보태는 집중력이 플레이오프 커트라인을 가른다. 마지막 다섯 번째는 하루 두 경기를 소화하는 애틀랜타와 뉴욕의 라인업 로테이션 관리다. 주전 선수의 체력 안배와 새롭게 복귀하는 저스틴 토머스·애덤 스콧·마쓰야마 히데키의 즉각적인 경기 감각 회복 여부가 이번 주간 순위표의 향방을 결정짓는다.\n\n## 그 후\n\n실제 월·화 4연전에서는 초반 기선 제압과 로테이션 깊이가 그대로 결과로 입증됐다. 월요일 애틀랜타가 보스턴을 5-2로 잡은 뒤 LA에 3-7로 패하며 1승 1패를 기록했고, 화요일에는 더 베이가 초반 3개 홀 연속 선취 흐름을 지켜 뉴욕을 5-3으로 눌렀다. 이어 보스턴이 스콧·마쓰야마 투입 속 뉴욕을 9-2로 대파하며 보스턴과 애틀랜타가 나란히 4강 티켓을 선점했다.",
+      "body_en": "## Early-Hole Control and Hammer Discipline\n\nFour matches compressed into 36 hours across February 23 and 24 will define the 2026 TGL regular-season stretch run. Synthesizing match data from Pro Golf Now, The Undrafted, and GolfMagic highlights five decisive trends shaping the playoff race. First is opening-hole dominance: across TGL history, every club that has captured the first three holes of a match has gone on to win, proving just how heavily alternate-shot Triples momentum dictates the night.\n\nSecond is Hammer efficiency on both offense and defense. Defending champion Atlanta Drive GC built its early cushion by declining disadvantageous Hammers before deficits could double, whereas teams that burned their orange flags prematurely on holes they already controlled repeatedly entered Singles without leverage to spark a comeback.\n\n## Alternate Production, Tiebreakers, and Doubleheader Depth\n\nThird on the analytical ledger is alternate impact. Season 2 has repeatedly turned on fill-in stars—Boston's Michael Thorbjornsen, Atlanta's Chris Gotterup, and The Bay's Neal Shipley and Luke Clanton—showing that roster depth now matters just as much as headline names when PGA Tour schedules pull regulars away from Palm Beach Gardens.\n\nFourth is total holes won, the primary tiebreaker whenever franchises finish level on standings points. Because each team plays only five regular-season matches, grinding out one or two extra points late in a lopsided contest can decide who claims the fourth and final playoff spot. Fifth is doubleheader rotation management for Atlanta on Monday and New York on Tuesday. Balancing fresh legs with the sudden Season 2 debuts of Justin Thomas, Adam Scott, and Hideki Matsuyama—each seeing the expanded GreenZone under live shot-clock pressure for the first time—will test every captain's strategy.\n\n## Afterward\n\nThe four-match stretch proved every one of those indicators right. On Monday, Atlanta handed Boston its first defeat 5-2 behind Thomas's steady debut and Gotterup's three-point influence before falling 7-3 to a rested Los Angeles squad that jumped out to a quick three-hole cushion. On Tuesday, The Bay swept the opening three holes to edge New York 5-3, and Boston's refreshed lineup featuring Scott and Matsuyama crushed New York 9-2—locking both Boston Common and Atlanta Drive into the playoffs while eliminating New York.",
+      "read_min": 4,
+      "read_url": "https://www.theundrafted.org/articles/los-angeles-golf-club-vs-atlanta-drive-gc-tgl-7-3",
       "sources": [
         {
-          "name": "TGL Official YouTube (Match 9 Highlights)",
-          "url": "https://www.youtube.com/watch?v=NWneBxbpqog"
+          "name": "The Undrafted (Match 10 Analysis & Standings Impact)",
+          "url": "https://www.theundrafted.org/articles/los-angeles-golf-club-vs-atlanta-drive-gc-tgl-7-3"
         },
         {
-          "name": "TGL Official YouTube (Match 10 Highlights)",
-          "url": "https://www.youtube.com/watch?v=hiB5QkvCLL8"
+          "name": "Pro Golf Now (Monday Doubleheader Breakdown)",
+          "url": "https://progolfnow.com/atlanta-splits-evening-while-la-picks-up-valuable-points-tgl-standings"
         },
         {
-          "name": "TGL Official YouTube (Match 12 Highlights)",
-          "url": "https://www.youtube.com/watch?v=vP8a8lhO2gA"
+          "name": "Pro Golf Now (Tuesday Doubleheader Breakdown)",
+          "url": "https://progolfnow.com/new-york-loses-twice-resulting-tgl-playoff-berths-for-atlanta-boston"
+        },
+        {
+          "name": "GolfMagic (2026 TGL Results & Standings)",
+          "url": "https://www.golfmagic.com/tour/tgl/tgl-results-2026"
         }
-      ]
+      ],
+      "media_image": {
+        "url": "https://cdn.sanity.io/images/5u3i166z/production/652956da7d8be1d13be2ea04eff0e00aebdc59ec-1200x628.jpg?w=1200&fit=max&auto=format",
+        "credit": "The Undrafted",
+        "link": "https://www.theundrafted.org/articles/los-angeles-golf-club-vs-atlanta-drive-gc-tgl-7-3"
+      }
     },
     {
       "id": "art-18a2bba3ce80",
@@ -246,22 +255,35 @@
       "published_at": "2026-02-21T01:45:00+09:00",
       "collected_at": "2026-11-30T20:55:00+09:00",
       "match_ref": "match-tgl-2026-02-23-atl-vs-bos",
-      "dek_ko": "이틀간 4경기가 이어지는 더블헤더 주간 첫날, 무패 보스턴과 애틀랜타의 선두 격돌에 이어 LA와 애틀랜타의 맞대결이 펼쳐진다.",
-      "dek_en": "Monday's February 23 doubleheader opens TGL's four-match week with unbeaten Boston facing Atlanta before Los Angeles Golf Club takes on Atlanta in the nightcap.",
-      "body_ko": "## 하루 두 경기, 애틀랜타의 체력과 집중력 시험대\n\n2026년 2월 23일(현지 시간) 소파이 센터에서 열리는 월요일 더블헤더(9·10차전)는 4경기가 몰린 더블헤더 주간의 첫날 일정이다. 이날 시선의 중심은 하루에 두 경기를 연달아 치러야 하는 디펜딩 챔피언 애틀랜타 드라이브 GC(2승 1패, 승점 4)다.\n\n첫 경기인 9차전에서는 리그 유일의 무패 팀 보스턴 커먼 골프(2승 무패, 승점 4)와 단독 선두 자리를 놓고 정면 충돌한다. 이어지는 10차전에서는 반등이 절실한 로스앤젤레스 골프 클럽(1승 2패, 승점 2)과 맞붙는다. 애틀랜타로서는 하루 만에 정규 시즌 잔여 두 경기를 모두 소화하는 분수령이다.\n\n## 9차전 선두 빅매치와 10차전 LA의 배수진\n\n9차전은 현재 리그 최강 전력을 가리는 미리 보는 플레이오프다. 보스턴은 LA(7-5)와 더 베이(9-1)를 연파하며 공수 모두 압도적인 기세를 보이고 있고, 애틀랜타는 직전 주피터전(6-8 패)의 충격을 딛고 선두 수성에 나선다.\n\n10차전은 LA에게 절박한 승부다. 직전 8차전에서 더 베이에 5-11로 대패하며 1승 2패로 내려앉은 LA는 이날 패하면 4강 진출이 크게 흔들린다. 두 번째 경기를 치르는 애틀랜타의 체력 저하를 틈타 초반부터 몰아붙이는 전략이 유효할 수 있다.\n\n## 4강 판도를 단숨에 바꿀 월요일 밤\n\n애틀랜타가 2연승을 거두면 승점 8로 정규 1위를 노릴 수 있고, 반대로 보스턴과 LA가 웃으면 순위표 중상위권은 마지막 주간까지 안갯속 혼전으로 빠져든다. 하루 4점의 승점이 걸린 만큼 매 홀 해머 판단이 치열할 전망이다.\n\n## 그 후\n\n실제 월요일 더블헤더에서는 애틀랜타가 9차전에서 보스턴에 첫 패배(5-2)를 안겼고, 이어진 10차전에서는 로스앤젤레스가 애틀랜타를 7-3으로 꺾으며 하루 1승 1패의 팽팽한 구도가 만들어졌다.",
-      "body_en": "## Two Primetime Tests in One Night for Atlanta\n\nMonday, February 23, 2026, kicks off TGL's crucial four-match doubleheader week with Matches 9 and 10 at SoFi Center. Defending champion Atlanta Drive GC (2-1-0, 4 points) takes center stage, playing back-to-back contests to close out its regular-season schedule in a single evening.\n\nFirst up in Match 9 is a clash for first place against unbeaten Boston Common Golf (2-0-0, 4 points). Right after, Atlanta faces a hungry Los Angeles Golf Club side (1-2-0, 2 points) in Match 10.\n\n## Top-Seed Showdown Followed by an LAGC Survival Test\n\nMatch 9 pits the season's sharpest early contenders against each other. Boston enters riding wins over Los Angeles (7-5) and The Bay (9-1), while Atlanta aims to bounce back from its 8-6 upset loss to Jupiter Links.\n\nMatch 10 carries major urgency for Los Angeles after falling 11-5 to The Bay in Match 8. Dropping to 1-3-0 would endanger LAGC's playoff chances, giving Los Angeles every incentive to press early against a potentially fatigued Atlanta squad.\n\n## Reshaping the Upper Standings\n\nWith four standings points up for grabs in one night, Monday's results will dramatically reshape the race for top playoff seeds heading into Tuesday and March.\n\n## Afterward\n\nAtlanta split the evening—handing Boston its first loss 5-2 in Match 9 before Los Angeles defeated Atlanta 7-3 in Match 10 to climb back to 2-2-0.",
+      "dek_ko": "저스틴 토머스가 시즌 첫 출격하는 애틀랜타가 무패 보스턴과 LA를 연달아 상대하는 월요일 더블헤더 관전 포인트를 짚었다.",
+      "dek_en": "Justin Thomas makes his Season 2 debut as Atlanta Drive GC faces unbeaten Boston Common and Los Angeles in a high-stakes Monday doubleheader.",
+      "body_ko": "## 선두권 3강이 하루에 몰린 월요일 더블헤더\n\n2월 23일 월요일 소파이 센터에서는 2026 TGL 정규리그 선두 판도를 가를 대형 더블헤더가 펼쳐진다. 프로 골프 나우와 디 언드래프티드에 따르면 이날은 현재 순위표 최상단에 포진한 애틀랜타 드라이브 GC, 보스턴 커먼 골프, 로스앤젤레스 골프 클럽이 한날한시에 격돌한다. 특히 디펜딩 챔피언 애틀랜타는 오후 5시 1경기에서 무패 보스턴을 상대한 뒤, 저녁 9시 2경기에서 곧바로 LA와 맞붙는 강행군을 치른다.\n\n1경기 최고의 뉴스는 저스틴 토머스의 복귀다. 지난해 11월 허리 수술 이후 세 경기 연속 벤치를 지켰던 토머스가 마침내 시즌 첫 실전에 나서며 패트릭 캔틀레이, 그리고 2주 전 WM 피닉스 오픈 우승으로 PGA 투어 시즌 2승을 기록 중인 상승세의 크리스 고터럽과 최정예 트리오를 구성한다. 보스턴은 개막 2연승의 주역 로리 매킬로이·키건 브래들리·마이클 토르비욘센을 그대로 내세워 승리 시 플레이오프 직행을 노린다.\n\n## 2경기 LA의 반격 카드와 애틀랜타의 로테이션\n\n저녁 2경기에서는 양 팀의 체력과 로테이션 운용이 승부처가 된다. 애틀랜타는 두 번째 경기에서 토머스와 고터럽에게 휴식을 주고 캔틀레이, 빌리 호셜, 루카스 글로버로 진용을 바꾼다. 이에 맞서는 LA는 앞선 경기 휴식을 취했던 저스틴 로즈와 콜린 모리카와가 토미 플리트우드와 함께 출격해 선두권 도약을 정조준한다.\n\n하루 두 경기를 소화하는 애틀랜타가 1승 이상을 확보해 상위권을 지킬지, 보스턴과 LA가 플레이오프 유리한 고지를 선점할지가 최대 관전 포인트다.\n\n## 그 후\n\n2월 23일 더블헤더에서 애틀랜타는 1승 1패로 희비가 엇갈렸다. 1경기에서는 고터럽이 싱글스에서 매킬로이를 두 차례 꺾는 등 3점에 관여하고, 복귀한 토머스가 14번 홀 침착한 2퍼트로 문을 닫으며 애틀랜타가 보스턴에 시즌 첫 패배(5-2)를 안겼다. 그러나 2경기에서는 LA가 초반 3개 홀을 연속 선취하고 플리트우드가 11번 홀 칩인과 14번 홀 결승 버디로 맹활약하며 애틀랜타를 7-3으로 제압하고 순위표 2위로 올라섰다.",
+      "body_en": "## Three Title Contenders Share a Monday Spotlight\n\nMonday, February 23 opens TGL's crucial late-February sprint with a primetime doubleheader showcasing the clubs sitting near the top of the SoFi Cup standings. According to Pro Golf Now, The Undrafted, and Bunkered, defending champion Atlanta Drive GC takes center stage for both contests—meeting unbeaten Boston Common Golf in the 5 p.m. ET opener before returning at 9 p.m. ET to face Los Angeles Golf Club.\n\nThe biggest storyline of Match 9 is Justin Thomas finally stepping back into action. Sidelined since November lower-back surgery after sitting out Atlanta's first three matches, Thomas makes his Season 2 debut alongside Patrick Cantlay and alternate Chris Gotterup. Gotterup arrives as arguably the hottest golfer in the building after capturing the WM Phoenix Open two weeks earlier for his second PGA Tour win of the year. Boston counters with its unbeaten opening-month trio of Rory McIlroy, Keegan Bradley, and Michael Thorbjornsen, knowing a victory would immediately clinch a playoff berth.\n\n## Nightcap Rotation and Fresh Star Power for LAGC\n\nManaging energy across two high-intensity matches in five hours shapes the nightcap. Atlanta plans to rest Thomas and Gotterup after the Boston clash, bringing in Billy Horschel and Lucas Glover to join double-shift anchor Cantlay for Match 10. Los Angeles, by contrast, arrives completely rested and loaded with star power—fielding Justin Rose, Collin Morikawa, and Tommy Fleetwood after sitting Rose and Morikawa in Match 8.\n\nWith every club still mathematically alive in the playoff race, taking points out of Monday night offers an enormous edge heading into the final regular-season week.\n\n## Afterward\n\nAtlanta left SoFi Center with an eventful split on February 23. In the opener, Thomas showed minimal rust and closed out a 5-2 victory over Boston with a steady two-putt par on the 14th, while Gotterup stole the show by contributing to three points—including beating McIlroy twice in Singles—to hand Boston its first defeat of Season 2. In the nightcap, however, Los Angeles never trailed, sweeping the first three holes before Tommy Fleetwood silenced Billy Horschel's playful sideline banter with an 11th-hole chip-in and a clinching eight-foot birdie on the 14th to seal a 7-3 LAGC victory and vault Los Angeles into second place.",
       "read_min": 3,
-      "read_url": null,
+      "read_url": "https://progolfnow.com/atlanta-splits-evening-while-la-picks-up-valuable-points-tgl-standings",
       "sources": [
         {
-          "name": "TGL Official YouTube (Match 9 Highlights)",
-          "url": "https://www.youtube.com/watch?v=NWneBxbpqog"
+          "name": "Pro Golf Now (Monday Doubleheader Recap)",
+          "url": "https://progolfnow.com/atlanta-splits-evening-while-la-picks-up-valuable-points-tgl-standings"
         },
         {
-          "name": "TGL Official YouTube (Match 10 Highlights)",
-          "url": "https://www.youtube.com/watch?v=hiB5QkvCLL8"
+          "name": "The Undrafted (Match 9: Atlanta vs Boston Recap)",
+          "url": "https://www.theundrafted.org/articles/atlanta-drive-gc-vs-boston-common-golf-tgl-5-2"
+        },
+        {
+          "name": "The Undrafted (Match 10: LA vs Atlanta Recap)",
+          "url": "https://www.theundrafted.org/articles/los-angeles-golf-club-vs-atlanta-drive-gc-tgl-7-3"
+        },
+        {
+          "name": "Bunkered (TGL 2026 Schedule & Standings Context)",
+          "url": "https://www.bunkered.co.uk/golf-news/tgl-2026-schedule-dates-fixtures-and-results-in-full/"
         }
-      ]
+      ],
+      "media_image": {
+        "url": "https://images2.minutemediacdn.com/image/upload/c_crop,x_0,y_0,w_4354,h_2449/c_fill,w_1440,ar_1440:810,f_auto,q_auto,g_auto/images/ImagnImages/mmsport/120/01kj82j265mkxe20xbed.jpg",
+        "credit": "Pro Golf Now",
+        "link": "https://progolfnow.com/atlanta-splits-evening-while-la-picks-up-valuable-points-tgl-standings"
+      }
     },
     {
       "id": "art-9985f22abb94",
@@ -291,22 +313,35 @@
       "published_at": "2026-02-21T01:45:00+09:00",
       "collected_at": "2026-11-30T20:55:00+09:00",
       "match_ref": "match-tgl-2026-02-24-ny-vs-bay",
-      "dek_ko": "화요일 더블헤더에서 뉴욕 골프 클럽이 더 베이·보스턴과 연달아 맞붙으며 플레이오프 생존과 중하위권 탈출을 걸고 승부한다.",
-      "dek_en": "Tuesday's February 24 doubleheader puts New York Golf Club in back-to-back battles against The Bay Golf Club and Boston Common Golf with playoff survival on the line.",
-      "body_ko": "## 뉴욕 골프 클럽의 시즌 운명이 걸린 화요일 2연전\n\n2026년 2월 24일(현지 시간) 소파이 센터에서 이어지는 화요일 더블헤더(11·12차전)는 뉴욕 골프 클럽(1승 1패, 승점 2)의 플레이오프 운명을 가르는 밤이다. 11차전에서는 직전 경기에서 LA를 11-5로 대파하며 기세를 되살린 더 베이 골프 클럽(1승 2패, 승점 2)과 맞붙고, 곧바로 12차전에서는 최강 전력 보스턴 커먼 골프(2승 무패, 승점 4)를 상대한다.\n\n하루에 두 경기를 연속 소화해야 하는 일정은 체력뿐 아니라 매치 사이 짧은 휴식 동안 전술과 멘탈을 재정비하는 능력을 요구한다. 뉴욕 입장에서는 최소 1승 이상을 확보해야 3월 최종 주간까지 자력 4강 진출의 여지를 남길 수 있다.\n\n## 11차전 승점 2점 쟁탈전, 12차전 보스턴의 벽\n\n11차전 뉴욕과 더 베이의 대결은 현재 승점 2점으로 동률인 두 팀의 '사실상 승점 4점짜리' 맞대결이다. 뉴욕은 4차전 주피터전 8-3 대승 이후 약 한 달 만에 실전에 나서며 신선한 에너지를 앞세우고, 더 베이는 8차전 11득점 폭발의 흐름을 이어가려 한다.\n\n이어지는 12차전에서는 보스턴의 두터운 선수층과 공격력이 뉴욕을 기다린다. 뉴욕이 11차전에서 기세를 올린 뒤 보스턴전까지 흔들 수 있다면 순위표 대반전의 주인공이 될 수 있지만, 반대로 2연패를 당하면 4강 경쟁에서 크게 밀려난다.\n\n## 3월 최종 주간 대진을 결정할 화요일 밤\n\n화요일 두 경기가 끝나면 6개 구단 중 다수가 4경기를 마치게 돼 3월 정규 시즌 마지막 주간의 생존 시나리오가 선명하게 압축된다.\n\n## 그 후\n\n실제 화요일 더블헤더에서는 더 베이가 11차전에서 뉴욕을 5-3으로 꺾었고, 12차전에서는 보스턴이 뉴욕을 9-2로 완파했다. 하루 2패를 안은 뉴욕은 3월 LA전(3-6 패)까지 내주며 최종 1승 4패(6위)로 시즌을 마쳤다.",
-      "body_en": "## A Pivotal Two-Match Tuesday for New York\n\nTuesday, February 24, 2026, concludes TGL's doubleheader week with Matches 11 and 12—and puts New York Golf Club (1-1-0, 2 points) under the brightest spotlight. NYGC opens against a resurgent The Bay Golf Club (1-2-0, 2 points) before turning around to face powerhouse Boston Common Golf (2-0-0, 4 points) in the nightcap.\n\nPlaying twice in one evening tests both stamina and mental reset speed, with New York needing at least one victory to carry real playoff leverage into March.\n\n## Crucial Clash With The Bay Before Facing Boston\n\nMatch 11 pits two two-point clubs directly against each other. New York returns to action for the first time since its 8-3 win over Jupiter Links in mid-January, while The Bay arrives riding huge confidence from an 11-5 explosion over Los Angeles.\n\nMatch 12 brings a stiff test against Boston Common Golf's potent lineup. Stealing a split or sweep would vault New York into the top four, whereas dropping both games could prove fatal in a five-match schedule.\n\n## Clarifying the Final Week\n\nOnce Tuesday wraps up, most clubs will have just one match remaining in early March, sharpening every tiebreaker and cut-line calculation.\n\n## Afterward\n\nThe Bay edged New York 5-3 in Match 11 before Boston routed NYGC 9-2 in Match 12. New York later fell 6-3 to Los Angeles to finish sixth at 1-4-0.",
+      "dek_ko": "플레이오프 생존을 걸고 하루 두 경기를 치르는 뉴욕이 더 베이·보스턴과 연이어 맞붙는 화요일 더블헤더를 분석했다.",
+      "dek_en": "New York Golf Club faces a make-or-break Tuesday doubleheader against The Bay and Boston Common with postseason survival on the line.",
+      "body_ko": "## 연승이면 4강 직행, 연패면 탈락…뉴욕의 운명의 화요일\n\n2월 24일 화요일 더블헤더는 뉴욕 골프 클럽의 시즌 운명이 걸린 단두대 매치다. 프로 골프 나우와 디 언드래프티드에 따르면 이날 경기 전까지 6개 구단 모두 플레이오프 진출 가능성이 살아 있으며, 뉴욕은 더 베이 골프 클럽(1경기)과 보스턴 커먼 골프(2경기)를 연달아 꺾을 경우 자력으로 4강 티켓을 거머쥘 수 있다. 반대로 2경기를 모두 내주면 포스트시즌 탈락이 확정되는 극단적 승부다.\n\n1경기 상대인 더 베이 역시 벼랑 끝이기는 마찬가지다. 더 베이는 지난 라운드 신예 조합으로 첫 승을 거둔 뒤, 이번에는 셰인 라우리·루드비그 오베리·윈덤 클라크로 구성된 베테랑 삼각 편대를 복귀시켰다. 공교롭게도 뉴욕의 잰더 쇼플리·리키 파울러·매트 피츠패트릭과 더 베이의 이 조합은 지난해 1월 TGL 사상 첫 개막전에서 맞붙었던 바로 그 6명이다.\n\n## 스콧·마쓰야마 첫 출격하는 보스턴의 2경기 변수\n\n저녁 2경기에서는 전날 시즌 첫 패배를 당한 보스턴 커먼 골프가 파격적인 로테이션을 가동한다. 로리 매킬로이가 휴식을 취하는 대신 애덤 스콧과 마쓰야마 히데키가 시즌 2 첫 출전에 나서 키건 브래들리와 호흡을 맞춘다. 스콧과 마쓰야마 모두 개편된 그린존을 처음 실전에서 밟는다는 점이 변수다.\n\n뉴욕은 1경기 휴식을 취한 캐머런 영을 2경기에 투입해 쇼플리·파울러와 함께 체력 부담을 돌파해야 하는 과제를 안았다.\n\n## 그 후\n\n2월 24일 더블헤더는 뉴욕에 악몽이 됐다. 1경기에서 더 베이가 초반 3개 홀을 연속 선취한 뒤 13번 홀 해머 판정 해프닝을 딛고 뉴욕을 5-3으로 꺾으며 불씨를 살렸고, 2경기에서는 보스턴이 애덤 스콧의 싱글스 맹활약을 앞세워 8점을 연달아 뽑아내며 뉴욕을 9-2로 대파했다. 뉴욕의 2연패로 뉴욕의 탈락이 확정되는 동시에 보스턴과 애틀랜타의 플레이오프 진출이 조기 확정됐다.",
+      "body_en": "## Two Matches Decide New York's Season\n\nTuesday, February 24 delivers a make-or-break doubleheader at SoFi Center with New York Golf Club staring directly at postseason clarity. According to Pro Golf Now, The Undrafted, and Bunkered, all six clubs remained mathematically alive entering Tuesday evening, and back-to-back victories over The Bay Golf Club and Boston Common Golf would clinch a playoff ticket for New York. Lose both, however, and last year's Finals runner-up would be eliminated on the spot while handing early berths to rivals near the top of the table.\n\nThe 5 p.m. ET opener against The Bay carries equal survival pressure. Fresh off its rookie-fueled win over Los Angeles, The Bay restored its veteran core of Shane Lowry, Ludvig Åberg, and Wyndham Clark—setting up an exact six-player rerun of TGL's inaugural January 2025 match against New York's Xander Schauffele, Rickie Fowler, and Matt Fitzpatrick. With Min Woo Lee and Cameron Young sitting out the opener, sharp early putting looked vital for both clubs.\n\n## Fresh Faces for Boston in the Nightcap\n\nThe 9 p.m. ET nightcap introduces a completely different Boston Common Golf lineup. Stinging from its first loss of Season 2 the night before, Boston elected to rest Rory McIlroy and debut two major champions for the first time in 2026: Adam Scott and Hideki Matsuyama joined Keegan Bradley for their inaugural competitive look at SoFi Center's revamped GreenZone.\n\nNew York planned to freshen its lineup by bringing Cameron Young off the bench alongside Schauffele and Fowler, hoping second-match stamina would hold up if the opener stretched down to the wire.\n\n## Afterward\n\nTuesday unraveled into a nightmare for New York Golf Club. In Match 11, The Bay seized the opening three holes—behind crisp birdie putts from Lowry and Åberg—and survived a New York rally to 3-3 plus a video-reviewed Hammer reversal on the 13th to prevail 5-3 and keep its playoff pulse alive. Hours later in Match 12, Boston Common bounced back emphatically; after Scott missed a short putt on the opening hole, the 45-year-old Australian beat Cameron Young twice in Singles as Boston reeled off eight unanswered points to crush New York 9-2. The double defeat eliminated New York while officially punching playoff tickets for both Boston Common and Atlanta Drive.",
       "read_min": 3,
-      "read_url": null,
+      "read_url": "https://progolfnow.com/new-york-loses-twice-resulting-tgl-playoff-berths-for-atlanta-boston",
       "sources": [
         {
-          "name": "TGL Official YouTube (Match 11 Highlights)",
-          "url": "https://www.youtube.com/watch?v=E9DnV7lsUCU"
+          "name": "Pro Golf Now (Tuesday Doubleheader & Playoff Clinches)",
+          "url": "https://progolfnow.com/new-york-loses-twice-resulting-tgl-playoff-berths-for-atlanta-boston"
         },
         {
-          "name": "TGL Official YouTube (Match 12 Highlights)",
-          "url": "https://www.youtube.com/watch?v=vP8a8lhO2gA"
+          "name": "The Undrafted (Match 11: The Bay vs New York Recap)",
+          "url": "https://www.theundrafted.org/articles/the-bay-golf-club-beats-new-york-golf-club-5-3-tgl-match-11-recap"
+        },
+        {
+          "name": "The Undrafted (Match 12: Boston vs New York Recap)",
+          "url": "https://www.theundrafted.org/articles/boston-common-golf-beats-new-york-golf-club-9-2-tgl-match-12-recap"
+        },
+        {
+          "name": "Bunkered (TGL 2026 Schedule & Fixtures)",
+          "url": "https://www.bunkered.co.uk/golf-news/tgl-2026-schedule-dates-fixtures-and-results-in-full/"
         }
-      ]
+      ],
+      "media_image": {
+        "url": "https://images2.minutemediacdn.com/image/upload/c_crop,x_0,y_726,w_7008,h_3942/c_fill,w_1440,ar_1440:810,f_auto,q_auto,g_auto/images/ImagnImages/mmsport/120/01kjabf8f8z7gphbjzd3.jpg",
+        "credit": "Pro Golf Now",
+        "link": "https://progolfnow.com/new-york-loses-twice-resulting-tgl-playoff-berths-for-atlanta-boston"
+      }
     },
     {
       "id": "yt-H8farIujsKg",
@@ -393,22 +428,31 @@
       "published_at": "2026-02-07T01:45:00+09:00",
       "collected_at": "2026-11-30T20:55:00+09:00",
       "match_ref": "match-tgl-2026-02-09-bay-vs-la",
-      "dek_ko": "정규 시즌 반환점을 돌아 0승 2패의 더 베이 골프 클럽과 1승 1패의 로스앤젤레스 골프 클럽이 2월 9일 8차전에서 격돌한다.",
-      "dek_en": "Crossing TGL Season 2's midpoint on February 9, winless The Bay Golf Club faces 1-1-0 Los Angeles Golf Club in Match 8 with critical playoff points at stake.",
-      "body_ko": "## 정규 시즌 반환점, 캘리포니아 라이벌의 분수령\n\n2026년 2월 9일(현지 시간) 소파이 센터에서 치러지는 TGL 정규 시즌 8차전은 더 베이 골프 클럽과 로스앤젤레스 골프 클럽의 맞대결이다. 7차전까지 진행된 현재 순위표는 보스턴(2승, 승점 4)과 애틀랜타(2승 1패, 승점 4)가 선두권을 형성했고, LA(1승 1패), 뉴욕(1승 1패), 주피터(1승 2패)가 승점 2점으로 촘촘하게 늘어선 형국이다.\n\n반면 더 베이 골프 클럽은 애틀랜타(4-7)와 보스턴(1-9)에 연패하며 6개 팀 중 유일하게 승점 없이 0승 2패에 머물러 있다. 직전 7차전에서 2연패였던 주피터가 무패 애틀랜타를 8-6으로 잡으며 반전에 성공한 만큼, 더 베이 역시 8차전에서 반드시 첫 승을 신고해야 플레이오프 희망을 살릴 수 있다.\n\n## 화력 반등이 필요한 더 베이 vs 상위권 도약 노리는 LA\n\n더 베이는 앞선 보스턴전에서 단 1득점에 묶이며 타격이 컸다. 장타력과 공격 본능을 되살려 초반 트리플스부터 리드를 잡는 것이 급선무다. 홀승 수에서도 크게 뒤처져 있어 다득점 승리가 절실하다.\n\n로스앤젤레스 골프 클럽은 5차전에서 주피터를 8-4로 완파하며 개막전 패배의 아쉬움을 털어냈다. 토미 플리트우드를 비롯한 선수들의 안정적인 아이언 샷을 앞세워 8차전까지 잡으면 2승 1패(승점 4)로 단숨에 애틀랜타와 동률을 이루며 4강 진출에 성큼 다가선다.\n\n## 2월 하순 더블헤더를 앞둔 전초전\n\n2월 말 이틀 연속 더블헤더 주간을 앞두고 치러지는 이 경기는 후반기 순위 경쟁의 향방을 가를 중요한 일전이다. 첫 승에 목마른 더 베이와 연승을 노리는 LA의 맞대결에 관심이 모인다.\n\n## 그 후\n\n이 경기에서는 더 베이 골프 클럽이 폭발적인 공격력을 앞세워 로스앤젤레스 골프 클럽을 11-5로 대파하고 시즌 첫 승을 신고했다. 패배로 1승 2패에 몰린 LA는 이후 애틀랜타(7-3)와 뉴욕(6-3)을 연파하며 최종 2위로 반등했다.",
-      "body_en": "## California Rivals Meet at Season 2's Midpoint\n\nMatch 8 on February 9, 2026, pits The Bay Golf Club against Los Angeles Golf Club at a decisive juncture in the TGL regular season. Through seven matches, Boston (2-0-0, 4 points) and Atlanta (2-1-0, 4 points) share the top spot, while Los Angeles (1-1-0), New York (1-1-0), and Jupiter Links (1-2-0) sit knotted at two points apiece.\n\nThe Bay remains the lone winless club at 0-2-0 after losses to Atlanta (7-4) and Boston (9-1). Watching 0-2-0 Jupiter stun Atlanta a week earlier proved comebacks are possible, yet The Bay urgently needs two points here to stay alive.\n\n## Searching for Scoring Versus Building a Streak\n\nAfter managing just one point against Boston, The Bay must rediscover its aggressive tee-to-green firepower and tighten its GreenZone putting to climb out of last place.\n\nLos Angeles arrives with momentum after defeating Jupiter Links 8-4 in Match 5. Behind Tommy Fleetwood's steady iron play and balanced roster depth, a second straight win would lift LAGC to 2-1-0 (4 points) and into a tie near the top of the table.\n\n## Setting Up Doubleheader Week\n\nWith four matches packed into late February's doubleheader week, winning Match 8 offers priceless breathing room before the final sprint.\n\n## Afterward\n\nThe Bay Golf Club erupted for an 11-5 rout to earn its first win of Season 2. Stung by the defeat, Los Angeles later defeated Atlanta (7-3) and New York (6-3) to lock up the No. 2 playoff seed.",
+      "dek_ko": "주축 3인이 빠진 더 베이가 신예 듀오와 함께 첫 승 사냥에 나서고, LA는 플리트우드·피나우 투입으로 연승을 노린다.",
+      "dek_en": "Desperate for its first win, The Bay debuts two rookies alongside Min Woo Lee against a Los Angeles lineup welcoming Tommy Fleetwood and Tony Finau.",
+      "body_ko": "## 주축 대거 휴식, 파격 라인업으로 맞서는 반환점 승부\n\n정규리그 반환점을 도는 2월 9일 8차전은 양 팀 모두 과감한 라인업 실험을 꺼내 들며 예측 불허의 구도가 형성됐다. 프로 골프 나우와 디 언드래프티드에 따르면 시즌 첫 2경기를 모두 내준 더 베이 골프 클럽은 주축 3인인 셰인 라우리, 루드비그 오베리, 윈덤 클라크가 모두 결장하는 초유의 상황에서 27세 이민우(민우 리)를 중심으로 TGL 데뷔전을 치르는 신예 루크 클랜턴과 닐 시플리를 전격 기용했다.\n\n로스앤젤레스 골프 클럽 역시 저스틴 로즈와 콜린 모리카와에게 휴식을 주는 대신, 사히스 티갈라와 함께 시즌 첫 출전에 나서는 토미 플리트우드와 대체 선수 토니 피나우를 배치했다. 경험 면에서는 투어 베테랑이 즐비한 LA가 크게 앞서지만, 더 베이의 젊은 패기가 어떤 변수를 만들어낼지가 최대 흥행 요소다.\n\n## 이민우의 리더십과 새 파3 홀 적응이 열쇠\n\n앞선 보스턴전 1-9 대패 당시 부진했던 이민우는 평소 베테랑 동료들 뒤에서 보조 역할을 맡던 위치에서 벗어나, 이날은 두 명의 루키에게 해머 타이밍과 그린 경사를 조율해 주는 사실상 팀 리더 임무를 떠안았다. 또한 이번 8차전에서는 3번 홀 '더 라스트 톨'과 5번 홀 '셋 인 스톤' 등 새 파3 홀들이 실전에 투입돼 초반 적응력이 승패를 좌우할 전망이다.\n\n1승 1패의 LA가 승리하면 상위권 굳히기에 들어갈 수 있는 반면, 더 베이는 패배 시 3연패로 포스트시즌 진출이 극도로 어려워지는 분수령이다.\n\n## 그 후\n\n2월 9일 경기에서는 더 베이의 신예 조합이 TGL 역사에 남을 명장면을 연출하며 로스앤젤레스를 11-5로 대파했다. 파3 5번 홀 '셋 인 스톤'에서 닐 시플리가 112.8야드 웨지 샷을 그대로 홀에 떨어뜨리며 TGL 출범 사상 첫 홀인원을 작성했고, 이민우의 영리한 해머 리드와 클랜턴의 클러치 퍼팅이 더해지며 더 베이가 시즌 첫 승을 거뒀다.",
+      "body_en": "## Unconventional Lineups Shape the Midseason Pivot\n\nMatch 8 on Monday, February 9 marks the midway point of the 2026 TGL regular season, and both clubs rolled out their boldest lineup rotations of the winter. According to Pro Golf Now and The Undrafted, winless The Bay Golf Club faced a virtual must-win night with three of its four regular starters—Shane Lowry, Ludvig Åberg, and Wyndham Clark—all inactive. That left 27-year-old Min Woo Lee to captain two young alternates making their TGL debuts: Luke Clanton and former Ohio State standout Neal Shipley.\n\nLos Angeles Golf Club also rotated heavily while keeping plenty of PGA Tour star power on the floor. Resting Justin Rose and Collin Morikawa after their win over Jupiter Links, LAGC paired Sahith Theegala with Tommy Fleetwood and alternate Tony Finau, both stepping into SoFi Center for their first 2026 TGL appearances.\n\n## Leadership Tests and Fresh Par-3 Holes\n\nThe spotlight fell immediately on Lee. Usually content to play a supporting role alongside veteran teammates Lowry and Clark—and eager to bounce back from a rough outing in the blowout loss to Boston—Lee stepped into a vocal leadership role, guiding two rookies through Hammer timing, shot-clock cadence, and GreenZone reads. The night also debuted fresh par-3 designs including The Last Toll at the third and Set in Stone at the fifth, placing a premium on wedge distance control right out of the gate.\n\nWith Los Angeles sitting even at one win and one loss, taking Match 8 would establish clear separation near the top of the table, whereas a third straight defeat would leave The Bay's postseason hopes hanging by a thread.\n\n## Afterward\n\nThe Bay's youthful lineup authored one of the unforgettable nights of Season 2, overwhelming Los Angeles Golf Club 11-5 for its first victory of the year. After Lee set up Clanton's birdie on the third and orchestrated a successful Hammer at the fourth, Shipley delivered history on the par-3 fifth—just seconds after Clanton jokingly asked for an ace out loud—spinning a 112.8-yard wedge back down the slope for the first hole-in-one in TGL history. Riding that energy and late Hammer execution, The Bay roared right back into playoff contention.",
       "read_min": 3,
-      "read_url": null,
+      "read_url": "https://progolfnow.com/neal-shipley-epic-ace-leads-the-bay-much-needed-tgl-victory-over-los-angeles",
       "sources": [
         {
-          "name": "TGL Official YouTube (Match 8 Highlights)",
-          "url": "https://www.youtube.com/watch?v=GFFaot4EplE"
+          "name": "Pro Golf Now (Match 8 Recap & Lineup Analysis)",
+          "url": "https://progolfnow.com/neal-shipley-epic-ace-leads-the-bay-much-needed-tgl-victory-over-los-angeles"
         },
         {
-          "name": "TGL Official YouTube (Tommy Fleetwood Every Shot)",
-          "url": "https://www.youtube.com/watch?v=H8farIujsKg"
+          "name": "The Undrafted (The Bay vs LA Match 8 Recap)",
+          "url": "https://www.theundrafted.org/articles/the-bay-golf-club-vs-los-angeles-golf-club-tgl-11-5-shipley-ace"
+        },
+        {
+          "name": "GolfMagic (2026 TGL Results & Standings)",
+          "url": "https://www.golfmagic.com/tour/tgl/tgl-results-2026"
         }
-      ]
+      ],
+      "media_image": {
+        "url": "https://images2.minutemediacdn.com/image/upload/c_crop,x_0,y_169,w_3971,h_2233/c_fill,w_1440,ar_1440:810,f_auto,q_auto,g_auto/images/ImagnImages/mmsport/120/01kh3ysyt6z3e0akmxs6.jpg",
+        "credit": "Pro Golf Now",
+        "link": "https://progolfnow.com/neal-shipley-epic-ace-leads-the-bay-much-needed-tgl-victory-over-los-angeles"
+      }
     },
     {
       "id": "yt-uTerU8ANeNI",

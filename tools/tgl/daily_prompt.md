@@ -14,7 +14,7 @@
 ## 절대 규칙
 1. **수정 금지 파일**: `data/tgl/` 밖의 모든 웹진 파일(`index.html`, `assets/` 코드, `tools/`, `data/2026/` 등)과 `data/tgl/sources.json`.
 2. **기존 아카이브 불변(Append-only)**: `data/tgl/archive/*.json`의 기존 항목은 오탈자가 있더라도 절대 수정하거나 삭제하지 마라. 기존 항목의 오류를 발견하면 작업 결과 파일 하단에 간단히 메모만 남겨라.
-3. **사실의 기준(Source of Truth)**: 경기 일정·결과·점수·순위·팀 로스터는 반드시 공식 사이트(`data/tgl/sources.json`에 등록된 `tglgolf.com`, `wtglgolf.com`) 값을 사용한다. 기사와 공식 값이 다르면 공식 값을 쓰고 기사는 원문 링크를 유지한다.
+3. **사실의 기준(Source of Truth)**: 경기 일정·결과·점수·순위·팀 로스터는 공식 사이트(`tglgolf.com`, `wtglgolf.com`) 값이 기준이나, 2026-12 현재 공식 사이트가 접속 차단(403)이므로 LPGA.com·PGATOUR.com 경기 기록과 언론 기사 2곳 이상이 일치하는 값만 쓴다. 이미 `data/tgl/`에 있는 경기 점수·순위와 다르게 쓰지 않는다.
 4. **허용 출처 외 수집 금지**: 유튜브는 `data/tgl/sources.json`의 `youtube_channels` 허용 채널만, 기사는 `allowed_article_domains` 허용 매체만 수집한다. 개인·비공식 재업로드 영상, 출처 불명 블로그, 콘텐츠팜, 페이월로 본문 확인 불가 링크는 절대 수집하지 않는다.
 5. **추측·창작 금지**: 기사 `summary_ko`는 실제로 본문을 확인한 내용으로만 1~2문장 한국어로 작성한다. 본문을 확인할 수 없으면 `summary_ko: null`, `summary_en: null`, `vocab: null`로 기록한다.
 
@@ -75,7 +75,8 @@
   - 점수·순위 등 수치는 `data/tgl/standings.json`, 경기 항목(match), 공식 영상과 반드시 일치시킨다. 확인되지 않은 사실은 쓰지 않는다.
 - `body_en`: 같은 내용의 영어 전문(500~1,000단어 이하, 쉬운 영어, `## ` 소제목 2개 이상).
 - `read_min`: 한국어 본문 기준 읽는 시간(분, 보통 2~5).
-- `read_url`: **독자가 실제로 열 수 있는 원문 링크.** `tglgolf.com`·`wtglgolf.com`은 2026-12-03 현재 한국·해외 모두 403(접속 차단)이라 쓰지 않는다. 같은 내용을 다룬 LPGA.com·PGATOUR.com·ESPN·Golf Channel 등 접속되는 기사 URL을 직접 열어 확인한 뒤 넣고, 없으면 `null`(원문보기 버튼이 숨겨진다). `source_url`·`source_name`은 원래 출처 표기로 그대로 둔다.
-- `sources`: 본문 작성에 사용한 출처 목록 `[{"name": "...", "url": "..."}]` 1~4개(공식 사이트 포함 가능, 표기용).
+- `read_url`: **필수. 공식 사이트가 아닌 언론 기사 URL**(대표 지시 2026-12-07: "원문은 공식 사이트가 아닌 다른 기사로"). `tglgolf.com`·`wtglgolf.com`·`lpga.com`·`pgatour.com`·유튜브는 금지. ESPN·Golf Channel·NBC Sports·AP·Golfweek·Golf Digest·GOLF.com·SI·CBS Sports·국내 언론(연합·한경·매경·스포츠지 등) 중 본문 내용을 가장 잘 다룬 기사 1개를 직접 열어 접속(HTTP 200)과 내용 일치를 확인한 뒤 넣는다. `null` 금지(검증기 오류). 매체는 **주요 언론 우선**(ESPN·Golf Channel·AP·Reuters·Golfweek·Golf Digest·GOLF.com·SI·CBS·Sky Sports·Sportsnet·국내 주요 일간지·스포츠지), 소규모 블로그·팬사이트는 주요 언론 기사가 없을 때만. `source_url`·`source_name`은 원래 출처 표기로 둔다.
+- `sources`: 본문 작성에 쓴 출처 `[{"name": "매체명 (기사 요지)", "url": "..."}]` 2~5개. **서로 다른 언론 매체 기사 2곳 이상 필수**(공식·투어·유튜브는 추가로 넣을 수 있으나 2곳에 포함 안 됨). 본문은 이 언론 기사들을 **종합**해 우리 문장으로 쓴다(한 기사 번역·요약 금지, 문장 복사 금지).
+- 이미지: 기사·경기 이미지는 **공식 이미지만**(공식 사이트 캡처, 공식 유튜브 썸네일). 언론사 사진·og:image·AI 일러스트 사용 금지.
 - `headline_ko`: 한국어 매거진 제목(8~60자). 원제 직역이 아니라 월호 기사처럼 핵심을 담은 우리 편집 제목. 시점 규칙 동일(프리뷰 제목에 결과 금지). 원제 `title`은 그대로 둔다(영어 모드 제목).
 - 시점 규칙: 본문은 게시일 당시 독자 기준. 게시일 이후 결과는 본문 끝 `## 그 후`/`## Afterward` 절에만(검증기가 검사).

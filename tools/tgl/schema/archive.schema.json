@@ -271,6 +271,34 @@
           "minLength": 8,
           "maxLength": 60,
           "description": "한국어 매거진 제목(원제 번역이 아닌 우리 편집 제목)"
+        },
+        "media_image": {
+          "type": [
+            "object",
+            "null"
+          ],
+          "additionalProperties": false,
+          "required": [
+            "url",
+            "credit",
+            "link"
+          ],
+          "description": "언론 기사 대표 이미지(og:image) — 저장하지 않고 언론사 서버에서 직접 불러옴(공식 캡처·공식 썸네일 없을 때 3순위). 2026-12-07 대표 승인",
+          "properties": {
+            "url": {
+              "type": "string",
+              "pattern": "^https://"
+            },
+            "credit": {
+              "type": "string",
+              "minLength": 2,
+              "maxLength": 60
+            },
+            "link": {
+              "type": "string",
+              "pattern": "^https://"
+            }
+          }
         }
       },
       "allOf": [

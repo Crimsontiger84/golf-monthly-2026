@@ -8,9 +8,10 @@
 (function (global) {
   'use strict';
 
-  const { STRINGS, pickText, formatMoney } = global.FairwayI18n;
+  const { STRINGS, pickText, formatMoney, hostLabel } = global.FairwayI18n;
   const ARCHIVE_PAGE_SIZE = 24;
   const TGL_VIDEO_PAGE_SIZE = 12;
+  const OFFICIAL_CAPTURE_MAX_AGE_MS = 3 * 24 * 60 * 60 * 1000;
 
   const tglCache = {
     loaded: false,
@@ -21,7 +22,8 @@
     schedule: null,
     archiveRaw: [],       // { ym, items }
     tglItems: [],         // normalized TGL/WTGL items
-    matchHighlightMap: new Map(), // matchId -> { video_id, title, channel }
+    matchHighlightMap: new Map(), // matchId -> { youtube_id, title, channel }
+    matchMediaImageMap: new Map(), // matchId -> { url, credit, link }
     screenshots: [],      // from status.json
   };
 
@@ -230,8 +232,9 @@
       );
       tglCache.archiveRaw = fetched;
 
-      // Build match_ref -> best highlight video map
+      // Build match_ref -> best highlight video map & match_ref -> press media_image map
       const highlightMap = new Map();
+      const mediaImageMap = new Map();
       const allRawItems = [];
       fetched.forEach(({ ym, items }) => {
         items.forEach((it) => {
@@ -248,9 +251,16 @@
               });
             }
           }
+          if (it.type === 'article' && it.match_ref && it.media_image) {
+            const mi = normalizeMediaImage(it.media_image);
+            if (mi && !mediaImageMap.has(it.match_ref)) {
+              mediaImageMap.set(it.match_ref, mi);
+            }
+          }
         });
       });
       tglCache.matchHighlightMap = highlightMap;
+      tglCache.matchMediaImageMap = mediaImageMap;
 
       // Normalize TGL items
       const normalized = allRawItems.map(({ ym, it }) => {
@@ -318,6 +328,7 @@
           channel: it.source_name || league,
           matchRef: it.match_ref || null,
           matchData: it.match || null,
+          mediaImage: normalizeMediaImage(it.media_image),
           sourceName: it.source_name || league,
           sourceUrl: cardUrl,
           isInternalLink: isInternal,
@@ -333,21 +344,40 @@
     return tglCache.loadingPromise;
   }
 
+  function normalizeMediaImage(raw) {
+    if (!raw || typeof raw !== 'object') return null;
+    const url = typeof raw.url === 'string' ? raw.url.trim() : '';
+    if (!/^https:\/\//i.test(url) || /github\.io/i.test(url)) return null;
+    const link = typeof raw.link === 'string' && /^https?:\/\//i.test(raw.link.trim()) ? raw.link.trim() : '';
+    const credit = typeof raw.credit === 'string' && raw.credit.trim()
+      ? raw.credit.trim()
+      : (typeof hostLabel === 'function' ? hostLabel(link || url) : '');
+    return { url, credit, link };
+  }
+
   /**
-   * Official Screenshot Picker (Strict TGL Image Rule #4):
-   * - Match without linked video: closest capture of league (prefer results/schedule, then home)
-   * - Article: closest capture of league (prefer home)
-   * - Fallback if file missing (e.g. >30d deleted): latest capture of that league
+   * Official Screenshot Picker:
+   * - maxDiffMs: optional window (e.g. 3 days for Priority 1); null/Infinity for Priority 4
+   * - Picks preferred page first, then closest capture timestamp
    */
-  function pickOfficialCapture(league, targetIso, preferredPages) {
-    const shots = tglCache.screenshots.filter(
+  function pickOfficialCapture(league, targetIso, preferredPages, maxDiffMs = null) {
+    const targetTs = parseTs(targetIso);
+    let shots = tglCache.screenshots.filter(
       (s) => s && s.path && String(s.league || '').toUpperCase() === String(league || '').toUpperCase()
     );
     if (!shots.length) return { primary: null, fallback: null };
 
-    const targetTs = parseTs(targetIso);
     const byLatest = [...shots].sort((a, b) => parseTs(b.captured_at) - parseTs(a.captured_at));
     const latest = byLatest[0];
+
+    if (typeof maxDiffMs === 'number' && Number.isFinite(maxDiffMs)) {
+      if (!targetTs) return { primary: null, fallback: null };
+      shots = shots.filter((s) => {
+        const capTs = parseTs(s.captured_at);
+        return capTs > 0 && Math.abs(capTs - targetTs) <= maxDiffMs;
+      });
+      if (!shots.length) return { primary: null, fallback: null };
+    }
 
     let pool = [];
     for (const p of preferredPages) {
@@ -369,6 +399,90 @@
       }
     }
     return { primary: best, fallback: latest && latest.path !== best.path ? latest : null };
+  }
+
+  /**
+   * 4-Tier TGL/WTGL Image Priority Resolver (CEO Approved 2026-12-07):
+   * 1. Official site capture within 3 days of item date
+   * 2. Official YouTube highlight thumbnail (linked match_ref or item's videoId)
+   * 3. Press article lead image (media_image: direct remote load, onerror -> Tier 4)
+   * 4. Closest official site capture (any date)
+   * Zero AI illustrations.
+   */
+  function resolveTglMedia(item) {
+    const isMatch = item.rawType === 'match';
+    const preferredPages = isMatch ? ['results', 'schedule', 'home'] : ['home', 'results', 'schedule'];
+
+    // Tier 1: Official capture within 3 days
+    const recentCap = pickOfficialCapture(item.tour, item.publishedAt, preferredPages, OFFICIAL_CAPTURE_MAX_AGE_MS);
+    if (recentCap && recentCap.primary) {
+      return { kind: 'official', capture: recentCap };
+    }
+
+    // Tier 2: Official YouTube highlight thumbnail
+    if (item.videoId) {
+      return {
+        kind: 'youtube',
+        video: {
+          youtube_id: item.videoId,
+          title: item.originalTitle || '',
+          channel: item.channel || item.tour,
+        },
+      };
+    }
+    const hlKey = isMatch ? item.rawId : item.matchRef;
+    const linkedHl = hlKey ? tglCache.matchHighlightMap.get(hlKey) : null;
+    if (linkedHl && linkedHl.youtube_id) {
+      return { kind: 'youtube', video: linkedHl };
+    }
+
+    // Tier 4 candidate (precomputed both as onerror fallback for Tier 3 and standalone Tier 4)
+    const anyCap = pickOfficialCapture(item.tour, item.publishedAt, preferredPages, null);
+
+    // Tier 3: Press article lead image (media_image)
+    const pressImg = item.mediaImage || (isMatch ? tglCache.matchMediaImageMap.get(item.rawId) : null);
+    if (pressImg && pressImg.url) {
+      return {
+        kind: 'press',
+        mediaImage: pressImg,
+        fallbackCapture: anyCap && anyCap.primary ? anyCap : null,
+      };
+    }
+
+    // Tier 4: Closest official capture (any date)
+    if (anyCap && anyCap.primary) {
+      return { kind: 'official', capture: anyCap };
+    }
+
+    return { kind: 'none' };
+  }
+
+  function renderPressMediaSlotHtml(mediaImage, fallbackCapture, lang, altText) {
+    const creditText = str(lang, 'photoCredit')(mediaImage.credit || (typeof hostLabel === 'function' ? hostLabel(mediaImage.link || mediaImage.url) : 'Press'));
+    const fbPayload = fallbackCapture && fallbackCapture.primary
+      ? encodeURIComponent(JSON.stringify(fallbackCapture))
+      : '';
+    const creditHtml = mediaImage.link
+      ? `<a class="hub-media-credit-link" href="${escapeHtml(mediaImage.link)}" target="_blank" rel="noopener noreferrer">${escapeHtml(creditText)} ↗</a>`
+      : `<span class="hub-media-credit-text">${escapeHtml(creditText)}</span>`;
+
+    return `
+      <div class="hub-media-wrap hub-media-wrap--press">
+        <div class="hub-media-slot">
+          <img
+            class="tgl-press-thumb"
+            src="${escapeHtml(mediaImage.url)}"
+            alt="${escapeHtml(altText || creditText)}"
+            referrerpolicy="no-referrer"
+            loading="lazy"
+            decoding="async"
+            data-fallback-capture-json="${escapeHtml(fbPayload)}"
+            data-lang="${escapeHtml(lang)}"
+          />
+        </div>
+        <div class="hub-media-credit-bar">${creditHtml}</div>
+      </div>
+    `;
   }
 
   // =========================================================================
@@ -444,21 +558,19 @@
           ? str(lang, 'archiveTypeEvent')
           : str(lang, 'archiveTypeVideo');
 
-    // Top Media Slot (Strict TGL Image Rule #4: ZERO AI illustrations on TGL/WTGL cards!)
+    // Top Media Slot (TGL/WTGL 4-Tier Image Priority: 1. <=3d official capture -> 2. YT highlight -> 3. Press media_image -> 4. Closest official capture)
     let mediaHtml = '';
     if (item.type === 'video' && item.videoId) {
       mediaHtml = renderYtSlotHtml(item.videoId, titleText, item.channel, lang);
-    } else if (item.origin === 'tgl' && item.rawType === 'match') {
-      const linkedHl = tglCache.matchHighlightMap.get(item.rawId);
-      if (linkedHl && linkedHl.youtube_id) {
-        mediaHtml = renderYtSlotHtml(linkedHl.youtube_id, linkedHl.title || titleText, linkedHl.channel, lang);
-      } else {
-        const cap = pickOfficialCapture(item.tour, item.publishedAt, ['results', 'schedule', 'home']);
-        mediaHtml = renderOfficialCaptureSlotHtml(cap, lang, titleText);
+    } else if (item.origin === 'tgl' && (item.rawType === 'match' || item.rawType === 'article')) {
+      const resolved = resolveTglMedia(item);
+      if (resolved.kind === 'official') {
+        mediaHtml = renderOfficialCaptureSlotHtml(resolved.capture, lang, titleText);
+      } else if (resolved.kind === 'youtube') {
+        mediaHtml = renderYtSlotHtml(resolved.video.youtube_id, resolved.video.title || titleText, resolved.video.channel, lang);
+      } else if (resolved.kind === 'press') {
+        mediaHtml = renderPressMediaSlotHtml(resolved.mediaImage, resolved.fallbackCapture, lang, titleText);
       }
-    } else if (item.origin === 'tgl' && item.rawType === 'article') {
-      const cap = pickOfficialCapture(item.tour, item.publishedAt, ['home', 'results', 'schedule']);
-      mediaHtml = renderOfficialCaptureSlotHtml(cap, lang, titleText);
     } else if (item.origin === 'fairway' && item.type === 'article' && item.image) {
       mediaHtml = `
         <div class="hub-media-slot">
@@ -588,7 +700,9 @@
     }
 
     // Official capture image fallback & click-to-lightbox
-    root.querySelectorAll('img.tgl-official-thumb').forEach((img) => {
+    const bindOfficialThumb = (img) => {
+      if (img.dataset.officialBound) return;
+      img.dataset.officialBound = '1';
       img.addEventListener('error', () => {
         const fb = img.dataset.fallbackCapture || '';
         if (fb && !img.dataset.triedFallback) {
@@ -596,7 +710,12 @@
           img.src = fb;
           return;
         }
-        const slot = img.closest('.hub-media-slot');
+        const fig = img.closest('.article-hero-figure');
+        if (fig) {
+          fig.remove();
+          return;
+        }
+        const slot = img.closest('.hub-media-wrap') || img.closest('.hub-media-slot');
         if (slot) slot.remove();
       });
       img.addEventListener('click', () => {
@@ -604,6 +723,71 @@
           const shot = JSON.parse(decodeURIComponent(img.dataset.shot || ''));
           if (shot && shot.path) openScreenshotLightbox(shot, lang);
         } catch (_) {}
+      });
+    };
+
+    root.querySelectorAll('img.tgl-official-thumb').forEach(bindOfficialThumb);
+
+    // Press image (Tier 3) onerror -> swap cleanly to Tier 4 official capture
+    root.querySelectorAll('img.tgl-press-thumb').forEach((img) => {
+      img.addEventListener('error', () => {
+        if (img.dataset.pressFallbackApplied) return;
+        img.dataset.pressFallbackApplied = '1';
+        let fbObj = null;
+        try {
+          if (img.dataset.fallbackCaptureJson) {
+            fbObj = JSON.parse(decodeURIComponent(img.dataset.fallbackCaptureJson));
+          }
+        } catch (_) {}
+
+        if (fbObj && fbObj.primary && fbObj.primary.path) {
+          const primary = fbObj.primary;
+          const fallback = fbObj.fallback;
+          const lg = String(primary.league || 'TGL').toUpperCase();
+          const hhmm = extractHHMM(primary.captured_at);
+          const shotData = encodeURIComponent(JSON.stringify(primary));
+
+          img.removeAttribute('referrerpolicy');
+          img.classList.remove('tgl-press-thumb');
+          img.classList.add('tgl-official-thumb');
+          img.style.cursor = 'zoom-in';
+          img.dataset.shot = shotData;
+          img.dataset.fallbackCapture = fallback ? resolveRel(fallback.path) : '';
+          img.src = resolveRel(primary.path);
+          img.alt = `${lg} official capture`;
+
+          // Update card credit bar -> official tag, or hero figcaption -> official credit
+          const wrap = img.closest('.hub-media-wrap');
+          const fig = img.closest('.article-hero-figure');
+          if (wrap) {
+            const creditBar = wrap.querySelector('.hub-media-credit-bar');
+            if (creditBar) creditBar.remove();
+            const slot = img.closest('.hub-media-slot');
+            if (slot && !slot.querySelector('.hub-official-tag')) {
+              const tag = document.createElement('span');
+              tag.className = 'hub-official-tag';
+              tag.textContent = lang === 'en' ? `${lg} Official Site · ${hhmm} KST` : `${lg} 공식 사이트 · ${hhmm} KST`;
+              slot.appendChild(tag);
+            }
+          } else if (fig) {
+            const capWrap = fig.querySelector('.tgl-article-hero-press');
+            if (capWrap) capWrap.classList.remove('tgl-article-hero-press');
+            const capEl = fig.querySelector('.article-hero-caption');
+            if (capEl) capEl.textContent = str(lang, 'tglCaptureCredit')(lg, hhmm);
+          }
+
+          bindOfficialThumb(img);
+          return;
+        }
+
+        // No Tier 4 capture available: remove media container cleanly
+        const fig = img.closest('.article-hero-figure');
+        if (fig) {
+          fig.remove();
+          return;
+        }
+        const wrap = img.closest('.hub-media-wrap') || img.closest('.hub-media-slot');
+        if (wrap) wrap.remove();
       });
     });
 
@@ -1568,25 +1752,27 @@
 
     document.title = `${title} — ${str(lang, 'brandTitle')}`;
 
-    // Hero Media (Strict Rule #2: ZERO AI illustrations; match_ref highlight video OR closest official capture)
-    const linkedHighlight = article.matchRef ? tglCache.matchHighlightMap.get(article.matchRef) : null;
+    // Hero Media (4-Tier Image Priority: 1. <=3d official capture -> 2. YT highlight -> 3. Press media_image -> 4. Closest official capture)
+    const heroMedia = resolveTglMedia(article);
+    const heroYoutubeId = heroMedia.kind === 'youtube' ? heroMedia.video.youtube_id : null;
     let heroHtml = '';
-    if (linkedHighlight && linkedHighlight.youtube_id) {
-      const playLabel = str(lang, 'videoPlayLabel')(linkedHighlight.title || title);
+    if (heroMedia.kind === 'youtube') {
+      const vid = heroMedia.video;
+      const playLabel = str(lang, 'videoPlayLabel')(vid.title || title);
       heroHtml = `
         <figure class="article-hero-figure">
           <div class="tgl-article-hero-video">
             <div
               class="yt-lite-player"
-              data-yt-id="${escapeHtml(linkedHighlight.youtube_id)}"
-              data-yt-title="${escapeHtml(linkedHighlight.title || title)}"
-              data-yt-channel="${escapeHtml(linkedHighlight.channel || article.tour)}"
+              data-yt-id="${escapeHtml(vid.youtube_id)}"
+              data-yt-title="${escapeHtml(vid.title || title)}"
+              data-yt-channel="${escapeHtml(vid.channel || article.tour)}"
             >
               <button type="button" class="yt-lite-btn" aria-label="${escapeHtml(playLabel)}">
                 <img
                   class="yt-lite-thumb"
-                  src="https://i.ytimg.com/vi/${encodeURIComponent(linkedHighlight.youtube_id)}/hqdefault.jpg"
-                  alt="${escapeHtml(linkedHighlight.title || title)}"
+                  src="https://i.ytimg.com/vi/${encodeURIComponent(vid.youtube_id)}/hqdefault.jpg"
+                  alt="${escapeHtml(vid.title || title)}"
                   loading="eager"
                   decoding="async"
                 />
@@ -1599,35 +1785,58 @@
               </button>
             </div>
           </div>
-          <figcaption class="article-hero-caption">▶ ${escapeHtml(linkedHighlight.channel || article.tour)} · ${escapeHtml(linkedHighlight.title || title)}</figcaption>
+          <figcaption class="article-hero-caption">▶ ${escapeHtml(vid.channel || article.tour)} · ${escapeHtml(vid.title || title)}</figcaption>
         </figure>
       `;
-    } else {
-      const cap = pickOfficialCapture(article.tour, article.publishedAt, ['home', 'results', 'schedule']);
-      if (cap && cap.primary) {
-        const primary = cap.primary;
-        const fallback = cap.fallback;
-        const lg = String(primary.league || article.tour).toUpperCase();
-        const hhmm = extractHHMM(primary.captured_at);
-        const credit = str(lang, 'tglCaptureCredit')(lg, hhmm);
-        const shotData = encodeURIComponent(JSON.stringify(primary));
-        heroHtml = `
-          <figure class="article-hero-figure">
-            <div class="tgl-article-hero-capture">
-              <img
-                class="tgl-official-thumb"
-                src="${escapeHtml(resolveRel(primary.path))}"
-                alt="${escapeHtml(`${lg} official site capture`)}"
-                loading="eager"
-                decoding="async"
-                data-fallback-capture="${fallback ? escapeHtml(resolveRel(fallback.path)) : ''}"
-                data-shot="${escapeHtml(shotData)}"
-              />
-            </div>
-            <figcaption class="article-hero-caption">${escapeHtml(credit)}</figcaption>
-          </figure>
-        `;
-      }
+    } else if (heroMedia.kind === 'press') {
+      const mi = heroMedia.mediaImage;
+      const creditText = str(lang, 'photoCredit')(mi.credit || (typeof hostLabel === 'function' ? hostLabel(mi.link || mi.url) : 'Press'));
+      const fbPayload = heroMedia.fallbackCapture && heroMedia.fallbackCapture.primary
+        ? encodeURIComponent(JSON.stringify(heroMedia.fallbackCapture))
+        : '';
+      const captionInner = mi.link
+        ? `<a class="tgl-hero-credit-link" href="${escapeHtml(mi.link)}" target="_blank" rel="noopener noreferrer">${escapeHtml(creditText)} ↗</a>`
+        : escapeHtml(creditText);
+      heroHtml = `
+        <figure class="article-hero-figure">
+          <div class="tgl-article-hero-capture tgl-article-hero-press">
+            <img
+              class="tgl-press-thumb"
+              src="${escapeHtml(mi.url)}"
+              alt="${escapeHtml(title)}"
+              referrerpolicy="no-referrer"
+              loading="lazy"
+              decoding="async"
+              data-fallback-capture-json="${escapeHtml(fbPayload)}"
+              data-lang="${escapeHtml(lang)}"
+            />
+          </div>
+          <figcaption class="article-hero-caption">${captionInner}</figcaption>
+        </figure>
+      `;
+    } else if (heroMedia.kind === 'official' && heroMedia.capture && heroMedia.capture.primary) {
+      const primary = heroMedia.capture.primary;
+      const fallback = heroMedia.capture.fallback;
+      const lg = String(primary.league || article.tour).toUpperCase();
+      const hhmm = extractHHMM(primary.captured_at);
+      const credit = str(lang, 'tglCaptureCredit')(lg, hhmm);
+      const shotData = encodeURIComponent(JSON.stringify(primary));
+      heroHtml = `
+        <figure class="article-hero-figure">
+          <div class="tgl-article-hero-capture">
+            <img
+              class="tgl-official-thumb"
+              src="${escapeHtml(resolveRel(primary.path))}"
+              alt="${escapeHtml(`${lg} official site capture`)}"
+              loading="eager"
+              decoding="async"
+              data-fallback-capture="${fallback ? escapeHtml(resolveRel(fallback.path)) : ''}"
+              data-shot="${escapeHtml(shotData)}"
+            />
+          </div>
+          <figcaption class="article-hero-caption">${escapeHtml(credit)}</figcaption>
+        </figure>
+      `;
     }
 
     // Vocab panel in EN mode
@@ -1698,8 +1907,8 @@
       const sameMatchVideos = tglCache.tglItems.filter(
         (it) => it.rawType === 'video' && it.matchRef === article.matchRef && it.videoId
       );
-      const nonHero = linkedHighlight
-        ? sameMatchVideos.filter((v) => v.videoId !== linkedHighlight.youtube_id)
+      const nonHero = heroYoutubeId
+        ? sameMatchVideos.filter((v) => v.videoId !== heroYoutubeId)
         : sameMatchVideos;
       const pickedVideos = (nonHero.length > 0 ? nonHero : sameMatchVideos).slice(0, 3);
       if (pickedVideos.length > 0) {

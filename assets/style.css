@@ -3705,6 +3705,56 @@ html.dark .lightbox-source-link {
   cursor: zoom-in;
 }
 
+.tgl-article-hero-press img {
+  object-position: center;
+  cursor: default;
+}
+
+.hub-media-wrap {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+}
+
+.hub-media-wrap--press .hub-media-slot {
+  border-bottom: 0;
+}
+
+.hub-media-credit-bar {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  padding: 5px 12px;
+  background: var(--surface-soft);
+  border-bottom: 1px solid var(--border);
+  font-size: 11.5px;
+  line-height: 1.35;
+  color: var(--ink-muted);
+  min-width: 0;
+}
+
+.hub-media-credit-link,
+.tgl-hero-credit-link {
+  color: var(--ink-muted);
+  text-decoration: none;
+  font-weight: 600;
+  overflow-wrap: anywhere;
+  transition: color 0.15s ease;
+}
+
+.hub-media-credit-link:hover,
+.tgl-hero-credit-link:hover {
+  color: var(--green);
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
+
+.hub-media-credit-text {
+  color: var(--ink-muted);
+  font-weight: 600;
+  overflow-wrap: anywhere;
+}
+
 .tgl-article-vocab-panel {
   max-width: 680px;
   margin: 0 auto 28px;

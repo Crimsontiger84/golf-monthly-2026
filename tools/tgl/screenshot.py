@@ -90,6 +90,9 @@ def png_bytes_to_webp(png_bytes: bytes, dest: Path) -> int:
     return dest.stat().st_size
 
 
+ROOT_DIR_LOCAL = Path(__file__).resolve().parents[2] / "raw" / "tgl" / "screenshots_archive"
+
+
 def cleanup_old_screenshots(now_kst: datetime, force: bool = False) -> list[str]:
     """Delete screenshot folders older than 30 days on Mondays (or when forced) and mark archived."""
     if not force and now_kst.weekday() != 0:
@@ -97,6 +100,15 @@ def cleanup_old_screenshots(now_kst: datetime, force: bool = False) -> list[str]
 
     cutoff = (now_kst - timedelta(days=30)).date()
     removed_dates: list[str] = []
+    # 공식 사이트 차단으로 새 캡처가 없을 때 마지막 정상 캡처는 지우지 않는다(2026-12-07)
+    in_use: set[str] = set()
+    try:
+        for shot in json.loads(STATUS_PATH.read_text(encoding="utf-8")).get("screenshots", []):
+            parts = shot.get("path", "").split("/")
+            if len(parts) >= 2:
+                in_use.add(parts[-2])
+    except Exception:
+        pass
     if SHOTS_ROOT.exists():
         for child in sorted(SHOTS_ROOT.iterdir()):
             if not child.is_dir():
@@ -105,8 +117,13 @@ def cleanup_old_screenshots(now_kst: datetime, force: bool = False) -> list[str]
                 folder_date = datetime.strptime(child.name, "%Y-%m-%d").date()
             except ValueError:
                 continue
-            if folder_date < cutoff:
-                shutil.rmtree(child, ignore_errors=True)
+            if folder_date < cutoff and child.name not in in_use:
+                # 대표 지시(2026-12-07): 지우지 말고 로컬 보관 폴더로 옮김(raw/는 git 제외, 사이트엔 안 올라감)
+                keep = ROOT_DIR_LOCAL / child.name
+                keep.parent.mkdir(parents=True, exist_ok=True)
+                if keep.exists():
+                    shutil.rmtree(keep, ignore_errors=True)
+                shutil.move(str(child), str(keep))
                 removed_dates.append(child.name)
 
     if removed_dates and STATUS_PATH.exists():
