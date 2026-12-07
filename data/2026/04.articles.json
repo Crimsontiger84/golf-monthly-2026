@@ -21,7 +21,7 @@
    "date": "2026-04-30",
    "read_min": 1,
    "hero": {
-    "src": "assets/img/2026-04/2026-04-editor.png",
+    "src": "assets/img/2026-04/2026-04-editor.webp",
     "alt": {
      "ko": "아침 안개가 걷히는 봄 골프 코스의 18번 홀 그린과 황금빛 깃대를 그린 미니멀 에디토리얼 일러스트",
      "en": "Minimal editorial illustration of a spring golf course 18th green at dawn with morning mist lifting around a golden flagstick"
@@ -82,7 +82,7 @@
    "date": "2026-04-30",
    "read_min": 5,
    "hero": {
-    "src": "assets/img/2026-04/2026-04-cover.png",
+    "src": "assets/img/2026-04/2026-04-cover.webp",
     "alt": {
      "ko": "오거스타의 소나무 숲과 연못 너머 그린 위 깃대를 향해 날아가는 골프공 궤적을 그린 에디토리얼 일러스트",
      "en": "Editorial illustration of a golf ball arcing over tall pines and a tranquil creek toward a sunlit green with a yellow flag"
@@ -210,7 +210,7 @@
    "date": "2026-04-30",
    "read_min": 3,
    "hero": {
-    "src": "assets/img/2026-04/2026-04-tour-pga.png",
+    "src": "assets/img/2026-04/2026-04-tour-pga.webp",
     "alt": {
      "ko": "해안 링크스 코스의 등대와 붉은 줄무늬 깃발이 바람에 휘날리는 봄철 PGA 투어 풍경 일러스트",
      "en": "Minimal editorial illustration of a coastal links fairway with a red-and-white striped lighthouse under bright April skies"
@@ -316,7 +316,7 @@
    "date": "2026-04-30",
    "read_min": 3,
    "hero": {
-    "src": "assets/img/2026-04/2026-04-tour-lpga.png",
+    "src": "assets/img/2026-04/2026-04-tour-lpga.webp",
     "alt": {
      "ko": "휴스턴의 푸른 페어웨이와 물결이 일렁이는 18번 홀 그린 주변을 따뜻한 색감으로 그린 에디토리얼 일러스트",
      "en": "Minimal editorial illustration of a sunlit Houston golf course 18th green bordered by shimmering blue water"
@@ -427,7 +427,7 @@
    "date": "2026-04-30",
    "read_min": 2,
    "hero": {
-    "src": "assets/img/2026-04/2026-04-tour-kpga.png",
+    "src": "assets/img/2026-04/2026-04-tour-kpga.webp",
     "alt": {
      "ko": "한국의 봄 산악 지형과 초록빛 페어웨이가 어우러진 KPGA 개막전 코스 풍경 일러스트",
      "en": "Minimal editorial illustration of a Korean mountain golf course in spring bloom with lush emerald fairways"
@@ -527,7 +527,7 @@
    "date": "2026-04-30",
    "read_min": 3,
    "hero": {
-    "src": "assets/img/2026-04/2026-04-tour-klpga.png",
+    "src": "assets/img/2026-04/2026-04-tour-klpga.webp",
     "alt": {
      "ko": "벚꽃 잎이 흩날리는 봄날 한국 골프장의 완만한 그린과 깃발을 그린 밝은 에디토리얼 일러스트",
      "en": "Minimal editorial illustration of a serene Korean golf green framed by drifting spring cherry blossom petals"
@@ -649,7 +649,7 @@
    "date": "2026-04-30",
    "read_min": 2,
    "hero": {
-    "src": "assets/img/2026-04/2026-04-industry-media.png",
+    "src": "assets/img/2026-04/2026-04-industry-media.webp",
     "alt": {
      "ko": "골프 코스 전경 위로 빛나는 방송 신호 파형과 중계 스크린을 형상화한 에디토리얼 일러스트",
      "en": "Minimal editorial illustration of glowing broadcast signal waves sweeping across a green golf landscape"
@@ -718,7 +718,7 @@
    "date": "2026-04-30",
    "read_min": 2,
    "hero": {
-    "src": "assets/img/2026-04/2026-04-industry-equipment.png",
+    "src": "assets/img/2026-04/2026-04-industry-equipment.webp",
     "alt": {
      "ko": "다층 복합 소재 페이스 구조를 기하학적 선으로 표현한 현대적 골프 클럽 디자인 일러스트",
      "en": "Minimal editorial illustration of a sleek modern golf clubhead silhouette with geometric layered material contours"
@@ -783,7 +783,7 @@
    "date": "2026-04-30",
    "read_min": 2,
    "hero": {
-    "src": "assets/img/2026-04/2026-04-industry-sponsorship.png",
+    "src": "assets/img/2026-04/2026-04-industry-sponsorship.webp",
     "alt": {
      "ko": "두 개의 기하학적 골프 페어웨이 선이 하나의 트로피 실루엣으로 합쳐지는 파트너십 상징 일러스트",
      "en": "Minimal editorial illustration of two intersecting emerald fairway ribbons forming an abstract trophy silhouette"
@@ -845,7 +845,7 @@
    "date": "2026-04-30",
    "read_min": 2,
    "hero": {
-    "src": "assets/img/2026-04/2026-04-industry-screen.png",
+    "src": "assets/img/2026-04/2026-04-industry-screen.webp",
     "alt": {
      "ko": "대형 스포츠 스타디움 아치 아래 빛나는 실내 골프 시뮬레이터 스크린과 스윙 궤적을 그린 에디토리얼 일러스트",
      "en": "Minimal editorial illustration of an illuminated indoor golf simulator bay nestled beneath a stylized modern stadium arch"
@@ -897,7 +897,7 @@
    "date": "2026-04-30",
    "read_min": 2,
    "hero": {
-    "src": "assets/img/2026-04/2026-04-player.png",
+    "src": "assets/img/2026-04/2026-04-player.webp",
     "alt": {
      "ko": "해안 바람을 가르는 아이언 샷 궤적과 두 개의 황금 트로피 실루엣을 표현한 에디토리얼 일러스트",
      "en": "Minimal editorial illustration of a crisp iron shot cutting through coastal wind above two stylized golden trophy silhouettes"
@@ -974,7 +974,7 @@
    "date": "2026-04-30",
    "read_min": 1,
    "hero": {
-    "src": "assets/img/2026-04/2026-04-numbers.png",
+    "src": "assets/img/2026-04/2026-04-numbers.webp",
     "alt": {
      "ko": "스코어보드 격자와 상승하는 미니멀 그래프 곡선을 에메랄드와 골드 톤으로 구성한 데이터 일러스트",
      "en": "Minimal data-inspired editorial illustration featuring geometric scoreboard lines and rising emerald-and-gold arcs"

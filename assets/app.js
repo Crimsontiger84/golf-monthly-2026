@@ -420,6 +420,13 @@
     };
   }
 
+  function buildMobileWebpSrc(src) {
+    if (!src || !/assets\/img\/.*\.webp(\?.*)?$/i.test(src) || /-800\.webp(\?.*)?$/i.test(src)) {
+      return '';
+    }
+    return src.replace(/\.webp(\?.*)?$/i, '-800.webp$1');
+  }
+
   function renderMediaFrameHtml(article, context, eager = false) {
     const picked = pickImage(article, context);
     const placeholderHtml = `
@@ -438,19 +445,29 @@
       return `<div class="art-media-frame is-placeholder">${placeholderHtml}</div>`;
     }
 
+    const mobileWebp = !picked.isPhoto ? buildMobileWebpSrc(picked.src) : '';
+    const imgHtml = `
+      <img
+        class="art-hero-img"
+        src="${escapeHtml(picked.src)}"
+        ${mobileWebp ? `srcset="${escapeHtml(mobileWebp)} 800w, ${escapeHtml(picked.src)} 1600w" sizes="(max-width: 768px) 100vw, 1200px"` : ''}
+        alt="${escapeHtml(picked.alt)}"
+        loading="${eager ? 'eager' : 'lazy'}"
+        ${eager ? 'fetchpriority="high"' : ''}
+        decoding="async"
+        ${picked.isPhoto ? 'data-is-photo="1"' : ''}
+        ${picked.isPhoto && picked.fallbackSrc ? `data-fallback-illust="${escapeHtml(picked.fallbackSrc)}"` : ''}
+        ${picked.isPhoto ? `data-fallback-credit="${escapeHtml(picked.fallbackCredit)}"` : ''}
+        ${picked.isPhoto ? `data-fallback-alt="${escapeHtml(picked.fallbackAlt)}"` : ''}
+      />`;
+
     return `
       <div class="art-media-frame ${picked.isPhoto ? 'is-photo' : ''}">
-        <img
-          class="art-hero-img"
-          src="${escapeHtml(picked.src)}"
-          alt="${escapeHtml(picked.alt)}"
-          loading="${eager ? 'eager' : 'lazy'}"
-          decoding="async"
-          ${picked.isPhoto ? 'data-is-photo="1"' : ''}
-          ${picked.isPhoto && picked.fallbackSrc ? `data-fallback-illust="${escapeHtml(picked.fallbackSrc)}"` : ''}
-          ${picked.isPhoto ? `data-fallback-credit="${escapeHtml(picked.fallbackCredit)}"` : ''}
-          ${picked.isPhoto ? `data-fallback-alt="${escapeHtml(picked.fallbackAlt)}"` : ''}
-        />
+        ${
+          mobileWebp
+            ? `<picture><source media="(max-width: 768px)" srcset="${escapeHtml(mobileWebp)}" type="image/webp" />${imgHtml}</picture>`
+            : imgHtml
+        }
         ${placeholderHtml}
       </div>
     `;
@@ -484,6 +501,11 @@
           }
           const illustSrc = img.dataset.fallbackIllust || '';
           if (illustSrc) {
+            const mobileIllust = buildMobileWebpSrc(illustSrc);
+            if (mobileIllust) {
+              img.setAttribute('srcset', `${mobileIllust} 800w, ${illustSrc} 1600w`);
+              img.setAttribute('sizes', '(max-width: 768px) 100vw, 1200px');
+            }
             img.setAttribute('src', illustSrc);
             return;
           }
@@ -491,10 +513,14 @@
           return;
         }
 
-        // 2단계: 일러스트 .png 실패 → 같은 이름 .svg 시도
-        if (!img.dataset.triedSvg && /\.png(\?.*)?$/i.test(currentSrc)) {
+        // 2단계: 일러스트 .webp/.png 실패 → 같은 이름 .svg 시도
+        if (!img.dataset.triedSvg && /\.(webp|png)(\?.*)?$/i.test(currentSrc)) {
           img.dataset.triedSvg = '1';
-          img.setAttribute('src', currentSrc.replace(/\.png(\?.*)?$/i, '.svg$1'));
+          const pic = img.closest('picture');
+          if (pic) pic.querySelectorAll('source').forEach((s) => s.remove());
+          img.removeAttribute('srcset');
+          img.removeAttribute('sizes');
+          img.setAttribute('src', currentSrc.replace(/(-800)?\.(webp|png)(\?.*)?$/i, '.svg$3'));
           return;
         }
 

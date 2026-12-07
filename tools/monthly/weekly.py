@@ -41,6 +41,7 @@ def sh(*a):
 
 
 def validate():
+    sh(PY, "tools/to_webp.py")  # 새 일러스트 PNG → WebP 두 크기(최적화 1단계)
     r = sh(PY, "tools/validate.py")
     return r.returncode == 0, (r.stdout + r.stderr)[-2500:]
 

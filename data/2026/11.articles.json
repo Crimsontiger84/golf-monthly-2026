@@ -21,7 +21,7 @@
    "date": "2026-11-30",
    "read_min": 1,
    "hero": {
-    "src": "assets/img/2026-11/2026-11-editor.png",
+    "src": "assets/img/2026-11/2026-11-editor.webp",
     "alt": {
      "ko": "늦가을 노을 아래 18번 홀 그린과 펼쳐진 월간 매거진, 따뜻한 커피잔을 담은 미니멀 에디토리얼 일러스트",
      "en": "Minimal editorial illustration of an open magazine and coffee beside a sunlit late-autumn 18th green"
@@ -82,7 +82,7 @@
    "date": "2026-11-30",
    "read_min": 5,
    "hero": {
-    "src": "assets/img/2026-11/2026-11-cover.png",
+    "src": "assets/img/2026-11/2026-11-cover.webp",
     "alt": {
      "ko": "플로리다 야자수와 저녁 노을 아래 세 개의 황금 트로피 실루엣이 놓인 그린을 그린 에디토리얼 일러스트",
      "en": "Minimal editorial illustration of three golden trophy silhouettes beside a sunlit Florida palm-lined green at sunset"
@@ -192,7 +192,7 @@
    "date": "2026-11-30",
    "read_min": 3,
    "hero": {
-    "src": "assets/img/2026-11/2026-11-tour-pga.png",
+    "src": "assets/img/2026-11/2026-11-tour-pga.webp",
     "alt": {
      "ko": "멕시코 사막 해안선과 조지아 해변 링크스 코스의 황혼 깃발을 함께 담은 미니멀 에디토리얼 일러스트",
      "en": "Minimal editorial illustration blending coastal desert links and twilight seaside fairways with a golden flag"
@@ -313,7 +313,7 @@
    "date": "2026-11-30",
    "read_min": 3,
    "hero": {
-    "src": "assets/img/2026-11/2026-11-tour-lpga.png",
+    "src": "assets/img/2026-11/2026-11-tour-lpga.webp",
     "alt": {
      "ko": "열대 야자수 코스와 가을 단풍 숲 페어웨이를 이어 그린 미니멀 에디토리얼 일러스트",
      "en": "Minimal editorial illustration connecting a tropical palm course and autumn fairway under warm skies"
@@ -428,7 +428,7 @@
    "date": "2026-11-30",
    "read_min": 3,
    "hero": {
-    "src": "assets/img/2026-11/2026-11-tour-kpga.png",
+    "src": "assets/img/2026-11/2026-11-tour-kpga.webp",
     "alt": {
      "ko": "늦가을 제주 오름과 푸른 바다 너머 골프 코스의 깃발을 담은 미니멀 에디토리얼 일러스트",
      "en": "Minimal editorial illustration of a late-autumn Jeju coastal golf course with volcanic hills and a pin flag"
@@ -536,7 +536,7 @@
    "date": "2026-11-30",
    "read_min": 3,
    "hero": {
-    "src": "assets/img/2026-11/2026-11-tour-klpga.png",
+    "src": "assets/img/2026-11/2026-11-tour-klpga.webp",
     "alt": {
      "ko": "늦가을 단풍이 물든 한국 산악 골프장 18번 홀 그린과 깃발을 담은 미니멀 에디토리얼 일러스트",
      "en": "Minimal editorial illustration of a Korean mountain golf green framed by autumn foliage and a crisp flagstick"
@@ -650,7 +650,7 @@
    "date": "2026-11-30",
    "read_min": 2,
    "hero": {
-    "src": "assets/img/2026-11/2026-11-industry-screen.png",
+    "src": "assets/img/2026-11/2026-11-industry-screen.webp",
     "alt": {
      "ko": "실내 스타디움 대형 시뮬레이터 스크린과 조명 아래 그린 구역을 담은 미니멀 에디토리얼 일러스트",
      "en": "Minimal editorial illustration of an indoor golf arena featuring a giant simulator screen and illuminated short-game green"
@@ -709,7 +709,7 @@
    "date": "2026-11-30",
    "read_min": 2,
    "hero": {
-    "src": "assets/img/2026-11/2026-11-industry-sponsorship.png",
+    "src": "assets/img/2026-11/2026-11-industry-sponsorship.webp",
     "alt": {
      "ko": "가을 페어웨이 위 깃발과 계약 상징 악수 실루엣을 미니멀한 색면으로 그린 에디토리얼 일러스트",
      "en": "Minimal editorial illustration of a crisp fairway pin flag and subtle partnership handshake silhouette"
@@ -771,7 +771,7 @@
    "date": "2026-11-30",
    "read_min": 2,
    "hero": {
-    "src": "assets/img/2026-11/2026-11-industry-equipment.png",
+    "src": "assets/img/2026-11/2026-11-industry-equipment.webp",
     "alt": {
      "ko": "브랜드 로고 없는 드라이버 헤드와 골프공, 티를 절제된 색감으로 배치한 정물 에디토리얼 일러스트",
      "en": "Minimal still-life editorial illustration of an unbranded driver head, golf ball, and wooden tee on warm sand tones"
@@ -829,7 +829,7 @@
    "date": "2026-11-30",
    "read_min": 2,
    "hero": {
-    "src": "assets/img/2026-11/2026-11-player.png",
+    "src": "assets/img/2026-11/2026-11-player.webp",
     "alt": {
      "ko": "세 개의 미니멀 트로피 실루엣과 단풍잎이 놓인 골프백 정물을 그린 에디토리얼 일러스트",
      "en": "Minimal editorial still-life illustration of three sleek trophy silhouettes beside a classic golf bag and autumn leaves"
@@ -891,7 +891,7 @@
    "date": "2026-11-30",
    "read_min": 1,
    "hero": {
-    "src": "assets/img/2026-11/2026-11-numbers.png",
+    "src": "assets/img/2026-11/2026-11-numbers.webp",
     "alt": {
      "ko": "글자 없는 스코어카드와 깃발, 골프공을 기하학적 색면으로 구성한 미니멀 에디토리얼 일러스트",
      "en": "Minimal editorial geometric illustration of blank scorecards, pin flags, and golf balls in deep green and sand tones"

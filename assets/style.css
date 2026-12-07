@@ -23,8 +23,8 @@
   /* 4대 투어 고유 색상 */
   --pga: #1e40af;
   --lpga: #be185d;
-  --kpga: #047857;
-  --klpga: #b45309;
+  --kpga: #046c4e;
+  --klpga: #9a4406;
 
   --radius-lg: 20px;
   --radius-md: 14px;
@@ -346,6 +346,10 @@ html, body {
   background: linear-gradient(135deg, #132a1f 0%, #1b4332 52%, #2d6a4f 100%);
 }
 
+.art-media-frame picture {
+  display: contents;
+}
+
 .art-media-frame img {
   width: 100%;
   height: 100%;
@@ -496,7 +500,11 @@ html, body {
   box-shadow: 0 16px 36px rgba(15, 23, 42, 0.1);
 }
 
-.cover-hero-card:hover .art-media-frame img {
+.cover-hero-card:hover .art-media-frame picture {
+  display: contents;
+}
+
+.art-media-frame img {
   transform: scale(1.025);
 }
 
@@ -720,7 +728,11 @@ html, body {
   border-color: rgba(27, 67, 50, 0.25);
 }
 
-.article-card:hover .art-media-frame img {
+.article-card:hover .art-media-frame picture {
+  display: contents;
+}
+
+.art-media-frame img {
   transform: scale(1.03);
 }
 
@@ -2229,14 +2241,15 @@ html, body {
    Palette: Deep Green (#1B4332) · Cream (#FBF9F3) · Sand (#F2ECE0) · Bronze (#B86B2B)
    ========================================================================== */
 :root {
+  color-scheme: light;
   --bg: #fbf9f3;
   --bg-sand: #f2ece0;
   --surface: #ffffff;
   --surface-soft: #f7f4ec;
   --paper: #fbf9f3;
-  --border: #e3dcc8;
-  --border-warm: #dfd7c0;
-  --border-strong: #c9bea3;
+  --border: #8e8670;
+  --border-warm: #887f68;
+  --border-strong: #746c57;
 
   --ink: #14231c;
   --ink-sub: #36473f;
@@ -2249,7 +2262,7 @@ html, body {
   --bronze-soft: #faefe3;
   --gold: #7c5812;
   --gold-soft: #fef3c7;
-  --gold-border: #e8c770;
+  --gold-border: #96701a;
   --on-accent: #ffffff;
 
   --tgl: #0b5d63;
@@ -2265,14 +2278,15 @@ html, body {
 }
 
 html.dark {
+  color-scheme: dark;
   --bg: #0f1713;
   --bg-sand: #17231d;
   --surface: #16211c;
   --surface-soft: #1d2c25;
   --paper: #131d18;
-  --border: #2a3c33;
-  --border-warm: #2d4036;
-  --border-strong: #3e574a;
+  --border: #597969;
+  --border-warm: #5d7d6d;
+  --border-strong: #759987;
 
   --ink: #f3f0e7;
   --ink-sub: #cdd7d1;
@@ -2285,7 +2299,7 @@ html.dark {
   --bronze-soft: #2e2418;
   --gold: #e7c072;
   --gold-soft: #2d2515;
-  --gold-border: #665023;
+  --gold-border: #a9863f;
   --on-accent: #0f1713;
 
   --pga: #8ab4ff;
