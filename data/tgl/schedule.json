@@ -1,17 +1,6 @@
 {
-  "updated_at": "2026-12-08T07:04:00+09:00",
+  "updated_at": "2026-12-10T07:04:00+09:00",
   "upcoming": [
-    {
-      "league": "WTGL",
-      "match_id": "207",
-      "home": "Atlanta Drive GC",
-      "away": "New York Golf Club",
-      "start_iso": "2026-12-09T10:00:00+09:00",
-      "date_kst": "12월 9일(수) 10:00 KST",
-      "date_local": "2026-12-08 08:00 PM EST",
-      "broadcast": "ION",
-      "official_url": "https://wtglgolf.com/schedule"
-    },
     {
       "league": "WTGL",
       "match_id": "208",

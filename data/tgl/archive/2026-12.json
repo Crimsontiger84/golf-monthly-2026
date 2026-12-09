@@ -780,6 +780,222 @@
       "collected_at": "2026-12-09T08:42:32+09:00",
       "video_id": "dpiPufuanow",
       "match_ref": null
+    },
+    {
+      "id": "match-wtgl-2026-12-08-atl-vs-ny",
+      "type": "match",
+      "league": "WTGL",
+      "season": "2026",
+      "title": "Atlanta Drive GC 11 - 2 New York Golf Club (WTGL 매치 9)",
+      "summary_ko": "애틀랜타 드라이브 GC가 0-2 열세를 뒤집고 11연속 득점을 몰아치며 뉴욕 골프 클럽을 11-2로 완파해 2위로 도약하며 WTGL 플레이오프 진출을 확정했습니다.",
+      "summary_en": "Atlanta Drive GC scored 11 straight points to beat New York Golf Club 11-2. The win moved Atlanta to second place and secured a WTGL playoff spot.",
+      "source_name": "WTGL Official",
+      "source_url": "https://wtglgolf.com/match/2026/207",
+      "published_at": "2026-12-09T12:00:00+09:00",
+      "collected_at": "2026-12-10T07:04:00+09:00",
+      "match_ref": null,
+      "match": {
+        "home": "Atlanta Drive GC",
+        "away": "New York Golf Club",
+        "score_home": 11,
+        "score_away": 2,
+        "winner": "Atlanta Drive GC",
+        "status": "final",
+        "official_url": "https://wtglgolf.com/match/2026/207",
+        "venue": "SoFi Center",
+        "date_local": "2026-12-08 08:00 PM EST",
+        "match_points": "Atlanta Drive GC 2점",
+        "stage": "WTGL 매치 9"
+      }
+    },
+    {
+      "id": "yt-_Sfj5I7H2ss",
+      "type": "video",
+      "league": "WTGL",
+      "season": "2026",
+      "title": "Atlanta Clinches Playoff Berth with Dominant Win | Match Highlights | Match 9 | vs. New York",
+      "summary_ko": "애틀랜타 드라이브 GC가 11연속 득점으로 뉴욕 골프 클럽을 11-2로 꺾고 플레이오프 진출을 확정한 WTGL 매치 9 공식 하이라이트입니다.",
+      "summary_en": "Watch the official highlights from WTGL Match 9 at SoFi Center. Atlanta Drive GC beat New York 11-2 to secure a playoff spot.",
+      "source_name": "TGL",
+      "source_url": "https://www.youtube.com/watch?v=_Sfj5I7H2ss",
+      "published_at": "2026-12-09T13:08:35+09:00",
+      "collected_at": "2026-12-10T07:04:00+09:00",
+      "match_ref": "match-wtgl-2026-12-08-atl-vs-ny",
+      "video_id": "_Sfj5I7H2ss"
+    },
+    {
+      "id": "yt-IJ2G0Hxtn7M",
+      "type": "video",
+      "league": "WTGL",
+      "season": "2026",
+      "title": "Watch extended highlights from Atlanta's Playoffs spot-clinching win | Match 9 | NY vs. ATL",
+      "summary_ko": "이민지·찰리 헐·나탈리야 구세바가 해머 승부수와 싱글스 완승으로 4강행을 확정한 WTGL 매치 9 확장 하이라이트 영상입니다.",
+      "summary_en": "Watch extended highlights from Atlanta's 11-2 win over New York in Match 9. Atlanta dominated Singles to lock up a playoff berth.",
+      "source_name": "TGL",
+      "source_url": "https://www.youtube.com/watch?v=IJ2G0Hxtn7M",
+      "published_at": "2026-12-09T12:45:44+09:00",
+      "collected_at": "2026-12-10T07:04:00+09:00",
+      "match_ref": "match-wtgl-2026-12-08-atl-vs-ny",
+      "video_id": "IJ2G0Hxtn7M"
+    },
+    {
+      "id": "yt-TkrvsO79lA0",
+      "type": "video",
+      "league": "WTGL",
+      "season": "2026",
+      "title": "Top 15 Moments Match 9 | New York Golf Club vs. Atlanta Drive Golf Club",
+      "summary_ko": "구세바의 10번·13번 홀 해머 버디와 찰리 헐의 12번 홀 핀하이 티샷 등 WTGL 매치 9 최고의 15장면 모음입니다.",
+      "summary_en": "Watch the top 15 moments from WTGL Match 9 between New York and Atlanta. Key Hammer holes and birdie putts decided the match.",
+      "source_name": "TGL",
+      "source_url": "https://www.youtube.com/watch?v=TkrvsO79lA0",
+      "published_at": "2026-12-10T04:34:29+09:00",
+      "collected_at": "2026-12-10T07:04:00+09:00",
+      "match_ref": "match-wtgl-2026-12-08-atl-vs-ny",
+      "video_id": "TkrvsO79lA0"
+    },
+    {
+      "id": "yt-9jDcIOqkjQM",
+      "type": "video",
+      "league": "WTGL",
+      "season": "2026",
+      "title": "Atlanta Drive Golf Club | Best Shots | Match 9 | vs. New York Golf Club",
+      "summary_ko": "2연승으로 WTGL 4강 진출과 2위 도약을 완성한 애틀랜타 드라이브 GC의 매치 9 베스트 샷 모음 영상입니다.",
+      "summary_en": "Watch the best shots from Atlanta Drive GC in WTGL Match 9. Nataliya Guseva, Charley Hull, and Minjee Lee led the 11-2 victory.",
+      "source_name": "TGL",
+      "source_url": "https://www.youtube.com/watch?v=9jDcIOqkjQM",
+      "published_at": "2026-12-09T12:43:22+09:00",
+      "collected_at": "2026-12-10T07:04:00+09:00",
+      "match_ref": "match-wtgl-2026-12-08-atl-vs-ny",
+      "video_id": "9jDcIOqkjQM"
+    },
+    {
+      "id": "yt-o0O_KtkMOD4",
+      "type": "video",
+      "league": "WTGL",
+      "season": "2026",
+      "title": "New York Golf Club | Best Shots | WTGLMatch 9 | vs. Atlanta Drive Golf Club",
+      "summary_ko": "초반 2-0 리드를 만든 리디아 고·대니엘 강·야나 윌슨의 뉴욕 골프 클럽 매치 9 베스트 샷 모음입니다.",
+      "summary_en": "Watch the best shots from New York Golf Club in WTGL Match 9. New York started 2-0 before Atlanta rallied for the win.",
+      "source_name": "TGL",
+      "source_url": "https://www.youtube.com/watch?v=o0O_KtkMOD4",
+      "published_at": "2026-12-09T12:43:13+09:00",
+      "collected_at": "2026-12-10T07:04:00+09:00",
+      "match_ref": "match-wtgl-2026-12-08-atl-vs-ny",
+      "video_id": "o0O_KtkMOD4"
+    },
+    {
+      "id": "yt-yS_Jyw3q2yk",
+      "type": "video",
+      "league": "WTGL",
+      "season": "2026",
+      "title": "ICYMI: best approach shots from NY vs. ATL",
+      "summary_ko": "찰리 헐의 12번 홀 6피트 핀하이 샷을 포함해 WTGL 매치 9에서 나온 정교한 어프로치 샷 모음입니다.",
+      "summary_en": "Watch the sharpest approach shots from WTGL Match 9 at SoFi Center. Both New York and Atlanta hit clean iron shots into the green.",
+      "source_name": "TGL",
+      "source_url": "https://www.youtube.com/watch?v=yS_Jyw3q2yk",
+      "published_at": "2026-12-09T12:41:35+09:00",
+      "collected_at": "2026-12-10T07:04:00+09:00",
+      "match_ref": "match-wtgl-2026-12-08-atl-vs-ny",
+      "video_id": "yS_Jyw3q2yk"
+    },
+    {
+      "id": "yt-rv82zo-1ots",
+      "type": "video",
+      "league": "WTGL",
+      "season": "2026",
+      "title": "ICYMI: best putts from NY vs. ATL",
+      "summary_ko": "나탈리야 구세바의 13번 홀 11피트 결승 해머 버디 퍼트를 비롯해 WTGL 매치 9 최고의 퍼트 장면 모음입니다.",
+      "summary_en": "Watch the best putts from WTGL Match 9 between New York and Atlanta. Nataliya Guseva sank clutch birdie putts in Singles.",
+      "source_name": "TGL",
+      "source_url": "https://www.youtube.com/watch?v=rv82zo-1ots",
+      "published_at": "2026-12-09T12:41:14+09:00",
+      "collected_at": "2026-12-10T07:04:00+09:00",
+      "match_ref": "match-wtgl-2026-12-08-atl-vs-ny",
+      "video_id": "rv82zo-1ots"
+    },
+    {
+      "id": "yt-KAzPX_X1eRI",
+      "type": "video",
+      "league": "WTGL",
+      "season": "2026",
+      "title": "ICYMI: best drives from NY vs. ATL",
+      "summary_ko": "뉴욕과 애틀랜타의 WTGL 매치 9 정규리그 최종전에서 터진 호쾌한 티샷 모음 영상입니다.",
+      "summary_en": "Watch the strongest tee shots from WTGL Match 9 at SoFi Center. Players from New York and Atlanta launched long drives.",
+      "source_name": "TGL",
+      "source_url": "https://www.youtube.com/watch?v=KAzPX_X1eRI",
+      "published_at": "2026-12-09T12:40:31+09:00",
+      "collected_at": "2026-12-10T07:04:00+09:00",
+      "match_ref": "match-wtgl-2026-12-08-atl-vs-ny",
+      "video_id": "KAzPX_X1eRI"
+    },
+    {
+      "id": "yt-mFwfJYvXp2A",
+      "type": "video",
+      "league": "WTGL",
+      "season": "2026",
+      "title": "WTGL Match 9 Press Conferences: New York Golf Club vs. Atlanta Drive Golf Club",
+      "summary_ko": "11-2 대승으로 플레이오프 진출을 확정한 애틀랜타와 뉴욕 선수들의 WTGL 매치 9 공식 기자회견 전체 영상입니다.",
+      "summary_en": "Watch the full post-match press conferences from WTGL Match 9. Atlanta players react to reaching the playoffs after an 11-2 win.",
+      "source_name": "TGL",
+      "source_url": "https://www.youtube.com/watch?v=mFwfJYvXp2A",
+      "published_at": "2026-12-10T01:10:36+09:00",
+      "collected_at": "2026-12-10T07:04:00+09:00",
+      "match_ref": "match-wtgl-2026-12-08-atl-vs-ny",
+      "video_id": "mFwfJYvXp2A"
+    },
+    {
+      "id": "art-86dea6f854fa",
+      "type": "article",
+      "league": "WTGL",
+      "season": "2026",
+      "title": "WTGL: Charley Hull's Atlanta Drive produce 11-2 win over New York Golf Club to reach play-offs",
+      "headline_ko": "0-2에서 11연속 득점 대역전…애틀랜타, 뉴욕 11-2 완파하고 WTGL 4강 확정",
+      "summary_ko": "애틀랜타 드라이브 GC가 0-2로 끌려가던 WTGL 매치 9에서 11연속 득점을 터뜨리며 뉴욕 골프 클럽을 11-2로 대파했습니다. 2연승으로 정규리그를 2승 2패(승점 4·20승리 홀) 2위로 마친 애틀랜타는 모터 시티에 이어 두 번째로 4강 진출을 확정했습니다.",
+      "summary_en": "Atlanta Drive GC scored 11 straight points to beat New York Golf Club 11-2. Atlanta finished the regular season at 2-2-0 and moved into second place. The team joined Motor City in the WTGL semifinals.",
+      "vocab": [
+        {
+          "word": "straight",
+          "meaning_ko": "연속으로"
+        },
+        {
+          "word": "finished",
+          "meaning_ko": "마쳤다"
+        },
+        {
+          "word": "semifinals",
+          "meaning_ko": "준결승, 4강"
+        }
+      ],
+      "source_name": "Sky Sports",
+      "source_url": "https://www.skysports.com/golf/news/13621771/wtgl-charley-hulls-atlanta-drive-produce-11-2-win-over-new-york-golf-club-to-reach-play-offs",
+      "published_at": "2026-12-09T14:30:00+09:00",
+      "collected_at": "2026-12-10T07:04:00+09:00",
+      "match_ref": "match-wtgl-2026-12-08-atl-vs-ny",
+      "dek_ko": "개막 2연패에 빠졌던 애틀랜타가 LA전에 이어 뉴욕마저 11-2로 완파하며 2승 2패·20승리 홀로 단독 2위에 올라 WTGL 4강 티켓을 거머쥐었다.",
+      "dek_en": "After starting 0-2, Atlanta Drive GC reels off 11 unanswered points to rout New York Golf Club 11-2 and clinch a WTGL semifinal spot in second place.",
+      "body_ko": "## 0-2 열세 뒤집은 트리플스 반전, 그리고 싱글스 11연속 득점 폭격\n\n불과 사흘 전까지 개막 2연패로 탈락 위기에 몰렸던 애틀랜타 드라이브 GC가 WTGL 원년 시즌 가장 극적인 반전 드라마를 완성했다. 스카이스포츠와 필스타, 와이드스포츠 보도를 종합하면 애틀랜타는 12월 8일(한국시간 9일) 플로리다주 팜비치가든스 소파이 센터에서 열린 정규리그 매치 9에서 뉴욕 골프 클럽을 11-2로 대파하고 플레이오프 진출을 확정했다.\n\n출발은 리디아 고·대니엘 강·야나 윌슨을 내세운 뉴욕이 좋았다. 뉴욕은 트리플스 첫 두 홀에서 파와 버디를 묶어 순식간에 2-0으로 앞서 나갔다. 하지만 LA전 승리 조합인 이민지·찰리 헐·나탈리야 구세바를 그대로 가동한 애틀랜타는 구세바의 버디 퍼트로 2-2 균형을 맞춘 뒤 뉴욕의 3퍼트 실수를 틈타 3-2로 전세를 뒤집은 채 전반을 마쳤다.\n\n승부는 후반 싱글스에서 일방적으로 기울었다. 애틀랜타는 10번 홀에서 경기 첫 해머를 던졌고 구세바가 버디 퍼트를 꽂아 2점을 보태며 5-2로 달아났다. 뉴욕이 12번 홀(파3)에서 해머로 반격에 나섰지만 헐이 티샷을 홀 6피트(약 1.8m)에 붙여 버디로 응수하며 7-2로 격차를 벌렸다. 이어 13번 홀에서 구세바가 다시 해머를 띄운 뒤 11피트(약 3.3m) 버디 퍼트를 성공시켜 승리를 확정했고, 끝까지 기세를 이어가며 11연속 득점으로 11-2 완승을 마무리했다. 싱글스 개인전에서도 구세바가 리디아 고를, 헐이 윌슨을 상대로 각각 두 홀을 모두 따냈고 이민지가 대니엘 강에 1승 1무로 힘을 보탰다.\n\n## 20승리 홀로 단독 2위 도약, 남은 4강 퍼즐은 16일 보스턴-LA 최종전\n\n경기 후 헐은 필스타에 전해진 인터뷰에서 최근 며칠간 리그 최고의 팀처럼 경기했고 실내 골프에 완전히 적응했다고 자신감을 드러냈다. 이민지 역시 한때 쉽지 않아 보였지만 플레이오프에 올라 정말 기쁘다고 소감을 밝혔다.\n\n이 승리로 정규리그 4경기를 모두 마친 애틀랜타는 2승 2패(승점 4)를 기록, 같은 승점의 뉴욕(2승 2패·15승리 홀)을 누적 승리 홀(20대 15)에서 크게 제치고 단독 2위로 올라서며 1위 모터 시티(3승 1패·승점 6)에 이어 두 번째로 12월 20~21일 준결승행을 확정했다. 이제 정규리그 마지막 한 경기인 한국시간 16일 오전 10시 보스턴 커먼 골프(승점 3·15승리 홀)와 로스앤젤레스 골프 클럽(승점 2·6승리 홀)의 맞대결에서 남은 4강 대진이 최종 결정된다.",
+      "body_en": "## From Two Holes Down to Eleven Straight Points\n\nThree days after facing elimination at 0-2, Atlanta Drive GC completed the sharpest turnaround of the inaugural WTGL season. Synthesizing reports from Sky Sports, Philstar, and WideSports, Atlanta routed New York Golf Club 11-2 on December 8 at SoFi Center in Palm Beach Gardens to punch its ticket to the WTGL semifinals.\n\nNew York—fielding Lydia Ko, Danielle Kang, and Yana Wilson—grabbed early control with a par and birdie across the opening two Triples holes for a quick 2-0 advantage. Keeping the same trio of Minjee Lee, Charley Hull, and Nataliya Guseva that beat Los Angeles on Sunday, Atlanta answered through Guseva's tying birdie putt before capitalizing on a New York three-putt to carry a 3-2 edge into Singles.\n\nFrom Hole 10 onward, Atlanta was unstoppable. Deploying the match's first Hammer on the 10th, Guseva drained a birdie putt for two points to push the lead to 5-2. When New York countered with a Hammer on the par-3 12th, Hull stuck her tee shot inside six feet and converted the birdie for another two points and a 7-2 cushion. Guseva then threw another Hammer on Hole 13 and rolled in an 11-foot birdie putt to seal the victory as Atlanta finished with 11 unanswered points. Guseva and Hull swept both of their Singles holes against Ko and Wilson, while Lee won one hole and halved the other against Kang.\n\n## Second Place Locked In Ahead of the December 15 Finale\n\nSpeaking afterward in comments reported by Philstar, Hull said Atlanta has played like the league's best team over the past few days now that the squad has adjusted to indoor golf, while Lee celebrated reaching the postseason after a rocky start.\n\nClosing its regular-season slate at 2-2-0 (four points), Atlanta surged past New York (2-2-0, four points) into second place via a 20-to-15 advantage in total holes won, joining table-topper Motor City Golf Club (3-1-0, six points) in the December 20–21 semifinals. The final regular-season match on December 15 (December 16 KST) pits Boston Common Golf (three points) against Los Angeles Golf Club (two points) to settle the remaining playoff seeding.",
+      "read_min": 3,
+      "read_url": "https://www.skysports.com/golf/news/13621771/wtgl-charley-hulls-atlanta-drive-produce-11-2-win-over-new-york-golf-club-to-reach-play-offs",
+      "sources": [
+        {
+          "name": "Sky Sports (Match 9 11-2 Win, Hammer Breakdown & Playoff Clinch)",
+          "url": "https://www.skysports.com/golf/news/13621771/wtgl-charley-hulls-atlanta-drive-produce-11-2-win-over-new-york-golf-club-to-reach-play-offs"
+        },
+        {
+          "name": "Philstar (Singles Sweep Details & Hull/Lee Post-Match Quotes)",
+          "url": "https://www.philstar.com/sports/2026/12/09/2575685/atlanta-drive-dominates-new-york-gc-enter-wtgl-playoffs"
+        },
+        {
+          "name": "WideSports (WTGL 매치 9 양 팀 라인업 및 싱글스 전력 분석)",
+          "url": "https://www.widesports.co.kr/news/articleView.html?idxno=31647"
+        }
+      ],
+      "media_image": {
+        "url": "https://e0.365dm.com/26/12/1600x900/skysports-charley-hull-golf_7428421.jpg?20261209064025&outputformat&#x3D;webp",
+        "credit": "Sky Sports",
+        "link": "https://www.skysports.com/golf/news/13621771/wtgl-charley-hulls-atlanta-drive-produce-11-2-win-over-new-york-golf-club-to-reach-play-offs"
+      }
     }
   ]
 }

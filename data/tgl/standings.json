@@ -1,10 +1,10 @@
 {
-  "updated_at": "2026-12-08T07:04:00+09:00",
+  "updated_at": "2026-12-10T07:04:00+09:00",
   "leagues": {
     "WTGL": {
       "season": "2026",
       "playoff_spots": 4,
-      "note": "진행 중 · Motor City GC(3승 1패) 4강 확정 · Atlanta Drive GC(6-2 첫 승) 승리 홀 앞서 4위 도약",
+      "note": "진행 중 · Motor City GC·Atlanta Drive GC 4강 확정 · 최종전(12/16 BOS vs LA)으로 4강 대진 완성",
       "official_url": "https://wtglgolf.com/standings",
       "rows": [
         {
@@ -21,18 +21,30 @@
         },
         {
           "rank": 2,
-          "team": "New York Golf Club",
-          "abbr": "NY",
-          "mp": 3,
+          "team": "Atlanta Drive GC",
+          "abbr": "ATL",
+          "mp": 4,
           "w": 2,
-          "l": 1,
+          "l": 2,
           "otl": 0,
           "pts": 4,
-          "hw": 13,
-          "shw": 5
+          "hw": 20,
+          "shw": 11
         },
         {
           "rank": 3,
+          "team": "New York Golf Club",
+          "abbr": "NY",
+          "mp": 4,
+          "w": 2,
+          "l": 2,
+          "otl": 0,
+          "pts": 4,
+          "hw": 15,
+          "shw": 5
+        },
+        {
+          "rank": 4,
           "team": "Boston Common Golf",
           "abbr": "BOS",
           "mp": 3,
@@ -41,18 +53,6 @@
           "otl": 1,
           "pts": 3,
           "hw": 15,
-          "shw": 6
-        },
-        {
-          "rank": 4,
-          "team": "Atlanta Drive GC",
-          "abbr": "ATL",
-          "mp": 3,
-          "w": 1,
-          "l": 2,
-          "otl": 0,
-          "pts": 2,
-          "hw": 12,
           "shw": 6
         },
         {

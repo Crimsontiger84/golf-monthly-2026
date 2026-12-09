@@ -6,7 +6,15 @@
     <description>PGA·LPGA·KPGA·KLPGA 월간 골프 웹진과 TGL·WTGL 데일리 하이라이트</description>
     <language>ko</language>
     <atom:link href="https://crimsontiger84.github.io/golf-monthly-2026/rss.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Mon, 07 Dec 2026 14:00:00 +0900</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 14:30:00 +0900</lastBuildDate>
+    <item>
+      <title>0-2에서 11연속 득점 대역전…애틀랜타, 뉴욕 11-2 완파하고 WTGL 4강 확정</title>
+      <link>https://crimsontiger84.github.io/golf-monthly-2026/a/art-86dea6f854fa.html</link>
+      <guid isPermaLink="false">fairway:tgl:art-86dea6f854fa</guid>
+      <pubDate>Wed, 09 Dec 2026 14:30:00 +0900</pubDate>
+      <category>WTGL</category>
+      <description>개막 2연패에 빠졌던 애틀랜타가 LA전에 이어 뉴욕마저 11-2로 완파하며 2승 2패·20승리 홀로 단독 2위에 올라 WTGL 4강 티켓을 거머쥐었다.</description>
+    </item>
     <item>
       <title>첫 6홀 6언더파 신기록…애틀랜타, LA 꺾고 첫 승으로 4강 불씨 살렸다</title>
       <link>https://crimsontiger84.github.io/golf-monthly-2026/a/art-b3509100fdc9.html</link>
@@ -238,14 +246,6 @@
       <pubDate>Sat, 31 Oct 2026 09:00:00 +0900</pubDate>
       <category>페어웨이 2026년 10월호</category>
       <description>지노 티띠꾼이 하와이에서 시즌 4승을 선점했고, 상하이에서는 인뤄닝이 2년 만에 정상을 되찾았다. 한국 해남 파인비치에서는 요시다 유리가 4타 차를 뒤집고 생애 첫 LPGA 트로피를 들어 올렸다.</description>
-    </item>
-    <item>
-      <title>왕정훈 첫 승부터 우정힐스 63타까지: 네 번의 드라마가 쓴 KPGA 10월</title>
-      <link>https://crimsontiger84.github.io/golf-monthly-2026/a/2026-10-tour-kpga.html</link>
-      <guid isPermaLink="false">fairway:monthly:2026-10-tour-kpga</guid>
-      <pubDate>Sat, 31 Oct 2026 09:00:00 +0900</pubDate>
-      <category>페어웨이 2026년 10월호</category>
-      <description>왕정훈의 국내 투어 첫 승, 이대한의 신설 대회 초대 우승, 정찬민의 와이어 투 와이어 수성, 그리고 가쓰라가와 유토의 제네시스 챔피언십 제패까지 4주 내내 굵직한 승부가 이어졌다.</description>
     </item>
   </channel>
 </rss>

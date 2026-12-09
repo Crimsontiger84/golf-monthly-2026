@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-09T08:42:32+09:00",
+  "updated_at": "2026-12-10T07:04:00+09:00",
   "run_ok": true,
-  "last_ok_at": "2026-12-09T08:42:32+09:00",
+  "last_ok_at": "2026-12-10T07:04:00+09:00",
   "leagues": {
     "TGL": {
       "state": "off_season",
@@ -16,27 +16,30 @@
       }
     },
     "WTGL": {
-      "state": "no_match",
-      "message_ko": "오늘(직전 24시간) 종료된 WTGL 경기는 없습니다. 다음 경기: 12월 9일(수) 10:00 KST — Atlanta Drive GC vs New York Golf Club",
-      "message_en": "There was no WTGL match in the last 24 hours. Next match: Dec 9 at 10:00 KST — Atlanta vs New York.",
+      "state": "match_day",
+      "message_ko": "WTGL 매치 9 종료: Atlanta Drive GC가 New York Golf Club을 11-2로 완파하고 2위로 4강 진출을 확정했습니다. 다음 경기: 12월 16일(수) 10:00 KST — Boston Common Golf vs Los Angeles Golf Club",
+      "message_en": "WTGL Match 9 final: Atlanta Drive GC beat New York Golf Club 11-2 to reach the playoffs in second place. Next match: Dec 16 at 10:00 KST — Boston vs Los Angeles.",
       "next_match": {
-        "date_kst": "12월 9일(수) 10:00 KST",
-        "date_local": "2026-12-08 08:00 PM EST",
-        "home": "Atlanta Drive GC",
-        "away": "New York Golf Club",
+        "date_kst": "12월 16일(수) 10:00 KST",
+        "date_local": "2026-12-15 08:00 PM EST",
+        "home": "Boston Common Golf",
+        "away": "Los Angeles Golf Club",
         "official_url": "https://wtglgolf.com/schedule"
       }
     }
   },
   "today_item_ids": [
-    "yt-N3c7nLMvVu4",
-    "yt-YVE-0Yj8w7g",
-    "yt-9fedisTgDK8",
-    "yt-1XDt30kCc10",
-    "yt-JlE9dlB5BIM",
-    "yt-z9gRTxp9oiI",
-    "yt-1B7fVb0ps5o",
-    "yt-dpiPufuanow"
+    "match-wtgl-2026-12-08-atl-vs-ny",
+    "yt-_Sfj5I7H2ss",
+    "yt-IJ2G0Hxtn7M",
+    "yt-TkrvsO79lA0",
+    "yt-9jDcIOqkjQM",
+    "yt-o0O_KtkMOD4",
+    "yt-yS_Jyw3q2yk",
+    "yt-rv82zo-1ots",
+    "yt-KAzPX_X1eRI",
+    "yt-mFwfJYvXp2A",
+    "art-86dea6f854fa"
   ],
   "screenshots": [
     {
