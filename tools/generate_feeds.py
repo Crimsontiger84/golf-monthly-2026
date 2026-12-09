@@ -81,9 +81,11 @@ def collect_articles(year: int, months: list[int]) -> list[dict]:
             dt = parse_dt(date_str)
             items.append(
                 {
+                    "id": aid,
                     "guid": f"fairway:monthly:{aid}",
                     "title": title,
-                    "link": f"{SITE_URL}#/{year}-{mm}/article/{quote(aid, safe='')}",
+                    "link": f"{SITE_URL}a/{quote(aid, safe='')}.html",
+                    "lastmod": date_str[:10],
                     "pub_dt": dt,
                     "sort_key": (dt.isoformat(), 1, -int(art.get("order") or 99)),
                     "category": f"페어웨이 {year}년 {m}월호",
@@ -107,13 +109,16 @@ def collect_articles(year: int, months: list[int]) -> list[dict]:
                     continue
                 title = (it.get("headline_ko") or it.get("title") or aid).strip()
                 desc = (it.get("dek_ko") or it.get("summary_ko") or it.get("summary_en") or "").strip()
-                dt = parse_dt(str(it.get("published_at") or ""))
+                raw_pub = str(it.get("published_at") or "")
+                dt = parse_dt(raw_pub)
                 league = str(it.get("league") or "TGL")
                 items.append(
                     {
+                        "id": aid,
                         "guid": f"fairway:tgl:{aid}",
                         "title": title,
-                        "link": f"{SITE_URL}#/tgl/article/{quote(aid, safe='')}",
+                        "link": f"{SITE_URL}a/{quote(aid, safe='')}.html",
+                        "lastmod": raw_pub[:10] or dt.strftime("%Y-%m-%d"),
                         "pub_dt": dt,
                         "sort_key": (dt.isoformat(), 2, 0),
                         "category": league,
@@ -122,10 +127,10 @@ def collect_articles(year: int, months: list[int]) -> list[dict]:
                 )
 
     items.sort(key=lambda x: x["sort_key"], reverse=True)
-    return items[:RSS_LIMIT]
+    return items
 
 
-def generate_sitemap(year: int, months: list[int], latest_tgl_date: str) -> int:
+def generate_sitemap(year: int, months: list[int], latest_tgl_date: str, all_articles: list[dict]) -> int:
     ns = "http://www.sitemaps.org/schemas/sitemap/0.9"
     ET.register_namespace("", ns)
     urlset = ET.Element(f"{{{ns}}}urlset")
@@ -157,6 +162,12 @@ def generate_sitemap(year: int, months: list[int], latest_tgl_date: str) -> int:
                 pass
         add_url(f"{SITE_URL}?issue={year}-{mm}", lastmod, "monthly", "0.8")
         count += 1
+
+    # 기사별 정적 페이지 (a/<id>.html)
+    for art in all_articles:
+        if (ROOT / "a" / f"{art['id']}.html").is_file():
+            add_url(art["link"], art["lastmod"], "monthly", "0.7")
+            count += 1
 
     ET.indent(urlset, space="  ")
     xml_bytes = ET.tostring(urlset, encoding="utf-8", xml_declaration=True)
@@ -210,9 +221,9 @@ def main() -> int:
         except Exception:
             pass
 
-    articles = collect_articles(year, months)
-    sm_count = generate_sitemap(year, months, latest_tgl)
-    rss_count = generate_rss(articles)
+    all_articles = collect_articles(year, months)
+    sm_count = generate_sitemap(year, months, latest_tgl, all_articles)
+    rss_count = generate_rss(all_articles[:RSS_LIMIT])
     print(f"[FEEDS] fairway sitemap={sm_count} URLs, rss={rss_count} items (published months={len(months)})")
     return 0
 

@@ -24,6 +24,8 @@ if subprocess.run([sys.executable, "tools/validate.py"], cwd=ROOT).returncode:
     sys.exit("검증 실패 — 배포 중단")
 if subprocess.run([sys.executable, "tools/tgl/validate.py"], cwd=ROOT).returncode:
     sys.exit("TGL 데이터 검증 실패 — 배포 중단")
+if subprocess.run([sys.executable, "tools/generate_articles.py"], cwd=ROOT).returncode:
+    sys.exit("기사 정적 페이지 생성 실패 — 배포 중단")
 if subprocess.run([sys.executable, "tools/generate_feeds.py"], cwd=ROOT).returncode:
     sys.exit("sitemap/RSS 생성 실패 — 배포 중단")
 
@@ -34,9 +36,17 @@ html = re.sub(r'(<meta name="build" content=")[^"]*(")', rf"\g<1>{build}\2", htm
 html = re.sub(r"\?v=[A-Za-z0-9-]+", f"?v={build}", html)
 idx.write_text(html, encoding="utf-8")
 
-# --paths a b ...: 지정 경로(+index.html 빌드 도장 + sitemap/rss)만 커밋 (일일 자동 갱신용)
+sw = ROOT / "sw.js"
+if sw.is_file():
+    sw_txt = re.sub(r"(const BUILD = ')[^']*(';)", rf"\g<1>{build}\2", sw.read_text(encoding="utf-8"))
+    sw.write_text(sw_txt, encoding="utf-8")
+
+if subprocess.run([sys.executable, "tools/smoke.py"], cwd=ROOT).returncode:
+    sys.exit("스모크 테스트 실패 — 배포 중단")
+
+# --paths a b ...: 지정 경로(+index.html·sw.js 빌드 도장 + sitemap/rss + 정적 기사)만 커밋 (일일 자동 갱신용)
 if "--paths" in sys.argv:
-    run("git", "add", "index.html", "sitemap.xml", "rss.xml", *sys.argv[sys.argv.index("--paths") + 1:])
+    run("git", "add", "index.html", "sw.js", "sitemap.xml", "rss.xml", "a", *sys.argv[sys.argv.index("--paths") + 1:])
 else:
     run("git", "add", "-A")
 msg = sys.argv[1] if len(sys.argv) > 1 and sys.argv[1] != "--paths" else f"Deploy {build}"
