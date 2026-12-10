@@ -84,11 +84,15 @@ for m in index["months"]:
     w = f.name
     i18n(w + ".summary", mo.get("summary"))
     cov = mo.get("cover") or {}
-    i18n(w + ".cover.story", cov.get("story"))
     evs = mo.get("events", [])
     ids_here = {e.get("id") for e in evs}
-    if cov.get("event_id") not in ids_here:
-        err(w, "cover.event_id가 이 달 대회에 없음")
+    if not cov and not evs and m["status"] == "in_progress":
+        # 오프시즌 진행 중 달(정규 대회 0건): 커버 대회가 없을 수 있다(12월호 중간판, 2026-12-10)
+        warn(w, "정규 대회 0건·cover 없음(진행 중 오프시즌 달)")
+    else:
+        i18n(w + ".cover.story", cov.get("story"))
+        if cov.get("event_id") not in ids_here:
+            err(w, "cover.event_id가 이 달 대회에 없음")
     for e in evs:
         we = f"{w}:{e.get('id')}"
         if e.get("id") in event_ids:

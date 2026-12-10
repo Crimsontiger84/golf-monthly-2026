@@ -6,7 +6,55 @@
     <description>PGA·LPGA·KPGA·KLPGA 월간 골프 웹진과 TGL·WTGL 데일리 하이라이트</description>
     <language>ko</language>
     <atom:link href="https://crimsontiger84.github.io/golf-monthly-2026/rss.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Thu, 10 Dec 2026 07:00:00 +0900</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 09:00:00 +0900</lastBuildDate>
+    <item>
+      <title>에디터 노트: 12월 첫 열흘, 오프시즌에 읽는 골프</title>
+      <link>https://crimsontiger84.github.io/golf-monthly-2026/a/2026-12-editor.html</link>
+      <guid isPermaLink="false">fairway:monthly:2026-12-editor</guid>
+      <pubDate>Thu, 10 Dec 2026 09:00:00 +0900</pubDate>
+      <category>페어웨이 2026년 12월호</category>
+      <description>정규 투어 대회가 잠시 멈춘 12월 초, 골프의 규칙과 장비, 자본과 스폰서십은 오히려 더 빠르게 움직였다. 월말 최종판에 앞서 12월 10일 기준 중간판을 먼저 전한다.</description>
+    </item>
+    <item>
+      <title>스크린골프에 공식 핸디캡이 생긴다: R&amp;A·USGA의 제도권 편입 선언</title>
+      <link>https://crimsontiger84.github.io/golf-monthly-2026/a/2026-12-cover.html</link>
+      <guid isPermaLink="false">fairway:monthly:2026-12-cover</guid>
+      <pubDate>Thu, 10 Dec 2026 09:00:00 +0900</pubDate>
+      <category>페어웨이 2026년 12월호</category>
+      <description>세계 골프 규칙을 관장하는 양대 기구가 2027년 시범 운영, 2028년 전면 도입을 목표로 시뮬레이터 골프 전용 공식 핸디캡 표준 개발에 착수했다.</description>
+    </item>
+    <item>
+      <title>4대 투어 12월 오프시즌 리포트: 바하마의 셰플러, 실내 4강전, 그리고 방콕을 향한 열기</title>
+      <link>https://crimsontiger84.github.io/golf-monthly-2026/a/2026-12-tour-offseason.html</link>
+      <guid isPermaLink="false">fairway:monthly:2026-12-tour-offseason</guid>
+      <pubDate>Thu, 10 Dec 2026 09:00:00 +0900</pubDate>
+      <category>페어웨이 2026년 12월호</category>
+      <description>정규 대회는 쉬어가지만 투어 현장의 열기는 식지 않았다. 히어로 월드 챌린지 우승과 WTGL 4강 확정, KPGA 윈터투어 흥행까지 12월 첫 열흘의 오프시즌 소식을 정리했다.</description>
+    </item>
+    <item>
+      <title>드라이버도 3D 프린팅 시대: 주조·단조의 한계를 넘는 적층 제조 경쟁</title>
+      <link>https://crimsontiger84.github.io/golf-monthly-2026/a/2026-12-industry-equipment.html</link>
+      <guid isPermaLink="false">fairway:monthly:2026-12-industry-equipment</guid>
+      <pubDate>Thu, 10 Dec 2026 09:00:00 +0900</pubDate>
+      <category>페어웨이 2026년 12월호</category>
+      <description>코브라의 3D 프린팅 티타늄 페이스 드라이버 SVT 4종이 USGA 공인 목록에 등재됐고, 캘러웨이는 1,500만 달러 규모 전용 설비 투자로 응수했다.</description>
+    </item>
+    <item>
+      <title>송도 잭니클라우스GC 매각 불발: 4,000억과 3,600억 사이의 간극</title>
+      <link>https://crimsontiger84.github.io/golf-monthly-2026/a/2026-12-industry-course.html</link>
+      <guid isPermaLink="false">fairway:monthly:2026-12-industry-course</guid>
+      <pubDate>Thu, 10 Dec 2026 09:00:00 +0900</pubDate>
+      <category>페어웨이 2026년 12월호</category>
+      <description>포스코그룹의 핵심 비핵심 자산 매각 카드로 꼽히던 송도 잭니클라우스GC 본입찰이 희망가와 응찰가 격차, 재출자 조건 이견 끝에 최종 무산됐다.</description>
+    </item>
+    <item>
+      <title>라이더컵 100주년의 새 공식 파트너: 첫 영국·아일랜드 베팅 스폰서십</title>
+      <link>https://crimsontiger84.github.io/golf-monthly-2026/a/2026-12-industry-sponsorship.html</link>
+      <guid isPermaLink="false">fairway:monthly:2026-12-industry-sponsorship</guid>
+      <pubDate>Thu, 10 Dec 2026 09:00:00 +0900</pubDate>
+      <category>페어웨이 2026년 12월호</category>
+      <description>아일랜드 베팅 기업 보일스포츠가 2027년 아데어 매너 라이더컵의 사상 첫 영국·아일랜드 공식 베팅 파트너로 합류하며 골프 팀 대항전의 상업 외연을 넓혔다.</description>
+    </item>
     <item>
       <title>WTGL 데일리: 4강 2자리 남았다…보스턴-LA 최종전과 장타 지표 판도</title>
       <link>https://crimsontiger84.github.io/golf-monthly-2026/a/art-11902b1ed630.html</link>
@@ -198,54 +246,6 @@
       <pubDate>Wed, 18 Nov 2026 04:32:00 +0900</pubDate>
       <category>WTGL</category>
       <description>로티 워드의 15번 홀 12.3m 칩인 버디로 열린 WTGL 사상 첫 연장전, 보스턴을 7-6으로 꺾은 모터 시티의 2연승 비결을 분석했다.</description>
-    </item>
-    <item>
-      <title>LA 개막승·모터 시티 완승, WTGL 초반 2경기 4가지 핵심 지표</title>
-      <link>https://crimsontiger84.github.io/golf-monthly-2026/a/art-537a1572ba53.html</link>
-      <guid isPermaLink="false">fairway:tgl:art-537a1572ba53</guid>
-      <pubDate>Thu, 12 Nov 2026 04:45:00 +0900</pubDate>
-      <category>WTGL</category>
-      <description>LA의 개막전 승리와 모터 시티의 트리플스 7-0 완봉 돌풍까지, WTGL 초반 2경기가 드러낸 4가지 핵심 흐름을 분석했다.</description>
-    </item>
-    <item>
-      <title>LA vs 뉴욕, 여자 실내 골프 리그 WTGL 역사적 개막전 전망</title>
-      <link>https://crimsontiger84.github.io/golf-monthly-2026/a/art-09ed304298a4.html</link>
-      <guid isPermaLink="false">fairway:tgl:art-09ed304298a4</guid>
-      <pubDate>Thu, 05 Nov 2026 23:00:00 +0900</pubDate>
-      <category>WTGL</category>
-      <description>로즈 장의 첫 티샷과 미셸 위 웨스트의 복귀전, 리디아 고의 출격까지. LA와 뉴욕이 장식하는 WTGL 역사적 개막전을 짚었다.</description>
-    </item>
-    <item>
-      <title>안니카 소렌스탐이 설계한 스웨덴 군함 파3 홀 'SOS' 공개</title>
-      <link>https://crimsontiger84.github.io/golf-monthly-2026/a/art-41fd53674412.html</link>
-      <guid isPermaLink="false">fairway:tgl:art-41fd53674412</guid>
-      <pubDate>Thu, 05 Nov 2026 02:00:00 +0900</pubDate>
-      <category>WTGL</category>
-      <description>세계 골프 명예의 전당 헌액자 안니카 소렌스탐이 1628년 스웨덴 군함 바사호에서 영감을 얻어 설계한 WTGL 신규 파3 홀 'SOS'가 공개됐다.</description>
-    </item>
-    <item>
-      <title>기다림이 트로피가 된 10월: 첫 승의 물결과 아시안 스윙</title>
-      <link>https://crimsontiger84.github.io/golf-monthly-2026/a/2026-10-editor.html</link>
-      <guid isPermaLink="false">fairway:monthly:2026-10-editor</guid>
-      <pubDate>Sat, 31 Oct 2026 09:00:00 +0900</pubDate>
-      <category>페어웨이 2026년 10월호</category>
-      <description>4개 투어 13개 대회가 몰린 가을 한복판에서 100번째 출전, 83번째 출전, 그리고 생애 첫 승의 서사가 잇달아 완성됐다.</description>
-    </item>
-    <item>
-      <title>100번째 출전의 첫 트로피, 그리고 강풍을 뚫은 연승: 오스틴 스모더먼의 10월</title>
-      <link>https://crimsontiger84.github.io/golf-monthly-2026/a/2026-10-cover.html</link>
-      <guid isPermaLink="false">fairway:monthly:2026-10-cover</guid>
-      <pubDate>Sat, 31 Oct 2026 09:00:00 +0900</pubDate>
-      <category>페어웨이 2026년 10월호</category>
-      <description>99번의 도전 동안 우승이 없던 오스틴 스모더먼이 뱅크 오브 유타 26언더파 신기록으로 첫 승을 거둔 데 이어, 3주 뒤 버뮤다 월요일 연장전까지 제패하며 개인 출전 2연승으로 커리어의 궤도를 완전히 바꿨다.</description>
-    </item>
-    <item>
-      <title>유타의 신기록, 요코하마의 정밀함, 버뮤다의 돌풍: PGA 가을 시리즈</title>
-      <link>https://crimsontiger84.github.io/golf-monthly-2026/a/2026-10-tour-pga.html</link>
-      <guid isPermaLink="false">fairway:monthly:2026-10-tour-pga</guid>
-      <pubDate>Sat, 31 Oct 2026 09:00:00 +0900</pubDate>
-      <category>페어웨이 2026년 10월호</category>
-      <description>오스틴 스모더먼이 10월 PGA 투어 3개 대회 중 2승을 휩쓸며 가을 시리즈의 중심에 섰고, 일본 원정 베이커런트 클래식에서는 마이클 브레넌이 1타 차 승부 끝에 통산 3승 고지에 올랐다.</description>
     </item>
   </channel>
 </rss>

@@ -1,0 +1,362 @@
+{
+ "year": 2026,
+ "month": 12,
+ "articles": [
+  {
+   "id": "2026-12-editor",
+   "section": "editor",
+   "order": 1,
+   "title": {
+    "ko": "에디터 노트: 12월 첫 열흘, 오프시즌에 읽는 골프",
+    "en": "Editor's Note: Reading Golf Through December's Off-Season"
+   },
+   "dek": {
+    "ko": "정규 투어 대회가 잠시 멈춘 12월 초, 골프의 규칙과 장비, 자본과 스폰서십은 오히려 더 빠르게 움직였다. 월말 최종판에 앞서 12월 10일 기준 중간판을 먼저 전한다.",
+    "en": "While regular-season leaderboards go quiet in early December, golf's rules, manufacturing, capital, and commercial deals are accelerating. Here is our December 10 interim edition ahead of the month-end finale."
+   },
+   "byline": {
+    "ko": "페어웨이 편집부 · AI 작성",
+    "en": "Fairway Editors · AI-written"
+   },
+   "date": "2026-12-10",
+   "read_min": 1,
+   "hero": {
+    "src": "assets/img/2026-12/2026-12-editor.webp",
+    "alt": {
+     "ko": "겨울 아침 서리가 낀 페어웨이 창가 책상 위에 놓인 잡지와 따뜻한 커피잔을 그린 미니멀 에디토리얼 일러스트",
+     "en": "Minimal editorial illustration of a magazine and warm coffee on a desk overlooking a frost-kissed winter fairway"
+    },
+    "credit": {
+     "ko": "AI 생성 일러스트",
+     "en": "AI-generated illustration"
+    }
+   },
+   "body": {
+    "ko": "12월 첫 열흘 동안 4대 정규 투어(PGA·LPGA·KPGA·KLPGA)에는 공식 정규 대회가 한 건도 열리지 않았다. 그렇다고 골프가 멈춘 것은 아니다. 필드의 함성이 잦아든 사이, 골프 산업의 내일을 바꾸는 결정들이 잇따라 발표됐다.\n\n이번 중간판은 R&A와 USGA가 시뮬레이터 골프 공식 핸디캡 표준 개발에 착수한 소식을 표지 스토리로 다뤘다. 여기에 히어로 월드 챌린지와 WTGL, KPGA 윈터투어 등 12월 오프시즌 투어 리포트, 3D 프린팅 드라이버 경쟁, 송도 잭니클라우스GC 매각 불발, 2027 라이더컵 첫 베팅 파트너 소식을 함께 담았다. 이달의 선수와 숫자로 보는 12월은 월말 최종판에서 갱신해 전할 예정이다.",
+    "en": "Not a single official regular-season tournament concluded across the PGA TOUR, LPGA, KPGA, or KLPGA during the first ten days of December. Yet the sport hardly stood still. While tournament ropes came down, decisions reshaping golf's future arrived one after another.\n\nThis December 10 interim issue leads with The R&A and USGA launching a global handicap standard for simulator golf. Inside, we round up off-season tour action—from the Hero World Challenge and WTGL to KPGA Winter Tour momentum—alongside 3D-printed drivers, the stalled Songdo Jack Nicklaus GC sale, and the Ryder Cup's first UK and Ireland betting partner. Player of the Month and By the Numbers will follow in our month-end final edition."
+   },
+   "event_ids": [],
+   "player_ids": [],
+   "charts": [],
+   "sources": [
+    {
+     "outlet": "USGA",
+     "title": "The R&A and USGA to Develop Handicap Standard for Simulator Golf",
+     "date": "2026-11-30",
+     "url": "https://mediacenter.usga.org/press-releases-randa-usga-handicap-standard-simulator-golf"
+    },
+    {
+     "outlet": "Golf Business News",
+     "title": "The R&A and USGA announce plans to develop a simulator golf handicap",
+     "date": "2026-12-01",
+     "url": "https://golfbusinessnews.com/news/indoor-golf/the-ra-and-usga-announce-plans-to-develop-a-simulator-golf-handicap/",
+     "image": "https://cdn.golfbusinessnews.com/wp-content/uploads/2026/12/af9f39db-9284-35aa-c759-ab88daa1c177.jpg"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-cover",
+   "section": "cover",
+   "order": 2,
+   "title": {
+    "ko": "스크린골프에 공식 핸디캡이 생긴다: R&A·USGA의 제도권 편입 선언",
+    "en": "An Official Handicap for Screen Golf: Inside The R&A and USGA's Simulator Standard"
+   },
+   "dek": {
+    "ko": "세계 골프 규칙을 관장하는 양대 기구가 2027년 시범 운영, 2028년 전면 도입을 목표로 시뮬레이터 골프 전용 공식 핸디캡 표준 개발에 착수했다.",
+    "en": "Golf's two governing bodies have begun building a globally recognized handicap standard for simulator play, targeting a 2027 pilot and worldwide rollout in 2028."
+   },
+   "byline": {
+    "ko": "페어웨이 편집부 · AI 작성",
+    "en": "Fairway Editors · AI-written"
+   },
+   "date": "2026-12-10",
+   "read_min": 5,
+   "hero": {
+    "src": "assets/img/2026-12/2026-12-cover.webp",
+    "alt": {
+     "ko": "겨울밤 실내 시뮬레이터 스크린에서 뻗어 나온 황금빛 탄도선이 눈 덮인 바깥 페어웨이의 홀컵으로 이어지는 미니멀 에디토리얼 일러스트",
+     "en": "Minimal editorial illustration of a luminous gold trajectory arc flowing from a winter indoor simulator screen onto an outdoor green"
+    },
+    "credit": {
+     "ko": "AI 생성 일러스트",
+     "en": "AI-generated illustration"
+    }
+   },
+   "body": {
+    "ko": "겨울 한파가 필드를 얼어붙게 만드는 12월, 전 세계 골퍼들의 시선은 자연스럽게 실내로 향한다. 그동안 실내 시뮬레이터에서 기록한 스코어는 연습이나 친선 경기의 참고치에 머물렀다. 하지만 2026년 12월 초, 세계 골프 규칙과 세계핸디캡시스템(WHS)을 공동 관장하는 R&A와 미국골프협회(USGA)가 판을 바꾸는 공식 발표를 내놓았다. 시뮬레이터 골프 전용 글로벌 공식 핸디캡 표준을 공동 개발해 2027년 시범 운영을 거쳐 2028년 전면 도입하겠다는 계획이다.\n\n## 920만 명의 실내 골퍼, 제도권이 응답하다\n\n양대 기구가 실내 골프를 공식 체계 안으로 끌어들이기로 결단한 배경에는 숫자가 있다. 미국골프재단(NGF) 집계에 따르면 미국 내 시뮬레이터 골프 이용 인구는 920만 명에 달한다. 2019년과 비교하면 무려 154% 급증한 규모다. 오프코스(비정규 필드) 골프가 더 이상 겨울철 대체재나 일시적 유행이 아니라, 신규 입문자를 전통 골프장으로 이끄는 핵심 관문으로 자리 잡았다는 판단이다.\n\n특히 한국을 비롯한 아시아 시장에서는 이미 실내 스크린골프가 수백만 명이 일상적으로 즐기는 생활 스포츠로 정착해 왔다. 북미와 유럽에서도 론치 모니터 기반 실내 연습장과 엔터테인먼트 복합 시설이 빠르게 늘면서, 각기 다른 시뮬레이터 플랫폼마다 제각각 산출되던 실력 지표를 공신력 있는 기준으로 정리해 달라는 현장의 요구가 커졌다. 이번 발표는 전통 18홀 필드 중심이었던 골프 행정의 시야가 실내 공간까지 공식 확장됐음을 뜻한다.\n\n## 초기엔 플랫폼 내 한정, 필드 핸디캡과는 분리\n\nR&A와 USGA는 도입 첫 단계의 경계선을 분명히 그었다. 발표 원문에 따르면 초기 시뮬레이터 핸디캡은 승인된 개별 시뮬레이터 플랫폼 내부에서만 산정되고 적용된다. 즉, A 플랫폼에서 만든 시뮬레이터 핸디캡을 B 플랫폼으로 그대로 옮기거나, 전통 야외 코스에서 쓰는 기존 핸디캡 인덱스(Handicap Index)와 바로 합산할 수는 없다.\n\n이 같은 신중한 설계는 기술적·물리적 현실을 반영한 조치다. 야외 코스에는 바람과 러프의 깊이, 실제 지면의 경사, 잔디 상태 같은 무수한 변수가 존재하지만, 실내 시뮬레이터는 센서 측정 방식과 물리 엔진, 퍼팅 컨시드(오케이) 기준, 매트 마찰력 등에 따라 스코어 난이도가 플랫폼마다 다르게 나타난다. 양대 기구는 무리하게 실내와 실외 수치를 하나로 섞기보다, 먼저 데이터 기준과 운영 체계를 세워 신뢰할 수 있는 표준의 뼈대를 만드는 길을 택했다.\n\n## 2027년 시범 운영이 던지는 업계의 과제\n\n앞으로 1년은 글로벌 시뮬레이터 업계 전체에 중요한 시험대가 될 전망이다. R&A와 USGA는 2027년 시범 프로그램을 앞두고 각국 골프협회, 주요 시뮬레이터 제조사, 소프트웨어 개발사들과 광범위한 의견 수렴을 진행할 계획이다. 핵심 쟁점은 코스 레이팅에 해당하는 가상 코스의 난이도 산정 기준, 샷 데이터의 무결성 검증, 그리고 부정 스코어 입력을 막는 인증 절차다.\n\n업계 전반에는 새로운 기회가 열린다. 공식 핸디캡 인증을 획득한 플랫폼은 지역·국가 단위의 아마추어 실내 리그와 기업 대항전, 겨울철 시즌제 토너먼트를 한층 공신력 있게 운영할 수 있게 된다. 골퍼 입장에서도 실내에서 쌓은 라운드 기록이 단순한 오락 점수를 넘어 공식 실력 지표로 인정받는 시대가 가까워졌다.\n\n물론 넘어야 할 산도 분명하다. 각기 다른 하드웨어 센서 정밀도와 소프트웨어 알고리즘을 어느 수준까지 동등하게 인정할지, 그리고 2028년 이후 세계핸디캡시스템(WHS)과의 장기적 연계를 어떻게 설계할지는 여전히 열린 숙제다. 그럼에도 12월 첫날 들려온 이번 발표는 분명한 이정표다. 스크린 위의 샷이 마침내 골프 공식 역사의 한 축으로 편입되기 시작했다.\n\n## 한국과 글로벌 실내 골프 시장에 던지는 의미\n\n전 세계에서 가장 성숙한 실내 스크린골프 문화를 보유한 한국 시장에도 이번 표준화는 시사하는 바가 크다. 그동안 국내에서는 매장 중심의 친목 라운드와 자체 등급 체계가 일상화돼 있었으나, 국제 규칙 기구가 공식 인증 틀을 마련하면 글로벌 아마추어 대회와 해외 교류전의 공통 언어가 생겨난다. 북미의 급성장하는 시뮬레이터 시장과 아시아의 탄탄한 실내 골프 저변이 하나의 핸디캡 철학 아래 연결되는 첫걸음이 2026년 12월에 내디뎌졌다.",
+    "en": "When December cold locks up outdoor fairways, golfers around the world naturally move indoors. Until now, scores posted on a simulator remained informal—useful for winter practice or friendly wagers, but outside golf's official record books. At the start of December 2026, however, The R&A and the United States Golf Association (USGA) signaled a structural shift: the sport's two governing bodies are jointly developing the first globally recognized handicap standard for simulator golf, targeting a 2027 pilot and full rollout in 2028.\n\n## Answering the Surge of 9.2 Million Simulator Golfers\n\nBehind the decision lies unmistakable participation data. According to the National Golf Foundation (NGF), 9.2 million Americans now play simulator golf, a 154 percent surge since 2019. Off-course golf is no longer treated as a seasonal backup or passing novelty; governing bodies increasingly view it as a primary gateway bringing new players into the sport.\n\nAcross Korea and broader Asia, screen golf has long functioned as an everyday social sport for millions. As launch-monitor bays and indoor entertainment venues expand rapidly across North America and Europe as well, demand has grown for a trusted benchmark rather than fragmented, platform-by-platform ratings. The announcement marks the first time golf's traditional rules authorities have formally extended handicap governance into indoor virtual play.\n\n## Platform-Specific First, Separate from On-Course Indexes\n\nThe R&A and USGA drew clear boundaries for the initial phase. Under the announced framework, early simulator handicaps will be calculated and used strictly within each approved simulator platform. They will not transfer across competing simulator ecosystems, nor will they merge with a golfer's traditional outdoor Handicap Index at launch.\n\nThat caution reflects real physical and technical differences. Outdoor rounds involve wind, turf interaction, uneven lies, and variable green speeds, whereas indoor scoring depends on sensor calibration, physics engines, mat feedback, and auto-putt or gimme settings. Rather than forcing apples-to-oranges portability on day one, the governing bodies are focusing first on trusted data standards and governance.\n\n## What the 2027 Pilot Means for the Industry\n\nThe road to the 2027 pilot will test the entire indoor golf ecosystem. The R&A and USGA plan to consult national associations, hardware makers, and software providers on how to rate virtual courses, verify shot integrity, and prevent score manipulation.\n\nFor simulator operators and leagues, an officially recognized handicap unlocks credible winter competitions, corporate series, and structured amateur play. For golfers, indoor rounds are moving beyond casual entertainment toward an accredited measure of skill. Hard questions remain—from harmonizing different sensor accuracies to mapping long-term links with the World Handicap System after 2028—but the direction is now unmistakable. Shots struck into a screen are stepping formally into golf's official framework.\n\n## What Global Standardization Means for Mature Indoor Markets\n\nFor markets with deep-rooted indoor golf cultures such as South Korea, an international framework carries lasting significance. Where casual social rounds and platform-specific tiers have long been the norm, an accredited global standard creates a shared language for international amateur play and cross-border winter leagues. December 2026 marks the first formal bridge between North America's fast-growing simulator boom and Asia's mature indoor ecosystem."
+   },
+   "event_ids": [],
+   "player_ids": [],
+   "charts": [],
+   "sources": [
+    {
+     "outlet": "USGA",
+     "title": "The R&A and USGA to Develop Handicap Standard for Simulator Golf",
+     "date": "2026-11-30",
+     "url": "https://mediacenter.usga.org/press-releases-randa-usga-handicap-standard-simulator-golf"
+    },
+    {
+     "outlet": "Golf Business News",
+     "title": "The R&A and USGA announce plans to develop a simulator golf handicap",
+     "date": "2026-12-01",
+     "url": "https://golfbusinessnews.com/news/indoor-golf/the-ra-and-usga-announce-plans-to-develop-a-simulator-golf-handicap/",
+     "image": "https://cdn.golfbusinessnews.com/wp-content/uploads/2026/12/af9f39db-9284-35aa-c759-ab88daa1c177.jpg"
+    },
+    {
+     "outlet": "조선일보",
+     "title": "스크린 골프에도 공식 핸디캡 생긴다",
+     "date": "2026-12-02",
+     "url": "https://www.chosun.com/sports/golf/2026/12/02/LP53BZMGYBG2FGH5I2QDJB3VKM/",
+     "image": "https://www.chosun.com/resizer/v2/3F3RXYVBIJHLXJPEYF5GIIB3VU.jpg?auth=87c17d635a92fc7686ad3628dc89aa9984f41ef2565be0b1789b45e6339c8881&width=1200&height=630&smart=true"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-tour-offseason",
+   "section": "tour",
+   "order": 3,
+   "tour": null,
+   "title": {
+    "ko": "4대 투어 12월 오프시즌 리포트: 바하마의 셰플러, 실내 4강전, 그리고 방콕을 향한 열기",
+    "en": "Four-Tour December Off-Season Report: Scheffler in the Bahamas, WTGL Playoffs, and Winter Prep"
+   },
+   "dek": {
+    "ko": "정규 대회는 쉬어가지만 투어 현장의 열기는 식지 않았다. 히어로 월드 챌린지 우승과 WTGL 4강 확정, KPGA 윈터투어 흥행까지 12월 첫 열흘의 오프시즌 소식을 정리했다.",
+    "en": "Regular-season events are on pause, yet golf's winter calendar stays busy—from Scottie Scheffler's Bahamas triumph and WTGL playoff clinches to surging KPGA Winter Tour entries."
+   },
+   "byline": {
+    "ko": "페어웨이 편집부 · AI 작성",
+    "en": "Fairway Editors · AI-written"
+   },
+   "date": "2026-12-10",
+   "read_min": 3,
+   "hero": {
+    "src": "assets/img/2026-12/2026-12-tour-offseason.webp",
+    "alt": {
+     "ko": "바하마 야자수와 실내 아레나 조명, 겨울 연습장의 실루엣을 3단 기하학 구도로 담은 미니멀 에디토리얼 일러스트",
+     "en": "Minimal geometric editorial illustration blending Bahamas palms, indoor arena beams, and winter practice fairways"
+    },
+    "credit": {
+     "ko": "AI 생성 일러스트",
+     "en": "AI-generated illustration"
+    }
+   },
+   "body": {
+    "ko": "12월 1일부터 10일까지 PGA·LPGA·KPGA·KLPGA 4대 투어에서는 공식 정규 대회가 열리지 않았다. 하지만 이벤트 대회와 실내 리그, 차기 시즌 출전권 도전과 겨울 투어 접수 등 오프시즌 특유의 분주한 움직임이 이어졌다.\n\n## PGA TOUR: 셰플러의 바하마 3승과 김시우의 공동 3위\n\n가장 먼저 시선을 끈 무대는 바하마 올버니 골프클럽에서 12월 3일부터 6일까지 열린 타이거 우즈 주최 비공식 이벤트 '2026 히어로 월드 챌린지'였다. 스코티 셰플러가 나흘 합계 22언더파 266타(67-67-68-64)를 기록하며 20언더파의 캐머런 영을 2타 차로 따돌리고 우승 트로피를 들어 올렸다. 한국의 김시우는 14언더파로 잰더 쇼플리·샘 번스와 나란히 공동 3위에 오르며 새 시즌을 향한 청신호를 켰다.\n\n이제 PGA 투어의 시선은 12월 10일 개막 예정인 Q스쿨 최종전과 11~13일 예정된 그랜트 손턴 인비테이셔널, 그리고 16일 로리 매킬로이와 셰플러가 주장으로 맞붙는 '2026 옵텀 골프채널 게임즈'로 향한다.\n\n## LPGA: WTGL 4강 선착과 2027 시즌 전환기\n\nLPGA 투어는 11월 말 Q시리즈 최종전(메가 가네 23언더파 수석, 상위 25위·공동 27명 2027 시즌 카드 획득, 유현조·김민선·이다연 포함)을 마친 뒤 12월 들어 실내 아레나 리그 WTGL로 열기를 이어갔다. 플로리다 소파이 센터에서 12월 1일 뉴욕이 모터시티에 첫 패(8-4)를 안겼고, 애틀랜타 드라이브 GC가 6일 LA(6-2)와 8일 뉴욕(11-2)을 연파하며 모터시티와 함께 4강 진출을 먼저 확정했다. 남은 보스턴-LA 최종전은 한국시간 12월 16일 열릴 예정이다.\n\n## KPGA·KLPGA: 윈터투어 흥행과 해외 도전\n\n국내 남자 투어에서는 내년 2월 태국 방콕에서 두 차례 열리는 '2027 KPGA MY문영 윈터투어'(대회당 총상금 1억 원·본선 120명)가 참가 접수 사흘 만에 500명을 넘어섰다는 소식이 12월 10일 전해졌다. 또 11월 27일 제네시스 대상을 받은 신상훈이 미국 직행을 걸고 PGA 투어 Q스쿨 최종전에 출격한다는 소식도 8일 알려졌다. KLPGA는 11월 시상식(김민솔 3관왕)과 시드순위전을 마친 뒤 겨울 전지훈련과 2027 시즌 일정 발표를 기다리는 정비 국면에 들어섰다.",
+    "en": "No official regular-season tournaments were held across the PGA TOUR, LPGA, KPGA, or KLPGA between December 1 and 10. Still, winter golf stayed lively through invitationals, indoor league races, qualifying bids, and off-season tour preparation.\n\n## PGA TOUR: Scheffler's Third Bahamas Title and Si Woo Kim's T3\n\nThe headline finish came at Albany Golf Club in the Bahamas, where the Tiger Woods-hosted Hero World Challenge ran from December 3 to 6. Scottie Scheffler closed with a 64 to finish at 22-under 266 (67-67-68-64), two strokes ahead of Cameron Young (-20) to win the unofficial event. Korea's Si Woo Kim tied for third at 14-under alongside Xander Schauffele and Sam Burns, flashing strong form heading into 2027.\n\nNext on the December calendar are PGA TOUR Q-School Final Stage starting December 10, the Grant Thornton Invitational scheduled for December 11–13, and the December 16 Optum Golf Channel Games captained by Scheffler and Rory McIlroy.\n\n## LPGA: WTGL Playoff Clinches and 2027 Roster Prep\n\nFollowing the late-November conclusion of LPGA Q-Series Final Qualifying—where Megha Ganne took medalist honors at 23-under and 27 players, including Hyunjo Yoo, Min Sun Kim, and Da Yeon Lee, secured 2027 status—early December belonged to the inaugural WTGL indoor league in Florida. New York handed Motor City its first loss (8-4) on December 1 before Atlanta Drive GC defeated Los Angeles (6-2) on December 6 and New York (11-2) on December 8 to join Motor City in the four-team playoffs ahead of the December 15 regular-season finale.\n\n## KPGA & KLPGA: Winter Tour Demand and Global Ambitions\n\nIn Korean men's golf, organizers reported on December 10 that the 2027 KPGA MY MoonYoung Winter Tour—featuring two February events in Bangkok with KRW 100 million purses—topped 500 entries within just three days of registration opening. Meanwhile, KPGA Genesis Award winner Sang-hoon Shin headed to PGA TOUR Q-School Final Stage. After closing its November awards and seed-ranking tournament, the KLPGA has entered its winter training and 2027 scheduling window."
+   },
+   "event_ids": [],
+   "player_ids": [
+    "rory-mcilroy",
+    "hyunjo-yoo",
+    "minsol-kim",
+    "sanghun-shin"
+   ],
+   "charts": [],
+   "sources": [
+    {
+     "outlet": "PGA TOUR",
+     "title": "Hero World Challenge 2026 Leaderboard",
+     "date": "2026-12-06",
+     "url": "https://www.pgatour.com/tournaments/2026/hero-world-challenge/R2026478/leaderboard"
+    },
+    {
+     "outlet": "The Golf News Net",
+     "title": "2026 Hero World Challenge final results and leaderboard",
+     "date": "2026-12-06",
+     "url": "https://thegolfnewsnet.com/golfnewsnetteam/2026/12/06/2026-hero-world-challenge-final-results-prize-money-payout-pga-tour-leaderboard-and-how-much-each-golfer-won-145842/",
+     "image": "https://thegolfnewsnet.com/wp-content/uploads/2026/12/2026-Hero-World-Challenge-winner-Scottie-Scheffler-credit-TGR-Live-scaled.jpg"
+    },
+    {
+     "outlet": "Sky Sports",
+     "title": "WTGL: Charley Hull's Atlanta Drive produce 11-2 win over New York Golf Club to reach play-offs",
+     "date": "2026-12-09",
+     "url": "https://www.skysports.com/golf/news/13621771/wtgl-charley-hulls-atlanta-drive-produce-11-2-win-over-new-york-golf-club-to-reach-play-offs",
+     "image": "https://e0.365dm.com/26/12/1600x900/skysports-charley-hull-golf_7428421.jpg?20261209064025&outputformat&#x3D;webp"
+    },
+    {
+     "outlet": "한국일보",
+     "title": "KPGA MY문영 윈터투어, 접수 사흘 만에 500명 넘어",
+     "date": "2026-12-10",
+     "url": "https://www.hankookilbo.com/news/article/A2026121018210003203",
+     "image": "https://newsimg.hankookilbo.com/2026/12/10/c930a7dd-767e-45a9-83a2-5c2e2171d29d.jpg"
+    },
+    {
+     "outlet": "뉴시스",
+     "title": "KPGA 대상 신상훈, PGA 투어 마지막 관문 Q스쿨 최종전 출격",
+     "date": "2026-12-08",
+     "url": "https://mobile.newsis.com/view/NISX20261208_0003900323",
+     "image": "https://img1.newsis.com/2026/11/03/NISI20261103_0002281924_web.jpg"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-industry-equipment",
+   "section": "industry",
+   "order": 4,
+   "tour": "PGA",
+   "title": {
+    "ko": "드라이버도 3D 프린팅 시대: 주조·단조의 한계를 넘는 적층 제조 경쟁",
+    "en": "Drivers Enter the 3D-Printing Era: Additive Manufacturing Challenges Casting and Forging"
+   },
+   "dek": {
+    "ko": "코브라의 3D 프린팅 티타늄 페이스 드라이버 SVT 4종이 USGA 공인 목록에 등재됐고, 캘러웨이는 1,500만 달러 규모 전용 설비 투자로 응수했다.",
+    "en": "Cobra placed four 3D-printed titanium-face SVT drivers on the USGA conforming list, while Callaway committed $15 million to a dedicated additive-manufacturing plant."
+   },
+   "byline": {
+    "ko": "페어웨이 편집부 · AI 작성",
+    "en": "Fairway Editors · AI-written"
+   },
+   "date": "2026-12-10",
+   "read_min": 2,
+   "hero": {
+    "src": "assets/img/2026-12/2026-12-industry-equipment.webp",
+    "alt": {
+     "ko": "어두운 공방 조명 아래 기하학적 격자 구조로 층층이 쌓여가는 추상적 티타늄 클럽 헤드 단면을 표현한 미니멀 에디토리얼 일러스트",
+     "en": "Minimal editorial illustration of an abstract geometric titanium lattice forming layer by layer under studio light"
+    },
+    "credit": {
+     "ko": "AI 생성 일러스트",
+     "en": "AI-generated illustration"
+    }
+   },
+   "body": {
+    "ko": "수십 년간 골프 클럽 제조를 지배해 온 주조(캐스팅)와 단조(포징)의 공식이 흔들리고 있다. 그동안 소량 생산 퍼터나 아이언 일부에 제한적으로 쓰이던 금속 3D 프린팅(적층 제조) 기술이 마침내 용품 시장의 꽃인 드라이버로 진입했기 때문이다.\n\n## 코브라의 선공과 캘러웨이의 1,500만 달러 투자\n\n포문은 코브라 골프가 열었다. 코브라는 내년 1월 출시를 앞두고 3D 프린팅 티타늄 페이스를 적용한 'SVT' 드라이버 4종(LS·X·K·D)을 USGA 공인 클럽 목록에 등재했다. 드라이버 페이스에 적층 제조를 본격 적용해 제품군 전체로 확장한 사례로 업계의 이목이 집중됐다.\n\n경쟁사들도 발 빠르게 움직이고 있다. 캘러웨이는 1,500만 달러를 투입해 3D 프린팅 전용 제조 시설을 건립한다고 발표했다. 2027년 중반 가동을 시작해 2028년 본격 양산에 돌입하겠다는 구체적인 로드맵이다. 단발성 한정판이 아니라 차세대 핵심 생산 공정으로 적층 제조를 키우겠다는 의지가 분명하다.\n\n## 설계 자유도의 도약, 남은 과제는 원가\n\n금속 3D 프린팅의 최대 강점은 기존 금형이나 단조 공정으로는 구현하기 어려운 내부 격자 구조와 미세한 페이스 두께 편차를 정밀하게 설계할 수 있다는 점이다. 이를 통해 무게 중심을 극한으로 재배치하고 미스 샷에서의 볼 스피드 손실을 줄일 여지가 넓어진다.\n\n다만 대중화까지는 명확한 관문이 남아 있다. 금속 분말 적층 공정의 높은 단가와 생산 속도 한계를 어떻게 낮추느냐가 관건이다. 2027~2028년은 3D 프린팅 드라이버가 투어용 실험작을 넘어 일반 골퍼의 캐디백까지 안착할 수 있을지 가르는 분수령이 될 전망이다.",
+    "en": "For decades, casting and forging defined how golf clubs were made. Now additive manufacturing—once confined to boutique putters and niche irons—is pushing straight into golf's flagship category: the driver.\n\n## Cobra's Conforming List Debut and Callaway's $15M Bet\n\nCobra Golf made the opening move by placing four SVT driver models (LS, X, K, and D) featuring 3D-printed titanium faces onto the USGA conforming list ahead of a planned January launch. Bringing metal 3D printing to an entire driver lineup signals a step change in how manufacturers approach face engineering.\n\nRivals are investing at scale as well. Callaway announced a $15 million dedicated 3D-printing facility aimed at mid-2027 startup and full mass production in 2028. Rather than treating additive manufacturing as a limited-edition showcase, major brands are building industrial capacity around it.\n\n## Design Freedom Meets the Cost Hurdle\n\nThe engineering appeal is clear. Layer-by-layer metal printing allows intricate internal lattices and ultra-precise variable face thicknesses that traditional molds cannot easily achieve, opening new gains in center-of-gravity placement and off-center ball speed.\n\nYet commercial scale remains the decisive test. Lowering metal-printing unit costs and speeding up throughput will determine whether 3D-printed drivers move from premium tour showcases into everyday golfers' bags over the next two seasons."
+   },
+   "event_ids": [],
+   "player_ids": [],
+   "charts": [],
+   "sources": [
+    {
+     "outlet": "매일경제",
+     "title": "주조·단조 시대 끝 … 이젠 드라이버도 '프린터'로 찍어낸다",
+     "date": "2026-12-06",
+     "url": "https://www.mk.co.kr/news/sports/12227247",
+     "image": "https://pimg.mk.co.kr/news/cms/202612/07/20261207_01110129000001_S00.jpg"
+    },
+    {
+     "outlet": "MyGolfSpy",
+     "title": "COBRA's SVT Driver Has A 3D-Printed Face. Here's What We Know So Far",
+     "date": "2026-12-05",
+     "url": "https://mygolfspy.com/news-opinion/cobras-svt-driver-has-a-3d-printed-face-heres-what-we-know-so-far/"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-industry-course",
+   "section": "industry",
+   "order": 5,
+   "title": {
+    "ko": "송도 잭니클라우스GC 매각 불발: 4,000억과 3,600억 사이의 간극",
+    "en": "POSCO Calls Off Songdo Jack Nicklaus GC Sale Amid Valuation Gap"
+   },
+   "dek": {
+    "ko": "포스코그룹의 핵심 비핵심 자산 매각 카드로 꼽히던 송도 잭니클라우스GC 본입찰이 희망가와 응찰가 격차, 재출자 조건 이견 끝에 최종 무산됐다.",
+    "en": "POSCO Group terminated competitive bidding for Incheon's Jack Nicklaus Golf Club Korea after top offers fell roughly KRW 40 billion short of seller expectations."
+   },
+   "byline": {
+    "ko": "페어웨이 편집부 · AI 작성",
+    "en": "Fairway Editors · AI-written"
+   },
+   "date": "2026-12-10",
+   "read_min": 2,
+   "hero": {
+    "src": "assets/img/2026-12/2026-12-industry-course.webp",
+    "alt": {
+     "ko": "겨울 안개 낀 해안 도시 스카이라인 너머 고요한 해안 링크스 페어웨이와 건축적 클럽하우스 실루엣을 담은 미니멀 에디토리얼 일러스트",
+     "en": "Minimal editorial illustration of a quiet coastal golf fairway and architectural clubhouse silhouette against a misty winter skyline"
+    },
+    "credit": {
+     "ko": "AI 생성 일러스트",
+     "en": "AI-generated illustration"
+    }
+   },
+   "body": {
+    "ko": "올해 하반기 국내 골프장 M&A 시장의 최대어로 꼽히던 인천 송도 잭니클라우스 골프클럽 코리아 매각이 끝내 성사되지 못했다. 포스코그룹이 비핵심 자산 구조개편의 일환으로 지난 9월부터 추진해 온 경쟁입찰이 적격 매수자를 찾지 못한 채 최종 종결됐다.\n\n## 400억 원 가격 차와 재출자 조건의 벽\n\n투자은행(IB) 업계와 보도 내용을 종합하면, 이번 본입찰에서는 사모펀드 운용사 센트로이드인베스트먼트파트너스가 전략적투자자(SI)와 손잡고 약 3,600억 원의 최고가를 써냈다. 하지만 매각 측인 포스코그룹이 기대한 4,000억 원대 인수가와는 약 400억 원 안팎의 간극이 있었다.\n\n단순한 가격 차이만 발목을 잡은 것은 아니다. 인수 후보 측이 거래 안정성을 이유로 포스코그룹에 일부 지분 재출자를 요구한 점 역시 비핵심 자산의 깔끔한 현금화를 원했던 매도 측 기조와 어긋났다. 결국 양측이 조건을 좁히지 못하면서 입찰 절차는 막을 내렸고, 잭니클라우스GC는 당분간 포스코그룹의 기존 운영 체계를 유지하게 됐다.\n\n## 국내 트로피 골프장 시장의 눈높이 재조정\n\n이번 매각 불발은 최근 국내 대형 프리미엄 골프장 거래 시장의 단면을 그대로 보여준다. 상징성과 입지가 뛰어난 '트로피 자산'이라도 고금리 환경과 내수 경기 불확실성 속에서 매수 측은 보수적인 밸류에이션을 고수하는 반면, 매도 측은 희소성에 걸맞은 프리미엄을 요구하는 구도가 뚜렷해졌다. 잭니클라우스GC의 향방은 내년 국내 골프장 M&A 시장의 가격 기준선을 가늠할 지표로 남게 됐다. 국내 대기업들이 비핵심 레저 자산을 정리하며 유동성을 확보하려는 움직임과 사모펀드의 선별적 투자 기조가 맞물리면서, 향후 프리미엄 골프장 거래는 단순 입지 프리미엄을 넘어 실제 현금흐름과 회원권 구조의 안정성을 더욱 까다롭게 검증하는 국면으로 접어들고 있다.",
+    "en": "One of the most closely watched transactions in South Korea's golf real-estate market has come to a halt. POSCO Group formally ended competitive bidding for Jack Nicklaus Golf Club Korea in Songdo, Incheon, after failing to select a qualified buyer.\n\n## A KRW 40 Billion Gap and Reinvestment Friction\n\nLaunched in September as part of POSCO's non-core asset restructuring, the sale drew a leading final bid of roughly KRW 360 billion from private equity firm Centroid Investment Partners alongside a strategic investor. That offer, however, fell short of POSCO's KRW 400 billion-plus valuation target.\n\nDeal structure proved equally decisive. Reported requests for POSCO to reinvest partially into the acquiring vehicle clashed with the seller's goal of a clean cash exit. With neither side willing to bridge the gap on price or terms, POSCO closed the process and will maintain existing operations at the club.\n\n## Valuation Friction in Korea's Trophy Course Market\n\nThe stalled sale highlights a broader standoff in South Korea's high-end golf course M&A market. Even for premier metropolitan venues, elevated financing costs have made buyers far more disciplined on price, while sellers remain reluctant to discount scarce trophy assets. How POSCO revisits the club in 2027 will serve as a bellwether for domestic course valuations. As major Korean conglomerates seek liquidity from non-core leisure holdings while private equity buyers apply stricter underwriting, future trophy-course deals will hinge even more heavily on proven cash flows and membership stability."
+   },
+   "event_ids": [],
+   "player_ids": [],
+   "charts": [],
+   "sources": [
+    {
+     "outlet": "매일경제",
+     "title": "포스코그룹, 잭니클라우스GC 매각 불발",
+     "date": "2026-12-06",
+     "url": "https://www.mk.co.kr/news/stock/12227325",
+     "image": "https://static.mk.co.kr/facebook_mknews.jpg"
+    },
+    {
+     "outlet": "메디컬투데이",
+     "title": "포스코그룹, '잭니클라우스GC' 매각 최종 무산…가격·거래 조건 이견",
+     "date": "2026-12-07",
+     "url": "https://www.mdtoday.co.kr/news/articleView.html?idxno=629909",
+     "image": "https://cdn.mdtoday.co.kr/news/photo/202612/629909_340453_1021.jpeg"
+    },
+    {
+     "outlet": "시사저널e",
+     "title": "'잭니' 팔려는 포스코, 日골프장까지 사들인 호반···엇갈린 이유",
+     "date": "2026-12-08",
+     "url": "https://www.sisajournal-e.com/news/articleView.html?idxno=425636",
+     "image": "https://cdn.sisajournal-e.com/news/thumbnail/202612/425636_243305_255_v150.jpg"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-industry-sponsorship",
+   "section": "industry",
+   "order": 6,
+   "tour": "PGA",
+   "title": {
+    "ko": "라이더컵 100주년의 새 공식 파트너: 첫 영국·아일랜드 베팅 스폰서십",
+    "en": "Ryder Cup Centennial Opens New Commercial Door With First UK & Ireland Betting Partner"
+   },
+   "dek": {
+    "ko": "아일랜드 베팅 기업 보일스포츠가 2027년 아데어 매너 라이더컵의 사상 첫 영국·아일랜드 공식 베팅 파트너로 합류하며 골프 팀 대항전의 상업 외연을 넓혔다.",
+    "en": "Irish bookmaker BOYLE Sports signed on as the Ryder Cup's first-ever Official Betting Operator in the UK and Ireland for the centennial 2027 match at Adare Manor."
+   },
+   "byline": {
+    "ko": "페어웨이 편집부 · AI 작성",
+    "en": "Fairway Editors · AI-written"
+   },
+   "date": "2026-12-10",
+   "read_min": 2,
+   "hero": {
+    "src": "assets/img/2026-12/2026-12-industry-sponsorship.webp",
+    "alt": {
+     "ko": "황금빛 100주년 트로피 실루엣과 아일랜드 초록 언덕, 기하학적 빛줄기가 교차하는 미니멀 에디토리얼 일러스트",
+     "en": "Minimal editorial illustration of a golden centennial trophy silhouette rising over misty Irish green hills"
+    },
+    "credit": {
+     "ko": "AI 생성 일러스트",
+     "en": "AI-generated illustration"
+    }
+   },
+   "body": {
+    "ko": "전통과 격식을 중시해 온 골프 최고 권위의 팀 대항전 라이더컵이 100주년을 앞두고 상업 파트너십의 문턱을 한 단계 더 낮췄다. 유러피언투어 그룹은 12월 2일 아일랜드 기반 스포츠 베팅 기업 보일스포츠(BOYLE Sports)를 2027년 라이더컵의 사상 첫 영국·아일랜드 공식 베팅 파트너로 선정했다고 발표했다.\n\n## 21년 만의 아일랜드 개최와 현지 밀착 전략\n\n2027년 9월 아일랜드 리머릭주의 아데어 매너(Adare Manor)에서 열리는 이번 대회는 라이더컵 창설 100주년이자, 2006년 K클럽 이후 21년 만의 아일랜드 개최라는 상징성을 지닌다. 보일스포츠는 대회장이 자리한 아데어 마을에서 유일하게 오프라인 베팅 매장을 운영하는 현지 가족 경영 기업이라는 점을 앞세워 파트너십의 지역적 접점을 확보했다.\n\n계약에 따라 보일스포츠는 2027년 대회 기간 코스 내 공식 현장 부스를 운영하며, 대회를 앞둔 2027년 연중 팬 참여 프로모션과 디지털 콘텐츠 협업도 함께 전개한다.\n\n## 골프 스폰서십 지형의 변화\n\n그동안 골프는 북미와 유럽 주요 프로 스포츠 가운데서도 베팅 기업의 공식 후원 진입이 비교적 신중했던 종목이다. 그러나 실시간 샷 데이터와 홀별 매치플레이 특성이 맞물리면서 골프 팬들의 경기 몰입도를 높이는 상업 카테고리로 베팅·데이터 파트너십의 비중이 꾸준히 커지고 있다. 라이더컵 100주년이라는 상징적 무대에 공식 베팅 파트너가 처음 이름을 올린 이번 계약은, 전통 골프 이벤트가 수익 다변화와 팬 경험 확장을 동시에 꾀하는 흐름을 선명하게 보여준다. 특히 100주년이라는 역사적 상징성과 아일랜드 현지 팬층의 열기를 결합한 이번 파트너십은, 앞으로 주요 메이저 대회와 팀 대항전이 지역 밀착형 스폰서와 디지털 참여 모델을 어떻게 접목할지 보여주는 선례가 될 전망이다.",
+    "en": "Long regarded as one of sport's most tradition-bound spectacles, the Ryder Cup is opening a new commercial category ahead of its centennial edition. On December 2, European Tour Group named Irish bookmaker BOYLE Sports as the tournament's first-ever Official Betting Operator in the UK and Ireland for the 2027 match.\n\n## Local Ties for Ireland's First Ryder Cup Since 2006\n\nScheduled for September 2027 at Adare Manor in County Limerick, the contest celebrates 100 years of Ryder Cup history and marks Ireland's first time hosting since The K Club in 2006. Family-owned BOYLE Sports brings an immediate local footprint—operating the only retail betting shop in Adare village itself—and will activate an on-course presence during tournament week alongside fan experiences and digital content throughout 2027.\n\n## Shifting Sponsorship Boundaries in Golf\n\nGolf historically moved cautiously on official betting sponsorships compared with other major Western sports. Yet match-play tension and real-time shot tracking have steadily expanded commercial appetite in the category. Bringing an official UK and Ireland betting partner onto the centennial Ryder Cup stage underscores how heritage golf properties are broadening revenue streams while deepening fan engagement. Pairing centennial prestige with strong local roots in Ireland, the partnership offers a clear template for how flagship golf championships can blend regional sponsors with year-round digital fan engagement."
+   },
+   "event_ids": [],
+   "player_ids": [],
+   "charts": [],
+   "sources": [
+    {
+     "outlet": "iGB",
+     "title": "Boyle Sports named first official betting operator for the Ryder Cup",
+     "date": "2026-12-02",
+     "url": "https://igamingbusiness.com/sports-betting/boyle-sports-first-official-betting-operator-2027-ryder-cup-uk-ireland/",
+     "image": "https://igamingbusiness.com/wp-content/uploads/2026/12/boyle-sports-announced-as-official-betting-operator-of-the-ryder-cup-in-uk-ireland-1-scaled.jpg"
+    },
+    {
+     "outlet": "Sportcal",
+     "title": "Ryder Cup 2027 adds BOYLE Sports",
+     "date": "2026-12-02",
+     "url": "https://www.sportcal.com/news/ryder-cup-2027-adds-boyle-sports-siriusxm-expands-tgl-coverage/"
+    }
+   ]
+  }
+ ]
+}
