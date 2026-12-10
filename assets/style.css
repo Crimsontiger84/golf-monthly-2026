@@ -4382,3 +4382,118 @@ html.dark .lightbox-source-link {
   font-weight: 700;
   padding: 0 4px;
 }
+
+/* Mobile Schedule Cards + Compact Standings Team Names (< 680px) */
+.tgl-sched-cards {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.tgl-sched-table-wrap {
+  display: none;
+}
+
+@media (min-width: 680px) {
+  .tgl-sched-cards {
+    display: none;
+  }
+  .tgl-sched-table-wrap {
+    display: block;
+  }
+}
+
+.tgl-sched-card {
+  background: var(--bg-sand);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-md);
+  padding: 11px 13px;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.tgl-sched-card-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.tgl-sched-date {
+  font-size: 12.5px;
+  font-weight: 700;
+  color: var(--ink-sub);
+}
+
+.tgl-sched-card-matchup {
+  font-size: 14.5px;
+  font-weight: 800;
+  line-height: 1.4;
+  color: var(--ink);
+  word-break: keep-all;
+}
+
+.tgl-sched-vs {
+  font-size: 12px;
+  font-weight: 700;
+  color: var(--ink-muted);
+  margin: 0 4px;
+}
+
+.tgl-sched-card-tv {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 12.5px;
+  color: var(--ink-sub);
+}
+
+.tgl-sched-tv-label {
+  font-weight: 700;
+  color: var(--ink-muted);
+}
+
+/* Standings responsive team cell: single-line abbr+short on 375px, full on >= 520px */
+.tgl-team-full {
+  display: none;
+}
+
+.tgl-team-mobile {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  white-space: nowrap;
+}
+
+.tgl-team-abbr {
+  font-size: 11.5px;
+  font-weight: 800;
+  letter-spacing: 0.02em;
+  color: var(--green);
+}
+
+.tgl-team-short {
+  font-size: 12.5px;
+  font-weight: 700;
+  color: var(--ink);
+}
+
+@media (max-width: 519px) {
+  .tgl-standings-table th,
+  .tgl-standings-table td {
+    padding: 7px 4px;
+    font-size: 12px;
+    white-space: nowrap;
+  }
+}
+
+@media (min-width: 520px) {
+  .tgl-team-full {
+    display: inline;
+  }
+  .tgl-team-mobile {
+    display: none;
+  }
+}

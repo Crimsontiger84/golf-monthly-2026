@@ -1323,6 +1323,12 @@
   // =========================================================================
   // 3. TGL·WTGL Hub View (#/tgl)
   // =========================================================================
+  function shortTeamName(name) {
+    return String(name || '')
+      .replace(/\s+(Golf Club|Common Golf|Drive GC|Links GC|GC)$/i, '')
+      .trim();
+  }
+
   function renderStandingsTableHtml(leagueKey, standingsData, lang) {
     const lg = standingsData?.leagues?.[leagueKey];
     if (!lg || !Array.isArray(lg.rows)) return '';
@@ -1330,10 +1336,17 @@
     const rowsHtml = lg.rows
       .map((r, idx) => {
         const isCutline = idx + 1 === playoffSpots && idx + 1 < lg.rows.length;
+        const shortName = shortTeamName(r.team);
+        const mobileLabel = r.abbr
+          ? `<strong class="tgl-team-abbr">${escapeHtml(r.abbr)}</strong><span class="tgl-team-short">${escapeHtml(shortName)}</span>`
+          : `<span class="tgl-team-short">${escapeHtml(shortName)}</span>`;
         return `
           <tr class="${isCutline ? 'cutline-after' : ''}">
             <td><strong>${escapeHtml(r.rank)}</strong></td>
-            <td class="team-cell">${escapeHtml(r.team)}</td>
+            <td class="team-cell">
+              <span class="tgl-team-full">${escapeHtml(r.team)}</span>
+              <span class="tgl-team-mobile" title="${escapeHtml(r.team)}">${mobileLabel}</span>
+            </td>
             <td class="num">${escapeHtml(r.mp)}</td>
             <td class="num">${escapeHtml(`${r.w}-${r.l}-${r.otl ?? 0}`)}</td>
             <td class="num pts-cell">${escapeHtml(r.pts)}</td>
@@ -1353,7 +1366,7 @@
           ${lg.official_url ? `<a class="capture-ext-link" href="${escapeHtml(lg.official_url)}" target="_blank" rel="noopener noreferrer">${escapeHtml(str(lang, 'sourceShort'))}</a>` : ''}
         </div>
         <div class="tgl-table-scroll">
-          <table class="tgl-table">
+          <table class="tgl-table tgl-standings-table">
             <thead>
               <tr>
                 <th>${escapeHtml(str(lang, 'tglColRank'))}</th>
@@ -1376,7 +1389,30 @@
     if (!upcomingList.length) {
       return `<div class="tgl-table-note">${escapeHtml(lang === 'en' ? 'No upcoming matches listed.' : '예정된 경기가 없습니다.')}</div>`;
     }
-    const visible = viewState.tglShowAllSchedule ? upcomingList : upcomingList.slice(0, 6);
+    const visible = viewState.tglShowAllSchedule ? upcomingList : upcomingList.slice(0, 3);
+
+    const cardsHtml = visible
+      .map(
+        (m) => `
+          <div class="tgl-sched-card">
+            <div class="tgl-sched-card-top">
+              <span class="fw-pill fw-pill--${String(m.league || 'tgl').toLowerCase()}">${escapeHtml(m.league)}</span>
+              <span class="tgl-sched-date tabular-nums">${escapeHtml(m.date_kst || m.date_local || '')}</span>
+            </div>
+            <div class="tgl-sched-card-matchup">
+              <span>${escapeHtml(m.home)}</span>
+              <span class="tgl-sched-vs">vs</span>
+              <span>${escapeHtml(m.away)}</span>
+            </div>
+            <div class="tgl-sched-card-tv">
+              <span class="tgl-sched-tv-label">${escapeHtml(str(lang, 'tglColBroadcast'))}</span>
+              <span>${escapeHtml(m.broadcast || '—')}</span>
+            </div>
+          </div>
+        `
+      )
+      .join('');
+
     const rowsHtml = visible
       .map(
         (m) => `
@@ -1390,7 +1426,7 @@
       )
       .join('');
 
-    const toggleBtn = upcomingList.length > 6
+    const toggleBtn = upcomingList.length > 3
       ? `
         <button type="button" id="tgl-schedule-toggle-btn" class="hub-reset-btn" style="align-self:flex-start;">
           ${escapeHtml(viewState.tglShowAllSchedule ? str(lang, 'tglHideSchedule') : str(lang, 'tglShowAllSchedule')(upcomingList.length))}
@@ -1399,7 +1435,10 @@
       : '';
 
     return `
-      <div class="tgl-table-scroll">
+      <div class="tgl-sched-cards" role="list">
+        ${cardsHtml}
+      </div>
+      <div class="tgl-table-scroll tgl-sched-table-wrap">
         <table class="tgl-table">
           <thead>
             <tr>
