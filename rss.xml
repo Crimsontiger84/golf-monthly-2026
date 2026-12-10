@@ -6,7 +6,15 @@
     <description>PGA·LPGA·KPGA·KLPGA 월간 골프 웹진과 TGL·WTGL 데일리 하이라이트</description>
     <language>ko</language>
     <atom:link href="https://crimsontiger84.github.io/golf-monthly-2026/rss.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Thu, 10 Dec 2026 09:00:00 +0900</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 07:00:00 +0900</lastBuildDate>
+    <item>
+      <title>WTGL 데일리: 휴식일 점검…112승 로스터의 저력과 연말 포스트시즌 로드맵</title>
+      <link>https://crimsontiger84.github.io/golf-monthly-2026/a/art-3980e0b961de.html</link>
+      <guid isPermaLink="false">fairway:tgl:art-3980e0b961de</guid>
+      <pubDate>Fri, 11 Dec 2026 07:00:00 +0900</pubDate>
+      <category>WTGL</category>
+      <description>정규 시즌 최종전까지 닷새 앞둔 휴식일, 매치 9 공식 영상이 남긴 애틀랜타의 상승세와 보스턴 윤이나의 역할, 연말 플레이오프 일정을 짚었다.</description>
+    </item>
     <item>
       <title>에디터 노트: 12월 첫 열흘, 오프시즌에 읽는 골프</title>
       <link>https://crimsontiger84.github.io/golf-monthly-2026/a/2026-12-editor.html</link>
@@ -238,14 +246,6 @@
       <pubDate>Thu, 19 Nov 2026 23:00:00 +0900</pubDate>
       <category>WTGL</category>
       <description>찰리 헐·안드레아 리의 애틀랜타 WTGL 데뷔전과 한국 유일 출전 선수 윤이나가 첫선을 보이는 보스턴의 매치 4를 전망했다.</description>
-    </item>
-    <item>
-      <title>WTGL 첫 연장 혈투서 모터 시티 2연승, 숫자로 본 4가지 비결</title>
-      <link>https://crimsontiger84.github.io/golf-monthly-2026/a/art-d2dd50292adf.html</link>
-      <guid isPermaLink="false">fairway:tgl:art-d2dd50292adf</guid>
-      <pubDate>Wed, 18 Nov 2026 04:32:00 +0900</pubDate>
-      <category>WTGL</category>
-      <description>로티 워드의 15번 홀 12.3m 칩인 버디로 열린 WTGL 사상 첫 연장전, 보스턴을 7-6으로 꺾은 모터 시티의 2연승 비결을 분석했다.</description>
     </item>
   </channel>
 </rss>
