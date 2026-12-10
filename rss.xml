@@ -6,7 +6,15 @@
     <description>PGA·LPGA·KPGA·KLPGA 월간 골프 웹진과 TGL·WTGL 데일리 하이라이트</description>
     <language>ko</language>
     <atom:link href="https://crimsontiger84.github.io/golf-monthly-2026/rss.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Wed, 09 Dec 2026 14:30:00 +0900</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 07:00:00 +0900</lastBuildDate>
+    <item>
+      <title>WTGL 데일리: 4강 2자리 남았다…보스턴-LA 최종전과 장타 지표 판도</title>
+      <link>https://crimsontiger84.github.io/golf-monthly-2026/a/art-11902b1ed630.html</link>
+      <guid isPermaLink="false">fairway:tgl:art-11902b1ed630</guid>
+      <pubDate>Thu, 10 Dec 2026 07:00:00 +0900</pubDate>
+      <category>WTGL</category>
+      <description>모터시티와 애틀랜타가 4강을 확정한 가운데 12월 16일 보스턴-LA 최종전이 남은 순위와 진출 팀을 가른다.</description>
+    </item>
     <item>
       <title>0-2에서 11연속 득점 대역전…애틀랜타, 뉴욕 11-2 완파하고 WTGL 4강 확정</title>
       <link>https://crimsontiger84.github.io/golf-monthly-2026/a/art-86dea6f854fa.html</link>
@@ -238,14 +246,6 @@
       <pubDate>Sat, 31 Oct 2026 09:00:00 +0900</pubDate>
       <category>페어웨이 2026년 10월호</category>
       <description>오스틴 스모더먼이 10월 PGA 투어 3개 대회 중 2승을 휩쓸며 가을 시리즈의 중심에 섰고, 일본 원정 베이커런트 클래식에서는 마이클 브레넌이 1타 차 승부 끝에 통산 3승 고지에 올랐다.</description>
-    </item>
-    <item>
-      <title>하와이에서 상하이·해남까지: 티띠꾼의 독주와 아시안 스윙의 반전</title>
-      <link>https://crimsontiger84.github.io/golf-monthly-2026/a/2026-10-tour-lpga.html</link>
-      <guid isPermaLink="false">fairway:monthly:2026-10-tour-lpga</guid>
-      <pubDate>Sat, 31 Oct 2026 09:00:00 +0900</pubDate>
-      <category>페어웨이 2026년 10월호</category>
-      <description>지노 티띠꾼이 하와이에서 시즌 4승을 선점했고, 상하이에서는 인뤄닝이 2년 만에 정상을 되찾았다. 한국 해남 파인비치에서는 요시다 유리가 4타 차를 뒤집고 생애 첫 LPGA 트로피를 들어 올렸다.</description>
     </item>
   </channel>
 </rss>

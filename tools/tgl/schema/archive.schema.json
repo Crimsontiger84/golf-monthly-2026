@@ -299,6 +299,14 @@
               "pattern": "^https://"
             }
           }
+        },
+        "kind": {
+          "type": "string",
+          "enum": [
+            "news",
+            "daily"
+          ],
+          "description": "daily = 편집부가 그날 언론 보도를 종합해 쓴 리그별 데일리 기사(2026-12-10 대표 지시)"
         }
       },
       "allOf": [

@@ -635,6 +635,17 @@ def main() -> int:
             f"External media ratio below 50% for new articles: {new_article_external}/{new_article_total}"
         )
 
+    # Daily synthesized article per in-season league (대표 지시 2026-12-10). Warning only: a missing
+    # daily piece must not block the video/score update; the 08:30 Claude check follows up.
+    from datetime import datetime, timedelta, timezone
+    today_kst = datetime.now(timezone(timedelta(hours=9))).strftime("%Y-%m-%d")
+    for lg, lst in (status_data.get("leagues") or {}).items():
+        if lst.get("state") == "off_season":
+            continue
+        if not any(i.get("type") == "article" and i.get("kind") == "daily" and i.get("league") == lg
+                   and str(i.get("published_at", ""))[:10] == today_kst for i in all_items):
+            warnings.append(f"No {lg} daily article for {today_kst} (kind=daily)")
+
     result = "PASS" if not errors else "FAIL"
     updated_at = status_data.get("updated_at", "unknown")
     tgl_state = status_data.get("leagues", {}).get("TGL", {}).get("state", "unknown")

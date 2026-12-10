@@ -6,7 +6,7 @@
    → 08:30 Claude 점검 작업이 실패를 보면 직접 처리(토큰 조율 원칙: Antigravity 기본, 실패 시 Claude)
 사용법: python tools/tgl/daily.py [--no-deploy] [--timeout 초] [--force] [--dry] [--dry-date YYYY-MM-DD]
 시즌 규칙: 한 리그라도 시즌 중(off_season 아님)이면 매일 07:00, 둘 다 비시즌이면 일요일 22:00 실행분만 진행.
-조기 종료: 공식 유튜브 RSS 새 후보 0건 AND schedule.json 기준 어제·오늘 경기가 없으면 위임 생략(--force 제외).
+조기 종료: 비시즌이고 공식 유튜브 RSS 새 후보 0건 AND 어제·오늘 경기가 없으면 위임 생략(--force 제외). 시즌 중엔 데일리 종합 기사 때문에 매일 진행.
 """
 import json
 import re
@@ -186,7 +186,7 @@ if "--dry" in ARGS:
     force_flag = "--force" in ARGS
     cands = [] if "--dry-no-rss" in ARGS else rss_candidates()
     has_match, match_hits = has_match_yesterday_or_today(check_day)
-    early_exit = (not force_flag) and (len(cands) == 0) and (not has_match)
+    early_exit = (not force_flag) and (len(cands) == 0) and (not has_match) and (not in_season())
     verdict = {
         "dry": True,
         "date": check_day,
@@ -229,7 +229,7 @@ olog("02_research_lead", "DONE", f"공식 유튜브 새 영상 후보 {len(cands
 
 # ── 2b. 변동 없는 날 조기 종료(대표 결정 2026-12-07): RSS 0건 & 어제·오늘 경기 없음 → 위임 생략
 has_match, match_hits = has_match_yesterday_or_today(DAY)
-if "--force" not in ARGS and len(cands) == 0 and not has_match:
+if "--force" not in ARGS and len(cands) == 0 and not has_match and not in_season():  # 시즌 중엔 데일리 기사 때문에 매일 진행(12/10)
     if r.returncode != 0:
         # 캡처 실패로 생긴 잔여 파일(.latest_screenshots.json 등)을 되돌려 다음 날 사전 점검 실패를 방지
         rollback()
