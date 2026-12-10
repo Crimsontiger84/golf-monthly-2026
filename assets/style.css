@@ -3930,3 +3930,455 @@ html.dark .lightbox-source-link {
 .tgl-read-original-btn:hover {
   opacity: 0.9;
 }
+
+/* =========================================================================
+   TGL·WTGL Hub Redesign (2026-12-10): Editorial Hero First + Horizontal Strips + Pagination
+   ========================================================================= */
+.tgl-compact-head {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  margin-bottom: 14px;
+}
+
+.tgl-compact-head-top {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.tgl-compact-title {
+  margin: 0;
+  font-size: 22px;
+  font-weight: 800;
+  letter-spacing: -0.02em;
+  color: var(--ink);
+}
+
+.tgl-compact-updated {
+  font-size: 12px;
+  font-weight: 600;
+  color: var(--ink-muted);
+}
+
+.tgl-top-stories-wrap {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+  margin-bottom: 26px;
+}
+
+.tgl-daily-hero-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 16px;
+}
+
+@media (min-width: 820px) {
+  .tgl-daily-hero-grid.is-multi {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+.tgl-daily-hero-card {
+  background: var(--surface);
+  border: 1px solid var(--border-strong);
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+  box-shadow: var(--shadow-card);
+  display: flex;
+  flex-direction: column;
+}
+
+.tgl-daily-hero-media .hub-media-slot {
+  aspect-ratio: 16 / 9;
+  max-height: 220px;
+}
+
+@media (min-width: 760px) {
+  .tgl-daily-hero-media .hub-media-slot {
+    max-height: 360px;
+  }
+}
+
+.tgl-daily-hero-body {
+  padding: 16px 18px 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.tgl-daily-hero-meta {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  flex-wrap: wrap;
+}
+
+.tgl-daily-badge {
+  display: inline-flex;
+  align-items: center;
+  padding: 2px 8px;
+  border-radius: 999px;
+  background: var(--green);
+  color: var(--on-accent);
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 0.02em;
+}
+
+.tgl-daily-hero-title {
+  margin: 0;
+  font-size: 20px;
+  font-weight: 800;
+  line-height: 1.32;
+  letter-spacing: -0.02em;
+  color: var(--ink);
+  word-break: keep-all;
+}
+
+@media (min-width: 760px) {
+  .tgl-daily-hero-title {
+    font-size: 24px;
+  }
+}
+
+.tgl-daily-hero-title a {
+  color: inherit;
+  text-decoration: none;
+}
+
+.tgl-daily-hero-title a:hover {
+  text-decoration: underline;
+}
+
+.tgl-daily-hero-dek {
+  margin: 0;
+  font-size: 14px;
+  line-height: 1.55;
+  color: var(--ink-sub);
+  word-break: keep-all;
+}
+
+.tgl-daily-hero-foot {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  padding-top: 10px;
+  border-top: 1px solid var(--border);
+}
+
+.tgl-daily-cta {
+  font-size: 13.5px;
+  font-weight: 800;
+  color: var(--green);
+  text-decoration: none;
+}
+
+.tgl-daily-cta:hover {
+  text-decoration: underline;
+}
+
+/* Editorial Stories Compact List */
+.tgl-editorial-sec {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.tgl-sec-action-link {
+  font-size: 13px;
+  font-weight: 700;
+  color: var(--green);
+  text-decoration: none;
+  white-space: nowrap;
+}
+
+.tgl-sec-action-link:hover {
+  text-decoration: underline;
+}
+
+.tgl-editorial-list {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.tgl-editorial-row {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-md);
+  overflow: hidden;
+  transition: border-color 0.15s ease, transform 0.15s ease;
+}
+
+.tgl-editorial-row:hover {
+  border-color: var(--border-strong);
+  transform: translateY(-1px);
+}
+
+.tgl-editorial-row-link {
+  display: flex;
+  align-items: stretch;
+  gap: 12px;
+  padding: 12px;
+  text-decoration: none;
+  color: inherit;
+}
+
+.tgl-editorial-thumb {
+  flex: 0 0 104px;
+  width: 104px;
+  height: 76px;
+  border-radius: 8px;
+  overflow: hidden;
+  background: #10241b;
+  align-self: center;
+}
+
+@media (min-width: 680px) {
+  .tgl-editorial-thumb {
+    flex: 0 0 148px;
+    width: 148px;
+    height: 94px;
+  }
+}
+
+.tgl-ed-thumb-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.tgl-editorial-info {
+  min-width: 0;
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  justify-content: center;
+}
+
+.tgl-editorial-meta {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  flex-wrap: wrap;
+}
+
+.tgl-editorial-title {
+  margin: 0;
+  font-size: 15px;
+  font-weight: 800;
+  line-height: 1.35;
+  color: var(--ink);
+  word-break: keep-all;
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+
+.tgl-editorial-dek {
+  margin: 0;
+  font-size: 13px;
+  line-height: 1.45;
+  color: var(--ink-sub);
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+
+/* League Status Section Wrapper */
+.tgl-status-sec {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  margin-bottom: 26px;
+}
+
+/* Horizontal Scroll Strips (Videos, Matches, Captures) */
+.tgl-video-strip-sec {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.tgl-hstrip {
+  display: flex;
+  gap: 12px;
+  overflow-x: auto;
+  max-width: 100%;
+  padding-bottom: 8px;
+  scroll-snap-type: x mandatory;
+  -webkit-overflow-scrolling: touch;
+}
+
+.tgl-hstrip::-webkit-scrollbar {
+  height: 6px;
+}
+
+.tgl-hstrip::-webkit-scrollbar-thumb {
+  background: var(--border-strong);
+  border-radius: 999px;
+}
+
+.tgl-hstrip-card {
+  flex: 0 0 248px;
+  width: 248px;
+  scroll-snap-align: start;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+  box-shadow: var(--shadow-card);
+  display: flex;
+  flex-direction: column;
+}
+
+.tgl-hstrip-body {
+  padding: 11px 12px 12px;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  flex: 1;
+}
+
+.tgl-hstrip-meta {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 6px;
+}
+
+.tgl-hstrip-title {
+  margin: 0;
+  font-size: 14px;
+  font-weight: 700;
+  line-height: 1.35;
+  color: var(--ink);
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+
+.tgl-hstrip-foot {
+  margin-top: auto;
+  padding-top: 6px;
+  border-top: 1px solid var(--border);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 6px;
+  font-size: 12px;
+}
+
+.tgl-hstrip-more-card {
+  flex: 0 0 156px;
+  width: 156px;
+  scroll-snap-align: start;
+  background: var(--bg-sand);
+  border: 1px dashed var(--border-strong);
+  border-radius: var(--radius-lg);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  padding: 16px;
+  text-align: center;
+  text-decoration: none;
+  color: var(--ink);
+  transition: border-color 0.15s ease, background 0.15s ease;
+}
+
+.tgl-hstrip-more-card:hover {
+  border-color: var(--green);
+}
+
+.tgl-hstrip-more-count {
+  font-size: 12px;
+  font-weight: 700;
+  color: var(--ink-muted);
+}
+
+.tgl-hstrip-more-label {
+  font-size: 14px;
+  font-weight: 800;
+  color: var(--green);
+}
+
+.tgl-hstrip-match-slot {
+  flex: 0 0 286px;
+  width: 286px;
+  scroll-snap-align: start;
+  display: flex;
+}
+
+.tgl-hstrip-match-slot > .hub-card {
+  width: 100%;
+}
+
+.tgl-hstrip-capture {
+  flex: 0 0 220px;
+  width: 220px;
+  scroll-snap-align: start;
+}
+
+/* Pagination Bar (#/tgl/videos & #/tgl/articles) */
+.tgl-pagination {
+  margin-top: 22px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.tgl-page-nums {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.tgl-page-btn {
+  min-width: 38px;
+  min-height: 38px;
+  padding: 0 12px;
+  border-radius: 999px;
+  border: 1px solid var(--border-strong);
+  background: var(--surface);
+  color: var(--ink);
+  font-size: 13px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: background 0.15s ease, border-color 0.15s ease, color 0.15s ease;
+}
+
+.tgl-page-btn:hover:not(:disabled) {
+  border-color: var(--green);
+  color: var(--green);
+}
+
+.tgl-page-btn.is-active {
+  background: var(--green);
+  border-color: var(--green);
+  color: var(--on-accent);
+}
+
+.tgl-page-btn:disabled {
+  opacity: 0.4;
+  cursor: not-allowed;
+}
+
+.tgl-page-ellipsis {
+  color: var(--ink-muted);
+  font-weight: 700;
+  padding: 0 4px;
+}

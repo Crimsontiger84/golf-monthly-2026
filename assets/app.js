@@ -294,6 +294,12 @@
         articleId: decodeURIComponent(tglArtMatch[1]),
       };
     }
+    if (cleanPath === 'tgl/videos') {
+      return { type: 'tgl-videos' };
+    }
+    if (cleanPath === 'tgl/articles') {
+      return { type: 'tgl-articles' };
+    }
     if (cleanPath === 'tgl') {
       return { type: 'tgl' };
     }
@@ -2079,10 +2085,11 @@
     const navIssue = document.getElementById('nav-issue-link');
     const navArchive = document.getElementById('nav-archive-link');
     const navTgl = document.getElementById('nav-tgl-link');
+    const isTglRoute = ['tgl', 'tgl-article', 'tgl-videos', 'tgl-articles'].includes(state.route.type);
     if (navIssue) {
       navIssue.textContent = t('navIssue');
       navIssue.href = defHash;
-      navIssue.classList.toggle('is-active', !['archive', 'tgl', 'tgl-article'].includes(state.route.type));
+      navIssue.classList.toggle('is-active', state.route.type !== 'archive' && !isTglRoute);
     }
     if (navArchive) {
       navArchive.textContent = t('navArchive');
@@ -2090,7 +2097,7 @@
     }
     if (navTgl) {
       navTgl.textContent = t('navTgl');
-      navTgl.classList.toggle('is-active', state.route.type === 'tgl' || state.route.type === 'tgl-article');
+      navTgl.classList.toggle('is-active', isTglRoute);
     }
 
     syncThemeUi();
@@ -2112,6 +2119,15 @@
       setReadProgressVisible(false);
       document.title = `${t('tglPageTitle')} — ${t('brandTitle')}`;
       await window.FairwayTglArchive.renderTglHubView(document.getElementById('app-root'), makeTglCtx());
+      restoredScroll = prevType === 'tgl-article';
+    } else if (parsed.type === 'tgl-videos' && window.FairwayTglArchive) {
+      setReadProgressVisible(false);
+      document.title = `${t('tglVideosPageTitle')} — ${t('brandTitle')}`;
+      await window.FairwayTglArchive.renderTglVideosView(document.getElementById('app-root'), makeTglCtx());
+    } else if (parsed.type === 'tgl-articles' && window.FairwayTglArchive) {
+      setReadProgressVisible(false);
+      document.title = `${t('tglArticlesPageTitle')} — ${t('brandTitle')}`;
+      await window.FairwayTglArchive.renderTglArticlesView(document.getElementById('app-root'), makeTglCtx());
       restoredScroll = prevType === 'tgl-article';
     } else if (parsed.type === 'tgl-article' && window.FairwayTglArchive) {
       await window.FairwayTglArchive.renderTglArticleView(

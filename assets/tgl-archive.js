@@ -38,7 +38,11 @@
     tglLeague: 'all',     // all | WTGL | TGL
     tglSearch: '',
     tglShowAllSchedule: false,
+    tglShowAllMatches: false,
+    tglShowAllExt: false,
     tglVideoLimit: TGL_VIDEO_PAGE_SIZE,
+    tglVideosPage: 1,
+    tglArticlesPage: 1,
 
     lastListHash: '#/tgl',
     lastListScrollY: 0,
@@ -299,6 +303,7 @@
           rawId: it.id,
           origin: 'tgl',
           rawType: it.type,
+          kind: it.kind || null,
           type: mappedType,
           tour: league,
           year,
@@ -1411,6 +1416,141 @@
     `;
   }
 
+  function renderDailyHeroCardHtml(item, lang) {
+    const titleText = pickText(item.title, lang);
+    const dekText = lang === 'en'
+      ? (item.dek.en || item.summary.en || item.dek.ko || item.summary.ko)
+      : (item.dek.ko || item.summary.ko || item.dek.en || item.summary.en);
+    const tKey = tourKey(item.tour);
+    const href = buildTglArticleHash(item.rawId);
+    const isDaily = item.kind === 'daily';
+
+    // Existing 4-tier image resolver & credit rules
+    const resolved = resolveTglMedia(item);
+    let mediaHtml = '';
+    if (resolved.kind === 'official') {
+      mediaHtml = renderOfficialCaptureSlotHtml(resolved.capture, lang, titleText);
+    } else if (resolved.kind === 'youtube') {
+      mediaHtml = renderYtSlotHtml(resolved.video.youtube_id, resolved.video.title || titleText, resolved.video.channel, lang);
+    } else if (resolved.kind === 'press') {
+      mediaHtml = renderPressMediaSlotHtml(resolved.mediaImage, resolved.fallbackCapture, lang, titleText);
+    }
+
+    return `
+      <article class="tgl-daily-hero-card" data-tour="${escapeHtml(item.tour)}">
+        ${mediaHtml ? `<div class="tgl-daily-hero-media">${mediaHtml}</div>` : ''}
+        <div class="tgl-daily-hero-body">
+          <div class="tgl-daily-hero-meta">
+            <span class="fw-pill fw-pill--${tKey}">${escapeHtml(item.tour)}</span>
+            ${isDaily ? `<span class="tgl-daily-badge">${escapeHtml(str(lang, 'tglDailyBadge'))}</span>` : `<span class="fw-type-pill">${escapeHtml(str(lang, 'tglArticleBadge'))}</span>`}
+            <span class="hub-card-date">${escapeHtml(item.date)}</span>
+          </div>
+          <h2 class="tgl-daily-hero-title">
+            <a href="${escapeHtml(href)}" data-tgl-nav="1">${escapeHtml(titleText)}</a>
+          </h2>
+          ${dekText ? `<p class="tgl-daily-hero-dek">${escapeHtml(dekText)}</p>` : ''}
+          <div class="tgl-daily-hero-foot">
+            <span class="hub-card-source">${escapeHtml(str(lang, 'tglByline'))}</span>
+            <a class="tgl-daily-cta" href="${escapeHtml(href)}" data-tgl-nav="1">${escapeHtml(str(lang, 'tglReadDailyCta'))}</a>
+          </div>
+        </div>
+      </article>
+    `;
+  }
+
+  function renderCompactEditorialRowHtml(item, lang) {
+    const titleText = pickText(item.title, lang);
+    const dekText = lang === 'en'
+      ? (item.dek.en || item.summary.en || item.dek.ko || item.summary.ko)
+      : (item.dek.ko || item.summary.ko || item.dek.en || item.summary.en);
+    const tKey = tourKey(item.tour);
+    const href = buildTglArticleHash(item.rawId);
+    const isDaily = item.kind === 'daily';
+
+    const resolved = resolveTglMedia(item);
+    let thumbHtml = '';
+    if (resolved.kind === 'youtube') {
+      thumbHtml = `<img class="tgl-ed-thumb-img" src="https://i.ytimg.com/vi/${encodeURIComponent(resolved.video.youtube_id)}/hqdefault.jpg" alt="${escapeHtml(titleText)}" loading="lazy" decoding="async" />`;
+    } else if (resolved.kind === 'press') {
+      const fbPayload = resolved.fallbackCapture && resolved.fallbackCapture.primary
+        ? encodeURIComponent(JSON.stringify(resolved.fallbackCapture))
+        : '';
+      thumbHtml = `<img class="tgl-ed-thumb-img tgl-press-thumb" src="${escapeHtml(resolved.mediaImage.url)}" alt="${escapeHtml(titleText)}" referrerpolicy="no-referrer" loading="lazy" decoding="async" data-fallback-capture-json="${escapeHtml(fbPayload)}" data-lang="${escapeHtml(lang)}" />`;
+    } else if (resolved.kind === 'official' && resolved.capture && resolved.capture.primary) {
+      thumbHtml = `<img class="tgl-ed-thumb-img" src="${escapeHtml(resolveRel(resolved.capture.primary.path))}" alt="${escapeHtml(titleText)}" loading="lazy" decoding="async" />`;
+    }
+
+    return `
+      <article class="tgl-editorial-row">
+        <a class="tgl-editorial-row-link" href="${escapeHtml(href)}" data-tgl-nav="1">
+          ${thumbHtml ? `<div class="tgl-editorial-thumb">${thumbHtml}</div>` : ''}
+          <div class="tgl-editorial-info">
+            <div class="tgl-editorial-meta">
+              <span class="fw-pill fw-pill--${tKey}">${escapeHtml(item.tour)}</span>
+              ${isDaily ? `<span class="tgl-daily-badge">${escapeHtml(str(lang, 'tglDailyBadge'))}</span>` : ''}
+              <span class="hub-card-date">${escapeHtml(item.date)}</span>
+            </div>
+            <h3 class="tgl-editorial-title">${escapeHtml(titleText)}</h3>
+            ${dekText ? `<p class="tgl-editorial-dek">${escapeHtml(dekText)}</p>` : ''}
+          </div>
+        </a>
+      </article>
+    `;
+  }
+
+  function renderHorizontalVideoCardHtml(item, lang) {
+    const titleText = pickText(item.title, lang);
+    const tKey = tourKey(item.tour);
+    const hasLink = Boolean(item.sourceUrl && item.sourceUrl !== '#');
+    return `
+      <article class="tgl-hstrip-card">
+        ${item.videoId ? renderYtSlotHtml(item.videoId, titleText, item.channel, lang) : ''}
+        <div class="tgl-hstrip-body">
+          <div class="tgl-hstrip-meta">
+            <span class="fw-pill fw-pill--${tKey}">${escapeHtml(item.tour)}</span>
+            <span class="hub-card-date">${escapeHtml(item.date)}</span>
+          </div>
+          <h3 class="tgl-hstrip-title">${escapeHtml(titleText)}</h3>
+          <div class="tgl-hstrip-foot">
+            <span class="hub-card-source">${escapeHtml(item.sourceName || '')}</span>
+            ${hasLink ? `<a class="hub-card-link" href="${escapeHtml(item.sourceUrl)}" target="_blank" rel="noopener noreferrer">${escapeHtml(str(lang, 'watchYoutube'))}</a>` : ''}
+          </div>
+        </div>
+      </article>
+    `;
+  }
+
+  function renderPaginationHtml(currentPage, totalPages, lang) {
+    if (totalPages <= 1) return '';
+    const pages = [];
+    for (let p = 1; p <= totalPages; p += 1) {
+      if (p === 1 || p === totalPages || Math.abs(p - currentPage) <= 1) {
+        pages.push(p);
+      } else if (pages[pages.length - 1] !== '...') {
+        pages.push('...');
+      }
+    }
+    return `
+      <nav class="tgl-pagination" aria-label="페이지 이동">
+        <button type="button" class="tgl-page-btn" data-page="${currentPage - 1}" ${currentPage <= 1 ? 'disabled' : ''}>
+          ${escapeHtml(str(lang, 'tglPagePrev'))}
+        </button>
+        <div class="tgl-page-nums">
+          ${pages
+            .map((p) =>
+              p === '...'
+                ? `<span class="tgl-page-ellipsis">…</span>`
+                : `<button type="button" class="tgl-page-btn ${p === currentPage ? 'is-active' : ''}" data-page="${p}" aria-current="${p === currentPage ? 'page' : 'false'}">${p}</button>`
+            )
+            .join('')}
+        </div>
+        <button type="button" class="tgl-page-btn" data-page="${currentPage + 1}" ${currentPage >= totalPages ? 'disabled' : ''}>
+          ${escapeHtml(str(lang, 'tglPageNext'))}
+        </button>
+      </nav>
+    `;
+  }
+
   async function renderTglHubView(root, ctx) {
     const lang = ctx.lang;
     root.innerHTML = `<div class="loading-state">${escapeHtml(lang === 'en' ? 'Loading TGL · WTGL data...' : 'TGL · WTGL 데이터를 불러오는 중...')}</div>`;
@@ -1420,7 +1560,7 @@
     const screenshots = tglCache.screenshots;
     const updatedText = formatUpdatedLabel(status?.updated_at);
 
-    // 1. Status cards (WTGL + TGL)
+    // 1. Status cards (WTGL + TGL) — placed BELOW editorial articles per CEO directive
     const statusCardsHtml = ['WTGL', 'TGL']
       .map((lg) => {
         const info = status?.leagues?.[lg];
@@ -1462,7 +1602,7 @@
       })
       .join('');
 
-    // 2. Today's Official Site Capture Gallery
+    // 2. Official Site Capture Gallery (compact horizontal strip at bottom)
     const pageNames = str(lang, 'tglPageNames') || {};
     const galleryHtml = screenshots.length
       ? `
@@ -1471,7 +1611,7 @@
             <h2 class="hub-month-title">${escapeHtml(str(lang, 'tglGalleryTitle'))}</h2>
             <span class="hub-count-badge">${escapeHtml(str(lang, 'tglGalleryHint'))}</span>
           </div>
-          <div class="capture-gallery-grid" id="tgl-capture-gallery">
+          <div class="tgl-hstrip tgl-hstrip--captures" id="tgl-capture-gallery">
             ${screenshots
               .map((shot, idx) => {
                 const lg = String(shot.league || 'TGL').toUpperCase();
@@ -1479,7 +1619,7 @@
                 const hhmm = extractHHMM(shot.captured_at);
                 const credit = str(lang, 'tglCaptureCredit')(lg, hhmm);
                 return `
-                  <figure class="capture-card" style="margin:0;">
+                  <figure class="capture-card tgl-hstrip-capture" style="margin:0;">
                     <button type="button" class="capture-thumb-btn" data-shot-idx="${idx}" aria-label="${escapeHtml(`${lg} ${pageLabel} ${str(lang, 'tglGalleryHint')}`)}">
                       <img src="${escapeHtml(resolveRel(shot.path))}" alt="${escapeHtml(`${lg} ${pageLabel}`)}" loading="lazy" decoding="async" />
                       <span class="capture-zoom-badge">🔍</span>
@@ -1505,48 +1645,29 @@
       `
       : '';
 
+    // Compact header so Daily Hero Article appears immediately in the 375px first viewport
     root.innerHTML = `
-      <section class="hub-banner" aria-label="${escapeHtml(str(lang, 'tglPageTitle'))}">
-        <div>
-          <p class="hub-kicker">INDOOR GOLF LEAGUE · DAILY</p>
-          <h1 class="hub-title">${escapeHtml(str(lang, 'tglPageTitle'))}</h1>
-          <p class="hub-desc">${escapeHtml(str(lang, 'tglPageDesc'))}</p>
-        </div>
-        <div class="hub-stats tabular-nums">
-          <span class="hub-stat-chip">${escapeHtml(str(lang, 'tglUpdatedAt'))}<strong>${escapeHtml(updatedText || '—')}</strong></span>
-          <span class="hub-stat-chip">${escapeHtml(lang === 'en' ? 'Items' : '누적 기록')}<strong>${tglCache.tglItems.length}</strong></span>
-        </div>
-      </section>
-
-      <section class="tgl-status-grid" aria-label="오늘의 리그 상태">
-        ${statusCardsHtml}
-      </section>
-
-      ${galleryHtml}
-
-      <section class="hub-controls" aria-label="TGL·WTGL 필터 및 검색">
-        <div class="hub-search-row">
-          <span class="hub-search-icon" aria-hidden="true">
-            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
-              <circle cx="11" cy="11" r="7" /><line x1="20" y1="20" x2="16.65" y2="16.65" />
-            </svg>
-          </span>
-          <input
-            type="search"
-            id="tgl-search-input"
-            class="hub-search-input"
-            value="${escapeHtml(viewState.tglSearch)}"
-            placeholder="${escapeHtml(str(lang, 'tglSearchPlaceholder'))}"
-            autocomplete="off"
-          />
-          <button type="button" id="tgl-search-clear" class="hub-search-clear ${viewState.tglSearch ? '' : 'hidden'}" aria-label="검색어 지우기">×</button>
+      <section class="tgl-compact-head" aria-label="${escapeHtml(str(lang, 'tglPageTitle'))}">
+        <div class="tgl-compact-head-top">
+          <h1 class="tgl-compact-title">${escapeHtml(str(lang, 'tglPageTitle'))}</h1>
+          <span class="tgl-compact-updated tabular-nums">${escapeHtml(updatedText || '')}</span>
         </div>
         <div class="hub-chip-row" id="tgl-league-row"></div>
       </section>
 
-      <section id="tgl-tables-mount" class="tgl-tables-grid" aria-label="순위 및 다음 일정"></section>
+      <div id="tgl-top-stories-mount" class="tgl-top-stories-wrap"></div>
 
-      <div id="tgl-content-mount" style="display:flex;flex-direction:column;gap:28px;"></div>
+      <section class="tgl-status-sec" aria-label="${escapeHtml(str(lang, 'tglStatusHeading'))}">
+        <div class="hub-month-head">
+          <h2 class="hub-month-title">${escapeHtml(str(lang, 'tglStatusHeading'))}</h2>
+        </div>
+        <div class="tgl-status-grid">${statusCardsHtml}</div>
+        <div id="tgl-tables-mount" class="tgl-tables-grid" aria-label="순위 및 다음 일정"></div>
+      </section>
+
+      <div id="tgl-media-mount" style="display:flex;flex-direction:column;gap:24px;"></div>
+
+      ${galleryHtml}
     `;
 
     // Bind capture gallery click -> Lightbox
@@ -1576,7 +1697,77 @@
         )
         .join('');
 
-      // Standings + Upcoming Schedule tables
+      const filtered = tglCache.tglItems.filter((it) => {
+        if (viewState.tglLeague !== 'all' && it.tour !== viewState.tglLeague) return false;
+        return true;
+      });
+
+      const allArticles = filtered.filter((i) => i.rawType === 'article');
+      const editorialArticles = allArticles.filter((i) => Boolean((i.body?.ko || '').trim() || (i.body?.en || '').trim()));
+      const externalArticles = allArticles.filter((i) => !((i.body?.ko || '').trim() || (i.body?.en || '').trim()));
+      const matches = filtered.filter((i) => i.rawType === 'match');
+      const videos = filtered.filter((i) => i.rawType === 'video');
+
+      // 1. Pick latest daily article per league (or fallback to latest editorial article)
+      const heroLeagues = viewState.tglLeague === 'all' ? ['WTGL', 'TGL'] : [viewState.tglLeague];
+      const heroItems = [];
+      heroLeagues.forEach((lg) => {
+        const latestDaily = editorialArticles.find((a) => a.tour === lg && a.kind === 'daily');
+        if (latestDaily) heroItems.push(latestDaily);
+      });
+      if (!heroItems.length && editorialArticles.length) {
+        heroItems.push(editorialArticles[0]);
+      }
+      const heroIds = new Set(heroItems.map((h) => h.rawId));
+
+      // 2. Editorial articles list (latest 5 excluding hero cards, + "기사 더 보기")
+      const otherEditorial = editorialArticles.filter((a) => !heroIds.has(a.rawId));
+      const visibleEditorial = otherEditorial.slice(0, 5);
+      const totalEdCount = editorialArticles.length;
+
+      const topStoriesMount = document.getElementById('tgl-top-stories-mount');
+      const heroSectionHtml = heroItems.length
+        ? `
+          <section class="tgl-daily-hero-sec" aria-label="${escapeHtml(str(lang, 'tglDailyBadge'))}">
+            <div class="tgl-daily-hero-grid ${heroItems.length > 1 ? 'is-multi' : ''}">
+              ${heroItems.map((h) => renderDailyHeroCardHtml(h, lang)).join('')}
+            </div>
+          </section>
+        `
+        : '';
+
+      const editorialSectionHtml = visibleEditorial.length
+        ? `
+          <section class="tgl-editorial-sec" aria-label="${escapeHtml(str(lang, 'tglEditorialHeading'))}">
+            <div class="hub-month-head">
+              <div style="display:flex;align-items:center;gap:8px;">
+                <h2 class="hub-month-title">${escapeHtml(str(lang, 'tglEditorialHeading'))}</h2>
+                <span class="hub-count-badge">${escapeHtml(lang === 'en' ? `${totalEdCount}` : `${totalEdCount}편`)}</span>
+              </div>
+              <a class="tgl-sec-action-link" href="#/tgl/articles">${escapeHtml(str(lang, 'tglMoreArticles'))}</a>
+            </div>
+            <div class="tgl-editorial-list">
+              ${visibleEditorial.map((a) => renderCompactEditorialRowHtml(a, lang)).join('')}
+            </div>
+            ${
+              otherEditorial.length > 5
+                ? `
+                  <div class="hub-load-more-wrap">
+                    <a class="hub-load-more-btn" href="#/tgl/articles" style="text-decoration:none;display:inline-flex;align-items:center;justify-content:center;">
+                      ${escapeHtml(str(lang, 'tglMoreArticles'))} (${totalEdCount})
+                    </a>
+                  </div>
+                `
+                : ''
+            }
+          </section>
+        `
+        : '';
+
+      topStoriesMount.innerHTML = `${heroSectionHtml}${editorialSectionHtml}`;
+      bindCardInteractions(topStoriesMount, lang, ctx);
+
+      // 3. Standings + Upcoming Schedule tables
       const tablesMount = document.getElementById('tgl-tables-mount');
       const leagueOrder = viewState.tglLeague === 'all' ? ['WTGL', 'TGL'] : [viewState.tglLeague];
       const standingsHtml = leagueOrder
@@ -1614,96 +1805,346 @@
         });
       }
 
-      // Filter matches / videos / articles
-      const q = viewState.tglSearch.trim().toLowerCase();
-      const filtered = tglCache.tglItems.filter((it) => {
-        if (viewState.tglLeague !== 'all' && it.tour !== viewState.tglLeague) return false;
-        return itemMatchesQuery(it, q, ctx);
-      });
-
-      const matches = filtered.filter((i) => i.rawType === 'match');
-      const videos = filtered.filter((i) => i.rawType === 'video');
-      const articles = filtered.filter((i) => i.rawType === 'article');
-
-      const contentMount = document.getElementById('tgl-content-mount');
-      if (!filtered.length) {
-        contentMount.innerHTML = `<div class="empty-card">${escapeHtml(str(lang, 'tglEmpty'))}</div>`;
-        return;
-      }
-
-      const visibleVideos = videos.slice(0, viewState.tglVideoLimit);
-      const remVideos = Math.max(0, videos.length - visibleVideos.length);
-
-      const renderBlock = (heading, items, totalCnt, extraHtml = '') => {
-        if (!items.length) return '';
-        const cntLabel = lang === 'en' ? `${totalCnt}` : `${totalCnt}건`;
-        return `
-          <section class="hub-month-sec">
-            <div class="hub-month-head">
-              <h2 class="hub-month-title">${escapeHtml(heading)}</h2>
-              <span class="hub-count-badge">${escapeHtml(cntLabel)}</span>
-            </div>
-            <div class="hub-cards-grid">
-              ${items.map((it) => renderUnifiedCardHtml(it, lang, ctx)).join('')}
-            </div>
-            ${extraHtml}
-          </section>
-        `;
-      };
-
-      const videoMoreHtml = remVideos > 0
+      // 4. Horizontal Video Strip (latest 10 + "영상 전체 보기" -> #/tgl/videos)
+      const stripVideos = videos.slice(0, 10);
+      const videoStripHtml = stripVideos.length
         ? `
-          <div class="hub-load-more-wrap">
-            <button type="button" id="tgl-videos-more-btn" class="hub-load-more-btn">
-              ${escapeHtml(str(lang, 'archiveLoadMore')(remVideos))}
-            </button>
-          </div>
+          <section class="tgl-video-strip-sec" aria-label="${escapeHtml(str(lang, 'tglVideosHeading'))}">
+            <div class="hub-month-head">
+              <div style="display:flex;align-items:center;gap:8px;">
+                <h2 class="hub-month-title">${escapeHtml(str(lang, 'tglVideosHeading'))}</h2>
+                <span class="hub-count-badge">${escapeHtml(lang === 'en' ? `${videos.length}` : `${videos.length}건`)}</span>
+              </div>
+              <a class="tgl-sec-action-link" href="#/tgl/videos">${escapeHtml(str(lang, 'tglAllVideosBtn'))}</a>
+            </div>
+            <div class="tgl-hstrip">
+              ${stripVideos.map((v) => renderHorizontalVideoCardHtml(v, lang)).join('')}
+              <a class="tgl-hstrip-more-card" href="#/tgl/videos">
+                <span class="tgl-hstrip-more-count">${escapeHtml(lang === 'en' ? `${videos.length} Videos` : `전체 ${videos.length}편`)}</span>
+                <span class="tgl-hstrip-more-label">${escapeHtml(str(lang, 'tglAllVideosBtn'))}</span>
+              </a>
+            </div>
+          </section>
         `
         : '';
 
-      contentMount.innerHTML = [
-        renderBlock(str(lang, 'tglMatchesHeading'), matches, matches.length),
-        renderBlock(str(lang, 'tglVideosHeading'), visibleVideos, videos.length, videoMoreHtml),
-        renderBlock(str(lang, 'tglArticlesHeading'), articles, articles.length),
-      ].join('');
+      // 5. Recent Matches (latest 4 + toggle)
+      const visibleMatches = viewState.tglShowAllMatches ? matches : matches.slice(0, 4);
+      const remMatches = Math.max(0, matches.length - 4);
+      const matchesHtml = matches.length
+        ? `
+          <section class="hub-month-sec" aria-label="${escapeHtml(str(lang, 'tglMatchesHeading'))}">
+            <div class="hub-month-head">
+              <h2 class="hub-month-title">${escapeHtml(str(lang, 'tglMatchesHeading'))}</h2>
+              <span class="hub-count-badge">${escapeHtml(lang === 'en' ? `${matches.length}` : `${matches.length}건`)}</span>
+            </div>
+            <div class="tgl-hstrip tgl-hstrip--matches">
+              ${visibleMatches.map((m) => `<div class="tgl-hstrip-match-slot">${renderUnifiedCardHtml(m, lang, ctx)}</div>`).join('')}
+            </div>
+            ${
+              remMatches > 0
+                ? `
+                  <div class="hub-load-more-wrap">
+                    <button type="button" id="tgl-matches-toggle-btn" class="hub-load-more-btn">
+                      ${escapeHtml(viewState.tglShowAllMatches ? str(lang, 'tglMatchesHide') : str(lang, 'tglMatchesMore')(remMatches))}
+                    </button>
+                  </div>
+                `
+                : ''
+            }
+          </section>
+        `
+        : '';
 
-      bindCardInteractions(contentMount, lang, ctx);
+      // 6. External press links (non-body articles, if any): latest 4 + toggle
+      const visibleExt = viewState.tglShowAllExt ? externalArticles : externalArticles.slice(0, 4);
+      const remExt = Math.max(0, externalArticles.length - 4);
+      const extHtml = externalArticles.length
+        ? `
+          <section class="hub-month-sec" aria-label="${escapeHtml(str(lang, 'tglExternalLinksHeading'))}">
+            <div class="hub-month-head">
+              <h2 class="hub-month-title">${escapeHtml(str(lang, 'tglExternalLinksHeading'))}</h2>
+              <span class="hub-count-badge">${escapeHtml(lang === 'en' ? `${externalArticles.length}` : `${externalArticles.length}건`)}</span>
+            </div>
+            <div class="hub-cards-grid">
+              ${visibleExt.map((a) => renderUnifiedCardHtml(a, lang, ctx)).join('')}
+            </div>
+            ${
+              remExt > 0
+                ? `
+                  <div class="hub-load-more-wrap">
+                    <button type="button" id="tgl-ext-toggle-btn" class="hub-load-more-btn">
+                      ${escapeHtml(viewState.tglShowAllExt ? str(lang, 'tglExternalHide') : str(lang, 'tglExternalMore')(remExt))}
+                    </button>
+                  </div>
+                `
+                : ''
+            }
+          </section>
+        `
+        : '';
 
-      const vidMoreBtn = document.getElementById('tgl-videos-more-btn');
-      if (vidMoreBtn) {
-        vidMoreBtn.addEventListener('click', () => {
-          viewState.tglVideoLimit += TGL_VIDEO_PAGE_SIZE;
+      const mediaMount = document.getElementById('tgl-media-mount');
+      mediaMount.innerHTML = [videoStripHtml, matchesHtml, extHtml].join('');
+      bindCardInteractions(mediaMount, lang, ctx);
+
+      const matchBtn = document.getElementById('tgl-matches-toggle-btn');
+      if (matchBtn) {
+        matchBtn.addEventListener('click', () => {
+          viewState.tglShowAllMatches = !viewState.tglShowAllMatches;
+          paintTglBody();
+        });
+      }
+      const extBtn = document.getElementById('tgl-ext-toggle-btn');
+      if (extBtn) {
+        extBtn.addEventListener('click', () => {
+          viewState.tglShowAllExt = !viewState.tglShowAllExt;
           paintTglBody();
         });
       }
     }
 
-    const searchInput = document.getElementById('tgl-search-input');
-    const searchClear = document.getElementById('tgl-search-clear');
-    searchInput.addEventListener('input', (e) => {
-      viewState.tglSearch = e.target.value || '';
-      viewState.tglVideoLimit = TGL_VIDEO_PAGE_SIZE;
-      searchClear.classList.toggle('hidden', !viewState.tglSearch);
-      paintTglBody();
-    });
-    searchClear.addEventListener('click', () => {
-      viewState.tglSearch = '';
-      viewState.tglVideoLimit = TGL_VIDEO_PAGE_SIZE;
-      searchInput.value = '';
-      searchClear.classList.add('hidden');
-      paintTglBody();
-    });
-
     document.getElementById('tgl-league-row').addEventListener('click', (e) => {
       const btn = e.target.closest('button[data-league]');
       if (!btn) return;
       viewState.tglLeague = btn.dataset.league;
-      viewState.tglVideoLimit = TGL_VIDEO_PAGE_SIZE;
+      viewState.tglShowAllMatches = false;
+      viewState.tglShowAllExt = false;
       paintTglBody();
     });
 
     paintTglBody();
     restoreListScrollIfNeeded('#/tgl');
+  }
+
+  // =========================================================================
+  // 3B. TGL·WTGL Paginated Videos View (#/tgl/videos)
+  // =========================================================================
+  async function renderTglVideosView(root, ctx) {
+    const lang = ctx.lang;
+    root.innerHTML = `<div class="loading-state">${escapeHtml(lang === 'en' ? 'Loading videos...' : '영상을 불러오는 중...')}</div>`;
+    await loadTglData(ctx.fetchJson);
+
+    root.innerHTML = `
+      <div class="article-top-nav" style="margin-bottom:12px;">
+        <a class="article-back-link" href="#/tgl">${escapeHtml(str(lang, 'tglBackToHub'))}</a>
+      </div>
+      <section class="hub-banner" aria-label="${escapeHtml(str(lang, 'tglVideosPageTitle'))}">
+        <div>
+          <p class="hub-kicker">TGL · WTGL VIDEOS</p>
+          <h1 class="hub-title">${escapeHtml(str(lang, 'tglVideosPageTitle'))}</h1>
+          <p class="hub-desc">${escapeHtml(str(lang, 'tglVideosPageDesc'))}</p>
+        </div>
+      </section>
+      <section class="hub-controls" aria-label="영상 필터 및 검색">
+        <div class="hub-search-row">
+          <span class="hub-search-icon" aria-hidden="true">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+              <circle cx="11" cy="11" r="7" /><line x1="20" y1="20" x2="16.65" y2="16.65" />
+            </svg>
+          </span>
+          <input type="search" id="tgl-vid-search" class="hub-search-input" value="${escapeHtml(viewState.tglSearch)}" placeholder="${escapeHtml(str(lang, 'tglSearchPlaceholder'))}" autocomplete="off" />
+          <button type="button" id="tgl-vid-search-clear" class="hub-search-clear ${viewState.tglSearch ? '' : 'hidden'}" aria-label="검색어 지우기">×</button>
+        </div>
+        <div class="hub-chip-row" id="tgl-vid-league-row"></div>
+      </section>
+      <div id="tgl-videos-page-mount"></div>
+    `;
+
+    function paintVideosPage() {
+      const leagueSpecs = [
+        { id: 'all', label: str(lang, 'allTours') },
+        { id: 'WTGL', label: 'WTGL' },
+        { id: 'TGL', label: 'TGL' },
+      ];
+      document.getElementById('tgl-vid-league-row').innerHTML = leagueSpecs
+        .map((sp) => `<button type="button" class="hub-chip" data-league="${sp.id}" aria-pressed="${viewState.tglLeague === sp.id}">${escapeHtml(sp.label)}</button>`)
+        .join('');
+
+      const q = viewState.tglSearch.trim().toLowerCase();
+      const videos = tglCache.tglItems.filter((it) => {
+        if (it.rawType !== 'video') return false;
+        if (viewState.tglLeague !== 'all' && it.tour !== viewState.tglLeague) return false;
+        return itemMatchesQuery(it, q, ctx);
+      });
+
+      const mount = document.getElementById('tgl-videos-page-mount');
+      if (!videos.length) {
+        mount.innerHTML = `<div class="empty-card">${escapeHtml(str(lang, 'tglEmpty'))}</div>`;
+        return;
+      }
+
+      const totalPages = Math.max(1, Math.ceil(videos.length / TGL_VIDEO_PAGE_SIZE));
+      if (viewState.tglVideosPage > totalPages) viewState.tglVideosPage = totalPages;
+      if (viewState.tglVideosPage < 1) viewState.tglVideosPage = 1;
+
+      const start = (viewState.tglVideosPage - 1) * TGL_VIDEO_PAGE_SIZE;
+      const pageItems = videos.slice(start, start + TGL_VIDEO_PAGE_SIZE);
+
+      mount.innerHTML = `
+        <div class="hub-month-head" style="margin-bottom:14px;">
+          <span class="hub-count-badge">${escapeHtml(lang === 'en' ? `${videos.length} videos` : `총 ${videos.length}편`)}</span>
+          <span class="hub-card-date tabular-nums">${escapeHtml(str(lang, 'tglPageInfo')(viewState.tglVideosPage, totalPages))}</span>
+        </div>
+        <div class="hub-cards-grid">
+          ${pageItems.map((it) => renderUnifiedCardHtml(it, lang, ctx)).join('')}
+        </div>
+        ${renderPaginationHtml(viewState.tglVideosPage, totalPages, lang)}
+      `;
+      bindCardInteractions(mount, lang, ctx);
+
+      mount.querySelectorAll('.tgl-page-btn[data-page]').forEach((btn) => {
+        btn.addEventListener('click', () => {
+          const target = Number(btn.dataset.page);
+          if (Number.isFinite(target) && target >= 1 && target <= totalPages) {
+            viewState.tglVideosPage = target;
+            paintVideosPage();
+            window.scrollTo({ top: 0, behavior: 'smooth' });
+          }
+        });
+      });
+    }
+
+    const searchInput = document.getElementById('tgl-vid-search');
+    const searchClear = document.getElementById('tgl-vid-search-clear');
+    searchInput.addEventListener('input', (e) => {
+      viewState.tglSearch = e.target.value || '';
+      viewState.tglVideosPage = 1;
+      searchClear.classList.toggle('hidden', !viewState.tglSearch);
+      paintVideosPage();
+    });
+    searchClear.addEventListener('click', () => {
+      viewState.tglSearch = '';
+      viewState.tglVideosPage = 1;
+      searchInput.value = '';
+      searchClear.classList.add('hidden');
+      paintVideosPage();
+    });
+    document.getElementById('tgl-vid-league-row').addEventListener('click', (e) => {
+      const btn = e.target.closest('button[data-league]');
+      if (!btn) return;
+      viewState.tglLeague = btn.dataset.league;
+      viewState.tglVideosPage = 1;
+      paintVideosPage();
+    });
+
+    paintVideosPage();
+  }
+
+  // =========================================================================
+  // 3C. TGL·WTGL Paginated Editorial Articles View (#/tgl/articles)
+  // =========================================================================
+  async function renderTglArticlesView(root, ctx) {
+    const lang = ctx.lang;
+    root.innerHTML = `<div class="loading-state">${escapeHtml(lang === 'en' ? 'Loading stories...' : '기사를 불러오는 중...')}</div>`;
+    await loadTglData(ctx.fetchJson);
+
+    root.innerHTML = `
+      <div class="article-top-nav" style="margin-bottom:12px;">
+        <a class="article-back-link" href="#/tgl">${escapeHtml(str(lang, 'tglBackToHub'))}</a>
+      </div>
+      <section class="hub-banner" aria-label="${escapeHtml(str(lang, 'tglArticlesPageTitle'))}">
+        <div>
+          <p class="hub-kicker">FAIRWAY EDITORS · TGL &amp; WTGL</p>
+          <h1 class="hub-title">${escapeHtml(str(lang, 'tglArticlesPageTitle'))}</h1>
+          <p class="hub-desc">${escapeHtml(str(lang, 'tglArticlesPageDesc'))}</p>
+        </div>
+      </section>
+      <section class="hub-controls" aria-label="기사 필터 및 검색">
+        <div class="hub-search-row">
+          <span class="hub-search-icon" aria-hidden="true">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+              <circle cx="11" cy="11" r="7" /><line x1="20" y1="20" x2="16.65" y2="16.65" />
+            </svg>
+          </span>
+          <input type="search" id="tgl-art-search" class="hub-search-input" value="${escapeHtml(viewState.tglSearch)}" placeholder="${escapeHtml(str(lang, 'tglSearchPlaceholder'))}" autocomplete="off" />
+          <button type="button" id="tgl-art-search-clear" class="hub-search-clear ${viewState.tglSearch ? '' : 'hidden'}" aria-label="검색어 지우기">×</button>
+        </div>
+        <div class="hub-chip-row" id="tgl-art-league-row"></div>
+      </section>
+      <div id="tgl-articles-page-mount"></div>
+    `;
+
+    function paintArticlesPage() {
+      const leagueSpecs = [
+        { id: 'all', label: str(lang, 'allTours') },
+        { id: 'WTGL', label: 'WTGL' },
+        { id: 'TGL', label: 'TGL' },
+      ];
+      document.getElementById('tgl-art-league-row').innerHTML = leagueSpecs
+        .map((sp) => `<button type="button" class="hub-chip" data-league="${sp.id}" aria-pressed="${viewState.tglLeague === sp.id}">${escapeHtml(sp.label)}</button>`)
+        .join('');
+
+      const q = viewState.tglSearch.trim().toLowerCase();
+      const articles = tglCache.tglItems.filter((it) => {
+        if (it.rawType !== 'article') return false;
+        if (!((it.body?.ko || '').trim() || (it.body?.en || '').trim())) return false;
+        if (viewState.tglLeague !== 'all' && it.tour !== viewState.tglLeague) return false;
+        return itemMatchesQuery(it, q, ctx);
+      });
+
+      const mount = document.getElementById('tgl-articles-page-mount');
+      if (!articles.length) {
+        mount.innerHTML = `<div class="empty-card">${escapeHtml(str(lang, 'tglEmpty'))}</div>`;
+        return;
+      }
+
+      const totalPages = Math.max(1, Math.ceil(articles.length / TGL_VIDEO_PAGE_SIZE));
+      if (viewState.tglArticlesPage > totalPages) viewState.tglArticlesPage = totalPages;
+      if (viewState.tglArticlesPage < 1) viewState.tglArticlesPage = 1;
+
+      const start = (viewState.tglArticlesPage - 1) * TGL_VIDEO_PAGE_SIZE;
+      const pageItems = articles.slice(start, start + TGL_VIDEO_PAGE_SIZE);
+
+      mount.innerHTML = `
+        <div class="hub-month-head" style="margin-bottom:14px;">
+          <span class="hub-count-badge">${escapeHtml(lang === 'en' ? `${articles.length} stories` : `총 ${articles.length}편`)}</span>
+          <span class="hub-card-date tabular-nums">${escapeHtml(str(lang, 'tglPageInfo')(viewState.tglArticlesPage, totalPages))}</span>
+        </div>
+        <div class="tgl-editorial-list">
+          ${pageItems.map((it) => renderCompactEditorialRowHtml(it, lang)).join('')}
+        </div>
+        ${renderPaginationHtml(viewState.tglArticlesPage, totalPages, lang)}
+      `;
+      bindCardInteractions(mount, lang, ctx);
+
+      mount.querySelectorAll('.tgl-page-btn[data-page]').forEach((btn) => {
+        btn.addEventListener('click', () => {
+          const target = Number(btn.dataset.page);
+          if (Number.isFinite(target) && target >= 1 && target <= totalPages) {
+            viewState.tglArticlesPage = target;
+            paintArticlesPage();
+            window.scrollTo({ top: 0, behavior: 'smooth' });
+          }
+        });
+      });
+    }
+
+    const searchInput = document.getElementById('tgl-art-search');
+    const searchClear = document.getElementById('tgl-art-search-clear');
+    searchInput.addEventListener('input', (e) => {
+      viewState.tglSearch = e.target.value || '';
+      viewState.tglArticlesPage = 1;
+      searchClear.classList.toggle('hidden', !viewState.tglSearch);
+      paintArticlesPage();
+    });
+    searchClear.addEventListener('click', () => {
+      viewState.tglSearch = '';
+      viewState.tglArticlesPage = 1;
+      searchInput.value = '';
+      searchClear.classList.add('hidden');
+      paintArticlesPage();
+    });
+    document.getElementById('tgl-art-league-row').addEventListener('click', (e) => {
+      const btn = e.target.closest('button[data-league]');
+      if (!btn) return;
+      viewState.tglLeague = btn.dataset.league;
+      viewState.tglArticlesPage = 1;
+      paintArticlesPage();
+    });
+
+    paintArticlesPage();
+    restoreListScrollIfNeeded('#/tgl/articles');
   }
 
   // =========================================================================
@@ -1722,7 +2163,11 @@
     const backHash = viewState.lastListHash && (viewState.lastListHash.startsWith('#/archive') || viewState.lastListHash.startsWith('#/tgl'))
       ? viewState.lastListHash
       : '#/tgl';
-    const backLabel = backHash.startsWith('#/archive') ? str(lang, 'tglBackToArchive') : str(lang, 'tglBackToHub');
+    const backLabel = backHash.startsWith('#/archive')
+      ? str(lang, 'tglBackToArchive')
+      : backHash.startsWith('#/tgl/articles')
+        ? str(lang, 'tglBackToArticles')
+        : str(lang, 'tglBackToHub');
 
     if (!article) {
       root.innerHTML = `
@@ -2088,7 +2533,11 @@
     const backBtn = document.getElementById('tgl-article-back-link');
     if (backBtn) {
       backBtn.addEventListener('click', () => {
-        viewState.pendingRestoreHash = backHash.startsWith('#/archive') ? '#/archive' : '#/tgl';
+        viewState.pendingRestoreHash = backHash.startsWith('#/archive')
+          ? '#/archive'
+          : backHash.startsWith('#/tgl/articles')
+            ? '#/tgl/articles'
+            : '#/tgl';
       });
     }
 
@@ -2100,6 +2549,8 @@
     renderHomeTglStrip,
     renderArchiveView,
     renderTglHubView,
+    renderTglVideosView,
+    renderTglArticlesView,
     renderTglArticleView,
     restoreListScrollIfNeeded,
   };
