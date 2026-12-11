@@ -6,7 +6,15 @@
     <description>PGA·LPGA·KPGA·KLPGA 월간 골프 웹진과 TGL·WTGL 데일리 하이라이트</description>
     <language>ko</language>
     <atom:link href="https://crimsontiger84.github.io/golf-monthly-2026/rss.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Fri, 11 Dec 2026 07:00:00 +0900</lastBuildDate>
+    <lastBuildDate>Sat, 12 Dec 2026 07:00:00 +0900</lastBuildDate>
+    <item>
+      <title>WTGL 데일리: 보스턴-LA 최종전 D-4…로스터 매치업과 연말 아레나 일정</title>
+      <link>https://crimsontiger84.github.io/golf-monthly-2026/a/art-454e73ac7670.html</link>
+      <guid isPermaLink="false">fairway:tgl:art-454e73ac7670</guid>
+      <pubDate>Sat, 12 Dec 2026 07:00:00 +0900</pubDate>
+      <category>WTGL</category>
+      <description>플레이오프 막차 티켓이 걸린 12월 16일 보스턴-LA 최종전을 나흘 앞두고 양 팀 로스터와 4강 선착 팀들의 흐름, 연말 TGL 개막 로드맵을 짚었다.</description>
+    </item>
     <item>
       <title>WTGL 데일리: 휴식일 점검…112승 로스터의 저력과 연말 포스트시즌 로드맵</title>
       <link>https://crimsontiger84.github.io/golf-monthly-2026/a/art-3980e0b961de.html</link>
@@ -238,14 +246,6 @@
       <pubDate>Fri, 27 Nov 2026 23:00:00 +0900</pubDate>
       <category>WTGL</category>
       <description>WTGL 최초의 ABC 지상파 일요일 더블헤더에서 보스턴-뉴욕, 무패 모터 시티-애틀랜타가 플레이오프 분수령을 놓고 격돌한다.</description>
-    </item>
-    <item>
-      <title>애틀랜타 WTGL 첫 출격 vs 첫 승 노리는 보스턴, 매치 4 전망</title>
-      <link>https://crimsontiger84.github.io/golf-monthly-2026/a/art-a222e08c832d.html</link>
-      <guid isPermaLink="false">fairway:tgl:art-a222e08c832d</guid>
-      <pubDate>Thu, 19 Nov 2026 23:00:00 +0900</pubDate>
-      <category>WTGL</category>
-      <description>찰리 헐·안드레아 리의 애틀랜타 WTGL 데뷔전과 한국 유일 출전 선수 윤이나가 첫선을 보이는 보스턴의 매치 4를 전망했다.</description>
     </item>
   </channel>
 </rss>

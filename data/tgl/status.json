@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-11T07:05:00+09:00",
+  "updated_at": "2026-12-12T07:05:00+09:00",
   "run_ok": true,
-  "last_ok_at": "2026-12-11T07:05:00+09:00",
+  "last_ok_at": "2026-12-12T07:05:00+09:00",
   "leagues": {
     "TGL": {
       "state": "off_season",
@@ -29,11 +29,8 @@
     }
   },
   "today_item_ids": [
-    "art-3980e0b961de",
-    "yt-oJdKLKFrUpE",
-    "yt-Nck9namlTwE",
-    "yt-taK186E_CHk",
-    "yt-QhWSl8PIUPc"
+    "art-454e73ac7670",
+    "yt-ygooyIbo4Cg"
   ],
   "screenshots": [
     {
