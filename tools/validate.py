@@ -124,8 +124,8 @@ for m in index["months"]:
         urls += e.get("sources", [])
         if e.get("verified") is not True:
             warn(we, "verified=false → 사이트에 노출되지 않음")
-    if not 3 <= len(mo.get("issues", [])) <= 5:
-        warn(w, f"산업 이슈 {len(mo.get('issues', []))}개 (권장 3~5)")
+    if not 3 <= len(mo.get("issues", [])) <= 8:
+        warn(w, f"산업 이슈 {len(mo.get('issues', []))}개 (권장 3~8)")
     for it in mo.get("issues", []):
         wi = f"{w}:{it.get('id')}"
         if it.get("category") not in CATS:

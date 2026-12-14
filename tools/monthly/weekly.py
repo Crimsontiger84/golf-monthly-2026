@@ -98,6 +98,10 @@ def p_videos(M):
 
 def p_issues(M, s, e, final):
     n = "총 5개가 되도록" if final else "이번 주까지 보도된 것 중 중요한 것을 추가해 최대 5개까지"
+    cand = RAW / f"issue_candidates_{M:02d}.md"
+    if cand.exists():  # 본부장·대표가 지정한 추가 후보(2026-12-11): 확인되면 5개를 넘어 최대 8개까지
+        n = (f"아래 지정 후보를 원문으로 확인해 사실이면 추가하고(분류 중복 허용), 그 밖에 중요한 것이 있으면 더해 최대 8개까지\n"
+             f"지정 후보 파일 `projects/golf-monthly-2026/raw/monthly/{cand.name}`:\n{cand.read_text(encoding='utf-8')}\n")
     return f"""[{Y}년 {M}월호 — 골프 산업 이슈 ({s} ~ {e})]
 `data/2026/{M:02d}.json`의 issues에 {n} 채운다(기존 항목 유지). 경기 결과 기사는 제외.
 분류가 겹치지 않게: equipment, media, sponsorship, screen_tech, course_travel, policy. 한국·해외 섞기.
