@@ -6,7 +6,15 @@
     <description>PGA·LPGA·KPGA·KLPGA 월간 골프 웹진과 TGL·WTGL 데일리 하이라이트</description>
     <language>ko</language>
     <atom:link href="https://crimsontiger84.github.io/golf-monthly-2026/rss.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Sat, 12 Dec 2026 07:00:00 +0900</lastBuildDate>
+    <lastBuildDate>Mon, 14 Dec 2026 07:00:00 +0900</lastBuildDate>
+    <item>
+      <title>WTGL 데일리: 워드·앨리슨 리 상승세…보스턴-LA 최종전 D-2 4강 분수령</title>
+      <link>https://crimsontiger84.github.io/golf-monthly-2026/a/art-fe6b4a75e3d3.html</link>
+      <guid isPermaLink="false">fairway:tgl:art-fe6b4a75e3d3</guid>
+      <pubDate>Mon, 14 Dec 2026 07:00:00 +0900</pubDate>
+      <category>WTGL</category>
+      <description>그랜트 손튼 인비테이셔널에서 맹활약한 로티 워드와 앨리슨 리가 승점 1점 차 4강 티켓이 걸린 12월 16일 WTGL 최종전으로 향한다.</description>
+    </item>
     <item>
       <title>WTGL 데일리: 보스턴-LA 최종전 D-4…로스터 매치업과 연말 아레나 일정</title>
       <link>https://crimsontiger84.github.io/golf-monthly-2026/a/art-454e73ac7670.html</link>
@@ -238,14 +246,6 @@
       <pubDate>Mon, 30 Nov 2026 08:21:00 +0900</pubDate>
       <category>WTGL</category>
       <description>모터 시티가 개막 3연승으로 WTGL 4강에 가장 먼저 안착한 가운데, 남은 플레이오프 티켓 3장을 둘러싼 4개 구단의 순위 셈법을 정리했다.</description>
-    </item>
-    <item>
-      <title>WTGL 첫 ABC 더블헤더, 보스턴-뉴욕·모터 시티-애틀랜타 격돌</title>
-      <link>https://crimsontiger84.github.io/golf-monthly-2026/a/art-cf24a5d52086.html</link>
-      <guid isPermaLink="false">fairway:tgl:art-cf24a5d52086</guid>
-      <pubDate>Fri, 27 Nov 2026 23:00:00 +0900</pubDate>
-      <category>WTGL</category>
-      <description>WTGL 최초의 ABC 지상파 일요일 더블헤더에서 보스턴-뉴욕, 무패 모터 시티-애틀랜타가 플레이오프 분수령을 놓고 격돌한다.</description>
     </item>
   </channel>
 </rss>
