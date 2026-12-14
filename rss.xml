@@ -6,7 +6,15 @@
     <description>PGA·LPGA·KPGA·KLPGA 월간 골프 웹진과 TGL·WTGL 데일리 하이라이트</description>
     <language>ko</language>
     <atom:link href="https://crimsontiger84.github.io/golf-monthly-2026/rss.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Mon, 14 Dec 2026 09:00:00 +0900</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 07:00:00 +0900</lastBuildDate>
+    <item>
+      <title>WTGL 데일리: 보스턴-LA 최종전 D-1…미셸 위 웨스트 vs 로티 워드 4강 단두대 매치</title>
+      <link>https://crimsontiger84.github.io/golf-monthly-2026/a/art-cb1adb33d249.html</link>
+      <guid isPermaLink="false">fairway:tgl:art-cb1adb33d249</guid>
+      <pubDate>Tue, 15 Dec 2026 07:00:00 +0900</pubDate>
+      <category>WTGL</category>
+      <description>승점 1점 차로 맞선 4위 보스턴 커먼과 5위 LA 골프 클럽이 12월 16일 소파이 센터에서 최정예 3인 라인업으로 마지막 4강 티켓을 다툰다.</description>
+    </item>
     <item>
       <title>에디터 노트: 정규 대회는 쉬어가도, 12월 골프 비즈니스 시계는 멈추지 않았다</title>
       <link>https://crimsontiger84.github.io/golf-monthly-2026/a/2026-12-editor.html</link>
@@ -238,14 +246,6 @@
       <pubDate>Mon, 30 Nov 2026 09:00:00 +0900</pubDate>
       <category>페어웨이 2026년 11월호</category>
       <description>한국미즈노가 11월 18일 460cc 'JPX ONE MAX' 드라이버를 출시했다. 토레이 나노알로이 소재와 10K MOI 설계를 앞세워 비수기 드라이버 시장의 기술 경쟁에 불을 붙였다.</description>
-    </item>
-    <item>
-      <title>이달의 선수: 김민솔, 상금왕·대상 석권으로 KLPGA 첫 16억 시대를 열다</title>
-      <link>https://crimsontiger84.github.io/golf-monthly-2026/a/2026-11-player.html</link>
-      <guid isPermaLink="false">fairway:monthly:2026-11-player</guid>
-      <pubDate>Mon, 30 Nov 2026 09:00:00 +0900</pubDate>
-      <category>페어웨이 2026년 11월호</category>
-      <description>상반기 신인 최다 타이 3승, KLPGA 사상 첫 단일 시즌 상금 16억 원 돌파, 그리고 대상과 상금왕 동시 확정. 슈퍼 루키 김민솔이 2026년 한국 여자 골프의 중심에 섰다.</description>
     </item>
   </channel>
 </rss>
