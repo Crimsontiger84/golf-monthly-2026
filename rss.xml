@@ -6,7 +6,15 @@
     <description>PGA·LPGA·KPGA·KLPGA 월간 골프 웹진과 TGL·WTGL 데일리 하이라이트</description>
     <language>ko</language>
     <atom:link href="https://crimsontiger84.github.io/golf-monthly-2026/rss.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Tue, 15 Dec 2026 07:00:00 +0900</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 07:00:00 +0900</lastBuildDate>
+    <item>
+      <title>WTGL 데일리: 보스턴-LA 최종전 D-Day…오늘 오전 10시 4강 마지막 티켓 결정</title>
+      <link>https://crimsontiger84.github.io/golf-monthly-2026/a/art-7aa036450cdc.html</link>
+      <guid isPermaLink="false">fairway:tgl:art-7aa036450cdc</guid>
+      <pubDate>Wed, 16 Dec 2026 07:00:00 +0900</pubDate>
+      <category>WTGL</category>
+      <description>오늘 오전 10시 소파이 센터에서 열리는 보스턴 커먼과 LA 골프 클럽의 정규 최종전이 WTGL 초대 포스트시즌 4강 대진을 완성한다.</description>
+    </item>
     <item>
       <title>WTGL 데일리: 보스턴-LA 최종전 D-1…미셸 위 웨스트 vs 로티 워드 4강 단두대 매치</title>
       <link>https://crimsontiger84.github.io/golf-monthly-2026/a/art-cb1adb33d249.html</link>
@@ -238,14 +246,6 @@
       <pubDate>Mon, 30 Nov 2026 09:00:00 +0900</pubDate>
       <category>페어웨이 2026년 11월호</category>
       <description>11월 2일 컴플라이언스 솔루션스가 신설 오스틴 챔피언십 프레젠팅 스폰서로 합류했다. 크리에이터 브랜드 이탈 변수를 B2B 전문 기업과 장기 후원사들이 메운 11월 골프 스폰서십 지형을 짚었다.</description>
-    </item>
-    <item>
-      <title>티타늄 위에 얹은 나노알로이: 한국미즈노 'JPX ONE MAX'가 겨냥한 10K 관용성 전쟁</title>
-      <link>https://crimsontiger84.github.io/golf-monthly-2026/a/2026-11-industry-equipment.html</link>
-      <guid isPermaLink="false">fairway:monthly:2026-11-industry-equipment</guid>
-      <pubDate>Mon, 30 Nov 2026 09:00:00 +0900</pubDate>
-      <category>페어웨이 2026년 11월호</category>
-      <description>한국미즈노가 11월 18일 460cc 'JPX ONE MAX' 드라이버를 출시했다. 토레이 나노알로이 소재와 10K MOI 설계를 앞세워 비수기 드라이버 시장의 기술 경쟁에 불을 붙였다.</description>
     </item>
   </channel>
 </rss>

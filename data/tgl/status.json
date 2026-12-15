@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-15T07:05:00+09:00",
+  "updated_at": "2026-12-16T07:05:00+09:00",
   "run_ok": true,
-  "last_ok_at": "2026-12-15T07:05:00+09:00",
+  "last_ok_at": "2026-12-16T07:05:00+09:00",
   "leagues": {
     "TGL": {
       "state": "off_season",
@@ -17,8 +17,8 @@
     },
     "WTGL": {
       "state": "no_match",
-      "message_ko": "오늘은 WTGL 경기가 없습니다. 다음 경기: 12월 16일(수) 10:00 KST — Boston Common Golf vs Los Angeles Golf Club",
-      "message_en": "There is no WTGL match today. Next match: Dec 16 at 10:00 KST — Boston vs Los Angeles.",
+      "message_ko": "오늘 오전 10:00 KST에 WTGL 정규 최종전이 열립니다: Boston Common Golf vs Los Angeles Golf Club",
+      "message_en": "The WTGL regular finale starts today at 10:00 KST — Boston vs Los Angeles.",
       "next_match": {
         "date_kst": "12월 16일(수) 10:00 KST",
         "date_local": "2026-12-15 08:00 PM EST",
@@ -29,8 +29,8 @@
     }
   },
   "today_item_ids": [
-    "art-cb1adb33d249",
-    "yt-JojIQkrSb-c"
+    "art-7aa036450cdc",
+    "yt-ma70iEAqxno"
   ],
   "screenshots": [
     {
