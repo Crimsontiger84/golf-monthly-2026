@@ -1445,6 +1445,182 @@
       "collected_at": "2026-12-16T07:05:00+09:00",
       "match_ref": "match-wtgl-2026-12-08-atl-vs-ny",
       "video_id": "ma70iEAqxno"
+    },
+    {
+      "id": "match-wtgl-2026-12-15-bos-vs-la",
+      "type": "match",
+      "league": "WTGL",
+      "season": "2026",
+      "title": "Los Angeles Golf Club 6 - 4 Boston Common Golf (WTGL 매치 10)",
+      "summary_ko": "로스앤젤레스 골프 클럽이 4-4 동점으로 맞선 마지막 15번 홀에서 해머를 던진 뒤 미셸 위 웨스트의 버디로 2점을 따내며 보스턴 커먼 골프를 6-4로 꺾고 4강 막차에 탑승했습니다.",
+      "summary_en": "Los Angeles Golf Club beat Boston Common Golf 6-4 in WTGL Match 10. Michelle Wie West made a birdie on Hole 15 to win the final playoff spot.",
+      "source_name": "LPGA Official",
+      "source_url": "https://www.lpga.com/news/2026/la-punches-playoff-ticket-holds-off-boston-comeback",
+      "published_at": "2026-12-16T12:00:00+09:00",
+      "collected_at": "2026-12-17T11:00:00+09:00",
+      "match_ref": null,
+      "match": {
+        "home": "Boston Common Golf",
+        "away": "Los Angeles Golf Club",
+        "score_home": 4,
+        "score_away": 6,
+        "winner": "Los Angeles Golf Club",
+        "status": "final",
+        "official_url": "https://wtglgolf.com/schedule",
+        "venue": "SoFi Center",
+        "date_local": "2026-12-15 08:00 PM EST",
+        "match_points": "Los Angeles Golf Club 2점",
+        "stage": "WTGL 매치 10 (정규 최종전)"
+      }
+    },
+    {
+      "id": "art-fc897c09d26f",
+      "type": "article",
+      "kind": "daily",
+      "league": "WTGL",
+      "season": "2026",
+      "title": "WTGL Daily, Dec 17: Michelle Wie West and Los Angeles Beat Boston 6-4 to Reach Playoffs",
+      "headline_ko": "15번 홀 해머 적중…미셸 위 웨스트의 LA, 보스턴 꺾고 WTGL 4강 막차",
+      "dek_ko": "미셸 위 웨스트가 새 브룸스틱 퍼터로 15번 홀 결승 버디를 뽑아내며 LA의 6-4 승리와 4강 진출을 완성했다.",
+      "dek_en": "Michelle Wie West used a new broomstick putter to win Hole 15 and lift Los Angeles to a 6-4 victory over Boston for the final WTGL playoff spot.",
+      "summary_ko": "로스앤젤레스 골프 클럽이 WTGL 정규 최종전에서 보스턴 커먼 골프를 6-4로 꺾고 4번 시드로 플레이오프 막차에 올랐습니다. 미셸 위 웨스트는 15번 홀 해머 승부처에서 버디를 확정하며 팀을 4강으로 이끌었습니다.",
+      "summary_en": "Los Angeles Golf Club beat Boston Common Golf 6-4 to reach the WTGL playoffs. Michelle Wie West won the final hole with a clutch birdie.",
+      "vocab": [
+        {
+          "word": "playoffs",
+          "meaning_ko": "플레이오프(포스트시즌 결선 토너먼트)"
+        },
+        {
+          "word": "clutch",
+          "meaning_ko": "결정적인 순간에 강한, 승부처의"
+        },
+        {
+          "word": "birdie",
+          "meaning_ko": "버디(기준 타수보다 1타 적게 홀아웃)"
+        }
+      ],
+      "body_ko": "## 15번 홀 해머 승부수, LA가 정규 최종전을 끝냈다\n\n2026년 WTGL 초대 시즌 정규리그 마지막 경기에서 로스앤젤레스 골프 클럽(LAGC)이 극적인 반전을 완성했다. 12월 16일(한국시간) 플로리다주 팜비치가든스의 소파이 센터에서 열린 매치 10에서 LA는 보스턴 커먼 골프를 6-4로 꺾었다. 정규전 승리가 반드시 필요했던 LA는 4-4로 맞선 마지막 15번 홀(파4)에서 점수를 두 배로 거는 해머를 던졌고, 미셸 위 웨스트가 156마일이 넘는 티샷으로 그린을 공략한 뒤 43.5피트 이글 퍼트를 홀 2피트 이내에 붙여 버디를 확정했다. 보스턴의 메건 캉이 약 23피트 버디 퍼트를 놓치면서 LA의 6-4 승리와 4강 진출이 확정됐다.\n\n## 브룸스틱 퍼터와 트리플스 3연속 홀 승리\n\n이날 승부의 출발점은 미셸 위 웨스트가 경기 사흘 전 처음 손에 쥔 브룸스틱 퍼터였다. 동료 앨리슨 리가 6개월간 권유해 온 긴 퍼터로 바꾼 위 웨스트는 1번 홀에서 가비 로페스가 남긴 17피트 8인치 버디 퍼트를 성공시키며 포문을 열었다. 이어 2번 홀에서는 앨리슨 리의 정교한 칩샷으로 버디를 추가했고, 3번 홀에서는 로페스가 5.5피트 파 세이브를 해내며 WTGL 사상 최초로 개막 3개 홀을 연속 승리했다. 앞선 3경기 트리플스 27개 홀에서 단 2홀만 따냈던 LA는 이날 6번 홀까지 4-1로 앞서며 완전히 달라진 경기력을 보였다.\n\n## 보스턴의 매서운 추격과 윤이나의 결장\n\n연장전만 가도 4강에 오를 수 있었던 보스턴 커먼 골프의 저력도 만만치 않았다. 셀린 부티에, 메건 캉, 로티 워드로 나선 보스턴은 7번 홀에서 해머 전략으로 1점을 만회했고, 8번 홀에서는 캉의 어프로치에 이은 워드의 버디로 4-3까지 따라붙었다. 싱글스 승부로 넘어간 12번 홀에서는 메건 캉이 20피트 버디 퍼트를 성공시키며 승부를 4-4 원점으로 돌렸다. 그러나 마지막 15번 홀에서 LA의 해머 공세를 막아내지 못하며 정규리그 최종 성적 1승 2패 1연장패(승점 3점)로 5위에 머물렀다. 한국 선수 유일의 WTGL 멤버인 윤이나는 이번 최종전 로테이션에서 빠져 벤치에서 팀의 탈락을 지켜봐야 했다.\n\n## 초대 WTGL 4강 대진 완성, 이제 단판 준결승\n\n정규리그 10경기가 모두 끝나면서 초대 WTGL 플레이오프 4강 대진이 확정됐다. LA는 승점 4점(2승 2패, 홀 승리 11)으로 애틀랜타 드라이브 GC(승점 4점, 홀 승리 20), 뉴욕 골프 클럽(승점 4점, 홀 승리 15)과 동률을 이뤘으나 홀 승리 수에서 4번 시드를 받았다. 준결승 첫 경기는 12월 21일(월) 오전 3시(KST, ESPN 중계) 2번 시드 애틀랜타와 3번 시드 뉴욕이 맞붙는다. 이어 12월 22일(화) 오전 10시(KST, ION 중계)에는 1번 시드 모터 시티 골프 클럽(3승 1패, 승점 6점)과 극적으로 살아남은 4번 시드 LA가 결승 진출을 놓고 격돌한다.",
+      "body_en": "## Los Angeles Wins Hole 15 Hammer to Reach Playoffs\n\nLos Angeles Golf Club completed a dramatic comeback in the WTGL regular-season finale. On December 15 at SoFi Center in Florida, Los Angeles beat Boston Common Golf 6-4. Los Angeles entered the night needing a regulation win to reach the four-team playoffs. A loss or an overtime match would have ended their inaugural season right away. The score stood tied 4-4 on the par-4 15th hole. Los Angeles threw the Hammer to double the hole value to two points. Michelle Wie West drove the green with a 156 mph ball speed shot. She then lagged her 43.5-foot eagle putt within two feet of the cup. Boston gave her the birdie, and Megan Khang missed a 23-foot birdie try. That miss sealed the 6-4 win and sent Los Angeles into the postseason.\n\n## Broomstick Putter Fuels Historic Fast Start\n\nMichelle Wie West sparked the victory with a brand-new broomstick putter. Teammate Alison Lee had urged her to switch to the long putter for six months. The new club arrived just three days before the big match. Wie West admitted she felt nervous over her first putt with the new club. Still, she sank a 17-foot birdie putt on Hole 1 to start a fast run. Alison Lee chipped close on Hole 2 for a conceded birdie. Gaby Lopez saved par from five feet on Hole 3 after Celine Boutier missed. Los Angeles became the first WTGL team to win the opening three holes. Before Tuesday night, Los Angeles had won only two Triples holes in three matches. By Hole 6, Los Angeles held a strong 4-1 lead over Boston.\n\n## Boston Rallies Late Before Falling Short\n\nBoston Common Golf only needed overtime to take the final playoff spot. Celine Boutier, Megan Khang, and Lottie Woad fought back with steady team play. Boston won Hole 7 after Los Angeles declined a Hammer challenge. Khang hit a sharp approach shot on Hole 8, and Woad made the birdie putt. After three tied holes, Khang drained a 20-foot birdie putt on Hole 12. That clutch putt tied the match at 4-4 and raised the tension inside SoFi Center. Both teams traded ties on Holes 13 and 14 to set up a final-hole showdown. Boston still came up short on Hole 15 and finished fifth with three points. South Korean rookie Ina Yoon did not play in the regular-season finale.\n\n## Four-Team WTGL Semifinals Are Now Set\n\nThe inaugural WTGL regular season is complete, and four teams move on to the playoffs. Motor City Golf Club holds the top seed with three wins and six points. Atlanta Drive GC, New York Golf Club, and Los Angeles Golf Club all finished with four points. Total holes won broke the three-way tie in the standings. Atlanta took the second seed with 20 holes won, and New York took third with 15. Los Angeles claimed the fourth seed with 11 holes won. In the first semifinal, Atlanta faces New York on December 21 at 03:00 KST on ESPN. In the second semifinal, Motor City meets Los Angeles on December 22 at 10:00 KST on ION. The two winners will advance to the best-of-three Finals series later in the week.",
+      "read_min": 3,
+      "source_name": "Yardbarker",
+      "source_url": "https://www.yardbarker.com/golf/articles/michelle_wie_wests_new_putter_helps_send_los_angeles_to_wtgl_playoffs/s1_17615_44718932",
+      "read_url": "https://www.yardbarker.com/golf/articles/michelle_wie_wests_new_putter_helps_send_los_angeles_to_wtgl_playoffs/s1_17615_44718932",
+      "sources": [
+        {
+          "name": "Yardbarker (미셸 위 웨스트의 브룸스틱 퍼터와 LA 6-4 승리·홀별 전개)",
+          "url": "https://www.yardbarker.com/golf/articles/michelle_wie_wests_new_putter_helps_send_los_angeles_to_wtgl_playoffs/s1_17615_44718932"
+        },
+        {
+          "name": "Just Women's Sports (LA 4번 시드 확정·15번 홀 이글 퍼트 래그 및 경기 후 소감)",
+          "url": "https://justwomenssports.com/reads/michelle-wie-west-wtgl-playoffs-la-golf-club-win-boston-common-golf/"
+        },
+        {
+          "name": "The Sun Malaysia (LA 마지막 홀 극적 승리 및 WTGL 플레이오프 4강 진출)",
+          "url": "https://thesun.my/sports/golf/michelle-wie-west-led-los-angeles-fc-qualified-for-wtgl-playoff-following-last-hole-heroics/"
+        },
+        {
+          "name": "LPGA Official (WTGL 매치 10 공식 경기 결과·보스턴 추격전 및 플레이오프 진출)",
+          "url": "https://www.lpga.com/news/2026/la-punches-playoff-ticket-holds-off-boston-comeback"
+        }
+      ],
+      "published_at": "2026-12-17T07:00:00+09:00",
+      "collected_at": "2026-12-17T11:00:00+09:00",
+      "match_ref": "match-wtgl-2026-12-15-bos-vs-la",
+      "media_image": {
+        "url": "https://www.yardbarker.com/media/2/d/2d5ddcbc1515d20f3a306d464832552d969cf4b2/thumb_16x9/wtgl-presented-by-sofi-la-v-bos.jpg",
+        "credit": "Yardbarker",
+        "link": "https://www.yardbarker.com/golf/articles/michelle_wie_wests_new_putter_helps_send_los_angeles_to_wtgl_playoffs/s1_17615_44718932"
+      }
+    },
+    {
+      "id": "yt-hmYxjKypJ6g",
+      "type": "video",
+      "league": "WTGL",
+      "season": "2026",
+      "title": "LA gets it done, clinches Playoffs spot | Match 10 Highlights | Los Angeles vs. Boston",
+      "summary_ko": "로스앤젤레스 골프 클럽이 보스턴 커먼 골프를 6-4로 꺾고 WTGL 플레이오프 막차에 오른 매치 10 공식 하이라이트입니다.",
+      "summary_en": "Watch the official highlights from WTGL Match 10. Los Angeles beat Boston 6-4 to take the last playoff spot.",
+      "source_name": "TGL",
+      "source_url": "https://www.youtube.com/watch?v=hmYxjKypJ6g",
+      "published_at": "2026-12-16T13:10:11+09:00",
+      "collected_at": "2026-12-17T11:00:00+09:00",
+      "match_ref": "match-wtgl-2026-12-15-bos-vs-la",
+      "video_id": "hmYxjKypJ6g"
+    },
+    {
+      "id": "yt-IWuIV9UJIvU",
+      "type": "video",
+      "league": "WTGL",
+      "season": "2026",
+      "title": "Extended Highlights | Match 10 | Los Angeles Golf Club vs. Boston Common Golf",
+      "summary_ko": "LA의 초반 3연속 홀 승리와 보스턴의 4-4 추격, 15번 홀 해머 결승전까지 담은 매치 10 확장 하이라이트입니다.",
+      "summary_en": "Watch the extended highlights from WTGL Match 10 between Los Angeles and Boston. Enjoy every key shot from the regular-season finale.",
+      "source_name": "TGL",
+      "source_url": "https://www.youtube.com/watch?v=IWuIV9UJIvU",
+      "published_at": "2026-12-16T13:06:40+09:00",
+      "collected_at": "2026-12-17T11:00:00+09:00",
+      "match_ref": "match-wtgl-2026-12-15-bos-vs-la",
+      "video_id": "IWuIV9UJIvU"
+    },
+    {
+      "id": "yt-7YbyQKjtZig",
+      "type": "video",
+      "league": "WTGL",
+      "season": "2026",
+      "title": "Top 15 Moments Match 10 | Los Angeles Golf Club vs. Boston Common Golf",
+      "summary_ko": "정규리그 최종전 LA 대 보스턴 맞대결에서 나온 명장면 15선을 모은 공식 클립입니다.",
+      "summary_en": "Watch the top 15 moments from WTGL Match 10. Both teams made big plays in a tight battle for the playoffs.",
+      "source_name": "TGL",
+      "source_url": "https://www.youtube.com/watch?v=7YbyQKjtZig",
+      "published_at": "2026-12-17T03:47:18+09:00",
+      "collected_at": "2026-12-17T11:00:00+09:00",
+      "match_ref": "match-wtgl-2026-12-15-bos-vs-la",
+      "video_id": "7YbyQKjtZig"
+    },
+    {
+      "id": "yt-8fs0L9SWC0I",
+      "type": "video",
+      "league": "WTGL",
+      "season": "2026",
+      "title": "WTGL Match 10 Press Conferences: Los Angeles Golf Club vs. Boston Common Golf",
+      "summary_ko": "매치 10 종료 후 4강 진출을 확정한 LA와 정규 시즌을 마친 보스턴 선수들의 공식 기자회견 영상입니다.",
+      "summary_en": "Watch the post-match press conferences from WTGL Match 10. Players from Los Angeles and Boston share thoughts on the finale.",
+      "source_name": "TGL",
+      "source_url": "https://www.youtube.com/watch?v=8fs0L9SWC0I",
+      "published_at": "2026-12-17T05:15:04+09:00",
+      "collected_at": "2026-12-17T11:00:00+09:00",
+      "match_ref": "match-wtgl-2026-12-15-bos-vs-la",
+      "video_id": "8fs0L9SWC0I"
+    },
+    {
+      "id": "yt-pxTVHLlDtDA",
+      "type": "video",
+      "league": "WTGL",
+      "season": "2026",
+      "title": "Best Putts | WTGL Match 10 | Los Angeles Golf Club vs. Boston Common Golf",
+      "summary_ko": "미셸 위 웨스트의 브룸스틱 버디 퍼트와 메건 캉의 12번 홀 동점 버디 등 매치 10 주요 퍼트 모음입니다.",
+      "summary_en": "Watch the best putts from WTGL Match 10. Michelle Wie West and Megan Khang rolled in key putts under pressure.",
+      "source_name": "TGL",
+      "source_url": "https://www.youtube.com/watch?v=pxTVHLlDtDA",
+      "published_at": "2026-12-16T12:40:12+09:00",
+      "collected_at": "2026-12-17T11:00:00+09:00",
+      "match_ref": "match-wtgl-2026-12-15-bos-vs-la",
+      "video_id": "pxTVHLlDtDA"
+    },
+    {
+      "id": "yt-F2FdE3gxET8",
+      "type": "video",
+      "league": "WTGL",
+      "season": "2026",
+      "title": "Los Angeles Golf Club | Best Shots | WTGL Match 10 vs. Boston Common Golf",
+      "summary_ko": "미셸 위 웨스트, 앨리슨 리, 가비 로페스가 6-4 승리와 4강 진출을 합작한 LA 베스트 샷 모음입니다.",
+      "summary_en": "Watch the best shots by Los Angeles Golf Club in WTGL Match 10. The trio played strong golf to reach the semifinals.",
+      "source_name": "TGL",
+      "source_url": "https://www.youtube.com/watch?v=F2FdE3gxET8",
+      "published_at": "2026-12-16T12:33:14+09:00",
+      "collected_at": "2026-12-17T11:00:00+09:00",
+      "match_ref": "match-wtgl-2026-12-15-bos-vs-la",
+      "video_id": "F2FdE3gxET8"
     }
   ]
 }

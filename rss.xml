@@ -6,7 +6,15 @@
     <description>PGA·LPGA·KPGA·KLPGA 월간 골프 웹진과 TGL·WTGL 데일리 하이라이트</description>
     <language>ko</language>
     <atom:link href="https://crimsontiger84.github.io/golf-monthly-2026/rss.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Wed, 16 Dec 2026 07:00:00 +0900</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 07:00:00 +0900</lastBuildDate>
+    <item>
+      <title>15번 홀 해머 적중…미셸 위 웨스트의 LA, 보스턴 꺾고 WTGL 4강 막차</title>
+      <link>https://crimsontiger84.github.io/golf-monthly-2026/a/art-fc897c09d26f.html</link>
+      <guid isPermaLink="false">fairway:tgl:art-fc897c09d26f</guid>
+      <pubDate>Thu, 17 Dec 2026 07:00:00 +0900</pubDate>
+      <category>WTGL</category>
+      <description>미셸 위 웨스트가 새 브룸스틱 퍼터로 15번 홀 결승 버디를 뽑아내며 LA의 6-4 승리와 4강 진출을 완성했다.</description>
+    </item>
     <item>
       <title>WTGL 데일리: 보스턴-LA 최종전 D-Day…오늘 오전 10시 4강 마지막 티켓 결정</title>
       <link>https://crimsontiger84.github.io/golf-monthly-2026/a/art-7aa036450cdc.html</link>
@@ -238,14 +246,6 @@
       <pubDate>Mon, 30 Nov 2026 09:00:00 +0900</pubDate>
       <category>페어웨이 2026년 11월호</category>
       <description>TMRW 스포츠와 LPGA가 합작한 여자 실내 팀 골프 리그 WTGL이 11월 8일 공식 개막했다. 5개 팀 25명의 스타와 ESPN·스카이스포츠 중계가 결합하며 스크린 스포츠 비즈니스의 지평이 넓어졌다.</description>
-    </item>
-    <item>
-      <title>오스틴 챔피언십의 반전 후원: 크리에이터 대신 B2B 기업이 채운 가을 시리즈의 빈자리</title>
-      <link>https://crimsontiger84.github.io/golf-monthly-2026/a/2026-11-industry-sponsorship.html</link>
-      <guid isPermaLink="false">fairway:monthly:2026-11-industry-sponsorship</guid>
-      <pubDate>Mon, 30 Nov 2026 09:00:00 +0900</pubDate>
-      <category>페어웨이 2026년 11월호</category>
-      <description>11월 2일 컴플라이언스 솔루션스가 신설 오스틴 챔피언십 프레젠팅 스폰서로 합류했다. 크리에이터 브랜드 이탈 변수를 B2B 전문 기업과 장기 후원사들이 메운 11월 골프 스폰서십 지형을 짚었다.</description>
     </item>
   </channel>
 </rss>
