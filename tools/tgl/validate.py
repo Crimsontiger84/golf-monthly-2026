@@ -574,6 +574,8 @@ def main() -> int:
             for m in later_matches:
                 if m.get("league") != it.get("league") or m.get("published_at", "") <= it.get("published_at", ""):
                     continue
+                if it.get("collected_at") and it["collected_at"] < m.get("published_at", ""):
+                    continue  # 경기 종료 전에 수집된 기사는 그 결과를 담을 수 없음(경기 중 스코어 오탐 방지, 2026-12-17)
                 sc = re.search(r"(\d+)\s*-\s*(\d+)", m.get("title", ""))
                 if not sc:
                     continue
