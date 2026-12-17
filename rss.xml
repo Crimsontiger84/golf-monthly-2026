@@ -6,7 +6,15 @@
     <description>PGA·LPGA·KPGA·KLPGA 월간 골프 웹진과 TGL·WTGL 데일리 하이라이트</description>
     <language>ko</language>
     <atom:link href="https://crimsontiger84.github.io/golf-monthly-2026/rss.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Thu, 17 Dec 2026 07:00:00 +0900</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 07:00:00 +0900</lastBuildDate>
+    <item>
+      <title>WTGL 4강 D-3…애틀랜타-뉴욕 리턴매치·선두 모터시티 vs LA 격돌</title>
+      <link>https://crimsontiger84.github.io/golf-monthly-2026/a/art-01b0f6a965f0.html</link>
+      <guid isPermaLink="false">fairway:tgl:art-01b0f6a965f0</guid>
+      <pubDate>Fri, 18 Dec 2026 07:00:00 +0900</pubDate>
+      <category>WTGL</category>
+      <description>초대 WTGL 정규리그가 막을 내리면서 애틀랜타-뉴욕, 모터 시티-로스앤젤레스의 단판 준결승 대진이 본격 카운트다운에 들어갔다.</description>
+    </item>
     <item>
       <title>15번 홀 해머 적중…미셸 위 웨스트의 LA, 보스턴 꺾고 WTGL 4강 막차</title>
       <link>https://crimsontiger84.github.io/golf-monthly-2026/a/art-fc897c09d26f.html</link>
@@ -238,14 +246,6 @@
       <pubDate>Mon, 30 Nov 2026 09:00:00 +0900</pubDate>
       <category>페어웨이 2026년 11월호</category>
       <description>제주에서 이예원이 통산 11승과 통산 상금 50억 원을 돌파했고, 파주 최종전에서는 유현조가 18번 홀 버디로 우승컵을 들었다. 그리고 신인 김민솔은 KLPGA 최초 단일 시즌 상금 16억 원 돌파로 2026년을 정의했다.</description>
-    </item>
-    <item>
-      <title>소파이 센터에 불 켜진 'WTGL': 여자 골프, 프라임타임 실내 아레나로 뛰어들다</title>
-      <link>https://crimsontiger84.github.io/golf-monthly-2026/a/2026-11-industry-screen.html</link>
-      <guid isPermaLink="false">fairway:monthly:2026-11-industry-screen</guid>
-      <pubDate>Mon, 30 Nov 2026 09:00:00 +0900</pubDate>
-      <category>페어웨이 2026년 11월호</category>
-      <description>TMRW 스포츠와 LPGA가 합작한 여자 실내 팀 골프 리그 WTGL이 11월 8일 공식 개막했다. 5개 팀 25명의 스타와 ESPN·스카이스포츠 중계가 결합하며 스크린 스포츠 비즈니스의 지평이 넓어졌다.</description>
     </item>
   </channel>
 </rss>

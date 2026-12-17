@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-17T11:00:00+09:00",
+  "updated_at": "2026-12-18T07:05:00+09:00",
   "run_ok": true,
-  "last_ok_at": "2026-12-17T11:00:00+09:00",
+  "last_ok_at": "2026-12-18T07:05:00+09:00",
   "leagues": {
     "TGL": {
       "state": "off_season",
@@ -16,9 +16,9 @@
       }
     },
     "WTGL": {
-      "state": "match_day",
-      "message_ko": "WTGL 매치 10에서 로스앤젤레스 골프 클럽이 보스턴 커먼 골프를 6-4로 꺾고 4강에 진출했습니다. 준결승 1차전: 12월 21일(월) 03:00 KST — Atlanta Drive GC vs New York Golf Club",
-      "message_en": "Los Angeles Golf Club beat Boston Common Golf 6-4 to reach the WTGL playoffs. Semifinal 1 starts Dec 21 at 03:00 KST — Atlanta vs New York.",
+      "state": "no_match",
+      "message_ko": "오늘은 WTGL 경기가 없습니다. 다음 경기(준결승 1차전): 12월 21일(월) 03:00 KST — Atlanta Drive GC vs New York Golf Club",
+      "message_en": "There is no WTGL match today. Next match (Semifinal 1): Dec 21 at 03:00 KST — Atlanta vs New York.",
       "next_match": {
         "date_kst": "12월 21일(월) 03:00 KST",
         "date_local": "2026-12-20 01:00 PM EST",
@@ -29,14 +29,11 @@
     }
   },
   "today_item_ids": [
-    "match-wtgl-2026-12-15-bos-vs-la",
-    "art-fc897c09d26f",
-    "yt-hmYxjKypJ6g",
-    "yt-IWuIV9UJIvU",
-    "yt-7YbyQKjtZig",
-    "yt-8fs0L9SWC0I",
-    "yt-pxTVHLlDtDA",
-    "yt-F2FdE3gxET8"
+    "art-01b0f6a965f0",
+    "yt-NDY2L144pxg",
+    "yt-qAffBKiTamo",
+    "yt-c90_nMaPL54",
+    "yt-HczxF1h3D8Y"
   ],
   "screenshots": [
     {
