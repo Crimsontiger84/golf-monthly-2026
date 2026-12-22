@@ -2,49 +2,49 @@
   {
     "league": "TGL",
     "page": "home",
-    "path": "assets/tgl/screenshots/2026-12-17/tgl-home.webp",
+    "path": "assets/tgl/screenshots/2026-12-22/tgl-home.webp",
     "source_url": "https://tglgolf.com/",
-    "captured_at": "2026-12-17T10:55:46+09:00",
+    "captured_at": "2026-12-22T13:42:26+09:00",
     "notes": null
   },
   {
     "league": "TGL",
     "page": "results",
-    "path": "assets/tgl/screenshots/2026-12-17/tgl-results.webp",
+    "path": "assets/tgl/screenshots/2026-12-22/tgl-results.webp",
     "source_url": "https://tglgolf.com/results",
-    "captured_at": "2026-12-17T10:55:50+09:00",
+    "captured_at": "2026-12-22T13:42:35+09:00",
     "notes": null
   },
   {
     "league": "TGL",
     "page": "standings",
-    "path": "assets/tgl/screenshots/2026-12-17/tgl-standings.webp",
+    "path": "assets/tgl/screenshots/2026-12-22/tgl-standings.webp",
     "source_url": "https://tglgolf.com/standings",
-    "captured_at": "2026-12-17T10:56:04+09:00",
+    "captured_at": "2026-12-22T13:42:43+09:00",
     "notes": null
   },
   {
     "league": "WTGL",
     "page": "home",
-    "path": "assets/tgl/screenshots/2026-12-17/wtgl-home.webp",
+    "path": "assets/tgl/screenshots/2026-12-22/wtgl-home.webp",
     "source_url": "https://wtglgolf.com/",
-    "captured_at": "2026-12-17T10:56:13+09:00",
+    "captured_at": "2026-12-22T13:42:51+09:00",
     "notes": null
   },
   {
     "league": "WTGL",
     "page": "schedule",
-    "path": "assets/tgl/screenshots/2026-12-17/wtgl-schedule.webp",
+    "path": "assets/tgl/screenshots/2026-12-22/wtgl-schedule.webp",
     "source_url": "https://wtglgolf.com/schedule",
-    "captured_at": "2026-12-17T10:56:18+09:00",
+    "captured_at": "2026-12-22T13:42:56+09:00",
     "notes": null
   },
   {
     "league": "WTGL",
     "page": "standings",
-    "path": "assets/tgl/screenshots/2026-12-17/wtgl-standings.webp",
+    "path": "assets/tgl/screenshots/2026-12-22/wtgl-standings.webp",
     "source_url": "https://wtglgolf.com/standings",
-    "captured_at": "2026-12-17T10:56:23+09:00",
+    "captured_at": "2026-12-22T13:43:01+09:00",
     "notes": null
   }
 ]

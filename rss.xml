@@ -6,7 +6,15 @@
     <description>PGA·LPGA·KPGA·KLPGA 월간 골프 웹진과 TGL·WTGL 데일리 하이라이트</description>
     <language>ko</language>
     <atom:link href="https://crimsontiger84.github.io/golf-monthly-2026/rss.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Fri, 18 Dec 2026 07:00:00 +0900</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 13:44:00 +0900</lastBuildDate>
+    <item>
+      <title>모터 시티 8-4 LA 제압·뉴욕 6-2 애틀랜타 완파…초대 WTGL 결승 대진 완성</title>
+      <link>https://crimsontiger84.github.io/golf-monthly-2026/a/art-e451679da436.html</link>
+      <guid isPermaLink="false">fairway:tgl:art-e451679da436</guid>
+      <pubDate>Tue, 22 Dec 2026 13:44:00 +0900</pubDate>
+      <category>WTGL</category>
+      <description>모터 시티와 뉴욕이 각각 LA와 애틀랜타를 꺾고 3전 2선승제 초대 WTGL 파이널 맞대결을 성사시켰다.</description>
+    </item>
     <item>
       <title>WTGL 4강 D-3…애틀랜타-뉴욕 리턴매치·선두 모터시티 vs LA 격돌</title>
       <link>https://crimsontiger84.github.io/golf-monthly-2026/a/art-01b0f6a965f0.html</link>
@@ -238,14 +246,6 @@
       <pubDate>Mon, 30 Nov 2026 09:00:00 +0900</pubDate>
       <category>페어웨이 2026년 11월호</category>
       <description>인천의 3인 연장전으로 시작해 제주 최종전의 보기 없는 64타 역전극으로 끝난 2026 KPGA 11월. 배용준과 정재현이 우승컵을 나눠 들었고, 신상훈과 장유빈이 시즌 개인 타이틀을 확정했다.</description>
-    </item>
-    <item>
-      <title>KLPGA 11월: 이예원의 50억 돌파·유현조의 18번 홀 버디, 그리고 김민솔의 16억 시대</title>
-      <link>https://crimsontiger84.github.io/golf-monthly-2026/a/2026-11-tour-klpga.html</link>
-      <guid isPermaLink="false">fairway:monthly:2026-11-tour-klpga</guid>
-      <pubDate>Mon, 30 Nov 2026 09:00:00 +0900</pubDate>
-      <category>페어웨이 2026년 11월호</category>
-      <description>제주에서 이예원이 통산 11승과 통산 상금 50억 원을 돌파했고, 파주 최종전에서는 유현조가 18번 홀 버디로 우승컵을 들었다. 그리고 신인 김민솔은 KLPGA 최초 단일 시즌 상금 16억 원 돌파로 2026년을 정의했다.</description>
     </item>
   </channel>
 </rss>

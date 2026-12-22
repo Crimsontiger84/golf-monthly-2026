@@ -487,12 +487,16 @@ def main() -> int:
 
             if item_type == "video" and item.get("video_id"):
                 vid = item["video_id"]
+                # 이미 게시(HEAD 커밋)된 영상이 나중에 삭제·비공개되면 경고만, 신규 영상은 오류(대표 승인 2026-12-22)
+                already_published = any(item_id in ids for ids in prev_by_month.values())
                 if yt_use_api:
                     meta = yt_batch_data.get(vid)
                     if meta is None:
-                        local_errs.append(f"YouTube video not found or private ({vid})")
+                        (local_warns if already_published else local_errs).append(
+                            f"YouTube video not found or private ({vid})")
                     elif meta.get("privacy_status") != "public":
-                        local_errs.append(f"YouTube video not public ({meta.get('privacy_status')}) for {vid}")
+                        (local_warns if already_published else local_errs).append(
+                            f"YouTube video not public ({meta.get('privacy_status')}) for {vid}")
                     elif meta.get("embeddable") is False:
                         local_errs.append(f"YouTube video not embeddable for {vid}")
                     else:
@@ -511,7 +515,8 @@ def main() -> int:
                         vid, allowed_yt_handles, allowed_yt_names, get_session()
                     )
                     if msg:
-                        (local_warns if is_warn else local_errs).append(msg)
+                        gone = already_published and msg.startswith("YouTube oEmbed failed (")
+                        (local_warns if is_warn or gone else local_errs).append(msg)
 
             if item_type == "article" and item.get("read_url"):
                 with stats_lock:

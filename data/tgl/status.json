@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-18T07:05:00+09:00",
+  "updated_at": "2026-12-22T13:44:00+09:00",
   "run_ok": true,
-  "last_ok_at": "2026-12-18T07:05:00+09:00",
+  "last_ok_at": "2026-12-22T13:44:00+09:00",
   "leagues": {
     "TGL": {
       "state": "off_season",
@@ -16,72 +16,78 @@
       }
     },
     "WTGL": {
-      "state": "no_match",
-      "message_ko": "오늘은 WTGL 경기가 없습니다. 다음 경기(준결승 1차전): 12월 21일(월) 03:00 KST — Atlanta Drive GC vs New York Golf Club",
-      "message_en": "There is no WTGL match today. Next match (Semifinal 1): Dec 21 at 03:00 KST — Atlanta vs New York.",
+      "state": "match_day",
+      "message_ko": "WTGL 준결승 2차전에서 모터 시티가 LA를 8-4로 꺾고 뉴욕과 결승 대진을 완성했습니다. 파이널 1차전: 12월 23일(수) 10:00 KST — Motor City Golf Club vs New York Golf Club",
+      "message_en": "Motor City beat Los Angeles 8-4 to meet New York in the WTGL Finals. Finals Match 1 starts Dec 23 at 10:00 KST on ESPN2.",
       "next_match": {
-        "date_kst": "12월 21일(월) 03:00 KST",
-        "date_local": "2026-12-20 01:00 PM EST",
-        "home": "Atlanta Drive GC",
+        "date_kst": "12월 23일(수) 10:00 KST",
+        "date_local": "2026-12-22 08:00 PM EST",
+        "home": "Motor City Golf Club",
         "away": "New York Golf Club",
         "official_url": "https://wtglgolf.com/schedule"
       }
     }
   },
   "today_item_ids": [
-    "art-01b0f6a965f0",
-    "yt-NDY2L144pxg",
-    "yt-qAffBKiTamo",
-    "yt-c90_nMaPL54",
-    "yt-HczxF1h3D8Y"
+    "match-wtgl-2026-12-20-atl-vs-ny",
+    "match-wtgl-2026-12-21-det-vs-la",
+    "art-e451679da436",
+    "yt-75fQZLK2SK4",
+    "yt-m4o3OqQCTbg",
+    "yt-Ke0m23gxIKE",
+    "yt-lSf13ePpL30",
+    "yt-lwgiNI54clE",
+    "yt-IueN6kbFano",
+    "yt-Lm4pYH-xmac",
+    "yt-vxMx9omFvPY"
   ],
   "screenshots": [
     {
       "league": "TGL",
       "page": "home",
-      "path": "assets/tgl/screenshots/2026-12-17/tgl-home.webp",
+      "path": "assets/tgl/screenshots/2026-12-22/tgl-home.webp",
       "source_url": "https://tglgolf.com/",
-      "captured_at": "2026-12-17T10:55:46+09:00",
+      "captured_at": "2026-12-22T13:42:26+09:00",
       "notes": null
     },
     {
       "league": "TGL",
       "page": "results",
-      "path": "assets/tgl/screenshots/2026-12-17/tgl-results.webp",
+      "path": "assets/tgl/screenshots/2026-12-22/tgl-results.webp",
       "source_url": "https://tglgolf.com/results",
-      "captured_at": "2026-12-17T10:55:50+09:00",
+      "captured_at": "2026-12-22T13:42:35+09:00",
       "notes": null
     },
     {
       "league": "TGL",
       "page": "standings",
-      "path": "assets/tgl/screenshots/2026-12-17/tgl-standings.webp",
+      "path": "assets/tgl/screenshots/2026-12-22/tgl-standings.webp",
       "source_url": "https://tglgolf.com/standings",
-      "captured_at": "2026-12-17T10:56:04+09:00",
+      "captured_at": "2026-12-22T13:42:43+09:00",
       "notes": null
     },
     {
       "league": "WTGL",
       "page": "home",
-      "path": "assets/tgl/screenshots/2026-12-17/wtgl-home.webp",
+      "path": "assets/tgl/screenshots/2026-12-22/wtgl-home.webp",
       "source_url": "https://wtglgolf.com/",
-      "captured_at": "2026-12-17T10:56:13+09:00",
+      "captured_at": "2026-12-22T13:42:51+09:00",
       "notes": null
     },
     {
       "league": "WTGL",
       "page": "schedule",
-      "path": "assets/tgl/screenshots/2026-12-17/wtgl-schedule.webp",
+      "path": "assets/tgl/screenshots/2026-12-22/wtgl-schedule.webp",
       "source_url": "https://wtglgolf.com/schedule",
-      "captured_at": "2026-12-17T10:56:18+09:00",
+      "captured_at": "2026-12-22T13:42:56+09:00",
       "notes": null
     },
     {
       "league": "WTGL",
       "page": "standings",
-      "path": "assets/tgl/screenshots/2026-12-17/wtgl-standings.webp",
+      "path": "assets/tgl/screenshots/2026-12-22/wtgl-standings.webp",
       "source_url": "https://wtglgolf.com/standings",
-      "captured_at": "2026-12-17T10:56:23+09:00",
+      "captured_at": "2026-12-22T13:43:01+09:00",
       "notes": null
     }
   ]
