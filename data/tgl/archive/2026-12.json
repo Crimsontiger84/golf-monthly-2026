@@ -2092,6 +2092,227 @@
       "collected_at": "2026-12-23T07:05:00+09:00",
       "match_ref": null,
       "video_id": "b9rszYjc-Q8"
+    },
+    {
+      "id": "match-wtgl-2026-12-22-det-vs-ny",
+      "type": "match",
+      "league": "WTGL",
+      "season": "2026",
+      "title": "New York Golf Club 4 - 1 Motor City Golf Club (WTGL 파이널 1차전)",
+      "summary_ko": "뉴욕 골프 클럽이 트리플스에서 4-0으로 앞서간 뒤 14번 홀 야나 윌슨의 18피트 파 퍼트로 모터 시티를 4-1로 꺾고 초대 WTGL 파이널 1차전을 선점했습니다.",
+      "summary_en": "New York Golf Club beat Motor City Golf Club 4-1 in WTGL Finals Match 1. New York built a 4-0 lead and now leads the series 1-0.",
+      "source_name": "TSN",
+      "source_url": "https://www.tsn.ca/golf/article/new-york-takes-first-match-of-wtgl-finals-against-henderson-motor-city/",
+      "published_at": "2026-12-23T12:20:00+09:00",
+      "collected_at": "2026-12-24T10:18:00+09:00",
+      "match_ref": null,
+      "match": {
+        "home": "Motor City Golf Club",
+        "away": "New York Golf Club",
+        "score_home": 1,
+        "score_away": 4,
+        "winner": "New York Golf Club",
+        "status": "final",
+        "official_url": "https://wtglgolf.com/schedule",
+        "venue": "SoFi Center",
+        "date_local": "2026-12-22 08:00 PM EST",
+        "match_points": "New York Golf Club 시리즈 1승 0패 선점",
+        "stage": "WTGL 파이널 1차전 (3전 2선승제)"
+      }
+    },
+    {
+      "id": "art-44727d7486dd",
+      "type": "article",
+      "kind": "daily",
+      "league": "WTGL",
+      "season": "2026",
+      "title": "WTGL Daily, Dec 24: New York Beats Motor City 4-1 in Fiery Finals Opener",
+      "headline_ko": "뉴욕 4-1 모터 시티 제압, 초대 WTGL 파이널 기선 제압…컨시드 신경전 속 오늘 2차전",
+      "dek_ko": "뉴욕 골프 클럽이 트리플스 4-0 리드와 야나 윌슨의 14번 홀 파 퍼트로 1차전을 따내며 초대 소파이 컵 우승에 단 1승만 남겼다.",
+      "dek_en": "New York Golf Club built a 4-0 lead in Triples and closed out a 4-1 win over Motor City in Match 1 of the WTGL Finals.",
+      "summary_ko": "뉴욕 골프 클럽이 초대 WTGL 파이널 1차전에서 모터 시티 골프 클럽을 4-1로 꺾고 3전 2선승제 시리즈 1승 0패로 앞서갔습니다. 9번 홀 컨시드 신경전까지 더해진 가운데 오늘(24일) 오전 9시(KST) 2차전이 열립니다.",
+      "summary_en": "New York Golf Club beat Motor City 4-1 in WTGL Finals Match 1. Yana Wilson made a long par putt on Hole 14 to seal the win.",
+      "vocab": [
+        {
+          "word": "beat",
+          "meaning_ko": "이기다, 꺾다"
+        },
+        {
+          "word": "putt",
+          "meaning_ko": "퍼트(그린 위 샷)"
+        },
+        {
+          "word": "seal",
+          "meaning_ko": "(승리를) 확정짓다"
+        }
+      ],
+      "body_ko": "## 뉴욕, 트리플스 4-0 완벽 기선 제압으로 파이널 1차전 4-1 승리\n\n뉴욕 골프 클럽이 2026년 초대 WTGL(Women's Team Golf League) 소파이 컵 파이널 첫 경기를 완벽하게 가져갔다. 12월 23일(한국시간, 현지 22일 오후 8시 EST) 플로리다주 팜비치가든스의 소파이 센터에서 열린 3전 2선승제 파이널 1차전에서 3번 시드 뉴욕은 정규리그 1번 시드 모터 시티 골프 클럽을 4-1로 꺾고 시리즈 1승 0패로 앞서갔다. 정규리그 매치 7에서도 모터 시티에 유일한 패배(8-4)를 안겼던 로즈 장, 린 그랜트, 야나 윌슨 3인 조합이 이날도 경기 초반부터 흐름을 장악했다.\n\n뉴욕은 1번 홀 파 세이브로 선취점을 올린 뒤 3번 홀부터 5번 홀까지 3연속 득점을 몰아치며 순식간에 4-0으로 달아났다. 로즈 장이 3번 홀 5피트 버디 퍼트를 침착하게 성공시켰고, 린 그랜트가 다음 홀 웨지 샷을 핀 2피트 옆에 붙인 데 이어 5번 홀 7피트 버디 퍼트까지 꽂아 넣으며 트리플스 9개 홀을 4-0 완승으로 마쳤다. 지노 티띠꾼, 인뤄닝, 브룩 헨더슨이 나선 모터 시티는 전반 내내 뉴욕의 정교한 샷과 퍼트 감각에 밀리며 좀처럼 반격의 실마리를 찾지 못했다.\n\n## 9번 홀 컨시드 신경전과 14번 홀 야나 윌슨의 승부 퍼트\n\n이날 경기의 또 다른 화제는 양 팀 사이에 흐른 팽팽한 신경전이었다. 뉴욕이 4-0으로 앞선 9번 홀 그린에서 브룩 헨더슨이 약 3피트 거리의 파 퍼트를 남겼을 때, 앞서 짧은 퍼트 컨시드를 받지 못했던 뉴욕 측이 퍼트를 허용하지 않고 직접 치게 하면서 분위기가 순식간에 달아올랐다. 이어진 싱글스 첫 홀인 10번 홀에서 모터 시티의 지노 티띠꾼이 로즈 장을 상대로 득점하며 4-1로 추격의 불씨를 살렸고, 모터 시티는 11번 홀과 14번 홀(Cliffhanger)에서 연달아 해머를 던지며 막판 대역전을 노렸다.\n\n그러나 승부의 마침표는 20세 신예 야나 윌슨이 찍었다. 모터 시티가 마지막 해머를 사용해 2점을 걸었던 14번 홀에서 인뤄닝이 먼저 파로 홀아웃하며 압박을 가했지만, 야나 윌슨이 18피트 거리의 까다로운 파 퍼트를 극적으로 성공시키며 홀을 비겼고, 남은 1개 홀과 관계없이 뉴욕의 4-1 승리가 확정됐다. 경기 후 인뤄닝은 이번 패배를 발판 삼아 반등하겠다고 다짐했고, 브룩 헨더슨 역시 초반 기세를 되찾아 2차전에 임하겠다는 각오를 밝혔다.\n\n## 오늘 오전 9시 2차전…뉴욕의 우승 확정인가, 모터 시티의 반격인가\n\n1차전을 따낸 뉴욕은 이제 단 1승만 추가하면 초대 WTGL 소파이 컵의 주인이 된다. 벼랑 끝에 몰린 1번 시드 모터 시티는 오늘 12월 24일(목) 오전 9시(KST, 현지 23일 오후 7시 EST) ESPN2 생중계로 열리는 파이널 2차전에서 반드시 승리해야 오전 11시(KST)로 예정된 최종 3차전 승부로 시리즈를 끌고 갈 수 있다. 1차전에서 불붙은 컨시드 신경전과 해머 승부수가 2차전에서도 이어질 가능성이 높아 초대 챔피언을 가리는 마지막 밤의 긴장감이 최고조에 달하고 있다.",
+      "body_en": "## New York Controls Triples to Win Finals Opener 4-1\n\nNew York Golf Club moved one win away from the inaugural WTGL SoFi Cup title. On December 22 local time at SoFi Center in Florida, third-seeded New York beat top-seeded Motor City Golf Club 4-1 in Match 1 of the best-of-three Finals. Rose Zhang, Linn Grant, and Yana Wilson played together again for New York. This same trio handed Motor City its only regular-season loss earlier in December.\n\nNew York set the pace right from the start in Triples. New York won the opening hole with a par and then took three straight holes from the third through the fifth. Zhang sank a five-foot birdie putt on Hole 3, and Grant hit a sharp wedge to two feet before making a seven-foot birdie on Hole 5. Motor City stars Jeeno Thitikul, Ruoning Yin, and Brooke Henderson could not keep up, and New York led 4-0 after nine holes.\n\n## Ninth-Hole Tension and Yana Wilson's Clutch Par Putt\n\nIntensity rose sharply on the ninth green during a tense concession moment. After New York had not received a short concession earlier in the match, Yana Wilson asked Brooke Henderson to putt out from about three feet for par. The exchange sparked heated debate about match-play courtesy and raised the stakes for the Singles session.\n\nMotor City tried to rally in Singles. Thitikul won the tenth hole to put Motor City on the board at 4-1. Motor City then threw the Hammer on Hole 11 and again on Hole 14 to double the hole value. On the 14th hole, Cliffhanger, Wilson faced an 18-foot par putt to avoid losing two points to Yin. The 20-year-old calmly holed the putt to halve the hole and seal the 4-1 victory for New York.\n\n## Match 2 Set for Today With the SoFi Cup on the Line\n\nNew York now holds a 1-0 lead in the best-of-three championship series. Motor City must win Match 2 on Thursday, December 24 at 09:00 KST on ESPN2 to stay alive. If Motor City wins Match 2, a deciding Match 3 will follow at 11:00 KST. After the emotional finish in Match 1, both teams expect another fierce battle for the first WTGL championship.",
+      "read_min": 3,
+      "source_name": "TSN",
+      "source_url": "https://www.tsn.ca/golf/article/new-york-takes-first-match-of-wtgl-finals-against-henderson-motor-city/",
+      "read_url": "https://www.tsn.ca/golf/article/new-york-takes-first-match-of-wtgl-finals-against-henderson-motor-city/",
+      "sources": [
+        {
+          "name": "TSN / AP (뉴욕 골프 클럽, 야나 윌슨의 14번 홀 파 퍼트로 모터 시티 4-1 제압)",
+          "url": "https://www.tsn.ca/golf/article/new-york-takes-first-match-of-wtgl-finals-against-henderson-motor-city/"
+        },
+        {
+          "name": "The Star (뉴욕 3인방 트리플스 4-0 완승과 인뤄닝·헨더슨의 2차전 각오)",
+          "url": "https://www.thestar.com.my/aseanplus/aseanplus-news/2026/12/23/new-york-gc-strikes-first-and-takes-the-lead-against-motor-city-gc-in-inaugural-wtgl-finals"
+        },
+        {
+          "name": "Golfmagic (9번 홀 야나 윌슨과 브룩 헨더슨의 컨시드 신경전 상세 보도)",
+          "url": "https://www.golfmagic.com/tour/tgl/gimme-controversy-erupts-wtgl-final-are-you-not-going-give-me"
+        },
+        {
+          "name": "Yardbarker (야나 윌슨의 18피트 클러치 파 퍼트와 뉴욕의 파이널 1차전 승리)",
+          "url": "https://www.yardbarker.com/general_sports/articles/new_york_golf_club_rides_yana_wilsons_par_putt_past_motor_city/s1_17810_44750661"
+        }
+      ],
+      "published_at": "2026-12-24T07:00:00+09:00",
+      "collected_at": "2026-12-24T10:18:00+09:00",
+      "match_ref": "match-wtgl-2026-12-22-det-vs-ny",
+      "media_image": {
+        "url": "https://www.tsn.ca/resizer/v2/7HI53MMBB5Y3FRIEPQMAXNFYIU.jpg?smart=true&auth=1b6f258c3c6bf157fbf7644b35f320d7897736b93131a8949029a9f78cc06f64&width=1200&height=630",
+        "credit": "TSN / AP",
+        "link": "https://www.tsn.ca/golf/article/new-york-takes-first-match-of-wtgl-finals-against-henderson-motor-city/"
+      }
+    },
+    {
+      "id": "yt-2K9YHKinvuI",
+      "type": "video",
+      "league": "WTGL",
+      "season": "2026",
+      "title": "Extended Highlights | WTGL Finals Match 1 | Motor City Golf Club vs. New York Golf Club",
+      "summary_ko": "뉴욕 골프 클럽이 초반 트리플스 4-0 리드를 지켜내며 모터 시티를 4-1로 꺾은 초대 WTGL 파이널 1차전 확장 하이라이트입니다.",
+      "summary_en": "Watch extended highlights from WTGL Finals Match 1. New York built a 4-0 lead and beat Motor City 4-1.",
+      "source_name": "TGL",
+      "source_url": "https://www.youtube.com/watch?v=2K9YHKinvuI",
+      "published_at": "2026-12-23T12:19:31+09:00",
+      "collected_at": "2026-12-24T10:18:00+09:00",
+      "match_ref": "match-wtgl-2026-12-22-det-vs-ny",
+      "video_id": "2K9YHKinvuI"
+    },
+    {
+      "id": "yt-65Zl93_oVLI",
+      "type": "video",
+      "league": "WTGL",
+      "season": "2026",
+      "title": "Every Shot: Cliffhanger | WTGL Finals Match 1 | Motor City Golf Club vs. New York Golf Club",
+      "summary_ko": "모터 시티가 마지막 해머를 던진 14번 홀(Cliffhanger)에서 야나 윌슨이 18피트 파 퍼트로 승리를 확정한 모든 샷 영상입니다.",
+      "summary_en": "Watch every shot on Cliffhanger in Finals Match 1. Yana Wilson sank an 18-foot par putt to seal New York's win.",
+      "source_name": "TGL",
+      "source_url": "https://www.youtube.com/watch?v=65Zl93_oVLI",
+      "published_at": "2026-12-23T12:27:55+09:00",
+      "collected_at": "2026-12-24T10:18:00+09:00",
+      "match_ref": "match-wtgl-2026-12-22-det-vs-ny",
+      "video_id": "65Zl93_oVLI"
+    },
+    {
+      "id": "yt-S3JKzYsJRdI",
+      "type": "video",
+      "league": "WTGL",
+      "season": "2026",
+      "title": "Best Putts | WTGL Finals Match 1 | Motor City Golf Club vs. New York Golf Club",
+      "summary_ko": "초대 WTGL 파이널 1차전 모터 시티와 뉴욕의 맞대결에서 승부를 가른 결정적 퍼트 장면 모음입니다.",
+      "summary_en": "Watch the best putts from WTGL Finals Match 1 between Motor City and New York at SoFi Center.",
+      "source_name": "TGL",
+      "source_url": "https://www.youtube.com/watch?v=S3JKzYsJRdI",
+      "published_at": "2026-12-23T12:31:35+09:00",
+      "collected_at": "2026-12-24T10:18:00+09:00",
+      "match_ref": "match-wtgl-2026-12-22-det-vs-ny",
+      "video_id": "S3JKzYsJRdI"
+    },
+    {
+      "id": "yt-tuPL01_xvXY",
+      "type": "video",
+      "league": "WTGL",
+      "season": "2026",
+      "title": "Best Approach Shots | WTGL Finals Match 1 | Motor City Golf Club vs. New York Golf Club",
+      "summary_ko": "WTGL 파이널 1차전에서 린 그랜트와 로즈 장 등 양 팀 선수들이 핀을 공략한 정교한 어프로치 샷 모음입니다.",
+      "summary_en": "Watch the sharpest approach shots from WTGL Finals Match 1 between Motor City and New York.",
+      "source_name": "TGL",
+      "source_url": "https://www.youtube.com/watch?v=tuPL01_xvXY",
+      "published_at": "2026-12-23T12:32:05+09:00",
+      "collected_at": "2026-12-24T10:18:00+09:00",
+      "match_ref": "match-wtgl-2026-12-22-det-vs-ny",
+      "video_id": "tuPL01_xvXY"
+    },
+    {
+      "id": "yt-jGPcuocEF3Y",
+      "type": "video",
+      "league": "WTGL",
+      "season": "2026",
+      "title": "Best Tee Shots | WTGL Finals Match 1 | Motor City Golf Club vs. New York Golf Club",
+      "summary_ko": "소파이 센터 스크린을 향해 날린 WTGL 파이널 1차전 양 팀의 호쾌한 티샷 하이라이트입니다.",
+      "summary_en": "Watch the best tee shots from WTGL Finals Match 1 between Motor City and New York.",
+      "source_name": "TGL",
+      "source_url": "https://www.youtube.com/watch?v=jGPcuocEF3Y",
+      "published_at": "2026-12-23T12:32:29+09:00",
+      "collected_at": "2026-12-24T10:18:00+09:00",
+      "match_ref": "match-wtgl-2026-12-22-det-vs-ny",
+      "video_id": "jGPcuocEF3Y"
+    },
+    {
+      "id": "yt-jhK-hq99rts",
+      "type": "video",
+      "league": "WTGL",
+      "season": "2026",
+      "title": "Press Conferences | WTGL Finals Match 1 | Motor City Golf Club vs. New York Golf Club",
+      "summary_ko": "초대 WTGL 파이널 1차전 종료 후 뉴욕과 모터 시티 선수들이 밝힌 경기 소감과 2차전 각오 기자회견 영상입니다.",
+      "summary_en": "Watch post-match press conferences from New York and Motor City after WTGL Finals Match 1.",
+      "source_name": "TGL",
+      "source_url": "https://www.youtube.com/watch?v=jhK-hq99rts",
+      "published_at": "2026-12-23T13:35:43+09:00",
+      "collected_at": "2026-12-24T10:18:00+09:00",
+      "match_ref": "match-wtgl-2026-12-22-det-vs-ny",
+      "video_id": "jhK-hq99rts"
+    },
+    {
+      "id": "yt-Z8DKZcjaKfI",
+      "type": "video",
+      "league": "WTGL",
+      "season": "2026",
+      "title": "WTGL Playoffs - Finals Match 2 Preview: Motor City vs. New York",
+      "summary_ko": "뉴욕이 시리즈 1-0으로 앞선 가운데 열리는 WTGL 파이널 2차전 모터 시티 대 뉴욕 공식 프리뷰 영상입니다.",
+      "summary_en": "Preview WTGL Finals Match 2 between Motor City and New York. New York needs one more win to claim the SoFi Cup.",
+      "source_name": "TGL",
+      "source_url": "https://www.youtube.com/watch?v=Z8DKZcjaKfI",
+      "published_at": "2026-12-24T09:09:42+09:00",
+      "collected_at": "2026-12-24T10:18:00+09:00",
+      "match_ref": null,
+      "video_id": "Z8DKZcjaKfI"
+    },
+    {
+      "id": "yt-7XSJ3YOV0bc",
+      "type": "video",
+      "league": "WTGL",
+      "season": "2026",
+      "title": "WTGL Finals Preview: Golf Stats Expert Justin Ray's SoFi Cup Champion Pick | New York vs. Detroit",
+      "summary_ko": "골프 통계 전문가 저스틴 레이가 데이터를 바탕으로 뉴욕과 모터 시티의 WTGL 파이널 우승 향방을 분석한 프리뷰 영상입니다.",
+      "summary_en": "Golf stats expert Justin Ray breaks down the numbers for New York versus Motor City in the WTGL Finals.",
+      "source_name": "TGL",
+      "source_url": "https://www.youtube.com/watch?v=7XSJ3YOV0bc",
+      "published_at": "2026-12-24T07:51:47+09:00",
+      "collected_at": "2026-12-24T10:18:00+09:00",
+      "match_ref": null,
+      "video_id": "7XSJ3YOV0bc"
+    },
+    {
+      "id": "yt-p_v7BBUtEv4",
+      "type": "video",
+      "league": "WTGL",
+      "season": "2026",
+      "title": "Extended Highlights | WTGL Semifinal | Los Angeles Golf Club vs. Motor City Golf Club",
+      "summary_ko": "모터 시티 골프 클럽이 후반 싱글스 연승으로 LA 골프 클럽을 8-4로 꺾고 결승에 오른 WTGL 준결승 2차전 확장 하이라이트입니다.",
+      "summary_en": "Watch extended highlights from WTGL Semifinal 2. Motor City swept the late Singles holes to beat Los Angeles 8-4.",
+      "source_name": "TGL",
+      "source_url": "https://www.youtube.com/watch?v=p_v7BBUtEv4",
+      "published_at": "2026-12-22T22:51:46+09:00",
+      "collected_at": "2026-12-24T10:18:00+09:00",
+      "match_ref": "match-wtgl-2026-12-21-det-vs-la",
+      "video_id": "p_v7BBUtEv4"
     }
   ]
 }

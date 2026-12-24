@@ -6,7 +6,15 @@
     <description>PGA·LPGA·KPGA·KLPGA 월간 골프 웹진과 TGL·WTGL 데일리 하이라이트</description>
     <language>ko</language>
     <atom:link href="https://crimsontiger84.github.io/golf-monthly-2026/rss.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Wed, 23 Dec 2026 07:00:00 +0900</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 07:00:00 +0900</lastBuildDate>
+    <item>
+      <title>뉴욕 4-1 모터 시티 제압, 초대 WTGL 파이널 기선 제압…컨시드 신경전 속 오늘 2차전</title>
+      <link>https://crimsontiger84.github.io/golf-monthly-2026/a/art-44727d7486dd.html</link>
+      <guid isPermaLink="false">fairway:tgl:art-44727d7486dd</guid>
+      <pubDate>Thu, 24 Dec 2026 07:00:00 +0900</pubDate>
+      <category>WTGL</category>
+      <description>뉴욕 골프 클럽이 트리플스 4-0 리드와 야나 윌슨의 14번 홀 파 퍼트로 1차전을 따내며 초대 소파이 컵 우승에 단 1승만 남겼다.</description>
+    </item>
     <item>
       <title>초대 WTGL 파이널 오늘 개막…선두 모터 시티 vs '유일한 천적' 뉴욕 1차전 격돌</title>
       <link>https://crimsontiger84.github.io/golf-monthly-2026/a/art-f4204b5e9877.html</link>
@@ -238,14 +246,6 @@
       <pubDate>Mon, 30 Nov 2026 09:00:00 +0900</pubDate>
       <category>페어웨이 2026년 11월호</category>
       <description>멕시코의 버디 쇼로 출발해 오스틴과 시 아일랜드의 월요일 승부까지. 11월 PGA 투어 가을 시리즈 4개 대회는 19세 블레이즈 브라운의 최연소 우승과 2027 시드 생존 드라마로 가득 찼다.</description>
-    </item>
-    <item>
-      <title>LPGA 11월: 아시아 강세에서 35세 첫 승, 그리고 티띠꾼의 대관식까지</title>
-      <link>https://crimsontiger84.github.io/golf-monthly-2026/a/2026-11-tour-lpga.html</link>
-      <guid isPermaLink="false">fairway:monthly:2026-11-tour-lpga</guid>
-      <pubDate>Mon, 30 Nov 2026 09:00:00 +0900</pubDate>
-      <category>페어웨이 2026년 11월호</category>
-      <description>말레이시아와 일본을 휩쓴 일본 선수들의 연승, 222번째 출전 만에 트로피를 안은 린디 던컨의 감동, 그리고 네이플스를 지배한 지노 티띠꾼까지 LPGA 11월은 서사가 넘쳤다.</description>
     </item>
   </channel>
 </rss>
