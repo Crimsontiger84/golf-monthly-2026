@@ -2313,6 +2313,178 @@
       "collected_at": "2026-12-24T10:18:00+09:00",
       "match_ref": "match-wtgl-2026-12-21-det-vs-la",
       "video_id": "p_v7BBUtEv4"
+    },
+    {
+      "id": "match-wtgl-2026-12-23-det-vs-ny",
+      "type": "match",
+      "league": "WTGL",
+      "season": "2026",
+      "title": "New York Golf Club 7 - 3 Motor City Golf Club (WTGL 파이널 2차전 · 뉴욕 초대 우승)",
+      "summary_ko": "뉴욕 골프 클럽이 3-3 동점 이후 12~14번 홀 연속 득점과 야나 윌슨의 버디, 로즈 장의 14번 홀 쐐기 샷으로 모터 시티를 7-3으로 꺾고 2전 전승으로 초대 WTGL 소파이 컵 우승을 차지했습니다.",
+      "summary_en": "New York Golf Club beat Motor City 7-3 in WTGL Finals Match 2. New York swept the series 2-0 to win the inaugural SoFi Cup.",
+      "source_name": "Sportsnet",
+      "source_url": "https://www.sportsnet.ca/lpga/article/brooke-henderson-motor-city-fall-to-new-york-in-inaugural-wtgl-final/",
+      "published_at": "2026-12-24T11:20:00+09:00",
+      "collected_at": "2026-12-25T07:05:00+09:00",
+      "match_ref": null,
+      "match": {
+        "home": "Motor City Golf Club",
+        "away": "New York Golf Club",
+        "score_home": 3,
+        "score_away": 7,
+        "winner": "New York Golf Club",
+        "status": "final",
+        "official_url": "https://wtglgolf.com/schedule",
+        "venue": "SoFi Center",
+        "date_local": "2026-12-23 07:00 PM EST",
+        "match_points": "New York Golf Club 초대 WTGL 우승 (시리즈 2승 0패)",
+        "stage": "WTGL 파이널 2차전 (우승 확정)"
+      }
+    },
+    {
+      "id": "art-d700087337d3",
+      "type": "article",
+      "kind": "daily",
+      "league": "WTGL",
+      "season": "2026",
+      "title": "WTGL Daily, Dec 25: New York Sweeps Motor City 7-3 to Win Inaugural SoFi Cup",
+      "headline_ko": "뉴욕 7-3 완승·2전 전승 스윕…로즈 장·야나 윌슨·린 그랜트, 초대 WTGL 소파이 컵 제패",
+      "dek_ko": "뉴욕 골프 클럽이 파이널 2차전에서 모터 시티를 7-3으로 제압하고 2연승으로 초대 WTGL 챔피언에 오르며 우승 상금 517만 달러를 거머쥐었다.",
+      "dek_en": "New York Golf Club beat Motor City 7-3 in Match 2 to complete a 2-0 sweep and capture the inaugural WTGL SoFi Cup championship.",
+      "summary_ko": "뉴욕 골프 클럽이 WTGL 파이널 2차전에서 모터 시티 골프 클럽을 7-3으로 꺾고 2승 0패 스윕으로 초대 소파이 컵 우승을 확정했습니다. 야나 윌슨의 13번 홀 버디와 로즈 장의 14번 홀 샷이 승부를 갈랐습니다.",
+      "summary_en": "New York Golf Club beat Motor City 7-3 in Finals Match 2. New York swept the series 2-0 to win the first WTGL title.",
+      "vocab": [
+        {
+          "word": "swept",
+          "meaning_ko": "전승으로 휩쓸다, 스윕하다"
+        },
+        {
+          "word": "title",
+          "meaning_ko": "우승 타이틀"
+        },
+        {
+          "word": "beat",
+          "meaning_ko": "이기다, 꺾다"
+        }
+      ],
+      "body_ko": "## 뉴욕 골프 클럽 7-3 완승, 2전 전승으로 초대 WTGL 소파이 컵 제패\n\n뉴욕 골프 클럽이 2026년 출범한 여자 스크린 골프 리그 WTGL(Women's Team Golf League)의 초대 챔피언에 올랐다. 12월 24일(한국시간, 현지 23일 오후 7시 EST) 플로리다주 팜비치가든스의 소파이 센터에서 열린 3전 2선승제 파이널 2차전에서 3번 시드 뉴욕은 정규리그 1번 시드 모터 시티 골프 클럽을 7-3으로 꺾었다. 전날 1차전 4-1 승리에 이어 2연승 스윕을 완성한 뉴욕은 최종 3차전 없이 초대 소파이 컵(SoFi Cup) 트로피를 들어 올렸다.\n\n이날 경기는 1차전보다 훨씬 치열한 공방전으로 전개됐다. 로즈 장, 린 그랜트, 야나 윌슨으로 나선 뉴욕과 지노 티띠꾼, 인뤄닝, 브룩 헨더슨이 출전한 모터 시티는 전반 트리플스 9개 홀을 3-3 동점으로 마치며 팽팽히 맞섰다. 뉴욕은 경기 내내 단 한 번도 리드를 내주지 않았으나, 후반 싱글스 중반까지 승부의 향방을 쉽게 장담할 수 없는 접전이 이어졌다.\n\n## 12번 홀 해머 승부수·야나 윌슨 버디·로즈 장 14번 홀 쐐기 샷\n\n균형이 깨진 순간은 12번 홀이었다. 린 그랜트가 8피트 버디 퍼트를 남긴 상황에서 뉴욕이 해머를 던졌고, 모터 시티가 2점 실점을 피하기 위해 이를 거절하며 1점을 내주면서 뉴욕이 4-3으로 앞서 나갔다. 이어 파4 13번 홀에서 20세 신예 야나 윌슨이 과감한 드라이버 티샷으로 좁은 페어웨이를 정확히 공략해 지노 티띠꾼보다 약 60야드 앞서 나갔고, 티띠꾼의 40피트 버디 퍼트가 빗나간 뒤 10피트 버디 퍼트를 침착하게 성공시키며 스코어를 5-3으로 벌렸다.\n\n벼랑 끝에 몰린 모터 시티는 190야드 파3 14번 홀(Cenote)에서 2점을 걸고 마지막 해머를 던졌다. 그러나 로즈 장이 드라이버로 그린 뒤쪽 경사를 활용해 공을 홀 10피트 안쪽에 붙이는 영리한 샷을 구사한 반면, 5번 아이언을 택한 인뤄닝의 티샷이 워터 해저드에 빠지며 승부가 갈렸다. 드롭 후에도 그린을 놓친 인뤄닝이 홀과 경기를 기권하면서 뉴욕의 7-3 승리와 초대 우승이 확정됐다.\n\n## 총상금 1,100만 달러 중 517만 달러 획득…주역 3인방 커리어 최대 상금\n\n우승과 함께 막대한 상금도 뉴욕 선수들에게 돌아갔다. 뉴욕 골프 클럽은 WTGL 총상금 1,100만 달러 가운데 517만 달러를 차지했으며, 시즌 출전 경기 수에 따라 배분된 상금으로 린 그랜트가 147만 7,142달러, 야나 윌슨과 로즈 장이 각각 123만 952달러를 수령했다. 세 선수 모두 LPGA 투어 단일 시즌 개인 최고 상금을 넘어서는 성과이며, 싱글스 무패 행진을 달린 윌슨은 팀의 에너지원으로 활약했다. 준우승팀 모터 시티는 267만 달러를 받았으며, WTGL 초대 시즌이 화려하게 막을 내린 가운데 오는 12월 28일(월) 오전 3시(KST)에는 남자부 TGL 2027 시즌이 개막한다.",
+      "body_en": "## New York Sweeps Motor City 7-3 to Win Inaugural WTGL SoFi Cup\n\nNew York Golf Club captured the first-ever WTGL SoFi Cup championship on December 23 local time at SoFi Center in Florida. Third-seeded New York defeated top-seeded Motor City Golf Club 7-3 in Match 2 of the best-of-three Finals. Combined with a 4-1 win in Match 1, New York completed a 2-0 sweep and ended the series without needing a deciding third match.\n\nMatch 2 started much closer than the opener. New York's lineup of Rose Zhang, Linn Grant, and Yana Wilson never trailed, yet Motor City stars Jeeno Thitikul, Ruoning Yin, and Brooke Henderson kept pace. The two teams finished the nine holes of alternate-shot Triples tied 3-3, setting up a dramatic Singles finish.\n\n## Late Hammer, Wilson's Birdie, and Zhang's Clinching Tee Shot\n\nNew York broke the tie on Hole 12 by throwing the Hammer when Grant faced an eight-foot birdie putt. Motor City declined the challenge and conceded one point to avoid falling behind by two, making it 4-3. On the tight par-4 13th hole, 20-year-old Yana Wilson took a bold risk with driver, splitting the fairway nearly 60 yards ahead of Thitikul. After Thitikul missed a 40-foot birdie try, Wilson rolled in a 10-foot birdie putt to push New York's lead to 5-3.\n\nNeeding a rally, Motor City threw the Hammer on the 190-yard par-3 14th hole to make it worth two points. Zhang hit driver off the back slope and watched her ball roll down to 10 feet from the pin. Yin chose a 5-iron and came up short in the water hazard. After taking a drop and missing the green again, Yin conceded the hole and the match, sealing the 7-3 championship win.\n\n## Historic Payouts Close Out Inaugural WTGL Season\n\nNew York earned $5.17 million from the $11 million WTGL purse, distributed by matches played. Grant earned $1,477,142, while Wilson and Zhang each took home $1,230,952 — more than any of the three has won in a single LPGA Tour season. Runner-up Motor City received $2.67 million, led by Thitikul at $762,857. With the inaugural WTGL season complete, attention shifts to the men's TGL 2027 season opener on December 28 at 03:00 KST.",
+      "read_min": 3,
+      "source_name": "Sportsnet",
+      "source_url": "https://www.sportsnet.ca/lpga/article/brooke-henderson-motor-city-fall-to-new-york-in-inaugural-wtgl-final/",
+      "read_url": "https://www.sportsnet.ca/lpga/article/brooke-henderson-motor-city-fall-to-new-york-in-inaugural-wtgl-final/",
+      "sources": [
+        {
+          "name": "Sportsnet / AP (뉴욕, 모터 시티 7-3 제압하고 초대 WTGL 우승 및 상금 상세)",
+          "url": "https://www.sportsnet.ca/lpga/article/brooke-henderson-motor-city-fall-to-new-york-in-inaugural-wtgl-final/"
+        },
+        {
+          "name": "Chosun Ilbo (뉴욕 골프 클럽, 초대 WTGL 챔피언십 우승 보도)",
+          "url": "https://www.chosun.com/english/sports-en/2026/12/25/N2JVJQ4SWJB6ZAB7DFWMBQSARA/"
+        },
+        {
+          "name": "LPGA Official (뉴욕, 모터 시티 스윕으로 초대 WTGL 소파이 컵 제패 공식 리포트)",
+          "url": "https://www.lpga.com/news/2026/new-york-sweeps-motor-city-to-capture-first-wtgl-sofi-cup"
+        }
+      ],
+      "published_at": "2026-12-25T07:00:00+09:00",
+      "collected_at": "2026-12-25T07:05:00+09:00",
+      "match_ref": "match-wtgl-2026-12-23-det-vs-ny",
+      "media_image": {
+        "url": "https://www.sportsnet.ca/wp-content/uploads/2025/10/brooke.jpg",
+        "credit": "Sportsnet / AP",
+        "link": "https://www.sportsnet.ca/lpga/article/brooke-henderson-motor-city-fall-to-new-york-in-inaugural-wtgl-final/"
+      }
+    },
+    {
+      "id": "yt-BhFoNF-Zb28",
+      "type": "video",
+      "league": "WTGL",
+      "season": "2026",
+      "title": "Extended Highlights | New York wins the inaugural SoFi Cup | WTGL Finals Match 2 vs. Motor City",
+      "summary_ko": "뉴욕 골프 클럽이 3-3 접전 끝에 후반 싱글스를 장악하며 모터 시티를 7-3으로 꺾고 초대 소파이 컵을 들어 올린 파이널 2차전 확장 하이라이트입니다.",
+      "summary_en": "Watch extended highlights from WTGL Finals Match 2. New York beat Motor City 7-3 to win the inaugural SoFi Cup.",
+      "source_name": "TGL",
+      "source_url": "https://www.youtube.com/watch?v=BhFoNF-Zb28",
+      "published_at": "2026-12-24T11:23:07+09:00",
+      "collected_at": "2026-12-25T07:05:00+09:00",
+      "match_ref": "match-wtgl-2026-12-23-det-vs-ny",
+      "video_id": "BhFoNF-Zb28"
+    },
+    {
+      "id": "yt-2ZQPvN3qQnM",
+      "type": "video",
+      "league": "WTGL",
+      "season": "2026",
+      "title": "Every Shot: Yana Wilson on Bluebonnet | WTGL Finals Match 2 | Motor City vs. New York",
+      "summary_ko": "야나 윌슨이 WTGL 파이널 2차전 블루보넷 홀에서 펼친 공격적인 공략과 퍼트 장면을 모두 담은 공식 영상입니다.",
+      "summary_en": "Watch every shot by Yana Wilson on the Bluebonnet hole during WTGL Finals Match 2.",
+      "source_name": "TGL",
+      "source_url": "https://www.youtube.com/watch?v=2ZQPvN3qQnM",
+      "published_at": "2026-12-24T11:31:21+09:00",
+      "collected_at": "2026-12-25T07:05:00+09:00",
+      "match_ref": "match-wtgl-2026-12-23-det-vs-ny",
+      "video_id": "2ZQPvN3qQnM"
+    },
+    {
+      "id": "yt-J9F66Fw1W5w",
+      "type": "video",
+      "league": "WTGL",
+      "season": "2026",
+      "title": "They kicked off their holiday with a Championship.",
+      "summary_ko": "크리스마스 연휴를 앞두고 초대 WTGL 소파이 컵 우승의 기쁨을 만끽하는 뉴욕 골프 클럽 선수들의 축하 영상입니다.",
+      "summary_en": "Celebrate with New York Golf Club as the team lifts the inaugural WTGL SoFi Cup trophy.",
+      "source_name": "TGL",
+      "source_url": "https://www.youtube.com/watch?v=J9F66Fw1W5w",
+      "published_at": "2026-12-25T04:59:13+09:00",
+      "collected_at": "2026-12-25T07:05:00+09:00",
+      "match_ref": "match-wtgl-2026-12-23-det-vs-ny",
+      "video_id": "J9F66Fw1W5w"
+    },
+    {
+      "id": "yt-Gd7NwS_q0fc",
+      "type": "video",
+      "league": "WTGL",
+      "season": "2026",
+      "title": "Press Conferences | WTGL Finals Match 2: Motor City Golf Club vs. New York Golf Club",
+      "summary_ko": "초대 WTGL 파이널 2차전 종료 후 우승팀 뉴욕과 준우승팀 모터 시티 선수들의 공식 기자회견 전체 영상입니다.",
+      "summary_en": "Watch post-match press conferences from both New York and Motor City after WTGL Finals Match 2.",
+      "source_name": "TGL",
+      "source_url": "https://www.youtube.com/watch?v=Gd7NwS_q0fc",
+      "published_at": "2026-12-24T11:45:01+09:00",
+      "collected_at": "2026-12-25T07:05:00+09:00",
+      "match_ref": "match-wtgl-2026-12-23-det-vs-ny",
+      "video_id": "Gd7NwS_q0fc"
+    },
+    {
+      "id": "yt-WUrSWneV3C0",
+      "type": "video",
+      "league": "WTGL",
+      "season": "2026",
+      "title": "WTGL Playoffs - Finals Match 2 Press Conference: New York Golf Club",
+      "summary_ko": "초대 WTGL 소파이 컵을 제패한 뉴욕 골프 클럽 선수들이 우승 소감을 밝힌 공식 기자회견입니다.",
+      "summary_en": "Hear from New York Golf Club after winning the inaugural WTGL SoFi Cup championship.",
+      "source_name": "TGL",
+      "source_url": "https://www.youtube.com/watch?v=WUrSWneV3C0",
+      "published_at": "2026-12-24T11:44:08+09:00",
+      "collected_at": "2026-12-25T07:05:00+09:00",
+      "match_ref": "match-wtgl-2026-12-23-det-vs-ny",
+      "video_id": "WUrSWneV3C0"
+    },
+    {
+      "id": "yt-IozIqjzBeZw",
+      "type": "video",
+      "league": "WTGL",
+      "season": "2026",
+      "title": "WTGL Playoffs - Finals Match 2 Press Conference: Motor City Golf Club",
+      "summary_ko": "초대 WTGL 준우승을 차지한 모터 시티 골프 클럽 선수들이 시즌을 돌아본 파이널 2차전 기자회견입니다.",
+      "summary_en": "Hear from Motor City Golf Club after finishing runner-up in the inaugural WTGL Finals.",
+      "source_name": "TGL",
+      "source_url": "https://www.youtube.com/watch?v=IozIqjzBeZw",
+      "published_at": "2026-12-24T11:12:23+09:00",
+      "collected_at": "2026-12-25T07:05:00+09:00",
+      "match_ref": "match-wtgl-2026-12-23-det-vs-ny",
+      "video_id": "IozIqjzBeZw"
     }
   ]
 }
