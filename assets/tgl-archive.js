@@ -25,7 +25,19 @@
     matchHighlightMap: new Map(), // matchId -> { youtube_id, title, channel }
     matchMediaImageMap: new Map(), // matchId -> { url, credit, link }
     screenshots: [],      // from status.json
+    unavailableVideoIds: new Set(), // from data/tgl/unavailable.json
   };
+
+  function isUnavailableVideoId(vid) {
+    if (!vid || typeof vid !== 'string') return false;
+    return tglCache.unavailableVideoIds.has(vid.trim());
+  }
+
+  function extractYoutubeIdFromUrl(url) {
+    if (!url || typeof url !== 'string') return '';
+    const m = url.match(/(?:i\.ytimg\.com|img\.youtube\.com)\/vi(?:_webp)?\/([A-Za-z0-9_-]{11})\//i);
+    return m ? m[1] : '';
+  }
 
   const viewState = {
     archiveSearch: '',
@@ -208,18 +220,29 @@
   // =========================================================================
   // TGL Data Loader (./data/tgl/**)
   // =========================================================================
-  async function loadTglData(fetchJson) {
+  async function loadTglData(fetchJson, externalUnavailableSet) {
     if (tglCache.loaded) return tglCache;
     if (tglCache.loadingPromise) return tglCache.loadingPromise;
 
     tglCache.loadingPromise = (async () => {
       const safe = (p) => fetchJson(p).catch(() => null);
-      const [status, index, standings, schedule] = await Promise.all([
+      const needsUnavailableFetch = !(externalUnavailableSet instanceof Set);
+      const [status, index, standings, schedule, unavailableData] = await Promise.all([
         safe('./data/tgl/status.json'),
         safe('./data/tgl/index.json'),
         safe('./data/tgl/standings.json'),
         safe('./data/tgl/schedule.json'),
+        needsUnavailableFetch ? safe('./data/tgl/unavailable.json') : Promise.resolve(null),
       ]);
+
+      if (externalUnavailableSet instanceof Set) {
+        tglCache.unavailableVideoIds = externalUnavailableSet;
+      } else {
+        const ids = Array.isArray(unavailableData?.video_ids) ? unavailableData.video_ids : [];
+        tglCache.unavailableVideoIds = new Set(
+          ids.filter((v) => typeof v === 'string' && v.trim()).map((v) => v.trim())
+        );
+      }
 
       tglCache.status = status;
       tglCache.index = index;
@@ -242,6 +265,9 @@
       const allRawItems = [];
       fetched.forEach(({ ym, items }) => {
         items.forEach((it) => {
+          if (it.type === 'video' && isUnavailableVideoId(it.video_id)) {
+            return;
+          }
           allRawItems.push({ ym, it });
           if (it.type === 'video' && it.match_ref && it.video_id) {
             const existing = highlightMap.get(it.match_ref);
@@ -274,6 +300,7 @@
         const mappedType = it.type === 'match' ? 'event' : (it.type === 'video' ? 'video' : 'article');
         const isArticle = it.type === 'article';
         const isVideo = it.type === 'video';
+        const safeVideoId = it.video_id && !isUnavailableVideoId(it.video_id) ? it.video_id : null;
         const linkedHl = it.type === 'match' ? highlightMap.get(it.id) : null;
 
         let cardUrl = '';
@@ -281,8 +308,8 @@
         if (isArticle) {
           cardUrl = buildTglArticleHash(it.id);
           isInternal = true;
-        } else if (isVideo && it.video_id) {
-          cardUrl = `https://www.youtube.com/watch?v=${encodeURIComponent(it.video_id)}`;
+        } else if (isVideo && safeVideoId) {
+          cardUrl = `https://www.youtube.com/watch?v=${encodeURIComponent(safeVideoId)}`;
         } else if (it.type === 'match' && linkedHl && linkedHl.youtube_id) {
           cardUrl = `https://www.youtube.com/watch?v=${encodeURIComponent(linkedHl.youtube_id)}`;
         } else if (it.source_url && !isBlockedOfficialUrl(it.source_url)) {
@@ -329,7 +356,7 @@
           readUrl: safeReadUrl,
           sources: Array.isArray(it.sources) ? it.sources : [],
           vocab: Array.isArray(it.vocab) && it.vocab.length ? it.vocab : null,
-          videoId: it.video_id || null,
+          videoId: safeVideoId,
           channel: it.source_name || league,
           matchRef: it.match_ref || null,
           matchData: it.match || null,
@@ -353,6 +380,8 @@
     if (!raw || typeof raw !== 'object') return null;
     const url = typeof raw.url === 'string' ? raw.url.trim() : '';
     if (!/^https:\/\//i.test(url) || /github\.io/i.test(url)) return null;
+    const ytId = extractYoutubeIdFromUrl(url);
+    if (ytId && isUnavailableVideoId(ytId)) return null;
     const link = typeof raw.link === 'string' && /^https?:\/\//i.test(raw.link.trim()) ? raw.link.trim() : '';
     const credit = typeof raw.credit === 'string' && raw.credit.trim()
       ? raw.credit.trim()
@@ -425,7 +454,7 @@
     }
 
     // Tier 2: Official YouTube highlight thumbnail
-    if (item.videoId) {
+    if (item.videoId && !isUnavailableVideoId(item.videoId)) {
       return {
         kind: 'youtube',
         video: {
@@ -437,7 +466,7 @@
     }
     const hlKey = isMatch ? item.rawId : item.matchRef;
     const linkedHl = hlKey ? tglCache.matchHighlightMap.get(hlKey) : null;
-    if (linkedHl && linkedHl.youtube_id) {
+    if (linkedHl && linkedHl.youtube_id && !isUnavailableVideoId(linkedHl.youtube_id)) {
       return { kind: 'youtube', video: linkedHl };
     }
 
@@ -494,6 +523,7 @@
   // Shared Card Renderer (Fairway + TGL/WTGL)
   // =========================================================================
   function renderYtSlotHtml(videoId, titleText, channelLabel, lang) {
+    if (!videoId || isUnavailableVideoId(videoId)) return '';
     const playLabel = str(lang, 'videoPlayLabel')(titleText || channelLabel);
     return `
       <div class="hub-media-slot">
@@ -819,7 +849,7 @@
     if (!containerEl) return;
     const lang = ctx.lang;
     try {
-      await loadTglData(ctx.fetchJson);
+      await loadTglData(ctx.fetchJson, ctx.unavailableVideoIds);
     } catch (_) {
       return;
     }
@@ -958,7 +988,7 @@
             isInternalLink: false,
           });
 
-          if (ev.video && ev.video.youtube_id && !seenVideos.has(ev.video.youtube_id)) {
+          if (ev.video && ev.video.youtube_id && !isUnavailableVideoId(ev.video.youtube_id) && !seenVideos.has(ev.video.youtube_id)) {
             seenVideos.add(ev.video.youtube_id);
             items.push({
               id: `fw-vid-${ev.id}`,
@@ -1033,7 +1063,7 @@
 
     await Promise.all([
       ctx.ensureAllPublishedMonthsLoaded(),
-      loadTglData(ctx.fetchJson),
+      loadTglData(ctx.fetchJson, ctx.unavailableVideoIds),
     ]);
 
     const allItems = buildUnifiedArchiveItems(ctx);
@@ -1594,7 +1624,7 @@
     const lang = ctx.lang;
     root.innerHTML = `<div class="loading-state">${escapeHtml(lang === 'en' ? 'Loading TGL · WTGL data...' : 'TGL · WTGL 데이터를 불러오는 중...')}</div>`;
 
-    await loadTglData(ctx.fetchJson);
+    await loadTglData(ctx.fetchJson, ctx.unavailableVideoIds);
     const status = tglCache.status;
     const screenshots = tglCache.screenshots;
     const updatedText = formatUpdatedLabel(status?.updated_at);
@@ -1962,7 +1992,7 @@
   async function renderTglVideosView(root, ctx) {
     const lang = ctx.lang;
     root.innerHTML = `<div class="loading-state">${escapeHtml(lang === 'en' ? 'Loading videos...' : '영상을 불러오는 중...')}</div>`;
-    await loadTglData(ctx.fetchJson);
+    await loadTglData(ctx.fetchJson, ctx.unavailableVideoIds);
 
     root.innerHTML = `
       <div class="article-top-nav" style="margin-bottom:12px;">
@@ -2076,7 +2106,7 @@
   async function renderTglArticlesView(root, ctx) {
     const lang = ctx.lang;
     root.innerHTML = `<div class="loading-state">${escapeHtml(lang === 'en' ? 'Loading stories...' : '기사를 불러오는 중...')}</div>`;
-    await loadTglData(ctx.fetchJson);
+    await loadTglData(ctx.fetchJson, ctx.unavailableVideoIds);
 
     root.innerHTML = `
       <div class="article-top-nav" style="margin-bottom:12px;">
@@ -2193,7 +2223,7 @@
     const lang = ctx.lang;
     root.innerHTML = `<div class="loading-state">${escapeHtml(lang === 'en' ? 'Loading story...' : '기사를 불러오는 중...')}</div>`;
 
-    await loadTglData(ctx.fetchJson);
+    await loadTglData(ctx.fetchJson, ctx.unavailableVideoIds);
 
     const tglArticles = tglCache.tglItems.filter((it) => it.rawType === 'article');
     const currentIndex = tglArticles.findIndex((a) => a.rawId === articleId || a.id === articleId);

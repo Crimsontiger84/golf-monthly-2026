@@ -6,7 +6,15 @@
     <description>PGA·LPGA·KPGA·KLPGA 월간 골프 웹진과 TGL·WTGL 데일리 하이라이트</description>
     <language>ko</language>
     <atom:link href="https://crimsontiger84.github.io/golf-monthly-2026/rss.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Tue, 22 Dec 2026 13:44:00 +0900</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 07:00:00 +0900</lastBuildDate>
+    <item>
+      <title>초대 WTGL 파이널 오늘 개막…선두 모터 시티 vs '유일한 천적' 뉴욕 1차전 격돌</title>
+      <link>https://crimsontiger84.github.io/golf-monthly-2026/a/art-f4204b5e9877.html</link>
+      <guid isPermaLink="false">fairway:tgl:art-f4204b5e9877</guid>
+      <pubDate>Wed, 23 Dec 2026 07:00:00 +0900</pubDate>
+      <category>WTGL</category>
+      <description>모터 시티와 뉴욕이 오늘 오전 10시(KST) 초대 소파이 컵 우승 트로피를 놓고 3전 2선승제 WTGL 파이널 1차전에 돌입한다.</description>
+    </item>
     <item>
       <title>모터 시티 8-4 LA 제압·뉴욕 6-2 애틀랜타 완파…초대 WTGL 결승 대진 완성</title>
       <link>https://crimsontiger84.github.io/golf-monthly-2026/a/art-e451679da436.html</link>
@@ -238,14 +246,6 @@
       <pubDate>Mon, 30 Nov 2026 09:00:00 +0900</pubDate>
       <category>페어웨이 2026년 11월호</category>
       <description>말레이시아와 일본을 휩쓴 일본 선수들의 연승, 222번째 출전 만에 트로피를 안은 린디 던컨의 감동, 그리고 네이플스를 지배한 지노 티띠꾼까지 LPGA 11월은 서사가 넘쳤다.</description>
-    </item>
-    <item>
-      <title>KPGA 11월: 배용준의 연장 혈투, 그리고 일주일 뒤 정재현이 완성한 완벽한 설욕</title>
-      <link>https://crimsontiger84.github.io/golf-monthly-2026/a/2026-11-tour-kpga.html</link>
-      <guid isPermaLink="false">fairway:monthly:2026-11-tour-kpga</guid>
-      <pubDate>Mon, 30 Nov 2026 09:00:00 +0900</pubDate>
-      <category>페어웨이 2026년 11월호</category>
-      <description>인천의 3인 연장전으로 시작해 제주 최종전의 보기 없는 64타 역전극으로 끝난 2026 KPGA 11월. 배용준과 정재현이 우승컵을 나눠 들었고, 신상훈과 장유빈이 시즌 개인 타이틀을 확정했다.</description>
     </item>
   </channel>
 </rss>

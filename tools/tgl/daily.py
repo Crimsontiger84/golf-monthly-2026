@@ -256,6 +256,8 @@ if res is None:
 
 # ── 3b. 원문 언론 기사 대표 이미지 주소 기록(이미지 3순위, 저장 안 함 — 대표 승인 2026-12-07)
 sh(PY, "tools/tgl/fetch_og.py")
+# 삭제·비공개된 기존 영상 목록 갱신(화면에서 숨김 → 스모크 404 방지)
+sh(PY, "tools/tgl/check_videos.py")
 
 # ── 4. 가드·검증(실패 시 1회 수정)
 bad = outside_changes()

@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-22T13:44:00+09:00",
+  "updated_at": "2026-12-23T07:05:00+09:00",
   "run_ok": true,
-  "last_ok_at": "2026-12-22T13:44:00+09:00",
+  "last_ok_at": "2026-12-23T07:05:00+09:00",
   "leagues": {
     "TGL": {
       "state": "off_season",
@@ -16,9 +16,9 @@
       }
     },
     "WTGL": {
-      "state": "match_day",
-      "message_ko": "WTGL 준결승 2차전에서 모터 시티가 LA를 8-4로 꺾고 뉴욕과 결승 대진을 완성했습니다. 파이널 1차전: 12월 23일(수) 10:00 KST — Motor City Golf Club vs New York Golf Club",
-      "message_en": "Motor City beat Los Angeles 8-4 to meet New York in the WTGL Finals. Finals Match 1 starts Dec 23 at 10:00 KST on ESPN2.",
+      "state": "no_match",
+      "message_ko": "오늘 오전 10:00 KST에 초대 WTGL 파이널 1차전이 열립니다: Motor City Golf Club vs New York Golf Club (ESPN2)",
+      "message_en": "WTGL Finals Match 1 starts today at 10:00 KST — Motor City vs New York on ESPN2.",
       "next_match": {
         "date_kst": "12월 23일(수) 10:00 KST",
         "date_local": "2026-12-22 08:00 PM EST",
@@ -29,17 +29,11 @@
     }
   },
   "today_item_ids": [
-    "match-wtgl-2026-12-20-atl-vs-ny",
-    "match-wtgl-2026-12-21-det-vs-la",
-    "art-e451679da436",
-    "yt-75fQZLK2SK4",
-    "yt-m4o3OqQCTbg",
-    "yt-Ke0m23gxIKE",
-    "yt-lSf13ePpL30",
-    "yt-lwgiNI54clE",
-    "yt-IueN6kbFano",
-    "yt-Lm4pYH-xmac",
-    "yt-vxMx9omFvPY"
+    "art-f4204b5e9877",
+    "yt-C4z_SIS-TQM",
+    "yt-VGg63hY8s6U",
+    "yt-1UiDDYOFfgE",
+    "yt-b9rszYjc-Q8"
   ],
   "screenshots": [
     {

@@ -119,6 +119,7 @@
     monthCache: {},         // "YYYY-MM" -> MM.json
     articlesCache: {},      // "YYYY-MM" -> MM.articles.json | null
     allMonthsLoaded: false,
+    unavailableVideoIds: new Set(),
     route: { type: 'month', year: 2026, month: 4, tour: 'ALL', articleId: null, playerId: null },
     lastMonthHash: null,
     resultsOpen: false,
@@ -176,7 +177,31 @@
     return res.json();
   }
 
+  function isUnavailableVideoId(vid) {
+    if (!vid || typeof vid !== 'string') return false;
+    return state.unavailableVideoIds.has(vid.trim());
+  }
+
+  function extractYoutubeIdFromUrl(url) {
+    if (!url || typeof url !== 'string') return '';
+    const m = url.match(/(?:i\.ytimg\.com|img\.youtube\.com)\/vi(?:_webp)?\/([A-Za-z0-9_-]{11})\//i);
+    return m ? m[1] : '';
+  }
+
+  async function loadUnavailableVideos() {
+    try {
+      const data = await fetchJson('./data/tgl/unavailable.json');
+      const ids = Array.isArray(data?.video_ids) ? data.video_ids : [];
+      state.unavailableVideoIds = new Set(
+        ids.filter((v) => typeof v === 'string' && v.trim()).map((v) => v.trim())
+      );
+    } catch (_) {
+      state.unavailableVideoIds = new Set();
+    }
+  }
+
   async function initData() {
+    const unavailablePromise = loadUnavailableVideos();
     try {
       const indexData = await fetchJson('./data/index.json');
       state.index = indexData;
@@ -207,6 +232,7 @@
       setPlayers(Array.isArray(sample._players) ? sample._players : []);
       state.allMonthsLoaded = true;
     }
+    await unavailablePromise;
   }
 
   function setPlayers(list) {
@@ -395,6 +421,8 @@
     if (!photoObj || typeof photoObj.src !== 'string') return null;
     const src = photoObj.src.trim();
     if (!/^https:\/\//i.test(src)) return null;
+    const ytId = extractYoutubeIdFromUrl(src);
+    if (ytId && isUnavailableVideoId(ytId)) return null;
     return {
       src,
       outlet: photoObj.outlet || hostLabel(photoObj.url || src),
@@ -1002,6 +1030,7 @@
     if (!videoObj || typeof videoObj.youtube_id !== 'string') return null;
     const vid = videoObj.youtube_id.trim();
     if (!/^[A-Za-z0-9_-]{11}$/.test(vid)) return null;
+    if (isUnavailableVideoId(vid)) return null;
     return {
       youtube_id: vid,
       title: typeof videoObj.title === 'string' ? videoObj.title.trim() : '',
@@ -1626,9 +1655,11 @@
             ${sources
               .map((src) => {
                 const outlet = src.outlet || hostLabel(src.url);
-                const imgUrl = typeof src.image === 'string' && /^https:\/\//i.test(src.image.trim())
+                const rawImgUrl = typeof src.image === 'string' && /^https:\/\//i.test(src.image.trim())
                   ? src.image.trim()
                   : '';
+                const imgYtId = extractYoutubeIdFromUrl(rawImgUrl);
+                const imgUrl = imgYtId && isUnavailableVideoId(imgYtId) ? '' : rawImgUrl;
                 const mediaHtml = imgUrl
                   ? `
                     <div class="source-ref-media">
@@ -2035,6 +2066,7 @@
       ensureAllPublishedMonthsLoaded,
       bindYoutubePlayers,
       renderSafeMarkdown,
+      unavailableVideoIds: state.unavailableVideoIds,
     };
   }
 
