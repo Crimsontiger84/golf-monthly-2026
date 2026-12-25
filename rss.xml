@@ -6,7 +6,15 @@
     <description>PGA·LPGA·KPGA·KLPGA 월간 골프 웹진과 TGL·WTGL 데일리 하이라이트</description>
     <language>ko</language>
     <atom:link href="https://crimsontiger84.github.io/golf-monthly-2026/rss.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Fri, 25 Dec 2026 07:00:00 +0900</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 07:00:00 +0900</lastBuildDate>
+    <item>
+      <title>TGL 시즌 3, 28일 개막 더블헤더 라인업 확정…매킬로이 vs 켑카·김시우, 타이거 우즈·김주형 출격</title>
+      <link>https://crimsontiger84.github.io/golf-monthly-2026/a/art-da9a7310145b.html</link>
+      <guid isPermaLink="false">fairway:tgl:art-da9a7310145b</guid>
+      <pubDate>Sat, 26 Dec 2026 07:00:00 +0900</pubDate>
+      <category>TGL</category>
+      <description>남자부 TGL 2027 시즌이 12월 28일(KST) 모터 시티 데뷔전과 타이거 우즈 복귀전 더블헤더로 화려하게 막을 올린다.</description>
+    </item>
     <item>
       <title>뉴욕 7-3 완승·2전 전승 스윕…로즈 장·야나 윌슨·린 그랜트, 초대 WTGL 소파이 컵 제패</title>
       <link>https://crimsontiger84.github.io/golf-monthly-2026/a/art-d700087337d3.html</link>
@@ -238,14 +246,6 @@
       <pubDate>Mon, 30 Nov 2026 09:00:00 +0900</pubDate>
       <category>페어웨이 2026년 11월호</category>
       <description>4대 투어 12개 대회와 시즌 최종전이 모두 막을 내린 2026년 11월, 페어웨이 2026 피날레 호가 한 해의 결실을 기록합니다.</description>
-    </item>
-    <item>
-      <title>티뷰론의 여왕: 지노 티띠꾼, CME 3연패로 소렌스탐을 넘어 역사를 쓰다</title>
-      <link>https://crimsontiger84.github.io/golf-monthly-2026/a/2026-11-cover.html</link>
-      <guid isPermaLink="false">fairway:monthly:2026-11-cover</guid>
-      <pubDate>Mon, 30 Nov 2026 09:00:00 +0900</pubDate>
-      <category>페어웨이 2026년 11월호</category>
-      <description>나흘 합계 24언더파 264타. 지노 티띠꾼이 CME 그룹 투어 챔피언십 3년 연속 우승과 우승 상금 400만 달러를 거머쥐며 아니카 소렌스탐의 LPGA 통산 상금 기록을 갈아치웠다.</description>
     </item>
   </channel>
 </rss>
