@@ -2573,6 +2573,21 @@
       "collected_at": "2026-12-26T07:05:00+09:00",
       "match_ref": "match-wtgl-2026-12-22-det-vs-ny",
       "video_id": "F6kJOkByvJA"
+    },
+    {
+      "id": "yt-u3IkobLd1sI",
+      "type": "video",
+      "league": "WTGL",
+      "season": "2026",
+      "title": "WTGL Playoffs - Finals Match 2 Press Conference: New York Golf Club",
+      "summary_ko": "초대 WTGL 파이널 2차전에서 모터 시티를 7-3으로 꺾고 소파이 컵 우승을 확정한 뉴욕 골프 클럽 선수들의 우승 기자회견 영상입니다.",
+      "summary_en": "Hear from New York Golf Club after beating Motor City 7-3 to win the inaugural WTGL SoFi Cup.",
+      "source_name": "TGL",
+      "source_url": "https://www.youtube.com/watch?v=u3IkobLd1sI",
+      "published_at": "2026-12-27T21:36:37+09:00",
+      "collected_at": "2026-12-27T22:05:00+09:00",
+      "match_ref": "match-wtgl-2026-12-23-det-vs-ny",
+      "video_id": "u3IkobLd1sI"
     }
   ]
 }
