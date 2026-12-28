@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-28T08:45:00+09:00",
-  "total_items": 228,
+  "updated_at": "2026-12-29T08:48:00+09:00",
+  "total_items": 235,
   "months": [
     {
       "month": "2025-12",
@@ -34,7 +34,7 @@
     },
     {
       "month": "2026-12",
-      "count": 129,
+      "count": 136,
       "path": "data/tgl/archive/2026-12.json"
     }
   ]

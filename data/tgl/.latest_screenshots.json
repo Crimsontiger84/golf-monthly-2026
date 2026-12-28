@@ -2,41 +2,49 @@
   {
     "league": "TGL",
     "page": "home",
-    "path": "assets/tgl/screenshots/2026-12-28/tgl-home.webp",
+    "path": "assets/tgl/screenshots/2026-12-29/tgl-home.webp",
     "source_url": "https://tglgolf.com/",
-    "captured_at": "2026-12-28T08:40:03+09:00",
+    "captured_at": "2026-12-29T08:41:53+09:00",
     "notes": null
   },
   {
     "league": "TGL",
     "page": "results",
-    "path": "assets/tgl/screenshots/2026-12-28/tgl-results.webp",
+    "path": "assets/tgl/screenshots/2026-12-29/tgl-results.webp",
     "source_url": "https://tglgolf.com/results",
-    "captured_at": "2026-12-28T08:40:10+09:00",
+    "captured_at": "2026-12-29T08:42:02+09:00",
     "notes": null
   },
   {
     "league": "TGL",
     "page": "standings",
-    "path": "assets/tgl/screenshots/2026-12-28/tgl-standings.webp",
+    "path": "assets/tgl/screenshots/2026-12-29/tgl-standings.webp",
     "source_url": "https://tglgolf.com/standings",
-    "captured_at": "2026-12-28T08:40:17+09:00",
+    "captured_at": "2026-12-29T08:42:09+09:00",
+    "notes": null
+  },
+  {
+    "league": "WTGL",
+    "page": "home",
+    "path": "assets/tgl/screenshots/2026-12-29/wtgl-home.webp",
+    "source_url": "https://wtglgolf.com/",
+    "captured_at": "2026-12-29T08:42:23+09:00",
     "notes": null
   },
   {
     "league": "WTGL",
     "page": "schedule",
-    "path": "assets/tgl/screenshots/2026-12-28/wtgl-schedule.webp",
+    "path": "assets/tgl/screenshots/2026-12-29/wtgl-schedule.webp",
     "source_url": "https://wtglgolf.com/schedule",
-    "captured_at": "2026-12-28T08:40:30+09:00",
+    "captured_at": "2026-12-29T08:42:28+09:00",
     "notes": null
   },
   {
     "league": "WTGL",
     "page": "standings",
-    "path": "assets/tgl/screenshots/2026-12-28/wtgl-standings.webp",
+    "path": "assets/tgl/screenshots/2026-12-29/wtgl-standings.webp",
     "source_url": "https://wtglgolf.com/standings",
-    "captured_at": "2026-12-28T08:40:38+09:00",
+    "captured_at": "2026-12-29T08:42:34+09:00",
     "notes": null
   }
 ]

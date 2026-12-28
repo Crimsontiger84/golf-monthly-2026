@@ -2847,6 +2847,147 @@
       "collected_at": "2026-12-28T08:45:00+09:00",
       "match_ref": "match-tgl-2026-12-27-la-vs-jup",
       "video_id": "8arGtalOAIc"
+    },
+    {
+      "id": "art-2a097c3dc1d9",
+      "league": "TGL",
+      "type": "article",
+      "kind": "daily",
+      "match_ref": "match-tgl-2026-12-27-la-vs-jup",
+      "published_at": "2026-12-29T07:00:00+09:00",
+      "title": "TGL Daily, Dec 29: Opening-Day Fallout, Korean Stars Split, and New York vs. The Bay Next",
+      "headline_ko": "김시우 완승·우즈 복귀전 패배 여운…1월 4일 뉴욕·더 베이 출격 대기",
+      "dek_ko": "TGL 시즌 3 개막 더블헤더에서 모터 시티와 LA가 첫 승을 챙긴 가운데, 다음 주 뉴욕과 더 베이의 시즌 첫 맞대결이 예고됐다.",
+      "dek_en": "Motor City and Los Angeles lead early TGL standings after opening night, while New York and The Bay prepare for their January 4 debut.",
+      "summary_ko": "TGL 시즌 3 개막 더블헤더에서 김시우의 모터 시티가 완승했고, 타이거 우즈와 김주형의 주피터 링크스는 LA에 5-7로 패했다. 다음 경기는 1월 4일 뉴욕과 더 베이의 맞대결이다.",
+      "summary_en": "Motor City won its debut 9-3, while Tiger Woods and Jupiter Links lost 7-5. New York faces The Bay next on January 4.",
+      "vocab": [
+        {
+          "word": "debut",
+          "meaning_ko": "데뷔전, 첫 출전"
+        },
+        {
+          "word": "faces",
+          "meaning_ko": "~와 맞붙다"
+        }
+      ],
+      "body_ko": "## 개막 더블헤더가 남긴 한국 선수들의 희비\n\n2027 시즌 TGL 개막전 여운이 이어지는 가운데, 소파이 센터 첫날 무대에 오른 한국 선수 두 명의 성적표는 뚜렷하게 엇갈렸다. 신생팀 모터 시티 골프 클럽(DET)에 합류한 김시우는 브룩스 켑카, 잭슨 코이분과 함께 보스턴 커먼 골프(BOS)를 9-3으로 완파하며 기분 좋은 첫 승을 챙겼다. 특히 김시우는 7번 홀(파3)에서 약 9.8m 거리의 장거리 버디 퍼트를 성공시키며 데뷔전 승리에 힘을 보탰다.\n\n반면 타이거 우즈, 맥스 호마와 함께 주피터 링크스(JUP)로 나선 김주형은 디펜딩 챔피언 로스앤젤레스 골프 클럽(LA)을 상대로 끝까지 접전을 펼쳤지만 5-7로 고개를 숙였다. 9번 홀(파5)에서 김주형의 장타와 우즈의 이글 퍼트가 맞물려 승부를 원점으로 돌렸으나, 후반 싱글 매치에서 LA의 저스틴 로즈·사히스 티갈라·벤 제임스 조합을 넘지 못했다.\n\n## 복귀전 치른 우즈, 숙제 남긴 주피터 링크스\n\n시즌 1 이후 처음으로 TGL 정규 무대에 돌아온 타이거 우즈는 관중의 뜨거운 환호를 받으며 복귀전을 치렀다. 경기 중 이글 퍼트와 벙커 샷에서 특유의 감각을 보여줬지만, 잦은 샷 실수와 경기 감각 저하가 발목을 잡으며 주피터 링크스의 첫 승을 이끌지는 못했다.\n\n경기 후 공식 기자회견에서도 우즈와 주피터 링크스 선수단은 개막전 패배를 딛고 시즌 중반 반등을 다짐했다. 주피터 링크스는 0승 1패(승점 0, 5홀 승리)로 6위에서 시즌을 시작하게 됐고, 보스턴 커먼은 0승 1패(3홀 승리)로 최하위 7위에 자리했다.\n\n## 순위표 초반 구도와 1월 4일 다음 경기 전망\n\n개막 더블헤더 결과 모터 시티가 1승(승점 2, 9홀 승리)으로 단독 선두, 로스앤젤레스가 1승(승점 2, 7홀 승리)으로 2위에 올랐다. 아직 경기를 치르지 않은 애틀랜타 드라이브, 뉴욕 골프 클럽, 더 베이 골프 클럽 등 3개 팀은 공동 3위에서 첫 출격을 기다리고 있다.\n\nTGL 2027 시즌은 휴식기를 거친 뒤 한국 시각 1월 4일 월요일 오전 3시(현지 1월 3일) 뉴욕 골프 클럽과 더 베이 골프 클럽의 맞대결로 재개된다. 리키 파울러·맷 피츠패트릭·캐머런 영이 포진한 뉴욕과 루드비그 오베리·윈덤 클라크·이민우가 나서는 더 베이의 첫 대결이 초반 상위권 판도를 가를 분수령이 될 전망이다.",
+      "body_en": "## Mixed Opening Results for Korean Stars\n\nTGL Season 3 is now underway after a busy opening doubleheader at the SoFi Center. Two Korean players stood out on opening night with very different results. Si Woo Kim made his league debut for expansion team Motor City Golf Club. He teamed with Brooks Koepka and Jackson Koivun to beat Boston Common Golf 9-3. Kim sank a long birdie putt on the seventh hole to help seal the win.\n\nTom Kim had a tougher night with Jupiter Links Golf Club. He played alongside Tiger Woods and Max Homa against defending champion Los Angeles Golf Club. Tom Kim hit a big drive on the ninth hole, and Woods made an eagle putt to tie the match. However, Los Angeles pulled away late in singles play to win 7-5.\n\n## Tiger Woods Returns to TGL Action\n\nTiger Woods played his first TGL match since Season 1 and drew loud cheers from the crowd. He showed flashes of skill around the green and made a key eagle putt. Still, several missed shots hurt Jupiter Links during the match.\n\nAfter the loss, Jupiter Links sits in sixth place with zero points and five holes won. Boston Common is in seventh place with three holes won. Both teams will look to bounce back in January as the season picks up speed.\n\n## Early Standings and Next Match Preview\n\nMotor City leads the early standings with two points and nine holes won. Los Angeles holds second place with two points and seven holes won. Three teams have not played yet: Atlanta Drive, New York Golf Club, and The Bay Golf Club.\n\nThere is no TGL match today. Play resumes on January 4 at 03:00 KST when New York faces The Bay. New York features Rickie Fowler, Matt Fitzpatrick, and Cameron Young. The Bay brings Ludvig Aberg, Wyndham Clark, and Min Woo Lee. Both clubs will aim for a fast start in the seven-team race.",
+      "read_min": 3,
+      "source_name": "Sky Sports",
+      "source_url": "https://www.skysports.com/golf/live-blog/13627890/tgl-golf-2027-latest-scores-reports-highlights-updates-and-news-as-tiger-woods-rory-mcilroy-feature-in-indoor-team-golf-league",
+      "read_url": "https://www.skysports.com/golf/live-blog/13627890/tgl-golf-2027-latest-scores-reports-highlights-updates-and-news-as-tiger-woods-rory-mcilroy-feature-in-indoor-team-golf-league",
+      "sources": [
+        {
+          "name": "Sky Sports (TGL 2027 개막전 스코어·리포트 및 우즈·매킬로이 소식)",
+          "url": "https://www.skysports.com/golf/live-blog/13627890/tgl-golf-2027-latest-scores-reports-highlights-updates-and-news-as-tiger-woods-rory-mcilroy-feature-in-indoor-team-golf-league"
+        },
+        {
+          "name": "골프다이제스트코리아 (우즈 복귀전 샷 실수 및 김시우 승·김주형 패 개막전 희비)",
+          "url": "https://www.golfdigest.co.kr/news/articleView.html?idxno=47127"
+        },
+        {
+          "name": "동아일보 (김시우 9.8m 버디 퍼트 앞세운 모터 시티 데뷔전 완승)",
+          "url": "https://www.donga.com/news/Sports/article/all/20261229/135280077/2"
+        }
+      ],
+      "media_image": {
+        "url": "https://e0.365dm.com/26/03/1600x900/skysports-tiger-woods-golf_7202350.jpg?20260325053601&outputformat&#x3D;webp",
+        "credit": "Sky Sports",
+        "link": "https://www.skysports.com/golf/live-blog/13627890/tgl-golf-2027-latest-scores-reports-highlights-updates-and-news-as-tiger-woods-rory-mcilroy-feature-in-indoor-team-golf-league"
+      },
+      "season": "2027",
+      "collected_at": "2026-12-29T08:48:00+09:00"
+    },
+    {
+      "id": "yt-rKjinCs-Zsc",
+      "league": "TGL",
+      "type": "video",
+      "video_id": "rKjinCs-Zsc",
+      "published_at": "2026-12-28T10:25:59+00:00",
+      "title": "TGL Match 2 Press Conferences: Jupiter Links Golf Club vs. Los Angeles Golf Club",
+      "source_url": "https://www.youtube.com/watch?v=rKjinCs-Zsc",
+      "match_ref": "match-tgl-2026-12-27-la-vs-jup",
+      "summary_ko": "주피터 링크스와 로스앤젤레스 골프 클럽의 TGL 시즌 3 2경기 종료 후 공식 기자회견 풀 영상이다.",
+      "summary_en": "Players from Jupiter Links and Los Angeles speak at the Match 2 press conference. They discuss key moments from the 7-5 finish.",
+      "season": "2027",
+      "collected_at": "2026-12-29T08:48:00+09:00",
+      "source_name": "TGL"
+    },
+    {
+      "id": "yt-gzZXzyqLs3w",
+      "league": "TGL",
+      "type": "video",
+      "video_id": "gzZXzyqLs3w",
+      "published_at": "2026-12-27T22:30:50+00:00",
+      "title": "Best Tee Shots | TGL Match 2 | Jupiter Links Golf Club vs. Los Angeles Golf Club",
+      "source_url": "https://www.youtube.com/watch?v=gzZXzyqLs3w",
+      "match_ref": "match-tgl-2026-12-27-la-vs-jup",
+      "summary_ko": "주피터 링크스와 로스앤젤레스 골프 클럽의 2경기에서 나온 주요 티샷 하이라이트 모음이다.",
+      "summary_en": "This highlight clip shows the best tee shots from TGL Match 2. Both teams hit strong drives at the SoFi Center.",
+      "season": "2027",
+      "collected_at": "2026-12-29T08:48:00+09:00",
+      "source_name": "TGL"
+    },
+    {
+      "id": "yt-erxaRVTeYdg",
+      "league": "TGL",
+      "type": "video",
+      "video_id": "erxaRVTeYdg",
+      "published_at": "2026-12-27T22:12:14+00:00",
+      "title": "0 to Tiger in one second 😅",
+      "source_url": "https://www.youtube.com/watch?v=erxaRVTeYdg",
+      "match_ref": "match-tgl-2026-12-27-la-vs-jup",
+      "summary_ko": "TGL 2경기 중 타이거 우즈가 순간적으로 집중 모드로 전환하는 장면을 담은 공식 쇼츠 클립이다.",
+      "summary_en": "Tiger Woods switches to full focus in one second during Match 2. The crowd reacts loudly inside the arena.",
+      "season": "2027",
+      "collected_at": "2026-12-29T08:48:00+09:00",
+      "source_name": "TGL"
+    },
+    {
+      "id": "yt-0fnW1MGebIU",
+      "league": "TGL",
+      "type": "video",
+      "video_id": "0fnW1MGebIU",
+      "published_at": "2026-12-27T22:03:35+00:00",
+      "title": "Tiger was impressed by this shot from Max Homa 👏",
+      "source_url": "https://www.youtube.com/watch?v=0fnW1MGebIU",
+      "match_ref": "match-tgl-2026-12-27-la-vs-jup",
+      "summary_ko": "주피터 링크스 팀 동료 맥스 호마의 정교한 샷에 타이거 우즈가 감탄하는 순간을 담은 클립이다.",
+      "summary_en": "Max Homa hits a sharp shot for Jupiter Links in Match 2. Tiger Woods smiles and claps for his teammate.",
+      "season": "2027",
+      "collected_at": "2026-12-29T08:48:00+09:00",
+      "source_name": "TGL"
+    },
+    {
+      "id": "yt-MKWv6ReGvuY",
+      "league": "TGL",
+      "type": "video",
+      "video_id": "MKWv6ReGvuY",
+      "published_at": "2026-12-27T21:43:57+00:00",
+      "title": "Tiger nearly holes out from the bunker 🤯",
+      "source_url": "https://www.youtube.com/watch?v=MKWv6ReGvuY",
+      "match_ref": "match-tgl-2026-12-27-la-vs-jup",
+      "summary_ko": "타이거 우즈가 그린 주변 벙커에서 샷 이글에 가까운 정교한 탈출 샷을 선보이는 하이라이트다.",
+      "summary_en": "Tiger Woods hits a great bunker shot during TGL Match 2. The ball almost drops straight into the cup.",
+      "season": "2027",
+      "collected_at": "2026-12-29T08:48:00+09:00",
+      "source_name": "TGL"
+    },
+    {
+      "id": "yt-LjH9TXYXX2Y",
+      "league": "TGL",
+      "type": "video",
+      "video_id": "LjH9TXYXX2Y",
+      "published_at": "2026-12-27T21:31:54+00:00",
+      "title": "Epic celebration from Mr. Theegala 😂",
+      "source_url": "https://www.youtube.com/watch?v=LjH9TXYXX2Y",
+      "match_ref": "match-tgl-2026-12-27-la-vs-jup",
+      "summary_ko": "로스앤젤레스 골프 클럽의 사히스 티갈라가 결정적 샷 직후 유쾌한 세리머니를 펼치는 장면이다.",
+      "summary_en": "Sahith Theegala celebrates with big energy for Los Angeles Golf Club. His reaction entertains fans at the SoFi Center.",
+      "season": "2027",
+      "collected_at": "2026-12-29T08:48:00+09:00",
+      "source_name": "TGL"
     }
   ]
 }

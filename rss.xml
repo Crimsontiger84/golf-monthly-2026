@@ -6,7 +6,15 @@
     <description>PGA·LPGA·KPGA·KLPGA 월간 골프 웹진과 TGL·WTGL 데일리 하이라이트</description>
     <language>ko</language>
     <atom:link href="https://crimsontiger84.github.io/golf-monthly-2026/rss.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Mon, 28 Dec 2026 07:00:00 +0900</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 07:00:00 +0900</lastBuildDate>
+    <item>
+      <title>김시우 완승·우즈 복귀전 패배 여운…1월 4일 뉴욕·더 베이 출격 대기</title>
+      <link>https://crimsontiger84.github.io/golf-monthly-2026/a/art-2a097c3dc1d9.html</link>
+      <guid isPermaLink="false">fairway:tgl:art-2a097c3dc1d9</guid>
+      <pubDate>Tue, 29 Dec 2026 07:00:00 +0900</pubDate>
+      <category>TGL</category>
+      <description>TGL 시즌 3 개막 더블헤더에서 모터 시티와 LA가 첫 승을 챙긴 가운데, 다음 주 뉴욕과 더 베이의 시즌 첫 맞대결이 예고됐다.</description>
+    </item>
     <item>
       <title>TGL 데일리 (12/28): 신생 모터 시티 9-3 데뷔 완승…LA, 타이거 우즈 복귀전 7-5 제압</title>
       <link>https://crimsontiger84.github.io/golf-monthly-2026/a/art-a5b655b4dc07.html</link>
@@ -238,14 +246,6 @@
       <pubDate>Mon, 30 Nov 2026 22:00:00 +0900</pubDate>
       <category>WTGL</category>
       <description>브룩 헨더슨의 데뷔전 맹활약과 인뤄닝의 14번 홀 28피트 버디 퍼트로 모터 시티가 애틀랜타를 7-6으로 꺾고 4강에 선착했다.</description>
-    </item>
-    <item>
-      <title>리디아 고 벙커샷·대니엘 강 마무리, 뉴욕 5-4로 WTGL 첫 승</title>
-      <link>https://crimsontiger84.github.io/golf-monthly-2026/a/art-1421108b290b.html</link>
-      <guid isPermaLink="false">fairway:tgl:art-1421108b290b</guid>
-      <pubDate>Mon, 30 Nov 2026 20:00:00 +0900</pubDate>
-      <category>WTGL</category>
-      <description>리디아 고의 벙커샷·해머 쇼와 대니엘 강의 15번 홀 무승부 마무리가 빛난 뉴욕이 보스턴을 5-4로 꺾고 WTGL 첫 승을 거뒀다.</description>
     </item>
   </channel>
 </rss>
