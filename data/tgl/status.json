@@ -1,17 +1,17 @@
 {
-  "updated_at": "2026-12-27T22:05:00+09:00",
+  "updated_at": "2026-12-28T08:45:00+09:00",
   "run_ok": true,
-  "last_ok_at": "2026-12-27T22:05:00+09:00",
+  "last_ok_at": "2026-12-28T08:45:00+09:00",
   "leagues": {
     "TGL": {
-      "state": "off_season",
-      "message_ko": "현재 TGL 시즌이 아닙니다. 2027 시즌 개막 예정: 2026년 12월 28일(월) 03:00 KST (현지 12월 27일)",
-      "message_en": "TGL is in the off-season now. The 2027 season starts on Dec 28, 2026 at 03:00 KST.",
+      "state": "match_day",
+      "message_ko": "오늘 TGL 2027 시즌 개막 더블헤더가 열렸습니다: 모터 시티 9-3 보스턴 커먼, 로스앤젤레스 7-5 주피터 링크스. 다음 경기: 1월 4일(월) 03:00 KST — New York Golf Club vs The Bay Golf Club",
+      "message_en": "TGL Season 3 opened today. Motor City beat Boston 9-3, and Los Angeles beat Jupiter Links 7-5.",
       "next_match": {
-        "date_kst": "12월 28일(월) 03:00 KST",
-        "date_local": "2026-12-27 01:00 PM EST",
-        "home": "Motor City Golf Club",
-        "away": "Boston Common Golf",
+        "date_kst": "1월 4일(월) 03:00 KST",
+        "date_local": "2027-01-03 01:00 PM EST",
+        "home": "New York Golf Club",
+        "away": "The Bay Golf Club",
         "official_url": "https://tglgolf.com/schedule"
       }
     },
@@ -23,55 +23,59 @@
     }
   },
   "today_item_ids": [
-    "yt-u3IkobLd1sI"
+    "match-tgl-2026-12-27-det-vs-bos",
+    "match-tgl-2026-12-27-la-vs-jup",
+    "art-a5b655b4dc07",
+    "yt-OpPRoT3JgcU",
+    "yt-7YiwldY-Dsc",
+    "yt-6Il94r33ZCk",
+    "yt-X4WEfXWOW2c",
+    "yt-sPgIWiU0ZsU",
+    "yt-o87MpxxUE2E",
+    "yt-pR8hQelonhU",
+    "yt-xLd9Ew8jYIU",
+    "yt---CJGUFEd4I",
+    "yt-8arGtalOAIc"
   ],
   "screenshots": [
     {
       "league": "TGL",
       "page": "home",
-      "path": "assets/tgl/screenshots/2026-12-24/tgl-home.webp",
+      "path": "assets/tgl/screenshots/2026-12-28/tgl-home.webp",
       "source_url": "https://tglgolf.com/",
-      "captured_at": "2026-12-24T10:15:58+09:00",
+      "captured_at": "2026-12-28T08:40:03+09:00",
       "notes": null
     },
     {
       "league": "TGL",
       "page": "results",
-      "path": "assets/tgl/screenshots/2026-12-24/tgl-results.webp",
+      "path": "assets/tgl/screenshots/2026-12-28/tgl-results.webp",
       "source_url": "https://tglgolf.com/results",
-      "captured_at": "2026-12-24T10:16:03+09:00",
+      "captured_at": "2026-12-28T08:40:10+09:00",
       "notes": null
     },
     {
       "league": "TGL",
       "page": "standings",
-      "path": "assets/tgl/screenshots/2026-12-24/tgl-standings.webp",
+      "path": "assets/tgl/screenshots/2026-12-28/tgl-standings.webp",
       "source_url": "https://tglgolf.com/standings",
-      "captured_at": "2026-12-24T10:16:23+09:00",
-      "notes": null
-    },
-    {
-      "league": "WTGL",
-      "page": "home",
-      "path": "assets/tgl/screenshots/2026-12-24/wtgl-home.webp",
-      "source_url": "https://wtglgolf.com/",
-      "captured_at": "2026-12-24T10:16:32+09:00",
+      "captured_at": "2026-12-28T08:40:17+09:00",
       "notes": null
     },
     {
       "league": "WTGL",
       "page": "schedule",
-      "path": "assets/tgl/screenshots/2026-12-24/wtgl-schedule.webp",
+      "path": "assets/tgl/screenshots/2026-12-28/wtgl-schedule.webp",
       "source_url": "https://wtglgolf.com/schedule",
-      "captured_at": "2026-12-24T10:16:38+09:00",
+      "captured_at": "2026-12-28T08:40:30+09:00",
       "notes": null
     },
     {
       "league": "WTGL",
       "page": "standings",
-      "path": "assets/tgl/screenshots/2026-12-24/wtgl-standings.webp",
+      "path": "assets/tgl/screenshots/2026-12-28/wtgl-standings.webp",
       "source_url": "https://wtglgolf.com/standings",
-      "captured_at": "2026-12-24T10:16:44+09:00",
+      "captured_at": "2026-12-28T08:40:38+09:00",
       "notes": null
     }
   ]

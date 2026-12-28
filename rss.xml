@@ -6,7 +6,15 @@
     <description>PGA·LPGA·KPGA·KLPGA 월간 골프 웹진과 TGL·WTGL 데일리 하이라이트</description>
     <language>ko</language>
     <atom:link href="https://crimsontiger84.github.io/golf-monthly-2026/rss.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Sun, 27 Dec 2026 09:00:00 +0900</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 07:00:00 +0900</lastBuildDate>
+    <item>
+      <title>TGL 데일리 (12/28): 신생 모터 시티 9-3 데뷔 완승…LA, 타이거 우즈 복귀전 7-5 제압</title>
+      <link>https://crimsontiger84.github.io/golf-monthly-2026/a/art-a5b655b4dc07.html</link>
+      <guid isPermaLink="false">fairway:tgl:art-a5b655b4dc07</guid>
+      <pubDate>Mon, 28 Dec 2026 07:00:00 +0900</pubDate>
+      <category>TGL</category>
+      <description>TGL 시즌 3 개막 더블헤더에서 신생 모터 시티가 보스턴을 9-3으로 꺾었고, 디펜딩 챔피언 LA는 타이거 우즈·김주형의 주피터 링크스를 7-5로 눌렀다.</description>
+    </item>
     <item>
       <title>에디터 노트: 정규 대회는 쉬어가도, 12월 골프 비즈니스 시계는 멈추지 않았다</title>
       <link>https://crimsontiger84.github.io/golf-monthly-2026/a/2026-12-editor.html</link>
@@ -238,14 +246,6 @@
       <pubDate>Mon, 30 Nov 2026 20:00:00 +0900</pubDate>
       <category>WTGL</category>
       <description>리디아 고의 벙커샷·해머 쇼와 대니엘 강의 15번 홀 무승부 마무리가 빛난 뉴욕이 보스턴을 5-4로 꺾고 WTGL 첫 승을 거뒀다.</description>
-    </item>
-    <item>
-      <title>253.3㎞ 광속 티샷, 윤이나 닷새 만에 WTGL 볼 스피드 신기록</title>
-      <link>https://crimsontiger84.github.io/golf-monthly-2026/a/art-780af77a9a6d.html</link>
-      <guid isPermaLink="false">fairway:tgl:art-780af77a9a6d</guid>
-      <pubDate>Mon, 30 Nov 2026 17:34:09 +0900</pubDate>
-      <category>WTGL</category>
-      <description>윤이나가 뉴욕전 13번 홀에서 시속 157.4마일(약 253.3km) 드라이버 샷을 터뜨리며 닷새 만에 WTGL 볼 스피드 신기록을 경신했다.</description>
     </item>
   </channel>
 </rss>

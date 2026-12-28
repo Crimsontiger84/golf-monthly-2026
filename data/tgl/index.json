@@ -1,34 +1,41 @@
 {
-  "updated_at": "2026-12-27T22:05:00+09:00",
-  "total_items": 215,
+  "updated_at": "2026-12-28T08:45:00+09:00",
+  "total_items": 228,
   "months": [
     {
-      "month": "2026-12",
-      "count": 116
-    },
-    {
-      "month": "2026-11",
-      "count": 29
-    },
-    {
-      "month": "2026-10",
-      "count": 3
-    },
-    {
-      "month": "2026-03",
-      "count": 26
-    },
-    {
-      "month": "2026-02",
-      "count": 18
+      "month": "2025-12",
+      "count": 5,
+      "path": "data/tgl/archive/2025-12.json"
     },
     {
       "month": "2026-01",
-      "count": 18
+      "count": 18,
+      "path": "data/tgl/archive/2026-01.json"
     },
     {
-      "month": "2025-12",
-      "count": 5
+      "month": "2026-02",
+      "count": 18,
+      "path": "data/tgl/archive/2026-02.json"
+    },
+    {
+      "month": "2026-03",
+      "count": 26,
+      "path": "data/tgl/archive/2026-03.json"
+    },
+    {
+      "month": "2026-10",
+      "count": 3,
+      "path": "data/tgl/archive/2026-10.json"
+    },
+    {
+      "month": "2026-11",
+      "count": 29,
+      "path": "data/tgl/archive/2026-11.json"
+    },
+    {
+      "month": "2026-12",
+      "count": 129,
+      "path": "data/tgl/archive/2026-12.json"
     }
   ]
 }

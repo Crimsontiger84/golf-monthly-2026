@@ -1,28 +1,6 @@
 {
-  "updated_at": "2026-12-25T07:05:00+09:00",
+  "updated_at": "2026-12-28T08:45:00+09:00",
   "upcoming": [
-    {
-      "league": "TGL",
-      "match_id": "265",
-      "home": "Motor City Golf Club",
-      "away": "Boston Common Golf",
-      "start_iso": "2026-12-28T03:00:00+09:00",
-      "date_kst": "12월 28일(월) 03:00 KST",
-      "date_local": "2026-12-27 01:00 PM EST",
-      "broadcast": "ESPN / ESPN App",
-      "official_url": "https://tglgolf.com/schedule"
-    },
-    {
-      "league": "TGL",
-      "match_id": "266",
-      "home": "Los Angeles Golf Club",
-      "away": "Jupiter Links GC",
-      "start_iso": "2026-12-28T05:00:00+09:00",
-      "date_kst": "12월 28일(월) 05:00 KST",
-      "date_local": "2026-12-27 03:00 PM EST",
-      "broadcast": "ABC / ESPN App",
-      "official_url": "https://tglgolf.com/schedule"
-    },
     {
       "league": "TGL",
       "match_id": "267",
