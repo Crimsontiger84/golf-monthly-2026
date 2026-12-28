@@ -79,6 +79,66 @@ html, body {
 }
 
 /* ==========================================================================
+   Home Shelf Link Bar
+   ========================================================================== */
+.home-shelf-bar {
+  background: var(--bg);
+  border-bottom: 1px solid var(--border);
+}
+.home-shelf-inner {
+  max-width: 1152px;
+  margin: 0 auto;
+  padding: 8px 14px;
+  display: flex;
+  align-items: center;
+}
+.home-shelf-link {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  padding: 0 16px;
+  border-radius: 999px;
+  background: var(--surface);
+  color: var(--ink);
+  border: 1px solid var(--border);
+  font-family: var(--font-sans);
+  font-size: 14px;
+  font-weight: 700;
+  line-height: 1;
+  letter-spacing: -0.02em;
+  text-decoration: none;
+  white-space: nowrap;
+  transition: background-color 0.16s ease, border-color 0.16s ease;
+}
+.home-shelf-link:hover {
+  border-color: var(--green);
+}
+.home-shelf-link:focus-visible {
+  outline: 2.5px solid var(--green);
+  outline-offset: 2px;
+}
+html.dark .home-shelf-bar {
+  background: #0f1612;
+  border-bottom-color: #2a3931;
+}
+html.dark .home-shelf-link {
+  background: #17211c;
+  color: #f1f4f1;
+  border-color: #2a3931;
+}
+html.dark .home-shelf-link:hover,
+html.dark .home-shelf-link:focus-visible {
+  border-color: #74c69d;
+  outline-color: #74c69d;
+}
+@media print {
+  .home-shelf-bar,
+  .home-shelf-link {
+    display: none !important;
+  }
+}
+
+/* ==========================================================================
    Header & Article Reading Progress Bar
    ========================================================================== */
 .site-header {

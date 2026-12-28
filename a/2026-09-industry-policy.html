@@ -67,7 +67,41 @@
     .shell {
       max-width: 740px;
       margin: 0 auto;
-      padding: 20px 18px 56px;
+      padding: 16px 18px 56px;
+    }
+    .home-shelf-bar {
+      display: flex;
+      align-items: center;
+      margin-bottom: 10px;
+    }
+    .home-shelf-link {
+      display: inline-flex;
+      align-items: center;
+      min-height: 44px;
+      padding: 0 16px;
+      border-radius: 999px;
+      background: var(--surface);
+      color: var(--ink);
+      border: 1px solid var(--border);
+      font-size: 14px;
+      font-weight: 700;
+      line-height: 1;
+      letter-spacing: -0.02em;
+      text-decoration: none;
+      white-space: nowrap;
+    }
+    .home-shelf-link:hover {
+      border-color: var(--primary);
+    }
+    .home-shelf-link:focus-visible {
+      outline: 2.5px solid var(--primary);
+      outline-offset: 2px;
+    }
+    @media print {
+      .home-shelf-bar,
+      .home-shelf-link {
+        display: none !important;
+      }
     }
     .topbar {
       display: flex;
@@ -205,6 +239,9 @@
 </head>
 <body>
   <div class="shell">
+    <nav class="home-shelf-bar" aria-label="대문 이동">
+      <a class="home-shelf-link" href="https://crimsontiger84.github.io/" aria-label="브래드의 서가 대문으로 가기">← 브래드의 서가</a>
+    </nav>
     <header class="topbar">
       <a class="brand" href="../index.html"><span class="brand-dot" aria-hidden="true">F</span>페어웨이 2026</a>
       <a class="hub-link" href="../index.html#/2026-09">2026년 9월호 목차 →</a>

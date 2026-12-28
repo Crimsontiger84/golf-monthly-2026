@@ -50,7 +50,7 @@ if "--paths" in sys.argv:
 else:
     run("git", "add", "-A")
 msg = sys.argv[1] if len(sys.argv) > 1 and sys.argv[1] != "--paths" else f"Deploy {build}"
-run("git", "commit", "-m", f"{msg}\n\nBuild {build}\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>", check=False)
+run("git", "commit", "-m", f"{msg}\n\nBuild {build}\n\nCo-Authored-By: Claude Opus 5.6 <noreply@anthropic.com>", check=False)
 run("git", "push", "-q")
 head = run("git", "rev-parse", "--short=7", "HEAD")
 
