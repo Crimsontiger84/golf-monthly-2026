@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" width="1600" height="900">
+  <rect width="1600" height="900" fill="#F5EFE3"/>
+  <!-- Subtle Bauhaus grid lines -->
+  <g stroke="#DDD2BE" stroke-width="1.5">
+    <line x1="140" y1="130" x2="1460" y2="130"/>
+    <line x1="140" y1="310" x2="1460" y2="310"/>
+    <line x1="140" y1="490" x2="1460" y2="490"/>
+    <line x1="140" y1="670" x2="1460" y2="670"/>
+    <line x1="140" y1="770" x2="1460" y2="770"/>
+  </g>
+  <!-- Concentric green contour circles (left) -->
+  <circle cx="410" cy="430" r="245" fill="#183A2C"/>
+  <circle cx="410" cy="430" r="175" fill="#22523E"/>
+  <circle cx="410" cy="430" r="105" fill="#D8C7A8"/>
+  <circle cx="410" cy="430" r="40" fill="#C99A3B"/>
+  <!-- Rising geometric data bars (right) -->
+  <rect x="760" y="510" width="84" height="260" rx="6" fill="#D8C7A8"/>
+  <rect x="880" y="400" width="84" height="370" rx="6" fill="#2A634C"/>
+  <rect x="1000" y="290" width="84" height="480" rx="6" fill="#183A2C"/>
+  <rect x="1120" y="210" width="84" height="560" rx="6" fill="#C99A3B"/>
+  <rect x="1240" y="340" width="84" height="430" rx="6" fill="#22523E"/>
+  <rect x="1360" y="450" width="84" height="320" rx="6" fill="#D8C7A8"/>
+  <!-- Smooth parabolic golf trajectory curve sweeping across composition -->
+  <path d="M170,730 Q740,40 1420,410" fill="none" stroke="#183A2C" stroke-width="6" stroke-linecap="round"/>
+  <path d="M170,730 Q760,120 1420,410" fill="none" stroke="#C99A3B" stroke-width="3" stroke-dasharray="12,10"/>
+  <!-- Golf ball & pin accent -->
+  <circle cx="1162" cy="186" r="14" fill="#F5EFE3" stroke="#183A2C" stroke-width="4"/>
+  <line x1="1402" y1="450" x2="1402" y2="355" stroke="#183A2C" stroke-width="4"/>
+  <polygon points="1402,355 1446,371 1402,387" fill="#C99A3B"/>
+</svg>

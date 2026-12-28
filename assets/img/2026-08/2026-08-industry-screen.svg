@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" width="1600" height="900">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#F5EFE3"/>
+      <stop offset="100%" stop-color="#E7DCC7"/>
+    </linearGradient>
+    <linearGradient id="screenSky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#133329"/>
+      <stop offset="100%" stop-color="#1E4D3D"/>
+    </linearGradient>
+    <linearGradient id="arcGrad" x1="0" y1="1" x2="1" y2="0">
+      <stop offset="0%" stop-color="#2BB3B1"/>
+      <stop offset="60%" stop-color="#6CE0D8"/>
+      <stop offset="100%" stop-color="#E6C26E"/>
+    </linearGradient>
+  </defs>
+  <rect width="1600" height="900" fill="url(#bg)"/>
+  <!-- Architectural bay walls -->
+  <polygon points="0,0 240,95 240,685 0,900" fill="#DDD0B8"/>
+  <polygon points="1600,0 1360,95 1360,685 1600,900" fill="#D5C6AA"/>
+  <polygon points="0,900 240,685 1360,685 1600,900" fill="#183A2C"/>
+  <!-- Overhead architectural light bar -->
+  <rect x="420" y="42" width="760" height="14" rx="7" fill="#2BB3B1" opacity="0.65"/>
+  <!-- Simulator screen frame -->
+  <rect x="240" y="95" width="1120" height="590" rx="8" fill="#0F261E"/>
+  <rect x="260" y="115" width="1080" height="550" fill="url(#screenSky)"/>
+  <!-- Distant rolling fairways inside screen -->
+  <path d="M260,445 Q540,360 820,420 T1340,395 L1340,665 L260,665 Z" fill="#265C47"/>
+  <path d="M260,510 Q600,435 940,490 T1340,475 L1340,665 L260,665 Z" fill="#1A4434"/>
+  <!-- Sand bunker & green inside screen -->
+  <ellipse cx="960" cy="485" rx="130" ry="32" fill="#D8C7A8" opacity="0.9"/>
+  <ellipse cx="1060" cy="465" rx="145" ry="30" fill="#327A5C"/>
+  <!-- Flagstick -->
+  <line x1="1085" y1="462" x2="1085" y2="372" stroke="#F5EFE3" stroke-width="3.5"/>
+  <polygon points="1085,372 1126,386 1085,400" fill="#E6C26E"/>
+  <!-- Luminous ball-flight trajectory arc & data rings -->
+  <path d="M620,780 Q760,210 1072,456" fill="none" stroke="url(#arcGrad)" stroke-width="7" stroke-linecap="round"/>
+  <path d="M620,780 Q785,260 1072,456" fill="none" stroke="#2BB3B1" stroke-width="2" stroke-dasharray="10,10" opacity="0.7"/>
+  <circle cx="804" cy="368" r="10" fill="#F5EFE3"/>
+  <circle cx="804" cy="368" r="22" fill="none" stroke="#6CE0D8" stroke-width="2.5" opacity="0.7"/>
+  <!-- Tee mat & launch monitor silhouette -->
+  <polygon points="500,740 740,740 780,835 460,835" fill="#22523E"/>
+  <circle cx="620" cy="780" r="9" fill="#F5EFE3"/>
+  <rect x="820" y="768" width="54" height="34" rx="5" fill="#0D2119"/>
+  <circle cx="838" cy="785" r="5" fill="#2BB3B1"/>
+  <circle cx="856" cy="785" r="5" fill="#2BB3B1" opacity="0.5"/>
+</svg>

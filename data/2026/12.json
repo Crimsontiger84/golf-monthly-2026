@@ -3,8 +3,8 @@
  "month": 12,
  "status": "in_progress",
  "summary": {
-  "ko": "4대 투어(PGA·LPGA·KPGA·KLPGA) 오프시즌 — 2026년 12월 1~21일 기준 종료된 정규 대회 없음",
-  "en": "Off-season across PGA, LPGA, KPGA, and KLPGA — no official regular-tour tournaments ended Dec 1–21, 2026"
+  "ko": "4대 투어(PGA·LPGA·KPGA·KLPGA) 오프시즌 — 2026년 12월 1~27일 기준 종료된 정규 대회 없음",
+  "en": "Off-season across PGA, LPGA, KPGA, and KLPGA — no official regular-tour tournaments ended Dec 1–27, 2026"
  },
  "cover": null,
  "events": [],
@@ -129,15 +129,16 @@
     "LPGA"
    ],
    "title": {
-    "ko": "테일러메이드 28.5억 달러 매각 추진… F&F 우선매수권 행사 여부가 최대 변수",
-    "en": "TaylorMade's Reported $2.85B Sale Hinges on F&F's Right of First Refusal"
+    "ko": "센트로이드, 테일러메이드 매각 본계약 발표… F&F 우선매수권 미행사",
+    "en": "Centroid Signs Definitive Deal to Sell TaylorMade After F&F Passes on Right of First Refusal"
    },
    "summary": {
-    "ko": "센트로이드인베스트먼트파트너스가 보유한 테일러메이드를 미국 엔트라다 파트너스·데이브 체케츠 컨소시엄에 약 28억 5,000만 달러에 넘기는 거래가 추진 중이라고 외신이 보도했다. 2021년 인수 때 전략적 투자자로 참여한 한국 F&F가 우선매수권을 갖고 있어, 12월 4일 통지 후 2주 안에 내릴 결정이 거래의 향방을 가른다. F&F는 12월 4일 공시에서 아직 확정된 사항이 없다고 밝혔다.",
-    "en": "Front Office Sports reported that Centroid Investment Partners is close to selling TaylorMade to a group led by Entrada Partners and Dave Checketts for about $2.85 billion. Korea's F&F, a strategic investor in the 2021 buyout, holds a right of first refusal and reportedly has two weeks from Dec. 4 to decide. In a Dec. 4 filing, F&F said nothing had been finalized."
+    "ko": "센트로이드인베스트먼트파트너스가 12월 21일 테일러메이드를 시노슈어·체케츠 스포츠 캐피털과 엔트라다 레거시 파트너스 등이 이끄는 미국 투자 컨소시엄에 매각하는 본계약을 맺었다고 발표했다. 2021년 인수 때 전략적 투자자로 참여한 F&F가 우선매수권을 행사하지 않기로 확인된 데 따른 것이다. 앞서 외신은 매각가를 약 28억 5,000만 달러로 보도했으며, 거래는 규제 당국 승인 등을 거쳐 종결된다.",
+    "en": "Centroid Investment Partners announced on December 21 a definitive agreement to sell TaylorMade to a U.S. investor group led by Cynosure | Checketts Sports Capital, Entrada Legacy Partners, Main Street Advisors and Bolt Ventures, after F&F confirmed it would not exercise its right of first refusal. Earlier reports put the price at about $2.85 billion. The deal is subject to regulatory approvals."
    },
-   "date": "2026-12-07",
+   "date": "2026-12-21",
    "sources": [
+    "https://www.morningstar.com/news/pr-newswire/20261221ny25076/centroid-to-sell-taylormade-to-group-led-by-cynosure-checketts-sports-capital-entrada-legacy-partners-main-street-advisors-and-bolt-ventures",
     "https://frontofficesports.com/article/taylormade-sale-saga-ending-pe-deal/",
     "https://news.mtn.co.kr/article/2026120416034885219"
    ]

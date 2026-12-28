@@ -607,5 +607,115 @@
    "유나 니시무라",
    "Yuna Nishimura"
   ]
+ },
+ {
+  "id": "scottie-scheffler",
+  "name": {
+   "ko": "스코티 셰플러",
+   "en": "Scottie Scheffler"
+  },
+  "country": "USA",
+  "tours": [
+   "PGA"
+  ],
+  "aliases": [
+   "Scott Alexander Scheffler",
+   "스코티 쉐플러"
+  ]
+ },
+ {
+  "id": "wyndham-clark",
+  "name": {
+   "ko": "윈덤 클라크",
+   "en": "Wyndham Clark"
+  },
+  "country": "USA",
+  "tours": [
+   "PGA"
+  ],
+  "aliases": [
+   "윈덤 클락",
+   "Wyndham Clark"
+  ]
+ },
+ {
+  "id": "shiho-kuwaki",
+  "name": {
+   "ko": "구와키 시호",
+   "en": "Shiho Kuwaki"
+  },
+  "country": "JPN",
+  "tours": [
+   "LPGA"
+  ],
+  "aliases": [
+   "쿠와키 시호",
+   "桑木志帆",
+   "Shiho Kuwaki"
+  ]
+ },
+ {
+  "id": "dayeon-lee",
+  "name": {
+   "ko": "이다연",
+   "en": "Dayeon Lee"
+  },
+  "country": "KOR",
+  "tours": [
+   "KLPGA"
+  ],
+  "aliases": [
+   "Lee Da-yeon",
+   "Dayeon LEE",
+   "Da Yeon Lee"
+  ]
+ },
+ {
+  "id": "eunsoo-jang",
+  "name": {
+   "ko": "장은수",
+   "en": "Eunsoo Jang"
+  },
+  "country": "KOR",
+  "tours": [
+   "KLPGA"
+  ],
+  "aliases": [
+   "Jang Eun-soo",
+   "Eunsoo JANG",
+   "Eun Soo Jang"
+  ]
+ },
+ {
+  "id": "gyorim-seo",
+  "name": {
+   "ko": "서교림",
+   "en": "Gyorim Seo"
+  },
+  "country": "KOR",
+  "tours": [
+   "KLPGA"
+  ],
+  "aliases": [
+   "Seo Gyo-rim",
+   "Gyorim SEO",
+   "Gyo Rim Seo"
+  ]
+ },
+ {
+  "id": "dain-shin",
+  "name": {
+   "ko": "신다인",
+   "en": "Dain Shin"
+  },
+  "country": "KOR",
+  "tours": [
+   "KLPGA"
+  ],
+  "aliases": [
+   "Shin Da-in",
+   "Dain SHIN",
+   "Da In Shin"
+  ]
  }
 ]

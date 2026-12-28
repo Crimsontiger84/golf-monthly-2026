@@ -11,14 +11,14 @@
     "en": "Editor's Note: The Tours Pause, But December's Golf Business Clock Never Stops"
    },
    "dek": {
-    "ko": "12월 중순까지 4대 투어 정규 대회는 없었지만, 수십억 달러 M&A와 제도 혁신이 연말 골프판을 뒤흔들었다.",
-    "en": "Regular-tour play paused through mid-December, yet multibillion-dollar deals and rule shifts reshaped golf."
+    "ko": "12월 27일까지 4대 투어 정규 대회는 없었지만, 테일러메이드 매각 본계약과 트룬 인수 등 수십억 달러 M&A가 연말 골프판을 뒤흔들었다.",
+    "en": "Regular-tour play paused through December 27, yet multibillion-dollar deals like TaylorMade and Troon reshaped golf."
    },
    "byline": {
     "ko": "페어웨이 편집부 · AI 작성",
     "en": "Fairway Editors · AI-written"
    },
-   "date": "2026-12-14",
+   "date": "2026-12-27",
    "read_min": 1,
    "hero": {
     "src": "assets/img/2026-12/2026-12-editor.webp",
@@ -32,8 +32,8 @@
     }
    },
    "body": {
-    "ko": "12월 14일 현재 PGA·LPGA·KPGA·KLPGA 4대 투어의 정규 대회 일정은 모두 멈춰 있다. 하지만 오프시즌이 결코 공백기는 아니다. R&A와 USGA가 스크린골프 공식 핸디캡 표준을 선언하며 오프코스 시대의 제도화를 열었고, 3D 프린팅 드라이버 경쟁이 본격화됐다. 여기에 테일러메이드 28.5억 달러 매각 추진과 F&F의 우선매수권 변수, 클리어레이크 캐피털의 트룬 20억 달러 인수, 로열 버크데일 디 오픈의 3억 5,700만 파운드 경제효과 보고서까지 연말 골프 산업을 뒤흔든 굵직한 뉴스가 쏟아졌다. 이번 12월 중간판은 정규 대회 공백기를 채우는 8편의 리포트로 2027 시즌의 판도를 미리 짚는다.",
-    "en": "As of December 14, regular-season play across the PGA, LPGA, KPGA, and KLPGA tours remains on pause. Yet the off-season is anything but quiet. The R&A and USGA unveiled plans for a global simulator golf handicap standard, while 3D-printed drivers entered the mainstream. At the same time, blockbuster business moves dominated headlines: a reported $2.85 billion TaylorMade sale hinged on F&F's right of first refusal, Clearlake Capital agreed to acquire Troon at a $2 billion valuation, and The R&A reported a £357 million economic boost from Royal Birkdale. This eight-story mid-December edition maps how off-season capital and innovation are shaping 2027."
+    "ko": "12월 27일 현재 PGA·LPGA·KPGA·KLPGA 4대 투어의 정규 대회 일정은 모두 멈춰 있다. 하지만 오프시즌이 결코 공백기는 아니다. R&A와 USGA가 스크린골프 공식 핸디캡 표준을 선언하며 오프코스 시대의 제도화를 열었고, 3D 프린팅 드라이버 경쟁이 본격화됐다. 여기에 F&F의 우선매수권 미행사 끝 체결된 센트로이드의 테일러메이드 매각 본계약, 클리어레이크 캐피털의 트룬 20억 달러 인수, 로열 버크데일 디 오픈의 3억 5,700만 파운드 경제효과 보고서까지 연말 골프 산업을 뒤흔든 굵직한 뉴스가 쏟아졌다. 이번 12월호는 정규 대회 공백기를 채우는 9편의 리포트로 2027 시즌의 판도를 미리 짚는다.",
+    "en": "As of December 27, regular-season play across the PGA, LPGA, KPGA, and KLPGA tours remains on pause. Yet the off-season is anything but quiet. The R&A and USGA unveiled plans for a global simulator golf handicap standard, while 3D-printed drivers entered the mainstream. At the same time, blockbuster deals dominated headlines: Centroid signed a definitive agreement to sell TaylorMade after F&F declined its right of first refusal, Clearlake Capital agreed to acquire Troon at a $2 billion valuation, and The R&A reported a £357 million economic boost from Royal Birkdale. This nine-story December edition maps how off-season capital and innovation are shaping 2027."
    },
    "event_ids": [],
    "player_ids": [],
@@ -173,7 +173,8 @@
      "outlet": "PGA TOUR",
      "title": "Meet the five: See who earned 2027 Tour cards at PGA Tour Q-School presented by Korn Ferry",
      "date": "2026-12-13",
-     "url": "https://www.pgatour.com/article/news/latest/2026/12/13/meet-the-five-2027-pga-tour-members-q-school-dyes-valley-course-sawgrass-country-club"
+     "url": "https://www.pgatour.com/article/news/latest/2026/12/13/meet-the-five-2027-pga-tour-members-q-school-dyes-valley-course-sawgrass-country-club",
+     "image": "https://res.cloudinary.com/pgatour-prod/w_1200,h_628,c_fill,f_auto,q_auto/pgatour/news/editorial/2026/12/13/MeetTheFive.jpg"
     },
     {
      "outlet": "Sky Sports",
@@ -206,7 +207,8 @@
      "outlet": "Zire Golf",
      "title": "2026 Grant Thornton Invitational Final Results: Prize Money Payout",
      "date": "2026-12-13",
-     "url": "https://ziregolf.com/grant-thornton-invitational-final-payout/"
+     "url": "https://ziregolf.com/grant-thornton-invitational-final-payout/",
+     "image": "https://ziregolf.com/wp-content/uploads/2026/12/img_7909.jpeg"
     }
    ]
   },
@@ -373,6 +375,67 @@
      "title": "Ryder Cup 2027 adds BOYLE Sports",
      "date": "2026-12-02",
      "url": "https://www.sportcal.com/news/ryder-cup-2027-adds-boyle-sports-siriusxm-expands-tgl-coverage/"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-industry-taylormade",
+   "section": "industry",
+   "order": 7,
+   "tour": "PGA",
+   "title": {
+    "ko": "센트로이드, 테일러메이드 매각 본계약 체결…F&F 우선매수권 미행사 끝 미국 스포츠 자본에 넘긴다",
+    "en": "Centroid Signs Definitive Deal to Sell TaylorMade to U.S. Sports Consortium"
+   },
+   "dek": {
+    "ko": "F&F가 우선매수권을 행사하지 않기로 확정하면서 센트로이드가 테일러메이드를 미국 스포츠 투자 컨소시엄에 넘기는 본계약을 공식 발표했다.",
+    "en": "After F&F declined its right of first refusal, Centroid finalized a definitive agreement to sell TaylorMade to a U.S. sports and entertainment investor group."
+   },
+   "byline": {
+    "ko": "페어웨이 편집부 · AI 작성",
+    "en": "Fairway Editors · AI-written"
+   },
+   "date": "2026-12-27",
+   "read_min": 2,
+   "hero": {
+    "src": "assets/img/2026-12/2026-12-industry-taylormade.webp",
+    "alt": {
+     "ko": "골프 클럽 헤드의 금속 광택과 글로벌 스포츠 자본의 교차를 표현한 미니멀 에디토리얼 일러스트",
+     "en": "Minimalist editorial illustration depicting a sleek golf club head and cross-border sports investment"
+    },
+    "credit": {
+     "ko": "AI 생성 일러스트",
+     "en": "AI-generated illustration"
+    }
+   },
+   "body": {
+    "ko": "글로벌 3대 골프 용품 브랜드 테일러메이드(TaylorMade)의 주인이 바뀔 전망이다. 사모펀드 센트로이드인베스트먼트파트너스는 2026년 12월 21일, 테일러메이드 지분을 미국 스포츠·엔터테인먼트 투자 컨소시엄에 매각하는 본계약을 체결했다고 공식 발표했다. 이번 컨소시엄은 시노슈어·체케츠 스포츠 캐피털(Cynosure | Checketts Sports Capital), 엔트라다 레거시 파트너스(Entrada Legacy Partners), 메인스트리트 어드바이저스(Main Street Advisors), 볼트 벤처스(Bolt Ventures)가 주도한다. 거래는 규제 당국 승인 등 통상적인 종결 조건을 거쳐야 마무리된다.\n\n## 28.5억 달러 매각전과 F&F 우선매수권의 결말\n\n이번 거래의 최대 분수령은 2021년 인수 당시 전략적 투자자(SI)로 참여한 한국 패션 기업 F&F의 우선매수권(ROFR) 행사 여부였다. 12월 초 프런트 오피스 스포츠 등 외신이 약 28억 5,000만 달러 규모의 매각 추진을 보도한 직후, 센트로이드는 12월 4일 F&F에 거래 조건을 공식 통지했고 약 2주간의 검토 기간이 주어졌다. 시장에서는 F&F의 단독 인수 가능성까지 거론됐으나, 최종적으로 F&F가 우선매수권을 행사하지 않기로 확정되면서 미국 투자 컨소시엄과의 본계약이 공식화됐다. 센트로이드는 최종 매각 금액을 공개하지 않고 수십억 달러 규모라고만 밝혔다.\n\n## 한국 사모펀드 대표 엑시트, 그리고 미국 스포츠 자본의 다음 수\n\n센트로이드는 2021년 약 17억 달러 규모로 테일러메이드를 인수한 뒤 골프볼 생산을 늘리고 타이거 우즈와 선데이 레드를 출범시켰다. 보도된 금액대로라면 5년 만에 10억 달러 넘게 오른 값에 파는 셈이다. 새 주인이 될 미국 컨소시엄은 프로 스포츠 구단·미디어·엔터테인먼트 자산 운용 경험이 풍부한 자본으로 구성돼 있다. 컨소시엄을 대표한 데이브 체케츠는 골프를 치고 보는 방식이 다양해지며 더 젊은 층이 들어오고 있다는 점을 투자 배경으로 들었다. 데이비드 에이블리스 CEO 등 현 경영진과 함께 성장을 이어가겠다는 뜻도 밝혔다.",
+    "en": "One of golf's biggest equipment brands is set to change hands. On December 21, 2026, Centroid Investment Partners announced a definitive agreement to sell TaylorMade Golf Company to a U.S. sports and entertainment investor group led by Cynosure | Checketts Sports Capital, Entrada Legacy Partners, Main Street Advisors, and Bolt Ventures. The deal remains subject to regulatory approvals and customary closing conditions.\n\n## The $2.85 Billion Push and F&F's Right of First Refusal\n\nThroughout early December, the fate of the reported $2.85 billion transaction hinged on South Korean fashion group F&F, which joined Centroid's 2021 buyout as a strategic investor and held a right of first refusal. Following formal notice on December 4, F&F had roughly two weeks to decide whether to match the bid. Once F&F declined to exercise its right, Centroid moved forward to finalize the sale with the U.S.-led consortium.\n\n## A Landmark Cross-Border Exit and TaylorMade's Next Chapter\n\nCentroid originally acquired TaylorMade in 2021 for roughly $1.7 billion, so the reported price would mark a gain of more than $1 billion in five years. Centroid itself described the deal only as a multi-billion-dollar transaction. Speaking for the buyers, Dave Checketts pointed to new ways of playing and watching golf that are drawing a younger audience, and said the group will work with CEO David Abeles and his team."
+   },
+   "event_ids": [],
+   "player_ids": [],
+   "charts": [],
+   "sources": [
+    {
+     "outlet": "Morningstar / PR Newswire",
+     "title": "Centroid to Sell TaylorMade to Group Led by Cynosure | Checketts Sports Capital, Entrada Legacy Partners, Main Street Advisors, and Bolt Ventures",
+     "date": "2026-12-21",
+     "url": "https://www.morningstar.com/news/pr-newswire/20261221ny25076/centroid-to-sell-taylormade-to-group-led-by-cynosure-checketts-sports-capital-entrada-legacy-partners-main-street-advisors-and-bolt-ventures",
+     "image": "https://images.contentstack.io/v3/assets/blt4eb669caa7dc65b2/blta7dd42ebdd7b93b8/61899b34a3c7df383578294c/morningstar-og.png"
+    },
+    {
+     "outlet": "Front Office Sports",
+     "title": "TaylorMade Sale Saga Could Be Ending With $2.85B PE Deal",
+     "date": "2026-12-07",
+     "url": "https://frontofficesports.com/article/taylormade-sale-saga-ending-pe-deal/",
+     "image": "https://frontofficesports.com/wp-content/uploads/2026/12/2025-05-29T184008Z_1847114231_MT1USATODAY26318303_RTRMADP_3_PGA-THE-MEMORIAL-TOURNAMENT-PRESENTED-BY-WORKDAY-FIRST-ROUND-scaled.jpg?quality=80&w=1024"
+    },
+    {
+     "outlet": "MTN 머니투데이방송",
+     "title": "‘글로벌 골프 공룡’ 품나…F&F, 테일러메이드 인수 초읽기",
+     "date": "2026-12-04",
+     "url": "https://news.mtn.co.kr/article/2026120416034885219",
+     "image": "https://files.mtn.co.kr/article-asset/2026/12/04/0d921797-c97e-409f-9764-704f1184a4cb.png"
     }
    ]
   },

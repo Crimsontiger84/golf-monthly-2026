@@ -1,0 +1,904 @@
+{
+ "year": 2026,
+ "month": 8,
+ "articles": [
+  {
+   "id": "2026-08-editor",
+   "section": "editor",
+   "order": 1,
+   "title": {
+    "ko": "에디터 노트: 폭염을 뚫고 완성된 한여름의 클라이맥스",
+    "en": "Editor's Note: Midsummer Heat and Season-Defining Climaxes"
+   },
+   "dek": {
+    "ko": "페덱스컵 플레이오프의 마침표와 두 개의 메이저, 그리고 4대 투어 14개 대회가 숨 가쁘게 교차한 2026년 8월을 페어웨이 2026이 기록합니다.",
+    "en": "From the FedExCup climax and two major championships to fourteen verified events across four tours, our August issue captures golf at full boil."
+   },
+   "byline": {
+    "ko": "페어웨이 편집부 · AI 작성",
+    "en": "Fairway Editors · AI-written"
+   },
+   "date": "2026-08-30",
+   "read_min": 1,
+   "hero": {
+    "src": "assets/img/2026-08/2026-08-editor.webp",
+    "alt": {
+     "ko": "한여름 햇살이 내리쬐는 페어웨이와 트로피 실루엣, 펼쳐진 매거진을 담은 미니멀 에디토리얼 일러스트",
+     "en": "Minimal editorial illustration of an open golf magazine beside a sunlit midsummer fairway and trophy silhouette"
+    },
+    "credit": {
+     "ko": "AI 생성 일러스트",
+     "en": "AI-generated illustration"
+    }
+   },
+   "body": {
+    "ko": "8월의 골프는 계절의 정점에서 승부의 농도가 가장 짙어지는 달이다. 애틀랜타의 이스트 레이크에서 영국 랭커셔의 링크스, 태안의 서해안과 포천의 산악 코스까지 4대 정규 투어가 14개 대회를 쉼 없이 치러냈다.\n\n표지 스토리에서는 페덱스 세인트 주드와 투어 챔피언십을 연거푸 제패하며 페덱스컵 2회 우승과 PGA 통산 상금 1위에 오른 스코티 셰플러의 압도적 8월을 해부했다. 구와키 시호의 AIG 여자 오픈 메이저 우승과 야마시타 미유의 72홀 257타 타이기록, 최찬의 31홀 악천후 혈투, 서교림의 2주 연속 우승과 메이저 퀸 등극까지 한여름 골프의 모든 장면을 한 권에 담았다.",
+    "en": "August is when the golf calendar reaches peak intensity. From East Lake in Atlanta and Lancashire's historic links to Taean and Pocheon, fourteen official events unfolded across four major tours.\n\nOur cover story dissects Scottie Scheffler's commanding double at the FedEx St. Jude and TOUR Championship—clinching his second FedExCup and passing Tiger Woods atop the PGA Tour career money list. Inside, we chronicle Shiho Kuwaki's AIG Women's Open breakthrough, Miyu Yamashita's record-tying 257, Chan Choi's 31-hole KPGA marathon, and Gyorim Seo's back-to-back KLPGA surge."
+   },
+   "event_ids": [
+    "pga-2026-tour-championship",
+    "lpga-2026-aig-womens-open",
+    "klpga-2026-klpga-championship"
+   ],
+   "player_ids": [
+    "scottie-scheffler",
+    "shiho-kuwaki",
+    "gyorim-seo"
+   ],
+   "charts": [],
+   "sources": [
+    {
+     "outlet": "Golf Channel",
+     "title": "Scottie Scheffler captures second FedExCup title at East Lake",
+     "date": "2026-08-30",
+     "url": "https://www.golfchannel.com/pga-tour/news/scottie-scheffler-captures-another-fedex-cup-tour-championship"
+    },
+    {
+     "outlet": "LPGA",
+     "title": "Shiho Kuwaki Wins Maiden Major Title With Playoff Victory at 2026 AIG Women’s Open",
+     "date": "2026-08-02",
+     "url": "https://www.lpga.com/news/2026/shiho-kuwaki-wins-maiden-major-title-with-playoff-victory-at-2026-aig-womens-open",
+     "image": "https://www.lpga.com/-/media/images/lpga/tournaments/aig-womens-open/2026/rd4/kuwakis_2288784823_2000x1125.jpg"
+    }
+   ]
+  },
+  {
+   "id": "2026-08-cover",
+   "section": "cover",
+   "order": 2,
+   "tour": "PGA",
+   "title": {
+    "ko": "이스트 레이크의 지배자: 스코티 셰플러, 두 번째 페덱스컵으로 우즈의 통산 상금까지 넘다",
+    "en": "Master of East Lake: Scottie Scheffler Claims Second FedExCup and Passes Woods in Career Earnings"
+   },
+   "dek": {
+    "ko": "최종 라운드 3타 차 열세를 단 네 홀 만에 지워버린 66타의 완벽한 피날레. 스코티 셰플러가 2026 투어 챔피언십 우승 상금 1,000만 달러를 거머쥐며 남자 골프의 새로운 시대를 각인시켰다.",
+    "en": "Erasing a three-stroke deficit in four holes on Sunday, Scottie Scheffler closed with a 66 to win the 2026 TOUR Championship—claiming $10 million, his second FedExCup, and the all-time PGA Tour earnings mark."
+   },
+   "byline": {
+    "ko": "페어웨이 편집부 · AI 작성",
+    "en": "Fairway Editors · AI-written"
+   },
+   "date": "2026-08-30",
+   "read_min": 5,
+   "hero": {
+    "src": "assets/img/2026-08/2026-08-cover.webp",
+    "alt": {
+     "ko": "애틀랜타 이스트 레이크의 호수와 황금빛 석양 아래 페덱스컵 트로피 실루엣이 빛나는 에디토리얼 일러스트",
+     "en": "Editorial illustration of the FedExCup trophy silhouette glowing beside Atlanta's East Lake at golden hour"
+    },
+    "credit": {
+     "ko": "AI 생성 일러스트",
+     "en": "AI-generated illustration"
+    }
+   },
+   "body": {
+    "ko": "무대는 애틀랜타 이스트 레이크 골프클럽, 2026 투어 챔피언십의 마지막 날이었다. 54홀 선두 빅토르 호블란에 3타 뒤진 채 출발한 스코티 셰플러는 초반부터 추격에 나섰다. 211야드 파3 2번 홀에서 5번 아이언으로 티샷을 핀 2인치 옆에 붙여 탭인 버디를 뽑아냈고, 4번 홀에서는 25피트 버디 퍼트를 떨어뜨렸다. 호블란이 초반 보기로 흔들리는 사이, 3타 차 간격은 불과 네 홀 만에 완전히 지워졌다.\n\n최종 라운드 4언더파 66타. 마지막 세 조에서 경기한 선수 가운데 언더파를 기록한 이는 셰플러가 유일했다. 7번과 14번 홀에서 보기가 나왔지만, 13번 홀에서 처음 단독 선두로 나선 뒤 자리를 내주지 않았다. 16번 홀에서는 페어웨이 벙커에서 친 샷을 핀 11피트에 붙여 마지막 버디를 보탰다. 호블란이 2오버파 72타로 무너지며 13언더파 단독 2위에 머무는 동안, 셰플러는 나흘 연속 60대 타수(65-67-66-66)로 합계 16언더파 264타를 적어내며 3타 차 완승을 완성했다. 라이언 제라드가 12언더파 단독 3위로 뒤를 이었다.\n\n## 멤피스 61타에서 애틀랜타 66타까지, 8월의 압도적 지배력\n\n셰플러의 페덱스컵 제패는 최종전 하루의 반짝 활약이 아니었다. 8월 중순 테네시주 멤피스 TPC 사우스윈드에서 막을 올린 플레이오프 1차전 페덱스 세인트 주드 챔피언십에서부터 그는 이미 다른 차원의 경기를 예고했다. 2라운드에서 9언더파 61타를 몰아치며 코스 레코드 타이기록을 작성한 셰플러는 합계 17언더파 263타로 2위 김시우(9언더파)를 8타 차로 따돌리고 우승 상금 360만 달러와 통산 21승을 챙겼다.\n\n한 주 뒤 세인트루이스 벨레리브 컨트리클럽에서 열린 2차전 BMW 챔피언십을 숨 고르기로 넘긴 그는 최종전 이스트 레이크에서 다시 기어를 최대로 끌어올렸다. 8월 한 달 동안 플레이오프 3개 대회 중 2개 대회를 제패하며 1,360만 달러의 상금을 쓸어 담았고, 2026 시즌을 3승과 준우승 5회로 마쳤다. 3승은 크리스 고터럽, 맷 피츠패트릭, 윈덤 클라크와 함께 시즌 최다승이다.\n\n## 26년 만의 지각변동: 타이거 우즈를 넘어선 통산 상금 1위\n\n이번 투어 챔피언십 우승이 골프 역사에 남긴 가장 선명한 숫자는 단연 상금표다. 총상금 4,000만 달러가 걸린 2026 투어 챔피언십에서 셰플러가 획득한 우승 상금 1,000만 달러는 공식 상금으로 집계됐다. 이 한 번의 우승으로 셰플러의 PGA 투어 통산 공식 상금은 1억 3,039만 661달러에 도달했다. 타이거 우즈가 약 26년 가까이 지켜온 종전 역대 1위 기록(1억 2,099만 9,166달러)을 단숨에 넘어선 순간이었다.\n\n물론 시대에 따른 상금 규모 확대라는 배경을 빼놓고 단순 비교할 수는 없다. 그럼에도 셰플러가 이 기록에 도달한 속도와 밀도는 경이롭다. 이번 우승으로 PGA 투어 통산 22승 고지에 오른 그는 2024년에 이어 생애 두 번째 페덱스컵 트로피를 들어 올리며 타이거 우즈, 로리 매킬로이만이 이름을 올렸던 '페덱스컵 다회 우승자' 클럽에 합류했다.\n\n## 스트로크플레이 시대의 피날레와 새로운 이정표\n\n공교롭게도 셰플러가 이스트 레이크에서 72홀 스트로크플레이의 정점을 보여준 그 주, PGA 투어는 2028 시즌부터 투어 챔피언십을 상위 32명의 2주 매치플레이 방식으로 개편하겠다고 공식 발표했다. 거대한 제도 변화를 앞둔 시점에서 셰플러가 보여준 65-67-66-66의 빈틈없는 스코어카드는 스트로크플레이가 요구하는 가장 순수한 완성도의 표본이었다.\n\n폭발적인 장타나 극적인 도박 대신, 가장 어려운 순간에 핀 2인치 옆으로 볼을 붙이는 아이언의 정확도와 나흘 내내 무너지지 않는 멘털이 셰플러를 정상으로 이끌었다. 플레이오프 1차전 멤피스에서의 61타 폭발력과 최종전 애틀랜타에서의 66타 마무리 능력은 그가 어떤 코스 세팅과 기상 조건에서도 우승 해법을 찾아내는 완성형 선수임을 보여준다. 2026년 8월의 애틀랜타는 왜 지금 남자 골프의 기준점이 스코티 셰플러인지 다시 한번 숫자와 장면으로 증명했다.",
+    "en": "Sunday afternoon at East Lake Golf Club decided the 2026 FedExCup. Starting three strokes behind 54-hole leader Viktor Hovland, Scottie Scheffler needed just four holes to erase the margin—striking a 5-iron to two inches for tap-in birdie at the 211-yard second and draining a 25-footer at the fourth while Hovland stumbled early.\n\nScheffler's closing 4-under 66 made him the only player in the final three groups to break par on Sunday. Despite bogeys at Nos. 7 and 14, he took the outright lead at the 13th and added a final birdie at the 16th, playing from a fairway bunker to 11 feet. Hovland faded to a 72 to finish solo second at 13-under, with Ryan Gerard third at 12-under, leaving Scheffler a comfortable three-shot winner at 16-under 264 (65-67-66-66).\n\n## From 61 in Memphis to 66 in Atlanta\n\nThe East Lake triumph capped an extraordinary playoff month. Two weeks earlier at TPC Southwind, Scheffler tied the course record with a second-round 61 and ran away with the FedEx St. Jude Championship by eight strokes over Si Woo Kim at 17-under 263, collecting $3.6 million and his 21st PGA Tour title. Winning two of the three FedExCup Playoff legs lifted him to three victories and five runner-up finishes in 2026.\n\n## Surpassing Tiger Woods on the Career Money List\n\nWith the TOUR Championship's $40 million purse counting as official money, Scheffler's $10 million winner's share propelled his career PGA Tour earnings to $130,390,661—passing Tiger Woods ($120,999,166) to claim a No. 1 mark Woods had held for nearly 26 years. Now a 22-time PGA Tour winner, Scheffler also joined Woods and Rory McIlroy as the only multiple-time FedExCup champions.\n\n## A Benchmark for the Stroke-Play Era\n\nArriving the very week the PGA Tour unveiled plans to shift the Tour Championship to a two-week, 32-player match-play format starting in 2028, Scheffler's four rounds in the 60s stood as a masterclass in sustained stroke-play execution—reaffirming his place as the unmistakable standard-bearer of men's golf."
+   },
+   "event_ids": [
+    "pga-2026-tour-championship",
+    "pga-2026-fedex-st-jude-championship"
+   ],
+   "player_ids": [
+    "scottie-scheffler"
+   ],
+   "charts": [
+    {
+     "type": "line",
+     "title": {
+      "ko": "스코티 셰플러 2026 투어 챔피언십 라운드별 타수",
+      "en": "Scottie Scheffler 2026 TOUR Championship Round-by-Round Scores"
+     },
+     "unit": {
+      "ko": "타",
+      "en": "strokes"
+     },
+     "labels": [
+      "R1",
+      "R2",
+      "R3",
+      "R4"
+     ],
+     "series": [
+      {
+       "name": {
+        "ko": "스코티 셰플러",
+        "en": "Scottie Scheffler"
+       },
+       "values": [
+        65,
+        67,
+        66,
+        66
+       ]
+      }
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "outlet": "Golf Channel",
+     "title": "Scottie Scheffler captures second FedExCup title at East Lake",
+     "date": "2026-08-30",
+     "url": "https://www.golfchannel.com/pga-tour/news/scottie-scheffler-captures-another-fedex-cup-tour-championship"
+    },
+    {
+     "outlet": "NBC Sports",
+     "title": "2026 Tour Championship payout: Full prize money breakdown as Scottie Scheffler takes home $10 million",
+     "date": "2026-08-30",
+     "url": "https://www.nbcsports.com/golf/news/2026-tour-championship-payout-prize-money-breakdown"
+    },
+    {
+     "outlet": "PGA TOUR",
+     "title": "TOUR Championship 2026 Golf Leaderboard",
+     "date": "2026-08-30",
+     "url": "https://www.pgatour.com/tournaments/2026/tour-championship/R2026060/highlights"
+    }
+   ]
+  },
+  {
+   "id": "2026-08-tour-pga",
+   "section": "tour",
+   "order": 3,
+   "tour": "PGA",
+   "title": {
+    "ko": "PGA 투어 리포트: 브레넌의 정규 최종전부터 클라크·셰플러의 플레이오프 완결까지",
+    "en": "PGA Tour Report: From Brennan's Finale to Clark and Scheffler's Playoff Run"
+   },
+   "dek": {
+    "ko": "그린즈버러에서 애틀랜타까지 이어진 4주간의 강행군. 마이클 브레넌, 윈덤 클라크, 그리고 스코티 셰플러가 2026 페덱스컵 레이스의 마지막 4장을 장식했다.",
+    "en": "Across four decisive weeks from Greensboro to Atlanta, Michael Brennan, Wyndham Clark, and Scottie Scheffler closed the 2026 PGA Tour regular season and FedExCup Playoffs."
+   },
+   "byline": {
+    "ko": "페어웨이 편집부 · AI 작성",
+    "en": "Fairway Editors · AI-written"
+   },
+   "date": "2026-08-30",
+   "read_min": 3,
+   "hero": {
+    "src": "assets/img/2026-08/2026-08-tour-pga.webp",
+    "alt": {
+     "ko": "미국 남부 골프장의 울창한 나무와 페어웨이 위로 네 개의 깃발이 이어지는 미니멀 에디토리얼 일러스트",
+     "en": "Minimal editorial illustration of four tournament flags stretching across lush American fairways"
+    },
+    "credit": {
+     "ko": "AI 생성 일러스트",
+     "en": "AI-generated illustration"
+    }
+   },
+   "body": {
+    "ko": "2026년 8월 PGA 투어는 정규 시즌 최종전과 페덱스컵 플레이오프 3연전이 한 달 안에 모두 몰려 있는 가장 숨 가쁜 일정이었다. 70명의 플레이오프 진출자를 가리는 생존 경쟁에서부터 4,000만 달러가 걸린 최종전까지, 매주 우승자의 색깔이 뚜렷했다.\n\n## 윈덤 챔피언십: 마이클 브레넌의 22언더파 완벽한 피날레\n\n포문은 8월 6일부터 9일까지 노스캐롤라이나주 세지필드 컨트리클럽에서 열린 윈덤 챔피언십(총상금 850만 달러)이 열었다. 페덱스컵 105위로 대회에 들어온 마이클 브레넌이 나흘 합계 22언더파 258타로 3타 차 우승을 거두며 47위로 뛰어올라 플레이오프 진출권을 잡았다. 우승 상금은 153만 달러, 22언더파는 8월 PGA 투어 4개 대회 우승 스코어 가운데 가장 낮은 타수였다.\n\n## 멤피스와 세인트루이스: 셰플러의 8타 차 독주, 클라크의 막판 3연속 버디\n\n이어진 페덱스컵 플레이오프 1차전 페덱스 세인트 주드 챔피언십(8월 13~16일, TPC 사우스윈드, 총상금 2,000만 달러)은 세계 1위 스코티 셰플러의 독무대였다. 2라운드에서 코스 레코드 타이인 61타를 몰아친 셰플러는 합계 17언더파 263타로 2위 김시우를 8타 차로 제치며 우승 상금 360만 달러를 손에 넣었다.\n\n2차전 BMW 챔피언십(8월 20~23일, 미주리주 벨레리브 CC, 총상금 2,000만 달러)에서는 전혀 다른 결의 드라마가 펼쳐졌다. 5타 차 선두로 출발한 윈덤 클라크는 최종 라운드 후반 로리 매킬로이에게 공동 선두를 허용했으나, 마지막 세 홀에서 극적인 3연속 버디를 잡아내며 이븐파 70타로 경기를 마무리했다. 합계 17언더파 263타, 3타 차 우승으로 상금 360만 달러를 받은 클라크는 US오픈을 포함해 시즌 3승을 채웠다. 패트릭 캔틀레이가 14언더파 단독 2위, 매킬로이가 13언더파 3위였다.\n\n## 이스트 레이크의 마침표: 셰플러의 두 번째 페덱스컵\n\n8월 27일부터 30일까지 애틀랜타 이스트 레이크에서 열린 최종전 투어 챔피언십(총상금 4,000만 달러)은 다시 셰플러의 시간이었다. 나흘 연속 60대 타수(65-67-66-66)로 합계 16언더파 264타를 기록한 셰플러는 빅토르 호블란을 3타 차로 제치고 우승 상금 1,000만 달러와 페덱스컵 트로피를 들어 올렸다. 4주 동안 PGA 투어가 분배한 총상금만 8,850만 달러에 달한 8월은 셰플러의 독주 체제를 다시 한번 확인하며 막을 내렸다.",
+    "en": "August packed the PGA Tour's regular-season finale and all three FedExCup Playoff events into four high-stakes weeks worth $88.5 million in combined purses.\n\n## Wyndham Championship: Brennan's 22-Under Statement\n\nAt Sedgefield Country Club in Greensboro (Aug. 6–9, $8.5 million purse), Michael Brennan arrived 105th in the FedExCup and left 47th, posting 22-under 258 to win by three strokes and earn $1.53 million—the lowest winning total on Tour in August.\n\n## Memphis and St. Louis: Scheffler's Romp and Clark's Finishing Kick\n\nThe playoffs opened at TPC Southwind (Aug. 13–16, $20 million purse), where Scottie Scheffler tied the course record with a second-round 61 and cruised to an eight-shot win over Si Woo Kim at 17-under 263 ($3.6 million). One week later at Bellerive Country Club in St. Louis (Aug. 20–23, $20 million purse), Wyndham Clark saw a five-shot lead erased by Rory McIlroy, then answered by birdieing his final three holes for an even-par 70, winning the BMW Championship by three over Patrick Cantlay at 17-under 263 for his third title of the season.\n\n## Atlanta Finale: Scheffler Seals the FedExCup\n\nAt East Lake (Aug. 27–30, $40 million purse), Scheffler returned to the top with four rounds in the 60s (65-67-66-66) to finish 16-under 264, beating Viktor Hovland by three for the $10 million winner's share and his second FedExCup title."
+   },
+   "event_ids": [
+    "pga-2026-wyndham-championship",
+    "pga-2026-fedex-st-jude-championship",
+    "pga-2026-bmw-championship",
+    "pga-2026-tour-championship"
+   ],
+   "player_ids": [
+    "michael-brennan",
+    "scottie-scheffler",
+    "wyndham-clark"
+   ],
+   "charts": [
+    {
+     "type": "bar",
+     "title": {
+      "ko": "2026년 8월 PGA 투어 대회별 우승 스코어 (파 대비)",
+      "en": "August 2026 PGA Tour Winning Scores (To Par)"
+     },
+     "unit": {
+      "ko": "언더파",
+      "en": "to par"
+     },
+     "labels": [
+      "윈덤",
+      "페덱스 세인트 주드",
+      "BMW 챔피언십",
+      "투어 챔피언십"
+     ],
+     "series": [
+      {
+       "name": {
+        "ko": "우승 스코어",
+        "en": "Winning Score"
+       },
+       "values": [
+        -22,
+        -17,
+        -17,
+        -16
+       ]
+      }
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "outlet": "PGA TOUR",
+     "title": "Points and payouts: See what players took home from Wyndham Championship",
+     "date": "2026-08-09",
+     "url": "https://www.pgatour.com/article/news/betting-dfs/2026/08/09/points-and-payouts-see-what-each-player-took-home-from-wyndham-championship-sedgefield-country-club",
+     "image": "https://res.cloudinary.com/pgatour-prod/w_1200,h_628,c_fill,f_auto,q_auto/pgatour/news/editorial/2026/08/09/pnp-brennan-wyndham.jpg"
+    },
+    {
+     "outlet": "BMW Championship",
+     "title": "Clark delivers late to win BMW Championship",
+     "date": "2026-08-23",
+     "url": "https://bmwchampionship.com/news/wyndham-clark-delivers-late-to-win-bmw-championship"
+    },
+    {
+     "outlet": "Golf Channel",
+     "title": "Scottie Scheffler captures second FedExCup title at East Lake",
+     "date": "2026-08-30",
+     "url": "https://www.golfchannel.com/pga-tour/news/scottie-scheffler-captures-another-fedex-cup-tour-championship"
+    }
+   ]
+  },
+  {
+   "id": "2026-08-tour-lpga",
+   "section": "tour",
+   "order": 4,
+   "tour": "LPGA",
+   "title": {
+    "ko": "LPGA 투어 리포트: 구와키 시호의 링크스 메이저와 야마시타의 257타 기록",
+    "en": "LPGA Tour Report: Kuwaki's Links Major and Yamashita's Record-Tying 257"
+   },
+   "dek": {
+    "ko": "영국 랭커셔에서 포틀랜드, 에드먼턴, 보스턴으로 이어진 8월 LPGA 4개 대회. 일본 선수들의 강세 속에 지노 티띠꾼과 인뤄닝이 정상을 나눠 가졌다.",
+    "en": "Across England, Oregon, Alberta, and Massachusetts, Shiho Kuwaki, Jeeno Thitikul, Miyu Yamashita, and Ruoning Yin delivered four headline-making LPGA victories."
+   },
+   "byline": {
+    "ko": "페어웨이 편집부 · AI 작성",
+    "en": "Fairway Editors · AI-written"
+   },
+   "date": "2026-08-30",
+   "read_min": 3,
+   "hero": {
+    "src": "assets/img/2026-08/2026-08-tour-lpga.webp",
+    "alt": {
+     "ko": "영국 해안 링크스의 모래 벙커와 북미의 푸른 페어웨이가 이어지는 LPGA 8월 투어 에디토리얼 일러스트",
+     "en": "Editorial illustration blending British coastal links bunkers with lush North American fairways"
+    },
+    "credit": {
+     "ko": "AI 생성 일러스트",
+     "en": "AI-generated illustration"
+    }
+   },
+   "body": {
+    "ko": "2026년 8월 LPGA 투어는 링크스의 거친 바람에서 시작해 북미 대륙의 버디 축제로 이어졌다. 영국과 미국, 캐나다를 넘나든 4개 대회에서 아시아권 선수들이 모두 트로피를 들어 올리며 뚜렷한 강세를 보였다.\n\n## 제50회 AIG 여자 오픈: 구와키 시호, 연장 2홀 끝 생애 첫 메이저\n\n8월의 첫 주를 장식한 무대는 영국 잉글랜드 랭커셔 로열 리덤 & 세인트 앤스 GC에서 열린 시즌 마지막 메이저 AIG 여자 오픈(7월 30일~8월 2일, 총상금 1,000만 달러)이었다. 50회째를 맞은 이 대회에서 23세 일본 신예 구와키 시호는 최종 합계 5언더파 279타로 독일의 에스터 헨젤라이트와 동타를 이뤘다. 헨젤라이트가 정규 72번째 홀에서 긴 버디 퍼트를 넣어 승부를 연장으로 끌고 갔지만, 구와키는 연장 두 번째 홀에서 파를 지켜 보기에 그친 헨젤라이트를 꺾고 LPGA 첫 승과 생애 첫 메이저 우승(상금 150만 달러)을 동시에 이뤘다. 전년도 야마시타 미유에 이어 일본 선수의 대회 2연속 제패였다.\n\n## 포틀랜드와 에드먼턴: 티띠꾼의 64타 역전극, 야마시타의 257타 타이기록\n\n북미로 무대를 옮긴 뒤에는 화끈한 스코어 경쟁이 펼쳐졌다. 8월 13일부터 16일까지 오리건주 컬럼비아 에지워터 CC에서 열린 더 스탠다드 포틀랜드 클래식(총상금 200만 달러)에서는 지노 티띠꾼이 최종 라운드에서 8언더파 64타를 몰아치며 합계 22언더파 266타, 1타 차 역전 우승으로 시즌 3승을 달성했다.\n\n일주일 뒤 캐나다 앨버타주 에드먼턴 로열 메이페어 GC에서 열린 CPKC 여자 오픈(8월 20~23일, 총상금 275만 달러)에서는 역사가 쓰였다. 야마시타 미유가 나흘 합계 23언더파 257타를 기록하며 LPGA 투어 역대 72홀 최소타 타이기록을 세운 것이다. 김세영이 2018년 손베리 크리크 클래식에서 작성한 기록과 같은 타수다. 2위 요시다 유리를 무려 9타 차로 따돌린 완벽한 와이어투와이어 우승이었다.\n\n## FM 챔피언십: 인뤄닝, 김효주의 추격 뿌리치고 TPC 보스턴 제패\n\n8월의 마지막 주 매사추세츠주 노턴 TPC 보스턴에서 열린 FM 챔피언십(8월 27~30일, 총상금 440만 달러)에서는 인뤄닝이 최종 합계 14언더파 274타로 우승 상금 66만 달러를 차지했다. 인뤄닝의 시즌 첫 승이다. 한국의 김효주는 최종 라운드 한때 13언더파로 앞서갔지만 16번 홀 3퍼트 보기로 밀려 12언더파 단독 2위로 마쳤다.",
+    "en": "August on the LPGA Tour stretched from windswept British links to North American birdie fests, with four Asian stars sweeping the month's titles across England, the United States, and Canada.\n\n## 50th AIG Women's Open: Kuwaki Prevails in Playoff\n\nAt Royal Lytham & St Annes (July 30–Aug. 2, $10 million purse), 23-year-old Shiho Kuwaki captured her maiden LPGA and major championship. After Germany's Esther Henseleit birdied the 72nd hole to force extra holes at 5-under 279, Kuwaki won with a par on the second playoff hole for the $1.5 million prize, delivering back-to-back Japanese triumphs following Miyu Yamashita's 2025 title.\n\n## Portland and Edmonton: Thitikul's 64 and Yamashita's Historic 257\n\nBack in North America, Jeeno Thitikul closed with an 8-under 64 at Columbia Edgewater Country Club (Aug. 13–16, $2 million purse) to win The Standard Portland Classic by one at 22-under 266 for her third victory of 2026. One week later at Royal Mayfair Golf Club in Edmonton (Aug. 20–23, $2.75 million purse), Yamashita produced a nine-stroke wire-to-wire masterpiece, finishing at 23-under 257 to tie the LPGA 72-hole scoring record Sei Young Kim set in 2018.\n\n## FM Championship: Yin Holds Off Kim at TPC Boston\n\nClosing the month at TPC Boston (Aug. 27–30, $4.4 million purse), Ruoning Yin posted 14-under 274 ($660,000) to finish two strokes ahead of runner-up Hyo Joo Kim (-12)."
+   },
+   "event_ids": [
+    "lpga-2026-aig-womens-open",
+    "lpga-2026-portland-classic",
+    "lpga-2026-cpkc-womens-open",
+    "lpga-2026-fm-championship"
+   ],
+   "player_ids": [
+    "shiho-kuwaki",
+    "jeeno-thitikul",
+    "miyu-yamashita",
+    "ruoning-yin"
+   ],
+   "charts": [
+    {
+     "type": "bar",
+     "title": {
+      "ko": "2026년 8월 LPGA 투어 대회별 우승 스코어 (파 대비)",
+      "en": "August 2026 LPGA Tour Winning Scores (To Par)"
+     },
+     "unit": {
+      "ko": "언더파",
+      "en": "to par"
+     },
+     "labels": [
+      "AIG 여자 오픈",
+      "포틀랜드 클래식",
+      "CPKC 여자 오픈",
+      "FM 챔피언십"
+     ],
+     "series": [
+      {
+       "name": {
+        "ko": "우승 스코어",
+        "en": "Winning Score"
+       },
+       "values": [
+        -5,
+        -22,
+        -23,
+        -14
+       ]
+      }
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "outlet": "LPGA",
+     "title": "Shiho Kuwaki Wins Maiden Major Title With Playoff Victory at 2026 AIG Women’s Open",
+     "date": "2026-08-02",
+     "url": "https://www.lpga.com/news/2026/shiho-kuwaki-wins-maiden-major-title-with-playoff-victory-at-2026-aig-womens-open",
+     "image": "https://www.lpga.com/-/media/images/lpga/tournaments/aig-womens-open/2026/rd4/kuwakis_2288784823_2000x1125.jpg"
+    },
+    {
+     "outlet": "CPKC Women's Open",
+     "title": "Japan’s Miyu Yamashita wins CPKC Women’s Open in Edmonton",
+     "date": "2026-08-23",
+     "url": "https://www.cpkcwomensopen.com/2026/08/23/japans-miyu-yamashita-wins-cpkc-womens-open-in-edmonton/",
+     "image": "https://d15lf7fxgyvh8x.cloudfront.net/app/uploads/2026/08/Miyu-Yamashita-1787537000.jpg"
+    },
+    {
+     "outlet": "LPGA",
+     "title": "ICYMI: 2026 The Standard Portland Classic",
+     "date": "2026-08-16",
+     "url": "https://www.lpga.com/news/2026/icymi-2026-standard-portland-classic",
+     "image": "https://www.lpga.com/-/media/images/lpga/tournaments/portland-classic/2026/rd4/thitikulj_2290768759_2000x11215.jpg"
+    },
+    {
+     "outlet": "Golf Channel",
+     "title": "Jeeno Thitikul fires 64, wins third event of the season at Standard Portland",
+     "date": "2026-08-16",
+     "url": "https://www.golfchannel.com/lpga/news/jeeno-thitikul-fires-64-wins-third-event-of-the-season-at-standard-portland"
+    },
+    {
+     "outlet": "Golf Channel",
+     "title": "Chinese star Ruoning Yin wins FM Championship at TPC Boston",
+     "date": "2026-08-30",
+     "url": "https://www.golfchannel.com/lpga/news/chinese-star-ruoning-yin-wins-fm-championship-at-tpc-boston"
+    }
+   ]
+  },
+  {
+   "id": "2026-08-tour-kpga",
+   "section": "tour",
+   "order": 5,
+   "tour": "KPGA",
+   "title": {
+    "ko": "KPGA 투어 리포트: 31홀 악천후 혈투, 최찬의 시즌 2승과 아마추어 유민혁의 돌풍",
+    "en": "KPGA Tour Report: Chan Choi Survives 31-Hole Marathon to Edge Amateur Minhyuk Yoo"
+   },
+   "dek": {
+    "ko": "여름 휴식기를 마치고 태안 솔라고 CC에서 막을 올린 KPGA 하반기 개막전. 최찬이 72홀 보기 단 1개의 집중력으로 국가대표 아마추어 유민혁을 1타 차로 따돌렸다.",
+    "en": "Returning from its summer break at Solago Country Club in Taean, the KPGA second half opened with a weather-delayed 31-hole Sunday duel won by Chan Choi at 20-under 268."
+   },
+   "byline": {
+    "ko": "페어웨이 편집부 · AI 작성",
+    "en": "Fairway Editors · AI-written"
+   },
+   "date": "2026-08-23",
+   "read_min": 2,
+   "hero": {
+    "src": "assets/img/2026-08/2026-08-tour-kpga.webp",
+    "alt": {
+     "ko": "태안 해안가 골프장의 석양과 먹구름이 걷히는 18번 홀 그린을 그린 에디토리얼 일러스트",
+     "en": "Editorial illustration of storm clouds parting over a coastal 18th green at sunset in Taean"
+    },
+    "credit": {
+     "ko": "AI 생성 일러스트",
+     "en": "AI-generated illustration"
+    }
+   },
+   "body": {
+    "ko": "여름 휴식기를 마친 2026 KPGA 투어의 하반기 개막 무대는 충남 태안 솔라고 컨트리클럽(솔 코스)에서 열린 동아회원권그룹 오픈(8월 20~23일, 총상금 7억 원·우승 상금 1억 4,000만 원)이었다. 8월 한 달간 치러진 유일한 정규 대회였지만, 경기의 밀도와 서사는 그 어느 대회 못지않게 강렬했다.\n\n## 폭우와 낙뢰가 만든 최종일 31홀 마라톤\n\n대회 중반부터 변수는 날씨였다. 2라운드부터 이어진 폭우와 낙뢰로 경기가 잇따라 순연되면서, 최종일인 일요일에는 3라운드 잔여 경기와 최종 4라운드를 연이어 소화해야 하는 강행군이 펼쳐졌다. 최찬은 3라운드 6번 홀부터 시작해 하루에만 31개 홀을 돌았다.\n\n## 72홀 보기 단 1개, 14번 홀 버디로 되찾은 주도권\n\n최찬의 우승을 만든 원동력은 흔들리지 않는 안정감이었다. 나흘 동안 72홀을 치르며 기록한 보기는 단 1개뿐이었다. 그 유일한 보기가 최종 라운드 13번 홀(파4)에서 나왔지만, 최찬은 곧바로 다음 14번 홀(파4)에서 버디를 잡아내며 흐름을 되돌렸다. 유민혁이 1타 차까지 따라붙은 가운데 마지막 18번 홀(파5)을 파로 막은 최찬은 최종 합계 20언더파 268타로 정상에 섰다. 지난 4월 우리금융챔피언십 생애 첫 승에 이어 4개월 만에 거둔 시즌 2승이자 통산 2승이었다.\n\n## 국가대표 아마추어 유민혁, 1타 차 준우승\n\n준우승은 국가대표 아마추어 유민혁의 몫이었다. 유민혁은 최종 합계 19언더파 269타로 최찬에게 1타 뒤진 단독 2위에 올라 자신의 프로 대회 최고 성적을 새로 썼다. 최찬은 이 우승으로 올해 KPGA 투어의 두 번째 다승자가 됐고, 제네시스 대상 포인트 2위(3,116점)와 상금 3위(5억 1,165만 원)로 올라섰다.",
+    "en": "The Dong-A Membership Group Open (Aug. 20–23, Solago Country Club, KRW 700 million purse) served as the lone August stop on the KPGA Tour—and the curtain-raiser to its second half—delivering a gripping weather-tested showdown.\n\n## A 31-Hole Sunday Marathon\n\nHeavy rain and lightning delays beginning in round two forced players into a grueling final day combining round-three completion and the full final round. Chan Choi logged 31 holes on Sunday alone.\n\n## One Bogey in 72 Holes and a Clutch Bounce-Back\n\nChoi's composure proved decisive. Across all 72 holes he made only a single bogey—coming on the par-4 13th in the final round. He answered immediately with a birdie at the par-4 14th and closed with a steady par at the 18th to finish at 20-under 268. The KRW 140 million victory gave Choi his second KPGA title of 2026, four months after his breakthrough win at April's Woori Financial Group Championship.\n\n## Amateur Minhyuk Yoo Finishes One Back\n\nNational team amateur Minhyuk Yoo finished solo second at 19-under 269, one stroke behind Choi and his best result in a professional event. The win made Choi the second multiple winner on the 2026 KPGA Tour and lifted him to second in Genesis Points and third on the money list."
+   },
+   "event_ids": [
+    "kpga-2026-dong-a-membership-group-open"
+   ],
+   "player_ids": [
+    "chan-choi"
+   ],
+   "charts": [],
+   "sources": [
+    {
+     "outlet": "중앙일보",
+     "title": "무명 선수에서 대상 포인트 2위로…최찬, 동아회원권그룹 오픈 우승",
+     "date": "2026-08-23",
+     "url": "https://www.joongang.co.kr/article/25455445",
+     "image": "https://pds.joongang.co.kr/news/component/htmlphoto_mmdata/202608/23/12a2c984-20ad-4438-9554-7248e74464c0.jpg"
+    },
+    {
+     "outlet": "매일경제",
+     "title": "최찬, 동아회원권그룹 오픈서 시즌 2승",
+     "date": "2026-08-23",
+     "url": "https://www.mk.co.kr/news/sports/12134271",
+     "image": "https://pimg.mk.co.kr/news/cms/202608/24/20260824_01160126000003_L00.jpg"
+    },
+    {
+     "outlet": "조선일보",
+     "title": "KPGA 최찬, 동아회원권그룹 오픈 우승… 4개월 만에 시즌 2승",
+     "date": "2026-08-23",
+     "url": "https://www.chosun.com/sports/golf/2026/08/23/NHZTA5IFKBDVVDARVIVVS74JIE/",
+     "image": "https://www.chosun.com/resizer/v2/U4HDEN2OP5DK5JD6A5KEV4TGDE.jpg?auth=92b9e10f4380be57c591ed8b637f22781a9c1ac05dde2a8fcbee897094a99096&width=1000&height=525&smart=true"
+    }
+   ]
+  },
+  {
+   "id": "2026-08-tour-klpga",
+   "section": "tour",
+   "order": 6,
+   "tour": "KLPGA",
+   "title": {
+    "ko": "KLPGA 투어 리포트: 5주 연속 혈투와 서교림의 2주 연속 우승·메이저 퀸 등극",
+    "en": "KLPGA Tour Report: Five August Events Highlighted by Gyorim Seo's Back-to-Back Surge"
+   },
+   "dek": {
+    "ko": "원주와 제주, 포천, 용인을 거친 KLPGA 8월 5연전. 이다연·장은수·신다인의 반격 속에 서교림이 메디힐과 KLPGA 챔피언십을 연거푸 제패하며 시즌 4승 고지에 선착했다.",
+    "en": "Across five consecutive Korean stops from Wonju and Jeju to Pocheon and Yongin, Gyorim Seo captured back-to-back titles—including the 48th KLPGA Championship—to reach four wins in 2026."
+   },
+   "byline": {
+    "ko": "페어웨이 편집부 · AI 작성",
+    "en": "Fairway Editors · AI-written"
+   },
+   "date": "2026-08-30",
+   "read_min": 3,
+   "hero": {
+    "src": "assets/img/2026-08/2026-08-tour-klpga.webp",
+    "alt": {
+     "ko": "한국의 여름 산악 코스와 제주 오름을 배경으로 5개의 코스가 이어지는 KLPGA 에디토리얼 일러스트",
+     "en": "Editorial illustration linking Korean mountain fairways and Jeju hills across five August KLPGA venues"
+    },
+    "credit": {
+     "ko": "AI 생성 일러스트",
+     "en": "AI-generated illustration"
+    }
+   },
+   "body": {
+    "ko": "2026년 8월 KLPGA 투어는 4대 투어 가운데 가장 많은 5개 대회를 쉼 없이 치러냈다. 강원 원주에서 시작해 제주 서귀포, 경기 포천 2연전, 용인으로 이어진 한여름 레이스에서는 역전 우승과 연장 승부, 대회 첫 2연패가 이어졌다.\n\n## 초반 2연전: 이다연의 역전승과 장은수의 제주 정상\n\n첫 주 원주 오로라 골프&리조트에서 열린 2026 오로라월드 챔피언십(7월 30일~8월 2일, 총상금 10억 원)에서는 이다연이 최종 라운드 69타를 기록하며 합계 12언더파 276타로 역전 우승(상금 1억 8,000만 원)을 차지했다. KLPGA 투어 통산 10번째 우승이다. 이어 제주 서귀포 테디밸리 골프앤리조트에서 열린 제13회 제주삼다수 마스터스(8월 6~9일, 총상금 10억 원)에서는 장은수가 최종일 69타를 적어내며 합계 14언더파 274타로 정상에 올랐다. 2017년 신인왕 장은수가 정규 투어 187번째 출전 대회에서 거둔 첫 우승이었다.\n\n## 포천 2연전: 서교림의 2주 연속 우승과 '림솔대전' 메이저 제패\n\n8월 중하순 포천에서 열린 두 대회는 완전히 서교림의 무대였다. 8월 13일부터 16일까지 몽베르 컨트리클럽에서 열린 메디힐·한국일보 챔피언십(총상금 12억 원·우승 2억 1,600만 원)에서 서교림은 최종 라운드 64타를 몰아치는 3타 차 역전극으로 합계 18언더파 270타를 기록하며 시즌 3승을 신고했다.\n\n기세는 일주일 뒤 포천힐스 컨트리클럽에서 열린 메이저 대회 BC카드·한경 제48회 KLPGA 챔피언십(8월 20~23일, 총상금 15억 원·우승 2억 7,000만 원)까지 이어졌다. 동갑내기 라이벌 김민솔과 합계 8언더파 280타로 동타를 이뤘다. 3타 차 선두로 출발한 서교림은 최종 라운드에서 2오버파 74타로 흔들렸지만, 18번 홀(파5) 1차 연장전에서 버디를 잡아 파에 그친 김민솔을 꺾었다. '림솔대전'으로 불린 명승부 끝에 2주 연속 우승과 생애 첫 메이저 타이틀, 그리고 2026시즌 KLPGA 최초 4승 고지를 한꺼번에 밟았다.\n\n## 용인의 피날레: 신다인의 최종일 64타 폭풍\n\n8월의 마지막 무대였던 제15회 KG 레이디스 오픈(8월 27~30일, 용인 써닝포인트 CC, 총상금 10억 원)에서는 신다인이 최종 라운드 64타를 몰아치며 합계 17언더파 271타로 우승 상금 1억 8,000만 원을 받았다. 2위 박혜준과는 3타 차였다. 지난해 이 대회에서 생애 첫 우승을 거둔 신다인은 15년 대회 역사상 처음으로 2연패에 성공했다.",
+    "en": "The KLPGA Tour staged five consecutive tournaments in August—the busiest schedule among the four major tours—from Wonju and Jeju to Pocheon and Yongin.\n\n## Early August: Dayeon Lee and Eunsoo Jang Strike First\n\nAt Aurora Golf & Resort (July 30–Aug. 2, KRW 1 billion purse), Dayeon Lee closed with a 69 to rally for the 2026 Aurora World Championship title at 12-under 276, her 10th KLPGA victory. A week later in Seogwipo (Aug. 6–9, KRW 1 billion purse), Eunsoo Jang also fired a Sunday 69 at Teddy Valley to capture the 13th Jeju Samdasoo Masters at 14-under 274—her first win, in her 187th KLPGA start.\n\n## Pocheon Double: Gyorim Seo's Back-to-Back Wins and Major Breakthrough\n\nTwo straight weeks in Pocheon belonged to 20-year-old Gyorim Seo. At Montvert Country Club (Aug. 13–16, KRW 1.2 billion purse), she surged home in 64 to erase a three-shot deficit and win the Mediheal · Hankook Ilbo Championship at 18-under 270 for her third victory of the year. Seven days later at Pocheon Hills (Aug. 20–23, KRW 1.5 billion purse), Seo let a three-shot lead slip with a closing 74, tied same-age rival Minsol Kim at 8-under 280 in the BC Card · Hankyung 48th KLPGA Championship and birdied the par-5 18th on the first playoff hole to claim her maiden major and become the tour's first four-time winner of 2026.\n\n## Yongin Finale: Dain Shin's Closing 64\n\nClosing the month at Sunning Point Country Club (Aug. 27–30, KRW 1 billion purse), Dain Shin posted a closing 64 to win the 15th KG Ladies Open by three at 17-under 271, becoming the first player to defend the title."
+   },
+   "event_ids": [
+    "klpga-2026-aurora-world-championship",
+    "klpga-2026-jeju-samdasoo-masters",
+    "klpga-2026-mediheal-hankook-ilbo",
+    "klpga-2026-klpga-championship",
+    "klpga-2026-kg-ladies-open"
+   ],
+   "player_ids": [
+    "dayeon-lee",
+    "eunsoo-jang",
+    "gyorim-seo",
+    "dain-shin"
+   ],
+   "charts": [
+    {
+     "type": "bar",
+     "title": {
+      "ko": "2026년 8월 KLPGA 투어 대회별 우승 스코어 (파 대비)",
+      "en": "August 2026 KLPGA Tour Winning Scores (To Par)"
+     },
+     "unit": {
+      "ko": "언더파",
+      "en": "to par"
+     },
+     "labels": [
+      "오로라월드",
+      "제주삼다수",
+      "메디힐·한국일보",
+      "KLPGA 챔피언십",
+      "KG 레이디스"
+     ],
+     "series": [
+      {
+       "name": {
+        "ko": "우승 스코어",
+        "en": "Winning Score"
+       },
+       "values": [
+        -12,
+        -14,
+        -18,
+        -8,
+        -17
+       ]
+      }
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "outlet": "KLPGA",
+     "title": "[BC카드 · 한경 제48회 KLPGA 챔피언십 FR] 서교림, 연장 끝에 제패…시즌 4승",
+     "date": "2026-08-23",
+     "url": "https://klpga.co.kr/web/media/newsDetail?sn=131401"
+    },
+    {
+     "outlet": "뉴시스",
+     "title": "서교림, 연장 끝 KLPGA 챔피언십 제패…2연속 우승·시즌 4승 달성",
+     "date": "2026-08-23",
+     "url": "https://mobile.newsis.com/view/NISX20260823_0003758986",
+     "image": "https://img1.newsis.com/2026/08/23/NISI20260823_0002218903_web.jpg"
+    },
+    {
+     "outlet": "문화일보",
+     "title": "‘이젠 림솔대전!’ 서교림, 2주 연속 김민솔에 승리…시즌 4승 선착",
+     "date": "2026-08-23",
+     "url": "https://www.munhwa.com/article/11611310",
+     "image": "https://wimg.munhwa.com/news/cms/2026/08/23/news-p.v1.20260823.c5625e1c9a1b48d1815c599b2c9bbe5f_R.jpg"
+    },
+    {
+     "outlet": "경향신문",
+     "title": "작년 ‘깜짝 우승’ 했던 곳, 첫 ‘다승자’가 된 신다인",
+     "date": "2026-08-30",
+     "url": "https://khan.co.kr/article/202608302012015"
+    },
+    {
+     "outlet": "골프타임즈",
+     "title": "[2026 KLPGA 투어-18차] 제주삼다수 마스터스 최종 순위",
+     "date": "2026-08-09",
+     "url": "https://www.thegolftimes.co.kr/news/articleView.html?idxno=81738"
+    }
+   ]
+  },
+  {
+   "id": "2026-08-industry-screen",
+   "section": "industry",
+   "order": 7,
+   "tour": "PGA",
+   "title": {
+    "ko": "버샌트 미디어, 골프 시뮬레이터 '풀스윙' 5억 3,000만 달러 인수 완료",
+    "en": "Versant Media Completes $530M Acquisition of Full Swing"
+   },
+   "dek": {
+    "ko": "골프 채널과 골프나우를 품은 버샌트 미디어 그룹이 PGA 투어 공식 라이선스 시뮬레이터 기업 풀스윙을 현금 인수하며 방송·커머스·시뮬레이터 데이터를 하나로 묶었다.",
+    "en": "Bringing Full Swing alongside Golf Channel, GolfNow, and GolfPass, Versant Media Group closed its $530 million all-cash deal to unify golf media, commerce, and simulator technology."
+   },
+   "byline": {
+    "ko": "페어웨이 편집부 · AI 작성",
+    "en": "Fairway Editors · AI-written"
+   },
+   "date": "2026-08-30",
+   "read_min": 2,
+   "hero": {
+    "src": "assets/img/2026-08/2026-08-industry-screen.svg",
+    "alt": {
+     "ko": "대형 실내 골프 시뮬레이터 스크린 위로 탄도 데이터 곡선과 방송 조명 빛줄기가 교차하는 에디토리얼 일러스트",
+     "en": "Editorial illustration of luminous golf ball flight data intersecting a large indoor simulator screen"
+    },
+    "credit": {
+     "ko": "AI 생성 일러스트",
+     "en": "AI-generated illustration"
+    }
+   },
+   "body": {
+    "ko": "8월 3일, 북미 골프 미디어와 스포츠 테크 산업의 지형을 바꾸는 대형 인수가 최종 마침표를 찍었다. 버샌트 미디어 그룹(Versant Media Group)이 골프 시뮬레이터 및 런치 모니터 전문 기업 풀스윙(Full Swing)을 약 5억 3,000만 달러 전액 현금으로 인수하는 절차를 완료한 것이다. 7월 초 본계약 발표 이후 한 달 만에 신속하게 거래가 종결되면서, 기존 대주주였던 브루인 캐피털(Bruin Capital)의 보유도 끝났다.\n\n## 방송·예약 플랫폼과 시뮬레이터의 수직 결합\n\n이번 거래의 핵심은 단순한 하드웨어 기업 인수가 아니라 생태계 통합에 있다. 인수 완료와 동시에 풀스윙은 골프 채널(Golf Channel), 골프장 예약 플랫폼 골프나우(GolfNow), 구독형 멤버십 골프패스(GolfPass)가 포진한 버샌트의 디지털 플랫폼·벤처 부문으로 편입됐다. 풀스윙의 라이언 도터스 CEO는 버샌트 디지털 플랫폼·벤처 부문장 윌 매킨토시 산하에서 사업을 이어간다. 시청자가 TV와 스트리밍으로 투어를 시청하고, 골프나우로 필드를 예약하며, 실내에서는 풀스윙 시뮬레이터로 샷 데이터를 축적하는 하나의 연결 고리가 완성된 셈이다.\n\n## 투어 공식 라이선스와 커넥티드 플랫폼 확장\n\n풀스윙은 PGA 투어 공식 라이선스 시뮬레이터 브랜드이자 타이거 우즈가 주도하는 스크린 리그 TGL의 핵심 기술 파트너로 입지를 다져왔다. 풀스윙은 인수 완료 2주 뒤인 8월 17일 연습 분석과 라운드 기록, 신규 코스를 더한 앱·시뮬레이터 연동 업데이트를 발표했다. 글로벌 골프 산업에서 오프라인 중계권과 실내 스크린 테크의 경계가 빠르게 허물어지고 있음을 상징적으로 보여준 8월의 빅딜이었다.",
+    "en": "On August 3, Versant Media Group finalized a landmark $530 million all-cash acquisition of Full Swing, the PGA Tour's officially licensed simulator and launch-monitor company, closing a deal first announced in early July and ending Bruin Capital's ownership.\n\n## Connecting Broadcast, Tee Times, and Indoor Data\n\nRather than a standalone hardware play, the transaction links every touchpoint of the modern golfer's journey. Full Swing now operates within Versant's Digital Platforms and Ventures portfolio alongside Golf Channel, GolfNow, and GolfPass, with CEO Ryan Dotters reporting to division president Will McIntosh. Content, commerce, booking, and shot-tracking data now sit under one roof.\n\n## Accelerating the Connected Simulator Ecosystem\n\nAlready a core technology partner to Tiger Woods' TGL indoor league, Full Swing followed the closing by rolling out an updated connected app-simulator experience in mid-August—underscoring how rapidly golf's media and simulator businesses are converging."
+   },
+   "event_ids": [],
+   "player_ids": [],
+   "charts": [],
+   "sources": [
+    {
+     "outlet": "SGB Media",
+     "title": "Versant Media Group Completes Acquisition of Golf Simulator Platform Full Swing",
+     "date": "2026-08-03",
+     "url": "https://sgbonline.com/versant-media-group-completes-acquisition-of-golf-simulator-platform-full-swing/"
+    },
+    {
+     "outlet": "Golf Simulator Source",
+     "title": "Golf Simulator News August 2026: Full Swing, Foresight",
+     "date": "2026-08-20",
+     "url": "https://golfsimulatorsource.com/news/august-2026/"
+    }
+   ]
+  },
+  {
+   "id": "2026-08-industry-policy",
+   "section": "industry",
+   "order": 8,
+   "tour": "PGA",
+   "title": {
+    "ko": "PGA 투어, 2028년 투어 챔피언십 '2주 32인 매치플레이' 전면 개편",
+    "en": "PGA Tour Unveils Two-Week, 32-Player Match-Play Tour Championship for 2028"
+   },
+   "dek": {
+    "ko": "이스트 레이크 72홀 스트로크플레이의 시대가 저문다. 브라이언 롤랩 CEO가 8월 25일 발표한 2028 시즌 포스트시즌 대수술은 32강 조별리그와 16강 토너먼트로 시즌 피날레의 문법을 바꾼다.",
+    "en": "Announced August 25 by CEO Brian Rolapp, the PGA Tour's 2028 postseason overhaul replaces the 72-hole stroke-play finale with a two-week, 32-player match-play championship across two venues."
+   },
+   "byline": {
+    "ko": "페어웨이 편집부 · AI 작성",
+    "en": "Fairway Editors · AI-written"
+   },
+   "date": "2026-08-30",
+   "read_min": 2,
+   "hero": {
+    "src": "assets/img/2026-08/2026-08-industry-policy.svg",
+    "alt": {
+     "ko": "골프 코스 지형도 위로 32강에서 결승으로 좁혀지는 황금빛 토너먼트 대진표 선이 그려진 에디토리얼 일러스트",
+     "en": "Editorial illustration of a glowing golden 32-player match-play bracket overlaid on a golf course topographic map"
+    },
+    "credit": {
+     "ko": "AI 생성 일러스트",
+     "en": "AI-generated illustration"
+    }
+   },
+   "body": {
+    "ko": "2026 투어 챔피언십 개막을 이틀 앞둔 8월 25일, PGA 투어 브라이언 롤랩 CEO가 남자 프로골프 포스트시즌의 판을 흔드는 대형 개편안을 공식 발표했다. 2028 시즌부터 애틀랜타 이스트 레이크에서 치러지던 전통적인 72홀 스트로크플레이 방식의 투어 챔피언십을 폐지하고, 상위 32명이 두 곳의 순환 명문 코스에서 2주 동안 격돌하는 독립 매치플레이 대회로 전환한다는 내용이다.\n\n## 상위 90인 시즌 결산에서 32강 조별리그·16강 브래킷으로\n\n새 포스트시즌 구조는 시즌 누적 포인트 경쟁과 단기전 흥행을 분리해 극대화하는 데 초점을 맞췄다. 먼저 정규 시즌 포인트 상위 90명이 72홀 스트로크플레이 방식의 챔피언십 시리즈 최종전을 치러 시즌 포인트 챔피언을 가리고, 이 대회를 통해 투어 챔피언십에 나설 최종 32명을 확정한다.\n\n본 무대인 투어 챔피언십 1주 차에는 32명이 4명씩 8개 조로 나뉘어 풀리그(라운드 로빈)를 벌인다. 각 조 상위 2명씩 총 16명이 2주 차로 진출하면, 다른 명문 코스로 자리를 옮겨 4라운드 매치플레이 토너먼트를 치른다. 16명 전원 마지막 날까지 순위 결정전을 소화하며, 최종 무패를 기록한 선수가 우승 트로피를 들어 올리는 구조다.\n\n## 미래경쟁위원회가 그린 '더 선명한 피날레'\n\n타이거 우즈가 위원장을 맡은 미래경쟁위원회(Future Competition Committee)의 지지를 얻어 확정된 이번 개편은 매 홀 승부가 갈리는 매치플레이 특유의 긴장감으로 시즌 막판 시청자 몰입도를 끌어올리려는 승부수다. 2026년 8월 이스트 레이크에서 셰플러가 스트로크플레이의 정점을 찍은 바로 그 주에, PGA 투어는 이미 2028년의 전혀 다른 결승전을 예고했다.",
+    "en": "Two days before the 2026 TOUR Championship teed off, PGA Tour CEO Brian Rolapp announced on August 25 a sweeping reimagining of the Tour's postseason beginning in 2028: replacing the 72-hole stroke-play finale at East Lake with a two-week, 32-player match-play championship staged across two rotating marquee venues.\n\n## From 90-Man Finale to 32-Player Group Play and 16-Man Bracket\n\nUnder the blueprint, the top 90 players on the season-long points list first contest a 72-hole stroke-play Championship Series Finale that crowns the points champion and finalizes the 32-man field. Week one splits the 32 qualifiers into eight four-player round-robin groups, with the top two from each pool advancing to a second course for a four-round match-play bracket in week two.\n\n## Backed by the Future Competition Committee\n\nEndorsed by the Tiger Woods-chaired Future Competition Committee, the overhaul is designed to inject head-to-head drama into golf's closing weeks—even as Scheffler delivered a stroke-play masterpiece at East Lake that very week."
+   },
+   "event_ids": [
+    "pga-2026-tour-championship"
+   ],
+   "player_ids": [
+    "scottie-scheffler"
+   ],
+   "charts": [],
+   "sources": [
+    {
+     "outlet": "Golf Monthly",
+     "title": "PGA Tour Unveils New-Look Match Play Tour Championship",
+     "date": "2026-08-25",
+     "url": "https://www.golfmonthly.com/news/pga-tour-match-play-tour-championship",
+     "image": "https://cdn.mos.cms.futurecdn.net/4SvAECicQis9YbegzQ79MZ-2500-80.jpg"
+    },
+    {
+     "outlet": "NBC Sports",
+     "title": "PGA Tour reinvents season finale with a two-week, match play-style Tour Championship",
+     "date": "2026-08-25",
+     "url": "https://www.nbcsports.com/golf/news/pga-tour-reinvents-season-finale-with-a-two-week-match-play-style-tour-championship"
+    }
+   ]
+  },
+  {
+   "id": "2026-08-industry-equipment",
+   "section": "industry",
+   "order": 9,
+   "tour": "PGA",
+   "title": {
+    "ko": "말본골프 '힘성재'·타이틀리스트 'X-FACTOR', 한국 2026 F/W 골프웨어 대전 개막",
+    "en": "Malbon Golf's Sungjae Im Line and Titleist's 'X-FACTOR' Kick Off Korea's Fall 2026 Apparel Push"
+   },
+   "dek": {
+    "ko": "가을 골프 성수기를 앞둔 8월 하순, 국내 골프웨어 시장은 투어 스타 협업과 기능성 퍼포먼스라는 두 갈래 전략으로 소비자 공략에 나섰다.",
+    "en": "Ahead of Korea's peak autumn golf season, Malbon Golf's 11-piece Sungjae Im collaboration and Titleist Apparel's 2026 F/W 'X-FACTOR' launch highlighted two distinct market strategies."
+   },
+   "byline": {
+    "ko": "페어웨이 편집부 · AI 작성",
+    "en": "Fairway Editors · AI-written"
+   },
+   "date": "2026-08-30",
+   "read_min": 2,
+   "hero": {
+    "src": "assets/img/2026-08/2026-08-industry-equipment.webp",
+    "alt": {
+     "ko": "가을 단풍빛 조명 아래 기능성 골프 재킷 원단 질감과 미니멀 그래픽 배지가 배치된 에디토리얼 일러스트",
+     "en": "Editorial illustration of technical golf outerwear fabric textures and minimal graphic patches in warm autumn light"
+    },
+    "credit": {
+     "ko": "AI 생성 일러스트",
+     "en": "AI-generated illustration"
+    }
+   },
+   "body": {
+    "ko": "한여름 폭염이 꺾이기 시작하는 8월 하순은 국내 골프웨어·용품 업계가 가을·겨울(F/W) 성수기 물량을 본격 투입하는 분수령이다. 2026년 8월 한국 시장에서는 라이프스타일 브랜드의 투어 선수 협업과 정통 퍼포먼스 브랜드의 기능성 고도화라는 두 축이 선명하게 맞붙었다.\n\n## 말본골프 × 임성재: 별명을 입힌 '힘성재 컬렉션' 11종\n\n먼저 시선을 끈 것은 8월 21일 출시된 말본골프의 '힘성재 컬렉션(HIM SUNGJAE)'이었다. PGA 투어에서 활약하는 임성재와 함께 개발한 11종으로, 미국 스포츠에서 최고의 선수를 가리키는 표현 'He's Him'과 임성재의 영문 성 'IM'을 합쳐 'HIM'이라는 이름을 만들었다. 임성재가 시제품을 투어와 일상에서 입어보며 의견을 냈고, 대표 제품인 체인 라운드 스웨터는 3M 오픈에서 실제로 착용했다.\n\n## 타이틀리스트 어패럴: 필드 환경 변수에 대응하는 'X-FACTOR'\n\n나흘 뒤인 8월 25일에는 타이틀리스트 어패럴이 2026 F/W 시즌 신제품 'X-FACTOR' 컬렉션을 공식 선보이며 정통 퍼포먼스 노선을 강조했다. 라인은 세 가지다. 투어핏S는 골프볼과 클럽에서 가져온 컬러와 패턴을, 투어핏은 스윙과 기온 변화에 대응하는 기능을, 플레이는 필드와 일상을 오가는 스타일을 앞세운다.\n\n한쪽은 선수의 이름과 이야기를, 다른 한쪽은 기능과 브랜드의 기술 유산을 내세웠다. 같은 가을 시장을 두고 두 브랜드가 서로 다른 답을 내놓은 셈이다.",
+    "en": "Late August marks the launchpad for Korea's crucial fall-winter golf retail season, and August 2026 highlighted a sharp strategic contrast between athlete-driven lifestyle storytelling and pure technical performance.\n\n## Malbon Golf x Sungjae Im: The 11-Piece 'HIM SUNGJAE' Capsule\n\nOn August 21, Malbon Golf debuted its 11-item 'HIM SUNGJAE' collection in collaboration with PGA Tour star Sungjae Im. The name plays on the American sports phrase 'He's Him' and Im's surname. Im tested samples himself and wore the signature sweater at the 3M Open.\n\n## Titleist Apparel: Engineering for Autumn Conditions with 'X-FACTOR'\n\nFour days later on August 25, Titleist Apparel unveiled its 2026 F/W 'X-FACTOR' collection across Tour-Fit S, Tour-Fit, and Play lines—with Tour-Fit focused on swing movement and temperature changes, Tour-Fit S on design cues from Titleist balls and clubs, and Play on everyday style."
+   },
+   "event_ids": [],
+   "player_ids": [],
+   "charts": [],
+   "sources": [
+    {
+     "outlet": "매일경제",
+     "title": "임성재 별명까지 입는다…말본골프, ‘힘성재 컬렉션’ 11종 출시",
+     "date": "2026-08-21",
+     "url": "https://www.mk.co.kr/news/business/12132995",
+     "image": "https://pimg.mk.co.kr/news/cms/202608/21/news-p.v1.20260821.44ecec69534a4c18bdaca58fc2cfd7f5_R.png"
+    },
+    {
+     "outlet": "골프다이제스트코리아",
+     "title": "타이틀리스트 어패럴, 2026 F/W 신제품 ‘X-FACTOR’ 출시",
+     "date": "2026-08-25",
+     "url": "https://www.golfdigest.co.kr/news/articleView.html?idxno=46819",
+     "image": "https://www.golfdigest.co.kr/news/thumbnail/202608/46819_63173_1423_v150.jpg"
+    }
+   ]
+  },
+  {
+   "id": "2026-08-player",
+   "section": "player",
+   "order": 10,
+   "tour": "KLPGA",
+   "title": {
+    "ko": "이달의 선수: 서교림 — 포천 2연속 우승으로 KLPGA 대세가 된 스무 살 메이저 퀸",
+    "en": "Player of the Month: Gyorim Seo — Back-to-Back in Pocheon and First to Four KLPGA Wins"
+   },
+   "dek": {
+    "ko": "메디힐·한국일보 64타 역전극에 이어 일주일 뒤 KLPGA 챔피언십 연장 버디까지. 스무 살 서교림이 8월 2주 연속 우승과 상금 4억 8,600만 원으로 투어 최강자 자리를 꿰찼다.",
+    "en": "Following a closing 64 comeback at Mediheal with a first-hole playoff birdie at the 48th KLPGA Championship, 20-year-old Gyorim Seo swept back-to-back titles and became the tour's first four-time winner of 2026."
+   },
+   "byline": {
+    "ko": "페어웨이 편집부 · AI 작성",
+    "en": "Fairway Editors · AI-written"
+   },
+   "date": "2026-08-30",
+   "read_min": 2,
+   "hero": {
+    "src": "assets/img/2026-08/2026-08-player.webp",
+    "alt": {
+     "ko": "포천 산악 코스의 18번 홀 그린 위에서 두 개의 우승 트로피 실루엣과 햇빛이 교차하는 미니멀 에디토리얼 일러스트",
+     "en": "Minimal editorial illustration of twin trophy silhouettes bathed in sunlight on a Pocheon mountain 18th green"
+    },
+    "credit": {
+     "ko": "AI 생성 일러스트",
+     "en": "AI-generated illustration"
+    }
+   },
+   "body": {
+    "ko": "2026년 8월 한국 여자골프의 시선은 모두 경기도 포천으로 쏠렸고, 그 중심에는 스무 살 서교림이 서 있었다. 불과 8일 사이에 포천의 두 코스를 연달아 정복하며 시즌 3승과 4승, 그리고 생애 첫 메이저 타이틀까지 한꺼번에 거머쥔 8월은 서교림이 KLPGA 투어의 새 지배자로 올라선 결정적 분기점이었다.\n\n## 몽베르의 64타 역전극, 3타 차를 뒤집은 몰아치기\n\n시작은 8월 16일 몽베르 컨트리클럽에서 막을 내린 메디힐·한국일보 챔피언십(총상금 12억 원)이었다. 최종 라운드를 선두에 3타 뒤진 채 출발한 서교림은 하루에만 8언더파 64타를 몰아치는 폭발적인 경기력으로 단숨에 판을 뒤집었다. 합계 18언더파 270타로 우승 상금 2억 1,600만 원을 챙긴 그는 동갑내기 라이벌 김민솔과의 우승 경쟁에서 먼저 웃으며 시즌 3승과 대상 포인트 1위로 올라섰다.\n\n## 포천힐스 '림솔대전' 연장 버디, 생애 첫 메이저 퀸\n\n진짜 시험대는 일주일 뒤인 8월 23일 포천힐스 컨트리클럽에서 열린 BC카드·한경 제48회 KLPGA 챔피언십(총상금 15억 원)이었다. 3타 차 선두로 최종 라운드에 나선 서교림은 보기 4개로 흔들리며 한때 2타 차까지 뒤졌다. 그러나 16번 홀(파3)과 18번 홀(파5)에서 버디를 잡아 2오버파 74타, 합계 8언더파 280타로 김민솔과 동타를 만들었다. 18번 홀에서 치러진 1차 연장전에서는 티샷이 러프로 갔지만 세 번째 샷을 홀 옆에 붙여 버디를 잡아내며 우승 상금 2억 7,000만 원과 생애 첫 메이저 왕관을 확정 지었다.\n\n## 8월 2승·4억 8,600만 원, 투어 최초 4승 선착\n\n두 주 동안 4억 8,600만 원의 우승 상금을 쓸어 담은 서교림은 2026시즌 KLPGA 투어 선수 가운데 가장 먼저 4승 고지에 올랐다. 다승·상금·대상 포인트·평균 타수 등 주요 타이틀 경쟁의 선두에 서며 올라섰다. 다만 상금은 12억 8,676만 원으로 2위 김민솔과의 차이가 약 14만 원에 불과해, 두 2006년생의 타이틀 경쟁은 가을로 이어지게 됐다.",
+    "en": "For two unforgettable weeks in Pocheon, 20-year-old Gyorim Seo owned the KLPGA Tour—sweeping back-to-back titles, earning KRW 486 million, and emerging as the circuit's clear pace-setter.\n\n## A Closing 64 Comeback at Montvert\n\nOn August 16 at Montvert Country Club, Seo erased a three-stroke deficit with a blistering final-round 64 to win the Mediheal · Hankook Ilbo Championship at 18-under 270 (KRW 216 million), edging same-age rival Minsol Kim for her third victory of 2026.\n\n## Playoff Birdie and Maiden Major at Pocheon Hills\n\nSeven days later at the BC Card · Hankyung 48th KLPGA Championship, Seo lost a three-shot lead with four bogeys, then birdied the 16th and 18th for a 74 to match Kim at 8-under 280. On the first playoff hole at the par-5 18th, she recovered from the rough to make a birdie to claim KRW 270 million, her first major championship, and the tour's first four-win season of 2026."
+   },
+   "event_ids": [
+    "klpga-2026-mediheal-hankook-ilbo",
+    "klpga-2026-klpga-championship"
+   ],
+   "player_ids": [
+    "gyorim-seo"
+   ],
+   "charts": [],
+   "sources": [
+    {
+     "outlet": "KLPGA",
+     "title": "[BC카드 · 한경 제48회 KLPGA 챔피언십 FR] 서교림, 연장 끝에 제패…시즌 4승",
+     "date": "2026-08-23",
+     "url": "https://klpga.co.kr/web/media/newsDetail?sn=131401"
+    },
+    {
+     "outlet": "KLPGA",
+     "title": "[메디힐·한국일보 챔피언십 FR] 서교림, 역전극으로 KLPGA 시즌 3승…대상 포인트 1위로",
+     "date": "2026-08-16",
+     "url": "https://klpga.co.kr/web/media/newsDetail?sn=131320"
+    },
+    {
+     "outlet": "뉴시스",
+     "title": "서교림, 연장 끝 KLPGA 챔피언십 제패…2연속 우승·시즌 4승 달성",
+     "date": "2026-08-23",
+     "url": "https://mobile.newsis.com/view/NISX20260823_0003758986",
+     "image": "https://img1.newsis.com/2026/08/23/NISI20260823_0002218903_web.jpg"
+    }
+   ]
+  },
+  {
+   "id": "2026-08-numbers",
+   "section": "numbers",
+   "order": 11,
+   "title": {
+    "ko": "숫자로 보는 2026년 8월",
+    "en": "August 2026 by the Numbers"
+   },
+   "dek": {
+    "ko": "4대 투어 14개 대회의 상금, 최저타, 다승, 연장 승부까지 2026년 8월을 규정하는 핵심 숫자를 모았다.",
+    "en": "Fourteen tournaments, two majors, record-tying scoring, and $10 million at East Lake—the defining numbers of August 2026."
+   },
+   "byline": {
+    "ko": "페어웨이 편집부 · AI 작성",
+    "en": "Fairway Editors · AI-written"
+   },
+   "date": "2026-08-30",
+   "read_min": 1,
+   "hero": {
+    "src": "assets/img/2026-08/2026-08-numbers.svg",
+    "alt": {
+     "ko": "골프 스코어카드와 추상적인 데이터 막대·곡선 그래픽을 조합한 미니멀 인포그래픽 스타일 일러스트",
+     "en": "Minimal infographic-inspired editorial illustration blending golf scorecard grids with geometric data bars"
+    },
+    "credit": {
+     "ko": "AI 생성 일러스트",
+     "en": "AI-generated illustration"
+    }
+   },
+   "body": {
+    "ko": "2026년 8월은 4대 정규 투어 14개 대회가 치러지며 상금 규모와 기록의 밀도가 한꺼번에 정점에 달한 달이었다. PGA·LPGA 8개 대회 총상금만 1억 765만 달러에 달했고, 국내 KPGA·KLPGA 6개 대회에서도 총 64억 원의 상금이 주인을 찾았다. 스코티 셰플러의 투어 챔피언십 1,000만 달러 우승과 야마시타 미유의 257타 타이기록, 서교림의 2주 연속 우승, 그리고 두 개의 메이저 대회가 모두 연장전으로 갈린 드라마까지 8월의 핵심 수치를 아래 7개 카드에 정리했다.",
+    "en": "Across fourteen official events in August 2026, purses and scoring reached midsummer peaks. Eight PGA and LPGA tournaments distributed $107.65 million, while six Korean events awarded KRW 6.4 billion. From Scottie Scheffler's $10 million payday to Miyu Yamashita's record-tying 257 and two playoff-decided majors, here are the numbers that defined the month."
+   },
+   "event_ids": [
+    "pga-2026-tour-championship",
+    "lpga-2026-cpkc-womens-open",
+    "lpga-2026-aig-womens-open",
+    "klpga-2026-klpga-championship"
+   ],
+   "player_ids": [
+    "scottie-scheffler",
+    "miyu-yamashita",
+    "gyorim-seo",
+    "shiho-kuwaki"
+   ],
+   "charts": [],
+   "stats": [
+    {
+     "value": "14",
+     "label": {
+      "ko": "8월 4대 투어 정규 대회 (PGA 4 · LPGA 4 · KPGA 1 · KLPGA 5)",
+      "en": "Verified August Events (PGA 4 · LPGA 4 · KPGA 1 · KLPGA 5)"
+     }
+    },
+    {
+     "value": "$107.65M",
+     "label": {
+      "ko": "PGA·LPGA 8월 8개 대회 총상금 합계",
+      "en": "Combined August Purse Across 8 PGA & LPGA Events"
+     }
+    },
+    {
+     "value": "64억 원",
+     "label": {
+      "ko": "KPGA·KLPGA 8월 6개 대회 총상금 합계",
+      "en": "Combined August Purse Across 6 KPGA & KLPGA Events (KRW 6.4B)"
+     }
+    },
+    {
+     "value": "$10M",
+     "label": {
+      "ko": "8월 최고 우승 상금 (스코티 셰플러, 투어 챔피언십)",
+      "en": "Top August Winner's Check (Scottie Scheffler, TOUR Championship)"
+     }
+    },
+    {
+     "value": "-23 (257)",
+     "label": {
+      "ko": "8월 최저 72홀 우승 스코어 (야마시타 미유, LPGA 72홀 최소타 타이)",
+      "en": "Lowest 72-Hole Winning Score (Miyu Yamashita, Tied LPGA Record)"
+     }
+    },
+    {
+     "value": "2명",
+     "label": {
+      "ko": "8월 한 달 2승 달성 선수 (스코티 셰플러 PGA 2승 · 서교림 KLPGA 2주 연속 우승)",
+      "en": "Two-Time Winners in August (Scottie Scheffler & Gyorim Seo)"
+     }
+    },
+    {
+     "value": "2회",
+     "label": {
+      "ko": "8월 연장전 승부 — 2개 메이저(AIG 여자 오픈·KLPGA 챔피언십) 모두 연장 결착",
+      "en": "Playoff Finishes — Both August Majors Decided in Extra Holes"
+     }
+    }
+   ],
+   "sources": [
+    {
+     "outlet": "NBC Sports",
+     "title": "2026 Tour Championship payout: Full prize money breakdown as Scottie Scheffler takes home $10 million",
+     "date": "2026-08-30",
+     "url": "https://www.nbcsports.com/golf/news/2026-tour-championship-payout-prize-money-breakdown"
+    },
+    {
+     "outlet": "CPKC Women's Open",
+     "title": "Japan’s Miyu Yamashita wins CPKC Women’s Open in Edmonton",
+     "date": "2026-08-23",
+     "url": "https://www.cpkcwomensopen.com/2026/08/23/japans-miyu-yamashita-wins-cpkc-womens-open-in-edmonton/",
+     "image": "https://d15lf7fxgyvh8x.cloudfront.net/app/uploads/2026/08/Miyu-Yamashita-1787537000.jpg"
+    },
+    {
+     "outlet": "KLPGA",
+     "title": "[BC카드 · 한경 제48회 KLPGA 챔피언십 FR] 서교림, 연장 끝에 제패…시즌 4승",
+     "date": "2026-08-23",
+     "url": "https://klpga.co.kr/web/media/newsDetail?sn=131401"
+    }
+   ]
+  }
+ ]
+}

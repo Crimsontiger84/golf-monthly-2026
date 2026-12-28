@@ -6,7 +6,23 @@
     <description>PGA·LPGA·KPGA·KLPGA 월간 골프 웹진과 TGL·WTGL 데일리 하이라이트</description>
     <language>ko</language>
     <atom:link href="https://crimsontiger84.github.io/golf-monthly-2026/rss.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Sat, 26 Dec 2026 07:00:00 +0900</lastBuildDate>
+    <lastBuildDate>Sun, 27 Dec 2026 09:00:00 +0900</lastBuildDate>
+    <item>
+      <title>에디터 노트: 정규 대회는 쉬어가도, 12월 골프 비즈니스 시계는 멈추지 않았다</title>
+      <link>https://crimsontiger84.github.io/golf-monthly-2026/a/2026-12-editor.html</link>
+      <guid isPermaLink="false">fairway:monthly:2026-12-editor</guid>
+      <pubDate>Sun, 27 Dec 2026 09:00:00 +0900</pubDate>
+      <category>페어웨이 2026년 12월호</category>
+      <description>12월 27일까지 4대 투어 정규 대회는 없었지만, 테일러메이드 매각 본계약과 트룬 인수 등 수십억 달러 M&amp;A가 연말 골프판을 뒤흔들었다.</description>
+    </item>
+    <item>
+      <title>센트로이드, 테일러메이드 매각 본계약 체결…F&amp;F 우선매수권 미행사 끝 미국 스포츠 자본에 넘긴다</title>
+      <link>https://crimsontiger84.github.io/golf-monthly-2026/a/2026-12-industry-taylormade.html</link>
+      <guid isPermaLink="false">fairway:monthly:2026-12-industry-taylormade</guid>
+      <pubDate>Sun, 27 Dec 2026 09:00:00 +0900</pubDate>
+      <category>페어웨이 2026년 12월호</category>
+      <description>F&amp;F가 우선매수권을 행사하지 않기로 확정하면서 센트로이드가 테일러메이드를 미국 스포츠 투자 컨소시엄에 넘기는 본계약을 공식 발표했다.</description>
+    </item>
     <item>
       <title>TGL 시즌 3, 28일 개막 더블헤더 라인업 확정…매킬로이 vs 켑카·김시우, 타이거 우즈·김주형 출격</title>
       <link>https://crimsontiger84.github.io/golf-monthly-2026/a/art-da9a7310145b.html</link>
@@ -78,14 +94,6 @@
       <pubDate>Tue, 15 Dec 2026 07:00:00 +0900</pubDate>
       <category>WTGL</category>
       <description>승점 1점 차로 맞선 4위 보스턴 커먼과 5위 LA 골프 클럽이 12월 16일 소파이 센터에서 최정예 3인 라인업으로 마지막 4강 티켓을 다툰다.</description>
-    </item>
-    <item>
-      <title>에디터 노트: 정규 대회는 쉬어가도, 12월 골프 비즈니스 시계는 멈추지 않았다</title>
-      <link>https://crimsontiger84.github.io/golf-monthly-2026/a/2026-12-editor.html</link>
-      <guid isPermaLink="false">fairway:monthly:2026-12-editor</guid>
-      <pubDate>Mon, 14 Dec 2026 09:00:00 +0900</pubDate>
-      <category>페어웨이 2026년 12월호</category>
-      <description>12월 중순까지 4대 투어 정규 대회는 없었지만, 수십억 달러 M&amp;A와 제도 혁신이 연말 골프판을 뒤흔들었다.</description>
     </item>
     <item>
       <title>4대 투어 12월 오프시즌 리포트: 바하마의 셰플러, 실내 4강전, 그리고 방콕을 향한 열기</title>
@@ -238,14 +246,6 @@
       <pubDate>Mon, 30 Nov 2026 17:34:09 +0900</pubDate>
       <category>WTGL</category>
       <description>윤이나가 뉴욕전 13번 홀에서 시속 157.4마일(약 253.3km) 드라이버 샷을 터뜨리며 닷새 만에 WTGL 볼 스피드 신기록을 경신했다.</description>
-    </item>
-    <item>
-      <title>에디터 노트: 마지막 퍼트가 남긴 2026년의 마침표</title>
-      <link>https://crimsontiger84.github.io/golf-monthly-2026/a/2026-11-editor.html</link>
-      <guid isPermaLink="false">fairway:monthly:2026-11-editor</guid>
-      <pubDate>Mon, 30 Nov 2026 09:00:00 +0900</pubDate>
-      <category>페어웨이 2026년 11월호</category>
-      <description>4대 투어 12개 대회와 시즌 최종전이 모두 막을 내린 2026년 11월, 페어웨이 2026 피날레 호가 한 해의 결실을 기록합니다.</description>
     </item>
   </channel>
 </rss>

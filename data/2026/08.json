@@ -1,0 +1,739 @@
+{
+ "year": 2026,
+ "month": 8,
+ "status": "published",
+ "summary": {
+  "ko": "스코티 셰플러의 페덱스컵 우승·구와키 시호 AIG 여자오픈 메이저 제패·야마시타 미유 LPGA 72홀 타이기록·서교림 KLPGA 2주 연속 우승 및 메이저 퀸 등극까지 4대 투어 14개 대회가 뜨겁게 펼쳐진 8월",
+  "en": "Fourteen official events lit up August 2026: Scottie Scheffler captured the FedExCup, Shiho Kuwaki won the AIG Women's Open, Miyu Yamashita tied the LPGA 72-hole record, and Gyorim Seo claimed back-to-back KLPGA titles including a major"
+ },
+ "cover": {
+  "event_id": "pga-2026-tour-championship",
+  "story": {
+   "ko": "스코티 셰플러가 페덱스 세인트 주드 챔피언십과 최종전 투어 챔피언십을 잇달아 제패하며 2026 시즌 페덱스컵 챔피언과 우승 상금 1,000만 달러를 거머쥐었다. 플레이오프 내내 흔들림 없는 경기력으로 남자 골프 최강자의 위상을 다시 증명했다.",
+   "en": "Scottie Scheffler won both the FedEx St. Jude Championship and the TOUR Championship to claim the 2026 FedExCup title and $10 million winner's share, capping another dominant season atop men's golf."
+  }
+ },
+ "events": [
+  {
+   "id": "lpga-2026-aig-womens-open",
+   "tour": "LPGA",
+   "name": {
+    "ko": "AIG 여자 오픈",
+    "en": "AIG Women's Open"
+   },
+   "start": "2026-07-30",
+   "end": "2026-08-02",
+   "venue": {
+    "ko": "로열 리덤 & 세인트 앤스 GC",
+    "en": "Royal Lytham & St Annes Golf Club"
+   },
+   "location": {
+    "ko": "영국 잉글랜드 랭커셔",
+    "en": "Lancashire, England"
+   },
+   "major": true,
+   "winner_id": "shiho-kuwaki",
+   "score": "-5 (279)",
+   "purse": {
+    "amount": 10000000,
+    "currency": "USD"
+   },
+   "winner_prize": {
+    "amount": 1500000,
+    "currency": "USD"
+   },
+   "sources": [
+    "https://www.lpga.com/news/2026/icymi-2026-aig-womens-open",
+    "https://en.wikipedia.org/wiki/2026_AIG_Women%27s_Open"
+   ],
+   "verified": true,
+   "notes": {
+    "ko": "일본 구와키 시호가 독일 에스터 헨젤라이트와의 연장 2차 홀 승부 끝에 LPGA 투어 첫 승이자 생애 첫 메이저 우승 달성.",
+    "en": "Japan's Shiho Kuwaki defeated Germany's Esther Henseleit in a two-hole playoff for her maiden LPGA Tour and major championship victory."
+   },
+   "video": {
+    "youtube_id": "zroo0-yiezw",
+    "title": "Final Round Highlights | 2026 AIG Women's Open",
+    "channel": "LPGA",
+    "kind": "final_round",
+    "url": "https://www.youtube.com/watch?v=zroo0-yiezw"
+   }
+  },
+  {
+   "id": "klpga-2026-aurora-world-championship",
+   "tour": "KLPGA",
+   "name": {
+    "ko": "2026 오로라월드 챔피언십",
+    "en": "2026 Aurora World Championship"
+   },
+   "start": "2026-07-30",
+   "end": "2026-08-02",
+   "venue": {
+    "ko": "오로라 골프&리조트 마운틴·레이크 코스",
+    "en": "Aurora Golf & Resort (Mountain/Lake)"
+   },
+   "location": {
+    "ko": "강원도 원주시",
+    "en": "Wonju, Gangwon, South Korea"
+   },
+   "major": false,
+   "winner_id": "dayeon-lee",
+   "score": "-12 (276)",
+   "purse": {
+    "amount": 1000000000,
+    "currency": "KRW"
+   },
+   "winner_prize": {
+    "amount": 180000000,
+    "currency": "KRW"
+   },
+   "sources": [
+    "https://klpga.co.kr/web/media/newsDetail?sn=131136"
+   ],
+   "verified": true,
+   "notes": {
+    "ko": "이다연이 최종 라운드 69타를 기록하며 합계 12언더파 276타로 역전 우승.",
+    "en": "Dayeon Lee closed with a 69 to win at 12-under 276."
+   },
+   "video": {
+    "youtube_id": "iTYKAFH_5HU",
+    "title": "[2026 KLPGA] 모두의 예상을 뒤엎은 소름 돋는 우승 결말 👉47분 몰아보기 쌩쌩 하이라이트__오로라월드 FR",
+    "channel": "SBS Golf",
+    "kind": "final_round",
+    "url": "https://www.youtube.com/watch?v=iTYKAFH_5HU"
+   }
+  },
+  {
+   "id": "pga-2026-wyndham-championship",
+   "tour": "PGA",
+   "name": {
+    "ko": "윈덤 챔피언십",
+    "en": "Wyndham Championship"
+   },
+   "start": "2026-08-06",
+   "end": "2026-08-09",
+   "venue": {
+    "ko": "세지필드 컨트리클럽",
+    "en": "Sedgefield Country Club"
+   },
+   "location": {
+    "ko": "미국 노스캐롤라이나주 그린즈버러",
+    "en": "Greensboro, NC, USA"
+   },
+   "major": false,
+   "winner_id": "michael-brennan",
+   "score": "-22 (258)",
+   "purse": {
+    "amount": 8500000,
+    "currency": "USD"
+   },
+   "winner_prize": {
+    "amount": 1530000,
+    "currency": "USD"
+   },
+   "sources": [
+    "https://www.pgatour.com/article/news/betting-dfs/2026/08/09/points-and-payouts-see-what-each-player-took-home-from-wyndham-championship-sedgefield-country-club"
+   ],
+   "verified": true,
+   "notes": {
+    "ko": "페덱스컵 플레이오프 진출 70인을 가린 정규 시즌 최종전에서 마이클 브레넌이 22언더파 258타, 3타 차 우승.",
+    "en": "Michael Brennan won the PGA Tour regular-season finale by three strokes at 22-under 258."
+   },
+   "video": {
+    "youtube_id": "Xf-SdaSobbY",
+    "title": "PGA TOUR Highlights | Final Round | Wyndham Championship | 2026",
+    "channel": "PGA Tour",
+    "kind": "final_round",
+    "url": "https://www.youtube.com/watch?v=Xf-SdaSobbY"
+   }
+  },
+  {
+   "id": "klpga-2026-jeju-samdasoo-masters",
+   "tour": "KLPGA",
+   "name": {
+    "ko": "제13회 제주삼다수 마스터스",
+    "en": "13th Jeju Samdasoo Masters"
+   },
+   "start": "2026-08-06",
+   "end": "2026-08-09",
+   "venue": {
+    "ko": "테디밸리 골프앤리조트",
+    "en": "Teddy Valley Golf & Resort"
+   },
+   "location": {
+    "ko": "제주특별자치도 서귀포시",
+    "en": "Seogwipo, Jeju, South Korea"
+   },
+   "major": false,
+   "winner_id": "eunsoo-jang",
+   "score": "-14 (274)",
+   "purse": {
+    "amount": 1000000000,
+    "currency": "KRW"
+   },
+   "winner_prize": {
+    "amount": 180000000,
+    "currency": "KRW"
+   },
+   "sources": [
+    "https://www.thegolftimes.co.kr/news/articleView.html?idxno=81738"
+   ],
+   "verified": true,
+   "notes": {
+    "ko": "장은수가 최종 라운드 69타로 합계 14언더파 274타를 기록하며 정규 투어 187번째 출전 만에 첫 우승.",
+    "en": "Eunsoo Jang shot a final-round 69 to capture the Jeju Samdasoo Masters at 14-under 274."
+   },
+   "video": {
+    "youtube_id": "hy7m4nUzMIA",
+    "title": "[2026 KLPGA]  카메라도 흔드는 바람 때문일까? 사정없이 흔들리는 리더보드🌪️ 👉분 몰아보기 쌩쌩 하이라이트__제주삼다수 마스터스 FR",
+    "channel": "SBS Golf",
+    "kind": "final_round",
+    "url": "https://www.youtube.com/watch?v=hy7m4nUzMIA"
+   }
+  },
+  {
+   "id": "pga-2026-fedex-st-jude-championship",
+   "tour": "PGA",
+   "name": {
+    "ko": "페덱스 세인트 주드 챔피언십",
+    "en": "FedEx St. Jude Championship"
+   },
+   "start": "2026-08-13",
+   "end": "2026-08-16",
+   "venue": {
+    "ko": "TPC 사우스윈드",
+    "en": "TPC Southwind"
+   },
+   "location": {
+    "ko": "미국 테네시주 멤피스",
+    "en": "Memphis, TN, USA"
+   },
+   "major": false,
+   "winner_id": "scottie-scheffler",
+   "score": "-17 (263)",
+   "purse": {
+    "amount": 20000000,
+    "currency": "USD"
+   },
+   "winner_prize": {
+    "amount": 3600000,
+    "currency": "USD"
+   },
+   "sources": [
+    "https://www.pgatour.com/tournaments/2026/fedex-st-jude-championship/R2026027/leaderboard"
+   ],
+   "verified": true,
+   "notes": {
+    "ko": "페덱스컵 플레이오프 1차전에서 스코티 셰플러가 2라운드 61타 맹타에 힘입어 17언더파 263타 우승.",
+    "en": "Scottie Scheffler fired a second-round 61 on his way to winning the FedExCup Playoffs opener at 17-under 263."
+   },
+   "video": {
+    "youtube_id": "ZfF9yvF-6Ok",
+    "title": "PGA TOUR Highlights | Round 4 | FedEx St. Jude | 2026",
+    "channel": "PGA Tour",
+    "kind": "final_round",
+    "url": "https://www.youtube.com/watch?v=ZfF9yvF-6Ok"
+   }
+  },
+  {
+   "id": "lpga-2026-portland-classic",
+   "tour": "LPGA",
+   "name": {
+    "ko": "더 스탠다드 포틀랜드 클래식",
+    "en": "The Standard Portland Classic"
+   },
+   "start": "2026-08-13",
+   "end": "2026-08-16",
+   "venue": {
+    "ko": "컬럼비아 에지워터 CC",
+    "en": "Columbia Edgewater Country Club"
+   },
+   "location": {
+    "ko": "미국 오리건주 포틀랜드",
+    "en": "Portland, OR, USA"
+   },
+   "major": false,
+   "winner_id": "jeeno-thitikul",
+   "score": "-22 (266)",
+   "purse": {
+    "amount": 2000000,
+    "currency": "USD"
+   },
+   "winner_prize": {
+    "amount": 300000,
+    "currency": "USD"
+   },
+   "sources": [
+    "https://www.lpga.com/news/2026/icymi-2026-standard-portland-classic",
+    "https://www.golfchannel.com/lpga/news/jeeno-thitikul-fires-64-wins-third-event-of-the-season-at-standard-portland"
+   ],
+   "verified": true,
+   "notes": {
+    "ko": "지노 티띠꾼이 최종 라운드 8언더파 64타 역전극으로 1타 차 우승, 2026 시즌 3승 달성.",
+    "en": "Jeeno Thitikul closed with an 8-under 64 to win by one stroke at 22-under 266 for her third LPGA victory of 2026."
+   },
+   "video": {
+    "youtube_id": "UawVDuugJpk",
+    "title": "Final Round Highlights presented by SERVPRO | 2026 The Standard Portland Classic",
+    "channel": "LPGA",
+    "kind": "final_round",
+    "url": "https://www.youtube.com/watch?v=UawVDuugJpk"
+   }
+  },
+  {
+   "id": "klpga-2026-mediheal-hankook-ilbo",
+   "tour": "KLPGA",
+   "name": {
+    "ko": "메디힐·한국일보 챔피언십",
+    "en": "Mediheal · Hankook Ilbo Championship"
+   },
+   "start": "2026-08-13",
+   "end": "2026-08-16",
+   "venue": {
+    "ko": "몽베르 컨트리클럽",
+    "en": "Montvert Country Club"
+   },
+   "location": {
+    "ko": "경기도 포천시",
+    "en": "Pocheon, Gyeonggi, South Korea"
+   },
+   "major": false,
+   "winner_id": "gyorim-seo",
+   "score": "-18 (270)",
+   "purse": {
+    "amount": 1200000000,
+    "currency": "KRW"
+   },
+   "winner_prize": {
+    "amount": 216000000,
+    "currency": "KRW"
+   },
+   "sources": [
+    "https://klpga.co.kr/web/media/newsDetail?sn=131320"
+   ],
+   "verified": true,
+   "notes": {
+    "ko": "서교림이 최종 라운드 64타를 몰아치며 합계 18언더파 270타로 시즌 3승 달성.",
+    "en": "Gyorim Seo fired a closing 64 to finish at 18-under 270 for her third KLPGA win of the season."
+   },
+   "video": {
+    "youtube_id": "0gEj6QQdUnw",
+    "title": "[2026 KLPGA]  끝까지 긴장을 놓을 수 없는 집념의 경기! 👉56분 몰아보기 쌩쌩 하이라이트__메디힐 FR",
+    "channel": "SBS Golf",
+    "kind": "final_round",
+    "url": "https://www.youtube.com/watch?v=0gEj6QQdUnw"
+   }
+  },
+  {
+   "id": "pga-2026-bmw-championship",
+   "tour": "PGA",
+   "name": {
+    "ko": "BMW 챔피언십",
+    "en": "BMW Championship"
+   },
+   "start": "2026-08-20",
+   "end": "2026-08-23",
+   "venue": {
+    "ko": "벨레리브 컨트리클럽",
+    "en": "Bellerive Country Club"
+   },
+   "location": {
+    "ko": "미국 미주리주 세인트루이스",
+    "en": "St. Louis, MO, USA"
+   },
+   "major": false,
+   "winner_id": "wyndham-clark",
+   "score": "-17 (263)",
+   "purse": {
+    "amount": 20000000,
+    "currency": "USD"
+   },
+   "winner_prize": {
+    "amount": 3600000,
+    "currency": "USD"
+   },
+   "sources": [
+    "https://www.pgatour.com/tournaments/2026/bmw-championship/R2026028/leaderboard",
+    "https://bmwchampionship.com/news/wyndham-clark-delivers-late-to-win-bmw-championship"
+   ],
+   "verified": true,
+   "notes": {
+    "ko": "페덱스컵 플레이오프 2차전에서 윈덤 클라크가 17언더파 263타, 3타 차 우승으로 시즌 3승 달성.",
+    "en": "Wyndham Clark won the second FedExCup Playoffs event by three strokes at 17-under 263 at Bellerive."
+   },
+   "video": {
+    "youtube_id": "PsJvcITOVRc",
+    "title": "PGA TOUR Highlights | Round 4 | BMW Championship | 2026",
+    "channel": "PGA Tour",
+    "kind": "final_round",
+    "url": "https://www.youtube.com/watch?v=PsJvcITOVRc"
+   }
+  },
+  {
+   "id": "lpga-2026-cpkc-womens-open",
+   "tour": "LPGA",
+   "name": {
+    "ko": "CPKC 여자 오픈",
+    "en": "CPKC Women's Open"
+   },
+   "start": "2026-08-20",
+   "end": "2026-08-23",
+   "venue": {
+    "ko": "로열 메이페어 골프클럽",
+    "en": "Royal Mayfair Golf Club"
+   },
+   "location": {
+    "ko": "캐나다 앨버타주 에드먼턴",
+    "en": "Edmonton, AB, Canada"
+   },
+   "major": false,
+   "winner_id": "miyu-yamashita",
+   "score": "-23 (257)",
+   "purse": {
+    "amount": 2750000,
+    "currency": "USD"
+   },
+   "winner_prize": {
+    "amount": 412500,
+    "currency": "USD"
+   },
+   "sources": [
+    "https://www.lpga.com/news/2026/icymi-2026-cpkc-womens-open"
+   ],
+   "verified": true,
+   "notes": {
+    "ko": "야마시타 미유가 72홀 257타(LPGA 투어 역대 최소타 타이기록)로 요시다 유리를 9타 차로 따돌리며 와이어투와이어 우승.",
+    "en": "Miyu Yamashita tied the all-time LPGA 72-hole scoring record at 257 (-23) for a dominant nine-stroke wire-to-wire victory."
+   },
+   "video": {
+    "youtube_id": "S1bdrHT0o18",
+    "title": "Round 4 Highlights presented by SERVPRO | 2026 CPKC Women's Open",
+    "channel": "LPGA",
+    "kind": "final_round",
+    "url": "https://www.youtube.com/watch?v=S1bdrHT0o18"
+   }
+  },
+  {
+   "id": "kpga-2026-dong-a-membership-group-open",
+   "tour": "KPGA",
+   "name": {
+    "ko": "동아회원권그룹 오픈",
+    "en": "Dong-A Membership Group Open"
+   },
+   "start": "2026-08-20",
+   "end": "2026-08-23",
+   "venue": {
+    "ko": "솔라고 컨트리클럽 (솔 코스)",
+    "en": "Solago Country Club (Sol Course)"
+   },
+   "location": {
+    "ko": "충청남도 태안군",
+    "en": "Taean, Chungnam, South Korea"
+   },
+   "major": false,
+   "winner_id": "chan-choi",
+   "score": "-20 (268)",
+   "purse": {
+    "amount": 700000000,
+    "currency": "KRW"
+   },
+   "winner_prize": {
+    "amount": 140000000,
+    "currency": "KRW"
+   },
+   "sources": [
+    "https://www.kpga.co.kr/tours/schedule/schedule/?tourId=all",
+    "https://www.chosun.com/sports/golf/2026/08/23/NHZTA5IFKBDVVDARVIVVS74JIE/"
+   ],
+   "verified": true,
+   "notes": {
+    "ko": "KPGA 2026 하반기 개막전. 최찬이 악천후 속 잔여 경기 혈투 끝에 국가대표 아마추어 유민혁을 1타 차로 따돌리고 시즌 2승 달성.",
+    "en": "Chan Choi won the KPGA second-half opener at 20-under 268 by one stroke over amateur Minhyuk Yoo for his second victory of 2026."
+   },
+   "video": {
+    "youtube_id": "s2sCoMzU4MY",
+    "title": "[2026 KPGA] 체력의 한계를 이겨내고 우승을 거머쥘 선수는!? 👉분 몰아보기 쌩쌩 하이라이트_동아회원권그룹 마스터스 FR",
+    "channel": "SBS Golf",
+    "kind": "final_round",
+    "url": "https://www.youtube.com/watch?v=s2sCoMzU4MY"
+   }
+  },
+  {
+   "id": "klpga-2026-klpga-championship",
+   "tour": "KLPGA",
+   "name": {
+    "ko": "BC카드·한경 제48회 KLPGA 챔피언십",
+    "en": "BC Card · Hankyung 48th KLPGA Championship"
+   },
+   "start": "2026-08-20",
+   "end": "2026-08-23",
+   "venue": {
+    "ko": "포천힐스 컨트리클럽",
+    "en": "Pocheon Hills Country Club"
+   },
+   "location": {
+    "ko": "경기도 포천시",
+    "en": "Pocheon, Gyeonggi, South Korea"
+   },
+   "major": true,
+   "winner_id": "gyorim-seo",
+   "score": "-8 (280)",
+   "purse": {
+    "amount": 1500000000,
+    "currency": "KRW"
+   },
+   "winner_prize": {
+    "amount": 270000000,
+    "currency": "KRW"
+   },
+   "sources": [
+    "https://klpga.co.kr/web/media/newsDetail?sn=131401"
+   ],
+   "verified": true,
+   "notes": {
+    "ko": "서교림이 8언더파 280타로 연장 1차전 승리를 거두며 2주 연속 우승과 함께 시즌 4승·메이저 퀸 등극.",
+    "en": "Gyorim Seo won a first-hole playoff at 8-under 280 to capture back-to-back KLPGA titles and her fourth win of 2026 at the major championship."
+   },
+   "video": {
+    "youtube_id": "WFMzUx3nlG0",
+    "title": "[2026 KLPGA]  끝날 때까지 끝난 게 아니다! 혼돈의 상위권😵‍💫  👉56분 몰아보기 쌩쌩 하이라이트_BC카드·한경 제48회 KLPGA 챔피언십 FR",
+    "channel": "SBS Golf",
+    "kind": "final_round",
+    "url": "https://www.youtube.com/watch?v=WFMzUx3nlG0"
+   }
+  },
+  {
+   "id": "pga-2026-tour-championship",
+   "tour": "PGA",
+   "name": {
+    "ko": "투어 챔피언십",
+    "en": "TOUR Championship"
+   },
+   "start": "2026-08-27",
+   "end": "2026-08-30",
+   "venue": {
+    "ko": "이스트 레이크 골프클럽",
+    "en": "East Lake Golf Club"
+   },
+   "location": {
+    "ko": "미국 조지아주 애틀랜타",
+    "en": "Atlanta, GA, USA"
+   },
+   "major": false,
+   "winner_id": "scottie-scheffler",
+   "score": "-16 (264)",
+   "purse": {
+    "amount": 40000000,
+    "currency": "USD"
+   },
+   "winner_prize": {
+    "amount": 10000000,
+    "currency": "USD"
+   },
+   "sources": [
+    "https://www.nbcsports.com/golf/news/2026-tour-championship-payout-prize-money-breakdown",
+    "https://www.pgatour.com/schedule"
+   ],
+   "verified": true,
+   "notes": {
+    "ko": "스코티 셰플러가 나흘 연속 60대 타수(65-67-66-66)로 16언더파 264타 우승, 2026 페덱스컵 챔피언과 상금 1,000만 달러 획득.",
+    "en": "Scottie Scheffler posted four rounds in the 60s (65-67-66-66) to win at 16-under 264, capturing the 2026 FedExCup title and $10 million prize."
+   },
+   "video": {
+    "youtube_id": "k4iwUgiEQPQ",
+    "title": "PGA TOUR Highlights | Round 4 | TOUR Championship | 2026",
+    "channel": "PGA Tour",
+    "kind": "final_round",
+    "url": "https://www.youtube.com/watch?v=k4iwUgiEQPQ"
+   }
+  },
+  {
+   "id": "lpga-2026-fm-championship",
+   "tour": "LPGA",
+   "name": {
+    "ko": "FM 챔피언십",
+    "en": "FM Championship"
+   },
+   "start": "2026-08-27",
+   "end": "2026-08-30",
+   "venue": {
+    "ko": "TPC 보스턴",
+    "en": "TPC Boston"
+   },
+   "location": {
+    "ko": "미국 매사추세츠주 노턴",
+    "en": "Norton, MA, USA"
+   },
+   "major": false,
+   "winner_id": "ruoning-yin",
+   "score": "-14 (274)",
+   "purse": {
+    "amount": 4400000,
+    "currency": "USD"
+   },
+   "winner_prize": {
+    "amount": 660000,
+    "currency": "USD"
+   },
+   "sources": [
+    "https://www.lpga.com/tournaments/fm-championship/overview"
+   ],
+   "verified": true,
+   "notes": {
+    "ko": "인뤄닝이 최종 합계 14언더파 274타로 2위 김효주(-12)를 2타 차로 따돌리고 우승.",
+    "en": "Ruoning Yin finished at 14-under 274 at TPC Boston, winning by two strokes over runner-up Hyo Joo Kim."
+   },
+   "video": {
+    "youtube_id": "i-_8Vku884c",
+    "title": "Final Round Highlights presented by SERVPRO | 2026 FM Championship",
+    "channel": "LPGA",
+    "kind": "final_round",
+    "url": "https://www.youtube.com/watch?v=i-_8Vku884c"
+   }
+  },
+  {
+   "id": "klpga-2026-kg-ladies-open",
+   "tour": "KLPGA",
+   "name": {
+    "ko": "제15회 KG 레이디스 오픈",
+    "en": "15th KG Ladies Open"
+   },
+   "start": "2026-08-27",
+   "end": "2026-08-30",
+   "venue": {
+    "ko": "써닝포인트 컨트리클럽",
+    "en": "Sunning Point Country Club"
+   },
+   "location": {
+    "ko": "경기도 용인시",
+    "en": "Yongin, Gyeonggi, South Korea"
+   },
+   "major": false,
+   "winner_id": "dain-shin",
+   "score": "-17 (271)",
+   "purse": {
+    "amount": 1000000000,
+    "currency": "KRW"
+   },
+   "winner_prize": {
+    "amount": 180000000,
+    "currency": "KRW"
+   },
+   "sources": [
+    "https://klpga.co.kr/web/tourInfo/tourInfo?gameCode=2026080001",
+    "https://khan.co.kr/article/202608302012015"
+   ],
+   "verified": true,
+   "notes": {
+    "ko": "신다인이 최종 라운드 64타로 합계 17언더파 271타, 3타 차 우승. 대회 15년 역사상 첫 2연패.",
+    "en": "Dain Shin closed with a 64 to win by three at 17-under 271, the first successful title defense in the 15-year history of the event."
+   },
+   "video": {
+    "youtube_id": "ONKWoy6LaA8",
+    "title": "[2026 KLPGA] 골프의 신이 들린 날? 대회 15년 만에 나온 첫 2연패의 순간 다시보기 | KG 레이디스 오픈 FR 몰아보기",
+    "channel": "SBS Golf",
+    "kind": "final_round",
+    "url": "https://www.youtube.com/watch?v=ONKWoy6LaA8"
+   }
+  }
+ ],
+ "issues": [
+  {
+   "id": "2026-08-issue-1",
+   "category": "screen_tech",
+   "tours": [
+    "PGA"
+   ],
+   "title": {
+    "ko": "버샌트 미디어, 골프 시뮬레이터 '풀스윙' 5억 3,000만 달러 인수 완료",
+    "en": "Versant Media Group Completes $530M Acquisition of Full Swing"
+   },
+   "summary": {
+    "ko": "버샌트 미디어 그룹이 PGA 투어 공식 라이선스 시뮬레이터 기업 풀스윙(Full Swing)을 약 5억 3,000만 달러에 현금 인수하는 절차를 8월 3일 완료했다. 풀스윙은 골프 채널·골프나우·골프패스가 속한 버샌트 디지털 플랫폼·벤처 부문으로 편입돼 방송 콘텐츠와 시뮬레이터 데이터를 결합하는 핵심 축을 맡게 된다.",
+    "en": "Versant Media Group completed its roughly $530 million all-cash acquisition of Full Swing, the PGA Tour's officially licensed simulator company, on August 3. Full Swing joins Versant's Digital Platforms and Ventures portfolio alongside Golf Channel, GolfNow, and GolfPass to integrate media content, commerce, and simulator performance data."
+   },
+   "date": "2026-08-03",
+   "sources": [
+    "https://sgbonline.com/versant-media-group-completes-acquisition-of-golf-simulator-platform-full-swing/",
+    "https://golfsimulatorsource.com/news/august-2026/"
+   ]
+  },
+  {
+   "id": "2026-08-issue-2",
+   "category": "sponsorship",
+   "tours": [
+    "LPGA"
+   ],
+   "title": {
+    "ko": "LPGA 투어, '더 스탠다드'와 연중 공식 직장복지 파트너십 확대 체결",
+    "en": "LPGA Names The Standard Official Workplace Benefits Partner"
+   },
+   "summary": {
+    "ko": "LPGA 투어가 기존 포틀랜드 클래식 타이틀 스폰서였던 금융·보험사 더 스탠다드(The Standard)를 투어 공식 직장복지 파트너로 지정하며 365일 연중 스폰서십으로 확대했다. 이번 협약으로 골프 채널 생중계 내 전용 퍼포먼스 코너와 디지털·소셜 미디어 캠페인이 시즌 전반에 걸쳐 운영된다.",
+    "en": "The LPGA expanded its relationship with Portland Classic title sponsor The Standard, naming the company the Official Workplace Benefits Partner of the LPGA Tour on August 11. The year-round platform integrates brand elements across live Golf Channel telecasts, custom on-course features, and digital campaigns."
+   },
+   "date": "2026-08-11",
+   "sources": [
+    "https://www.lpga.com/news/2026/lpga-announce-the-standard-as-official-workplace-benefits-partner-of-the-lpga-tour"
+   ]
+  },
+  {
+   "id": "2026-08-issue-3",
+   "category": "equipment",
+   "tours": [
+    "PGA"
+   ],
+   "title": {
+    "ko": "말본골프·타이틀리스트 어패럴, 2026 F/W 신제품·선수 협업 컬렉션 출시",
+    "en": "Malbon Golf and Titleist Apparel Unveil Fall 2026 Collections in Korea"
+   },
+   "summary": {
+    "ko": "국내 골프웨어·용품 업계가 가을 성수기를 앞두고 8월 하순 신제품 공세를 본격화했다. 말본골프는 PGA 투어 임성재와 협업한 '힘성재 컬렉션' 11종을 8월 21일 출시했고, 타이틀리스트 어패럴도 8월 25일 필드 환경 변화에 대응하는 2026 F/W 'X-FACTOR' 컬렉션을 공식 선보였다.",
+    "en": "Korean golf apparel and gear brands ramped up fall season rollouts in late August. Malbon Golf launched its 11-piece 'HIM SUNGJAE' collaboration collection with PGA Tour star Sungjae Im on August 21, followed by Titleist Apparel's official debut of its 2026 F/W 'X-FACTOR' collection on August 25."
+   },
+   "date": "2026-08-21",
+   "sources": [
+    "https://www.mk.co.kr/news/business/12132995",
+    "https://www.golfdigest.co.kr/news/articleView.html?idxno=46819"
+   ]
+  },
+  {
+   "id": "2026-08-issue-4",
+   "category": "policy",
+   "tours": [
+    "PGA"
+   ],
+   "title": {
+    "ko": "PGA 투어, 2028년부터 페덱스컵 최종전 '2주 32인 매치플레이' 개편 발표",
+    "en": "PGA Tour Unveils Two-Week Match-Play Tour Championship Format for 2028"
+   },
+   "summary": {
+    "ko": "PGA 투어가 2028 시즌부터 투어 챔피언십을 기존 72홀 스트로크플레이에서 상위 32명이 출전하는 2주 일정의 매치플레이 방식으로 전면 개편한다고 8월 25일 발표했다. 1주 차 조별 라운드 로빈을 거쳐 2주 차 별도 코스에서 16강 단판 토너먼트로 시즌 최종 챔피언을 가리는 구조다.",
+    "en": "The PGA Tour announced on August 25 a sweeping overhaul of the Tour Championship starting in 2028, replacing the traditional 72-hole stroke-play finale with a two-week, 32-player match-play format. Week one will feature round-robin group play before a 16-player single-elimination bracket decides the FedExCup champion in week two."
+   },
+   "date": "2026-08-25",
+   "sources": [
+    "https://www.golfmonthly.com/news/pga-tour-match-play-tour-championship"
+   ]
+  },
+  {
+   "id": "2026-08-issue-5",
+   "category": "media",
+   "tours": [
+    "PGA"
+   ],
+   "title": {
+    "ko": "2026 PGA 투어 정규 시즌 TV 시청자 평균 250만 명…전년 대비 소폭 반등",
+    "en": "PGA Tour 2026 Regular-Season TV Viewership Edges Up to 2.5 Million Average"
+   },
+   "summary": {
+    "ko": "2026 시즌 PGA 투어 CBS·NBC 주말 중계 평균 시청자 수가 250만 명을 기록하며 2025년 대비 소폭 상승했다. NBC·피콕 주말 중계는 평균 270만 명, CBS는 250만 명을 올렸으며 골프 채널 역시 평균 56만 5,000명으로 전년 대비 6% 증가하며 중계 지표 회복세를 확인했다.",
+    "en": "PGA Tour regular-season weekend telecasts on CBS and NBC averaged 2.5 million viewers in 2026, ticking up roughly 2% from 2025. NBC and Peacock averaged 2.7 million viewers on weekends while CBS averaged 2.5 million, and Golf Channel's coverage rose 6% year over year to 565,000 viewers."
+   },
+   "date": "2026-08-25",
+   "sources": [
+    "https://awfulannouncing.com/golf/pga-tour-season-long-viewership-finishes-up.html"
+   ]
+  }
+ ]
+}
