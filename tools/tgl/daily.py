@@ -33,6 +33,7 @@ ALLOWED = ("data/tgl/", "assets/tgl/screenshots/")
 ARGS = sys.argv[1:]
 TIMEOUT = int(ARGS[ARGS.index("--timeout") + 1]) if "--timeout" in ARGS else 3600
 RID = "02_1_deep_researcher"
+LEAD_NOTE = "실행 안 함"
 
 
 def olog(rid, status, msg):
@@ -45,12 +46,21 @@ def sh(*a, check=False):
 
 def finish(ok, stage, detail=""):
     rec = {"date": DAY, "finished_at": datetime.now(KST).isoformat(timespec="seconds"),
-           "ok": ok, "stage": stage, "detail": detail[-2000:]}
+           "ok": ok, "stage": stage, "detail": detail[-2000:], "lead": LEAD_NOTE}
     (RAW / "last_run.json").write_text(json.dumps(rec, ensure_ascii=False, indent=1), encoding="utf-8")
     olog("01_director", "DONE" if ok else "REJECTED",
          f"TGL 일일 갱신 {'완료' if ok else '실패'}: {stage}" + (f" — {detail[:80]}" if detail and not ok else ""))
     print(json.dumps(rec, ensure_ascii=False))
     sys.exit(0 if ok else 1)
+
+
+def lead_step():
+    """오늘의 핵심(첫 화면 상단 글, 대표 결정 2026-12-29). 실패해도 직전 글을 유지하고 계속 진행한다."""
+    global LEAD_NOTE
+    r = sh(PY, "tools/lead/daily.py")
+    lines = [x for x in r.stdout.splitlines() if x.startswith("LEAD ")]
+    LEAD_NOTE = lines[-1][5:] if lines else f"fail {(r.stderr or r.stdout)[-300:]}"
+    return bool(sh("git", "status", "--porcelain", "--", "data/lead").stdout.strip())
 
 
 def existing_video_ids():
@@ -204,7 +214,12 @@ if "--dry" in ARGS:
 if "--force" not in ARGS:
     season, evening = in_season(), NOW.hour >= 12
     if not evening and not season:
-        print("비시즌: 아침 갱신 생략(일요일 밤 주간 갱신)"); sys.exit(0)
+        print("비시즌: 아침 갱신 생략(일요일 밤 주간 갱신)")
+        # 비시즌에도 새로 배포된 월호 기사가 있으면 첫 화면 글은 갱신한다
+        if lead_step() and "--no-deploy" not in ARGS:
+            r = sh(PY, "tools/deploy.py", f"Today's lead {DAY}", "--paths", "data/lead")
+            finish(r.returncode == 0, "비시즌: 오늘의 핵심 배포", (r.stdout + r.stderr)[-300:])
+        finish(True, "비시즌(TGL 갱신 생략)")
     if evening and (season or NOW.weekday() != 6):
         print("시즌 중이거나 일요일이 아님: 밤 갱신 생략"); sys.exit(0)
 
@@ -273,12 +288,15 @@ if not ok:
         rollback()
         finish(False, "검증 실패", out)
 
+# ── 4b. 오늘의 핵심
+lead_step()
+
 # ── 5. 배포
-if not sh("git", "status", "--porcelain", "--", "data/tgl", "assets/tgl").stdout.strip():
+if not sh("git", "status", "--porcelain", "--", "data/tgl", "assets/tgl", "data/lead").stdout.strip():
     finish(True, "변경 없음")
 if "--no-deploy" in ARGS:
     finish(True, "검증 통과(배포 생략)")
-r = sh(PY, "tools/deploy.py", f"TGL/WTGL daily update {DAY}", "--paths", "data/tgl", "assets/tgl")
+r = sh(PY, "tools/deploy.py", f"TGL/WTGL daily update {DAY}", "--paths", "data/tgl", "assets/tgl", "data/lead")
 build = re.search(r"build (\d{8}-\d{4})", r.stdout)
 if r.returncode != 0:
     finish(False, "배포 실패", r.stdout + r.stderr)

@@ -1,0 +1,58 @@
+{
+ "items": [
+  {
+   "id": "lead-2026-12-29",
+   "date": "2026-12-29",
+   "published_at": "2026-12-29T11:30:00+09:00",
+   "mode": "synthesis",
+   "title": {
+    "ko": "우즈는 실내로 돌아왔고, 테일러메이드는 주인이 바뀐다",
+    "en": "Woods Returns Indoors as TaylorMade Heads to New Owners"
+   },
+   "dek": {
+    "ko": "정규 투어가 쉬는 12월 마지막 주, 골프 소식은 두 곳에서 나왔다. 하나는 플로리다의 실내 경기장, 다른 하나는 장비 회사의 매각 계약서다.",
+    "en": "The main tours are resting this week. Golf's news came from an indoor arena in Florida and from the sale of an equipment maker."
+   },
+   "body": {
+    "ko": "## 신생팀이 9-3으로 이겼다\n\nTGL 2027 시즌이 28일 두 경기로 막을 올렸다. 첫 경기에서 신생팀 모터 시티가 로리 매킬로이의 보스턴 커먼을 9-3으로 눌렀다. 잭슨 코이븐이 퍼트로 점수를 끌어왔고, 김시우는 7번 홀에서 약 9.8m 버디 퍼트를 넣었다.\n\n## 우즈의 이글, LA의 승리\n\n두 번째 경기에는 타이거 우즈가 나왔다. 우즈는 9번 홀 이글 퍼트로 4-4 동점을 만들었지만, 뒤이은 싱글스에서 LA가 앞서 나가 주피터 링크스를 7-5로 꺾었다. 우즈와 한 팀인 김주형은 첫 경기를 패배로 시작했다.\n\n## 테일러메이드는 미국 스포츠 자본으로\n\n경기장 밖에서는 테일러메이드의 새 주인이 정해지고 있다. 센트로이드인베스트먼트파트너스는 21일 미국 투자 컨소시엄과 매각 본계약을 맺었다고 발표했다. 우선매수권을 가진 한국의 F&F는 이를 행사하지 않았다. 규제 당국 승인 등 절차가 남아 있어 거래가 끝난 것은 아니다.\n\nTGL은 한 주를 쉬고 1월 4일 오전 3시 뉴욕과 더 베이의 경기로 이어진다.",
+    "en": "## An expansion team wins 9-3\n\nTGL opened its 2027 season with two matches on December 28, Korean time. New team Motor City beat Rory McIlroy's Boston Common 9-3. Jackson Koivun led the way with his putting. Si Woo Kim made a long birdie putt on the seventh hole.\n\n## An eagle for Woods, a win for Los Angeles\n\nTiger Woods played in the second match. His eagle putt on hole 9 tied the score at 4-4. Los Angeles then pulled ahead in singles and beat Jupiter Links 7-5. Tom Kim, his teammate, began the season with a loss.\n\n## TaylorMade moves toward American sports money\n\nAway from the arena, TaylorMade is getting new owners. Centroid Investment Partners announced a sale agreement with a U.S. investor group on December 21. Korea's F&F held a right of first refusal but did not use it. The deal still needs regulatory approval, so it is not finished.\n\nTGL takes a week off. New York plays The Bay on January 4 at 3 a.m. Korean time."
+   },
+   "points": [
+    {
+     "text": {
+      "ko": "신생 모터 시티, 보스턴에 9-3",
+      "en": "Motor City beats Boston 9-3 in its debut"
+     },
+     "ref": "art-a5b655b4dc07"
+    },
+    {
+     "text": {
+      "ko": "LA, 우즈의 주피터 링크스에 7-5",
+      "en": "Los Angeles beats Woods' Jupiter Links 7-5"
+     },
+     "ref": "art-2a097c3dc1d9"
+    },
+    {
+     "text": {
+      "ko": "테일러메이드 매각 본계약, 승인 절차 남아",
+      "en": "TaylorMade sale signed, approval still needed"
+     },
+     "ref": "2026-12-industry-taylormade"
+    }
+   ],
+   "refs": [
+    "art-a5b655b4dc07",
+    "art-2a097c3dc1d9",
+    "2026-12-industry-taylormade"
+   ],
+   "image": {
+    "kind": "youtube",
+    "video_id": "OpPRoT3JgcU",
+    "credit": {
+     "ko": "사진: TGL 유튜브",
+     "en": "Photo: TGL on YouTube"
+    }
+   }
+  }
+ ]
+}

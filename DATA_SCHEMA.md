@@ -86,3 +86,8 @@
 - 기사: `hero_photo: {"src": "언론사 og:image", "outlet": "매체명", "url": "원문"}` (선택) — 있으면 기사 대표 사진으로 우선 사용, 없거나 로딩 실패 시 `hero`(AI 일러스트).
 - 대회: `photo: {"src", "outlet", "url"}` (선택) — 결과 박스·대회 카드 사진.
 - 모든 실제 사진에는 "사진: 매체명" 크레딧과 원문 링크를 붙인다. 언론사 차단 우회·재호스팅 금지.
+
+## 오늘의 핵심 — `data/lead/` (2026-12-29)
+첫 화면(아카이브) 맨 위 글. `index.json` `{latest, months[]}` + `<YYYY-MM>.json` `{items[]}`(최신순).
+항목: `id "lead-<date>"`, `date`, `published_at`, `mode "synthesis"|"single"`, `title·dek·body{ko,en}`, `points[3]{text{ko,en}, ref}`, `refs[]`(우리 기사 id), `image{kind "youtube"+video_id | "local"+src, credit{ko,en}}`.
+작성 `tools/lead/daily.py`(TGL 07:00 작업이 호출, 새 기사 없으면 직전 글 유지), 규칙 `tools/lead/prompt.md`, 검증 `tools/lead/validate.py`(본문 숫자를 엮은 기사와 대조). 월호 기사는 커밋된 판만 후보.

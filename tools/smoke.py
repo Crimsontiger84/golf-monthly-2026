@@ -48,6 +48,7 @@ def build_targets() -> list[tuple[str, str, str]]:
 
     targets: list[tuple[str, str, str]] = [
         ("home", "/index.html#/", "#app-root section"),
+        ("magazine", "/index.html#/magazine", "#app-root section"),
     ]
     for m in pub_months:
         mm = f"{m:02d}"
@@ -55,6 +56,14 @@ def build_targets() -> list[tuple[str, str, str]]:
 
     targets.append(("archive", "/index.html#/archive", "#app-root section"))
     targets.append(("tgl", "/index.html#/tgl", "#app-root section"))
+
+    # Latest lead article
+    lead_idx_path = DATA_DIR / "lead" / "index.json"
+    if lead_idx_path.exists():
+        lead_idx = json.loads(lead_idx_path.read_text(encoding="utf-8"))
+        latest_lead = (lead_idx.get("latest") or "").strip()
+        if latest_lead:
+            targets.append(("lead-latest", f"/index.html#/lead/{latest_lead}", "#app-root section"))
 
     # Monthly article detail + static page
     latest_mm = f"{pub_months[-1]:02d}" if pub_months else "11"

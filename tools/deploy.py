@@ -24,6 +24,8 @@ if subprocess.run([sys.executable, "tools/validate.py"], cwd=ROOT).returncode:
     sys.exit("검증 실패 — 배포 중단")
 if subprocess.run([sys.executable, "tools/tgl/validate.py"], cwd=ROOT).returncode:
     sys.exit("TGL 데이터 검증 실패 — 배포 중단")
+if subprocess.run([sys.executable, "tools/lead/validate.py"], cwd=ROOT).returncode:
+    sys.exit("오늘의 핵심 검증 실패 — 배포 중단")
 if subprocess.run([sys.executable, "tools/generate_articles.py"], cwd=ROOT).returncode:
     sys.exit("기사 정적 페이지 생성 실패 — 배포 중단")
 if subprocess.run([sys.executable, "tools/generate_feeds.py"], cwd=ROOT).returncode:

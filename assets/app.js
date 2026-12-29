@@ -300,7 +300,7 @@
       const sp = new URLSearchParams(window.location.search);
       const qView = (sp.get('view') || '').toLowerCase();
       const qIssue = (sp.get('issue') || '').trim();
-      if (qView === 'archive' || qView === 'tgl') {
+      if (qView === 'archive' || qView === 'tgl' || qView === 'magazine') {
         raw = qView;
       } else if (/^\d{4}-\d{1,2}$/.test(qIssue)) {
         raw = qIssue;
@@ -310,8 +310,15 @@
     const params = new URLSearchParams(queryPart || '');
     const cleanPath = (pathPart || '').replace(/\/+$/, '').toLowerCase();
 
-    if (cleanPath === 'archive') {
-      return { type: 'archive' };
+    if (!cleanPath || cleanPath === 'archive') {
+      return { type: 'archive', preset: null };
+    }
+    const leadMatch = pathPart.match(/^lead\/([^/]+)$/i);
+    if (leadMatch) {
+      return {
+        type: 'lead',
+        leadId: decodeURIComponent(leadMatch[1]),
+      };
     }
     const tglArtMatch = pathPart.match(/^tgl\/article\/([^/]+)$/i);
     if (tglArtMatch) {
@@ -321,13 +328,20 @@
       };
     }
     if (cleanPath === 'tgl/videos') {
-      return { type: 'tgl-videos' };
+      return { type: 'archive', preset: { tour: 'TGL', type: 'video' } };
     }
     if (cleanPath === 'tgl/articles') {
-      return { type: 'tgl-articles' };
+      return { type: 'archive', preset: { tour: 'TGL', type: 'article' } };
     }
     if (cleanPath === 'tgl') {
-      return { type: 'tgl' };
+      return { type: 'archive', preset: { tour: 'TGL', type: 'all' } };
+    }
+    if (cleanPath === 'magazine') {
+      const defYear = state.index?.year || 2026;
+      const defMonth = getDefaultMonth();
+      const tourRaw = (params.get('tour') || 'ALL').toUpperCase();
+      const tour = VALID_TOURS.includes(tourRaw) ? tourRaw : 'ALL';
+      return { type: 'month', year: defYear, month: defMonth, tour };
     }
 
     const articleMatch = pathPart.match(/^(\d{4})-(\d{1,2})\/article\/([^/]+)$/);
@@ -360,11 +374,7 @@
       }
     }
 
-    const defYear = state.index?.year || 2026;
-    const defMonth = getDefaultMonth();
-    const tourRaw = (params.get('tour') || 'ALL').toUpperCase();
-    const tour = VALID_TOURS.includes(tourRaw) ? tourRaw : 'ALL';
-    return { type: 'month', year: defYear, month: defMonth, tour };
+    return { type: 'archive', preset: null };
   }
 
   function buildMonthHash(year, month, tour = 'ALL') {
@@ -402,7 +412,7 @@
   }
 
   function updateReadProgress() {
-    if (state.route.type !== 'article' && state.route.type !== 'tgl-article') return;
+    if (state.route.type !== 'article' && state.route.type !== 'tgl-article' && state.route.type !== 'lead') return;
     const fill = document.getElementById('read-progress-fill');
     if (!fill) return;
     const docEl = document.documentElement;
@@ -1468,8 +1478,6 @@
         </div>
       </section>
 
-      ${month === getDefaultMonth() ? '<div id="home-tgl-strip-slot"></div>' : ''}
-
       ${tocHtml}
 
       ${resultsHtml}
@@ -1478,13 +1486,6 @@
     `;
 
     bindMediaFallbacks(root);
-
-    if (month === getDefaultMonth() && window.FairwayTglArchive) {
-      const stripSlot = document.getElementById('home-tgl-strip-slot');
-      if (stripSlot) {
-        window.FairwayTglArchive.renderHomeTglStrip(stripSlot, makeTglCtx());
-      }
-    }
 
     document.getElementById('league-chips').addEventListener('click', (e) => {
       const btn = e.target.closest('.league-chip');
@@ -2111,25 +2112,24 @@
       banner.classList.add('hidden');
     }
 
-    const defHash = buildMonthHash(state.index?.year || 2026, getDefaultMonth(), 'ALL');
-    document.getElementById('brand-link').href = defHash;
+    document.getElementById('brand-link').href = '#/';
 
-    const navIssue = document.getElementById('nav-issue-link');
     const navArchive = document.getElementById('nav-archive-link');
-    const navTgl = document.getElementById('nav-tgl-link');
-    const isTglRoute = ['tgl', 'tgl-article', 'tgl-videos', 'tgl-articles'].includes(state.route.type);
-    if (navIssue) {
-      navIssue.textContent = t('navIssue');
-      navIssue.href = defHash;
-      navIssue.classList.toggle('is-active', state.route.type !== 'archive' && !isTglRoute);
-    }
+    const navMagazine = document.getElementById('nav-magazine-link');
+    const isArchiveNav = ['archive', 'tgl-article', 'lead'].includes(state.route.type);
     if (navArchive) {
       navArchive.textContent = t('navArchive');
-      navArchive.classList.toggle('is-active', state.route.type === 'archive');
+      navArchive.href = '#/';
+      navArchive.classList.toggle('is-active', isArchiveNav);
+      if (isArchiveNav) navArchive.setAttribute('aria-current', 'page');
+      else navArchive.removeAttribute('aria-current');
     }
-    if (navTgl) {
-      navTgl.textContent = t('navTgl');
-      navTgl.classList.toggle('is-active', isTglRoute);
+    if (navMagazine) {
+      navMagazine.textContent = t('navMagazine');
+      navMagazine.href = '#/magazine';
+      navMagazine.classList.toggle('is-active', !isArchiveNav);
+      if (!isArchiveNav) navMagazine.setAttribute('aria-current', 'page');
+      else navMagazine.removeAttribute('aria-current');
     }
 
     syncThemeUi();
@@ -2144,23 +2144,21 @@
     let restoredScroll = false;
     if (parsed.type === 'archive' && window.FairwayTglArchive) {
       setReadProgressVisible(false);
-      document.title = `${t('archiveTitle')} — ${t('brandTitle')}`;
-      await window.FairwayTglArchive.renderArchiveView(document.getElementById('app-root'), makeTglCtx());
-      restoredScroll = prevType === 'tgl-article';
-    } else if (parsed.type === 'tgl' && window.FairwayTglArchive) {
-      setReadProgressVisible(false);
-      document.title = `${t('tglPageTitle')} — ${t('brandTitle')}`;
-      await window.FairwayTglArchive.renderTglHubView(document.getElementById('app-root'), makeTglCtx());
-      restoredScroll = prevType === 'tgl-article';
-    } else if (parsed.type === 'tgl-videos' && window.FairwayTglArchive) {
-      setReadProgressVisible(false);
-      document.title = `${t('tglVideosPageTitle')} — ${t('brandTitle')}`;
-      await window.FairwayTglArchive.renderTglVideosView(document.getElementById('app-root'), makeTglCtx());
-    } else if (parsed.type === 'tgl-articles' && window.FairwayTglArchive) {
-      setReadProgressVisible(false);
-      document.title = `${t('tglArticlesPageTitle')} — ${t('brandTitle')}`;
-      await window.FairwayTglArchive.renderTglArticlesView(document.getElementById('app-root'), makeTglCtx());
-      restoredScroll = prevType === 'tgl-article';
+      document.title = `${t('navArchive')} — ${t('brandTitle')}`;
+      const returningFromDetail = prevType === 'tgl-article' || prevType === 'lead' || prevType === 'article';
+      await window.FairwayTglArchive.renderArchiveView(
+        document.getElementById('app-root'),
+        makeTglCtx(),
+        returningFromDetail ? null : parsed.preset
+      );
+      restoredScroll = returningFromDetail;
+    } else if (parsed.type === 'lead' && window.FairwayTglArchive) {
+      await window.FairwayTglArchive.renderLeadArticleView(
+        document.getElementById('app-root'),
+        parsed.leadId,
+        makeTglCtx()
+      );
+      setReadProgressVisible(true);
     } else if (parsed.type === 'tgl-article' && window.FairwayTglArchive) {
       await window.FairwayTglArchive.renderTglArticleView(
         document.getElementById('app-root'),
@@ -2173,10 +2171,6 @@
     } else if (parsed.type === 'player') {
       await renderPlayerView(parsed.playerId);
     } else {
-      const canonicalHash = buildMonthHash(parsed.year, parsed.month, parsed.tour);
-      if (!window.location.hash || window.location.hash === '#' || window.location.hash === '#/') {
-        history.replaceState(null, '', canonicalHash);
-      }
       await renderMonthView(parsed.year, parsed.month, parsed.tour);
     }
     if (!restoredScroll) {
@@ -2214,6 +2208,27 @@
     document.getElementById('open-search-btn').addEventListener('click', openSearchOverlay);
     document.getElementById('close-search-btn').addEventListener('click', closeSearchOverlay);
     document.getElementById('search-overlay-backdrop').addEventListener('click', closeSearchOverlay);
+
+    // Logo or Archive nav link resets all archive filters and shows Today's Lead from top
+    ['brand-link', 'nav-archive-link'].forEach((id) => {
+      const el = document.getElementById(id);
+      if (!el) return;
+      el.addEventListener('click', (e) => {
+        if (window.FairwayTglArchive && typeof window.FairwayTglArchive.resetArchiveFilters === 'function') {
+          window.FairwayTglArchive.resetArchiveFilters();
+        }
+        const cur = (window.location.hash || '').replace(/^#\/?/, '').toLowerCase();
+        if (!cur || cur === 'archive') {
+          e.preventDefault();
+          if (window.location.hash !== '#/') {
+            window.location.hash = '#/';
+          } else {
+            handleRoute();
+          }
+          window.scrollTo({ top: 0, behavior: 'instant' });
+        }
+      });
+    });
 
     document.getElementById('overlay-search-input').addEventListener('input', (e) => {
       renderSearchResults(e.target.value);
