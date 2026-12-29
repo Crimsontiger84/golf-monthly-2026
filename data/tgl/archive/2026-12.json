@@ -2988,6 +2988,91 @@
       "season": "2027",
       "collected_at": "2026-12-29T08:48:00+09:00",
       "source_name": "TGL"
+    },
+    {
+      "id": "yt-KyPVmEBbFxU",
+      "type": "video",
+      "league": "TGL",
+      "season": "2027",
+      "title": "Boston vs Motor City | Player of the Match 🏌️‍♂️",
+      "summary_ko": "신생 모터 시티 골프 클럽이 보스턴 커먼 골프를 9-3으로 꺾은 개막 1경기의 최우수 선수(Player of the Match) 활약 영상입니다.",
+      "summary_en": "Watch the Player of the Match highlights from Match 1. Motor City beat Boston Common 9-3 in its debut.",
+      "source_name": "TGL",
+      "source_url": "https://www.youtube.com/watch?v=KyPVmEBbFxU",
+      "published_at": "2026-12-30T02:00:38+09:00",
+      "collected_at": "2026-12-30T07:05:00+09:00",
+      "match_ref": "match-tgl-2026-12-27-det-vs-bos",
+      "video_id": "KyPVmEBbFxU"
+    },
+    {
+      "id": "yt-i1st79D-An4",
+      "type": "video",
+      "league": "TGL",
+      "season": "2027",
+      "title": "Jupiter Links vs LAGC | Player of the Match 🏌️‍♂️",
+      "summary_ko": "디펜딩 챔피언 로스앤젤레스 골프 클럽이 주피터 링크스를 7-5로 제압한 개막 2경기의 최우수 선수(Player of the Match) 활약 영상입니다.",
+      "summary_en": "Watch the Player of the Match highlights from Match 2. Los Angeles beat Jupiter Links 7-5 on opening night.",
+      "source_name": "TGL",
+      "source_url": "https://www.youtube.com/watch?v=i1st79D-An4",
+      "published_at": "2026-12-30T06:00:30+09:00",
+      "collected_at": "2026-12-30T07:05:00+09:00",
+      "match_ref": "match-tgl-2026-12-27-la-vs-jup",
+      "video_id": "i1st79D-An4"
+    },
+    {
+      "id": "art-6d091d235869",
+      "type": "article",
+      "kind": "daily",
+      "league": "TGL",
+      "season": "2027",
+      "title": "TGL Daily, Dec 30: Opening-Day MVPs, 7-Team Playoff Race, and New York vs. The Bay Ahead",
+      "headline_ko": "개막전 MVP 영상 공개 속 7개 팀 체제 본격화…1월 4일 뉴욕·더 베이 첫 출격",
+      "dek_ko": "모터 시티와 LA가 첫 승을 챙긴 가운데 1월 4일 뉴욕과 더 베이의 맞대결, 그리고 1월 11일 김시우·김주형 맞대결이 시선을 모은다.",
+      "dek_en": "After Motor City and Los Angeles opened with wins, TGL turns toward New York versus The Bay on January 4 and a January 11 matchup between Si Woo Kim and Tom Kim.",
+      "summary_ko": "TGL이 개막 더블헤더 두 경기의 최우수 선수 영상을 공개한 가운데, 7개 팀 체제 2027 시즌은 1월 4일 뉴욕 골프 클럽과 더 베이 골프 클럽의 경기로 이어집니다. 김시우의 모터 시티와 김주형의 주피터 링크스는 1월 11일 맞대결을 앞두고 있습니다.",
+      "summary_en": "TGL shared Player of the Match clips from opening night. New York plays The Bay on January 4 at 03:00 KST. Si Woo Kim and Tom Kim meet on January 11.",
+      "vocab": [
+        {
+          "word": "clips",
+          "meaning_ko": "짧은 영상"
+        },
+        {
+          "word": "opening",
+          "meaning_ko": "개막의"
+        },
+        {
+          "word": "meet",
+          "meaning_ko": "맞대결하다"
+        }
+      ],
+      "body_ko": "## 개막 더블헤더 최우수 선수 영상 공개와 초반 순위 구도\n\n2027 시즌(시즌 3) 개막 더블헤더를 마친 남자부 스크린골프 리그 TGL이 휴식기에도 열기를 이어가고 있다. 공식 유튜브 채널에는 30일 개막 1·2경기의 최우수 선수(Player of the Match) 영상이 연달아 올라오며, 보스턴 커먼을 9-3으로 꺾은 신생 모터 시티 골프 클럽과 주피터 링크스를 7-5로 제압한 로스앤젤레스 골프 클럽의 활약이 다시 주목받았다.\n\n현재 7개 팀 순위표에서는 1승(승점 2)과 9홀 승리를 기록한 모터 시티가 단독 선두, 같은 1승(승점 2)에 7홀 승리를 챙긴 디펜딩 챔피언 로스앤젤레스가 2위에 올라 있다. 반면 첫 경기에서 패배한 주피터 링크스(5홀 승리)와 보스턴 커먼(3홀 승리)은 각각 6위와 7위에서 반등을 준비하고 있다. 골프다이제스트코리아와 스카이스포츠 등 외신은 타이거 우즈의 복귀전과 21세 신예 잭슨 코이븐의 퍼트 활약을 개막전의 핵심 장면으로 짚었다.\n\n## 7개 팀 확대와 달라진 포스트시즌 구조\n\n올 시즌 TGL은 모터 시티 골프 클럽의 합류로 기존 6개 팀에서 7개 팀 체제로 커졌고, 팀당 로스터도 5명까지 확대됐다. 정규리그는 2월 말까지 총 14경기로 치러지며, 상위 3개 팀이 준결승에 직행하고 4위와 5위가 단판 플레이인 경기로 마지막 4강 티켓을 다툰다. 경기 수가 적은 단기 리그 특성상 초반 1승과 승리 홀 수 관리가 순위 싸움에서 큰 비중을 차지한다.\n\n## 1월 4일 뉴욕·더 베이 출격과 1월 11일 한국 선수 맞대결\n\n아직 경기를 치르지 않은 애틀랜타 드라이브, 뉴욕 골프 클럽, 더 베이 골프 클럽은 공동 3위에서 시즌 첫 출격을 기다리고 있다. 일정은 한국 시각 1월 4일 월요일 오전 3시 뉴욕 골프 클럽과 더 베이 골프 클럽의 경기로 재개되며, 1월 6일에는 더 베이와 애틀랜타, 1월 10일에는 애틀랜타와 뉴욕이 차례로 맞붙는다.\n\n국내 골프 팬들의 시선은 1월 11일 월요일 오전 6시로도 향한다. 서울신문 등 국내 매체가 주목했듯, 개막전에서 7번 홀 약 9.8m 버디 퍼트로 데뷔승에 힘을 보탠 김시우의 모터 시티와 타이거 우즈·맥스 호마와 함께 호흡을 맞춘 김주형의 주피터 링크스가 이날 직접 맞대결을 펼친다.",
+      "body_en": "## Opening-Night MVP Clips and Early Standings\n\nTGL Season 3 is taking a short break after its opening doubleheader at SoFi Center. On December 30 KST, the official TGL YouTube channel posted Player of the Match clips from both games. Fans got another look at Motor City Golf Club beating Boston Common 9-3 and Los Angeles Golf Club edging Jupiter Links 7-5.\n\nIn the early seven-team table, Motor City leads with two points and nine holes won. Defending champion Los Angeles sits second with two points and seven holes won. Jupiter Links stands sixth with five holes won, while Boston Common is seventh with three holes won. Reports from Sky Sports and Golf Digest Korea highlighted Tiger Woods returning to indoor play and rookie Jackson Koivun leading Motor City on the greens.\n\n## Seven-Team Format and Postseason Stakes\n\nWith expansion team Motor City joining the league, TGL now has seven clubs and five-player rosters. The regular season runs through late February across 14 matches. The top three teams reach the semifinals directly, while the fourth and fifth teams meet in a single play-in match for the last spot. Because the schedule is short, every win and every hole won matters early.\n\n## New York vs. The Bay Next, Then a Korean Matchup\n\nThree teams are still waiting for their first match: Atlanta Drive, New York Golf Club, and The Bay Golf Club. All three share third place with zero points. Play resumes on Monday, January 4 at 03:00 KST when New York faces The Bay on ESPN. The Bay then meets Atlanta on January 6, followed by Atlanta against New York on January 10.\n\nKorean fans are also looking ahead to Monday, January 11 at 06:00 KST. As Seoul Shinmun noted, Motor City will face Jupiter Links in a direct meeting between Si Woo Kim and Tom Kim. Si Woo Kim opened with a win and a long birdie putt on hole 7, while Tom Kim will look to help Jupiter Links earn its first victory.",
+      "read_min": 3,
+      "source_name": "서울신문",
+      "source_url": "https://www.seoul.co.kr/news/sport/golf/2026/12/29/20261229035002",
+      "read_url": "https://www.seoul.co.kr/news/sport/golf/2026/12/29/20261229035002",
+      "sources": [
+        {
+          "name": "서울신문 (김시우 TGL 데뷔승·김주형 패배 및 1월 11일 맞대결 예고)",
+          "url": "https://www.seoul.co.kr/news/sport/golf/2026/12/29/20261229035002"
+        },
+        {
+          "name": "Sky Sports (TGL 2027 Scores, Reports & Opening-Day Updates)",
+          "url": "https://www.skysports.com/golf/live-blog/13627890/tgl-golf-2027-latest-scores-reports-highlights-updates-and-news-as-tiger-woods-rory-mcilroy-feature-in-indoor-team-golf-league"
+        },
+        {
+          "name": "메디컬투데이 (김시우 9-3 데뷔승·김주형·우즈 5-7 패배 개막전 종합)",
+          "url": "https://www.mdtoday.co.kr/news/articleView.html?idxno=633999"
+        }
+      ],
+      "published_at": "2026-12-30T07:00:00+09:00",
+      "collected_at": "2026-12-30T07:05:00+09:00",
+      "match_ref": null,
+      "media_image": {
+        "url": "https://www.golfdigest.co.kr/news/thumbnail/202612/47127_64209_73_v150.jpg",
+        "credit": "Golf Digest Korea",
+        "link": "https://www.golfdigest.co.kr/news/articleView.html?idxno=47127"
+      }
     }
   ]
 }

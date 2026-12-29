@@ -1,6 +1,59 @@
 {
  "items": [
   {
+   "id": "lead-2026-12-30",
+   "date": "2026-12-30",
+   "mode": "synthesis",
+   "title": {
+    "ko": "7개 팀 체제 TGL 본격화, 김시우·김주형은 1월 11일 맞대결",
+    "en": "Seven-Team TGL Moves Ahead as Si Woo Kim and Tom Kim Set for January 11"
+   },
+   "dek": {
+    "ko": "개막 더블헤더를 마친 남자부 TGL은 7개 팀 체제 초반 순위 경쟁에 들어갔고, 김시우와 김주형의 맞대결이 1월 11일 열린다. 한편 여자부 초대 WTGL 시즌은 뉴욕 골프 클럽의 2전 전승 우승으로 마무리됐다.",
+    "en": "Men's TGL enters its seven-team standings race after opening night, with Si Woo Kim and Tom Kim set to meet on January 11. Separately, New York Golf Club swept the inaugural WTGL Finals in two matches."
+   },
+   "body": {
+    "ko": "## 7개 팀 TGL 초반 순위와 플레이인 구도\n\n남자부 스크린골프 리그 TGL은 모터 시티 골프 클럽 합류로 7개 팀 체제가 됐다. 개막전에서 보스턴 커먼을 9-3으로 꺾은 모터 시티가 승점 2점과 9홀 승리로 단독 선두다. 주피터 링크스를 7-5로 이긴 로스앤젤레스는 승점 2점과 7홀 승리로 2위에 올랐다. 정규리그는 14경기로 치러지며 상위 3개 팀이 준결승에 직행하고 4위와 5위가 플레이인 경기를 치른다.\n\n## 1월 4일 뉴욕·더 베이 출격과 김시우·김주형 맞대결\n\n아직 경기를 치르지 않은 애틀랜타 드라이브, 뉴욕 골프 클럽, 더 베이 골프 클럽은 공동 3위다. TGL은 1월 4일 오전 3시 뉴욕과 더 베이의 경기로 일정을 재개한다. 1월 6일에는 더 베이와 애틀랜타가 맞붙고, 1월 10일에는 애틀랜타와 뉴욕이 대결한다. 1월 11일 오전 6시에는 김시우의 모터 시티와 김주형의 주피터 링크스가 직접 만난다.\n\n## 여자부 초대 WTGL, 뉴욕 2전 전승으로 우승\n\n여자부 초대 WTGL 시즌은 뉴욕 골프 클럽의 우승으로 끝났다. 뉴욕은 3전 2선승제 파이널 1차전에서 모터 시티를 4-1로 꺾었고, 2차전도 7-3으로 이겨 2연승을 거뒀다. 로즈 장, 린 그랜트, 야나 윌슨이 출전한 뉴욕은 총상금 1,100만 달러 가운데 517만 달러를 받았다. 준우승팀 모터 시티는 267만 달러를 기록했다.\n\nTGL 다음 경기는 1월 4일 오전 3시 뉴욕 골프 클럽과 더 베이 골프 클럽의 맞대결이다.",
+    "en": "## Seven-Team TGL Early Standings and Play-In Format\n\nMen's indoor league TGL expanded to seven teams with Motor City Golf Club joining this season. Motor City leads the table with two points and nine holes won after beating Boston Common 9-3. Defending champion Los Angeles is second with two points and seven holes won after defeating Jupiter Links 7-5. The regular season spans 14 matches, with the top three reaching the semifinals and fourth facing fifth in a play-in match.\n\n## New York vs. The Bay Next, Then a Korean Matchup\n\nAtlanta Drive, New York Golf Club, and The Bay Golf Club have not played yet and share third place. TGL resumes on January 4 at 03:00 KST when New York meets The Bay. The Bay faces Atlanta on January 6, and Atlanta plays New York on January 10. On January 11 at 06:00 KST, Si Woo Kim's Motor City meets Tom Kim's Jupiter Links.\n\n## New York Sweeps Inaugural WTGL Championship\n\nSeparately, New York Golf Club won the first WTGL season. New York beat Motor City 4-1 in Match 1 and 7-3 in Match 2 to complete a 2-0 sweep. Rose Zhang, Linn Grant, and Yana Wilson led New York to $5.17 million from the $11 million purse. Runner-up Motor City received $2.67 million.\n\nTGL returns on January 4 at 03:00 KST when New York Golf Club faces The Bay Golf Club."
+   },
+   "points": [
+    {
+     "text": {
+      "ko": "TGL 7개 팀 체제, 모터 시티 선두·LA 2위",
+      "en": "Motor City leads seven-team TGL ahead of LA"
+     },
+     "ref": "art-6d091d235869"
+    },
+    {
+     "text": {
+      "ko": "1월 11일 김시우·김주형 TGL 첫 맞대결",
+      "en": "Si Woo Kim and Tom Kim meet on January 11"
+     },
+     "ref": "art-6d091d235869"
+    },
+    {
+     "text": {
+      "ko": "뉴욕, 7-3 완승 2연승으로 초대 WTGL 우승",
+      "en": "New York sweeps Motor City 7-3 for WTGL title"
+     },
+     "ref": "art-d700087337d3"
+    }
+   ],
+   "refs": [
+    "art-6d091d235869",
+    "art-d700087337d3"
+   ],
+   "image": {
+    "kind": "youtube",
+    "video_id": "KyPVmEBbFxU",
+    "credit": {
+     "ko": "사진: TGL 유튜브",
+     "en": "Photo: TGL on YouTube"
+    }
+   },
+   "published_at": "2026-12-30T07:05:41+09:00"
+  },
+  {
    "id": "lead-2026-12-29",
    "date": "2026-12-29",
    "published_at": "2026-12-29T11:30:00+09:00",

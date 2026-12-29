@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-29T08:48:00+09:00",
+  "updated_at": "2026-12-30T07:05:00+09:00",
   "run_ok": true,
-  "last_ok_at": "2026-12-29T08:48:00+09:00",
+  "last_ok_at": "2026-12-30T07:05:00+09:00",
   "leagues": {
     "TGL": {
       "state": "no_match",
@@ -23,13 +23,9 @@
     }
   },
   "today_item_ids": [
-    "art-2a097c3dc1d9",
-    "yt-rKjinCs-Zsc",
-    "yt-gzZXzyqLs3w",
-    "yt-erxaRVTeYdg",
-    "yt-0fnW1MGebIU",
-    "yt-MKWv6ReGvuY",
-    "yt-LjH9TXYXX2Y"
+    "art-6d091d235869",
+    "yt-i1st79D-An4",
+    "yt-KyPVmEBbFxU"
   ],
   "screenshots": [
     {
