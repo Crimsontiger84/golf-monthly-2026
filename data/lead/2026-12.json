@@ -1,6 +1,58 @@
 {
  "items": [
   {
+   "id": "lead-2026-12-31",
+   "date": "2026-12-31",
+   "mode": "single",
+   "title": {
+    "ko": "51세 맞은 타이거 우즈, 새해 메이저 복귀 겨냥한다",
+    "en": "Tiger Woods Turns 51 and Targets More Events in 2027"
+   },
+   "dek": {
+    "ko": "51세 생일을 맞은 타이거 우즈가 TGL 개막전 복귀 이후 2027년 메이저 대회 출전 의지를 밝혔다. TGL은 휴식기 동안 맥스 호마와 로리 매킬로이 영상을 공개하며 1월 4일 새해 첫 경기를 준비하고 있다.",
+    "en": "Tiger Woods turned 51 and shared his goal to play more events in 2027 after returning to TGL. During the break, TGL shared clips with Max Homa and Rory McIlroy ahead of January 4."
+   },
+   "body": {
+    "ko": "## 51세 생일 맞은 우즈, 2027년 더 많은 실전 무대 겨냥\n\n타이거 우즈가 현지시간 12월 30일 51세 생일을 맞았다. 우즈는 사흘 전 플로리다주 팜비치가든스 소파이센터에서 열린 TGL 2027 시즌 개막 더블헤더에 주피터 링크스 골프 클럽 소속으로 출전했다. 팀은 디펜딩 챔피언 로스앤젤레스 골프 클럽에 5-7로 졌지만, 우즈는 9번 홀 이글 퍼트로 실전 감각을 점검했다. 우즈는 수술과 재활 탓에 예전처럼 강하게 연습하기는 어렵지만 2027년 메이저 대회를 포함한 더 많은 무대에 나서겠다는 뜻을 밝혔다.\n\n## 호마·매킬로이 인터뷰 공개와 7개 팀 초반 순위\n\nTGL은 12월 31일 새벽 공식 유튜브 채널에 맥스 호마와 로리 매킬로이의 짧은 인터뷰 영상을 올렸다. 두 선수가 속한 주피터 링크스와 보스턴 커먼은 개막전 패배로 각각 6위(0승 1패·5홀 승)와 7위(0승 1패·3홀 승)에 자리했다. 반면 김시우·브룩스 켑카·잭슨 코이번이 나선 신생팀 모터 시티 골프 클럽은 보스턴 커먼을 9-3으로 꺾고 승점 2점(9홀 승)으로 선두에 올랐고, 로스앤젤레스 골프 클럽이 승점 2점(7홀 승)으로 2위다. 14경기 정규리그에서 상위 4개 팀이 플레이오프에 오르는 만큼 하위권 팀들도 반등 여지가 남아 있다.\n\n## 1월 4일 뉴욕·더 베이 출격과 한국 선수 맞대결 예고\n\n새해 첫 경기는 한국시간 1월 4일 오전 3시 뉴욕 골프 클럽과 더 베이 골프 클럽의 맞대결이다. 매트 피츠패트릭·리키 파울러·캐머런 영의 뉴욕과 루드비그 오베리·윈덤 클라크·이민우의 더 베이가 시즌 첫 승점 2점을 다툰다. 이어 1월 6일 오전 11시에는 더 베이와 애틀랜타 드라이브 GC가 맞붙고, 1월 11일 오전 6시에는 김시우의 모터 시티와 김주형의 주피터 링크스가 격돌한다.",
+    "en": "## Tiger Woods Turns 51 With 2027 Goals\n\nTiger Woods turned 51 on December 30, three days after returning to TGL at the SoFi Center in Florida. His team, Jupiter Links Golf Club, lost 7-5 to defending champion Los Angeles Golf Club in the Season 3 opener. Woods still made a key eagle putt on the ninth hole during the match. He cannot practice as hard after past surgeries, yet he wants to play more events in 2027, including the majors.\n\n## Homa and McIlroy Clips Amid Early Standings\n\nDuring the holiday break, TGL posted interview clips with Max Homa of Jupiter Links and Rory McIlroy of Boston Common. Both teams lost on opening night and sit sixth and seventh in the seven-team standings. Expansion club Motor City Golf Club leads with two points and nine holes won after beating Boston 9-3, while Los Angeles is second with two points and seven holes won. Four playoff spots are open across the regular season, leaving time for early losers to climb.\n\n## New Year Schedule Starts January 4\n\nTGL returns on January 4 at 03:00 KST when New York Golf Club faces The Bay Golf Club for both teams' first match. The Bay then plays Atlanta Drive GC on January 6 at 11:00 KST. On January 11 at 06:00 KST, Si Woo Kim of Motor City meets Tom Kim of Jupiter Links."
+   },
+   "points": [
+    {
+     "text": {
+      "ko": "51세 맞은 타이거 우즈, 2027년 메이저 출전 의지",
+      "en": "Tiger Woods turns 51 and targets more 2027 events"
+     },
+     "ref": "art-86bc7087821c"
+    },
+    {
+     "text": {
+      "ko": "호마·매킬로이 영상 공개, 두 팀은 개막전 패배",
+      "en": "TGL shares Homa and McIlroy clips during the break"
+     },
+     "ref": "art-86bc7087821c"
+    },
+    {
+     "text": {
+      "ko": "1월 4일 뉴욕·더 베이 첫 경기, 11일 한국 선수 대결",
+      "en": "New York plays The Bay Jan 4; Korean clash Jan 11"
+     },
+     "ref": "art-86bc7087821c"
+    }
+   ],
+   "refs": [
+    "art-86bc7087821c"
+   ],
+   "image": {
+    "kind": "youtube",
+    "video_id": "OpPRoT3JgcU",
+    "credit": {
+     "ko": "사진: TGL 유튜브",
+     "en": "Photo: TGL on YouTube"
+    }
+   },
+   "published_at": "2026-12-31T07:05:28+09:00"
+  },
+  {
    "id": "lead-2026-12-30",
    "date": "2026-12-30",
    "mode": "synthesis",
