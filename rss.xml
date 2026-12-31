@@ -6,7 +6,15 @@
     <description>PGA·LPGA·KPGA·KLPGA 월간 골프 웹진과 TGL·WTGL 데일리 하이라이트</description>
     <language>ko</language>
     <atom:link href="https://crimsontiger84.github.io/golf-monthly-2026/rss.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Thu, 31 Dec 2026 07:00:00 +0900</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 07:00:00 +0900</lastBuildDate>
+    <item>
+      <title>12억 달러 가치 업고 여는 2027년 TGL…1월 4일 뉴욕·더 베이 새해 첫 출격</title>
+      <link>https://crimsontiger84.github.io/golf-monthly-2026/a/art-4504ade57688.html</link>
+      <guid isPermaLink="false">fairway:tgl:art-4504ade57688</guid>
+      <pubDate>Fri, 01 Jan 2027 07:00:00 +0900</pubDate>
+      <category>TGL</category>
+      <description>모회사 TMRW 스포츠의 12억 달러 가치 평가 속에 새해를 맞은 TGL이 1월 4일 뉴욕과 더 베이의 시즌 첫 경기로 1월 일정을 연다.</description>
+    </item>
     <item>
       <title>51세 맞은 우즈의 2027년 구상…호마·매킬로이 인터뷰 속 새해 TGL 2라운드 예고</title>
       <link>https://crimsontiger84.github.io/golf-monthly-2026/a/art-86bc7087821c.html</link>
@@ -238,14 +246,6 @@
       <pubDate>Thu, 03 Dec 2026 03:00:00 +0900</pubDate>
       <category>WTGL</category>
       <description>모터 시티의 4강 선착과 첫 패배, 뉴욕의 2연승 반등, 윤이나의 157.4마일 신기록까지 WTGL 분수령 주간의 5대 포인트를 짚었다.</description>
-    </item>
-    <item>
-      <title>뉴욕, 무패 모터 시티에 첫 패배 안기고 2위 도약</title>
-      <link>https://crimsontiger84.github.io/golf-monthly-2026/a/art-b9be2d2a5677.html</link>
-      <guid isPermaLink="false">fairway:tgl:art-b9be2d2a5677</guid>
-      <pubDate>Wed, 02 Dec 2026 14:00:00 +0900</pubDate>
-      <category>WTGL</category>
-      <description>20세 데뷔생 야나 윌슨과 로즈 장·린 그랜트가 뭉친 뉴욕이 무패 선두 모터 시티를 8-4로 제압하고 단독 2위로 뛰어올랐다.</description>
     </item>
   </channel>
 </rss>

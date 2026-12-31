@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-31T07:05:00+09:00",
+  "updated_at": "2027-01-01T07:05:00+09:00",
   "run_ok": true,
-  "last_ok_at": "2026-12-31T07:05:00+09:00",
+  "last_ok_at": "2027-01-01T07:05:00+09:00",
   "leagues": {
     "TGL": {
       "state": "no_match",
@@ -23,9 +23,7 @@
     }
   },
   "today_item_ids": [
-    "art-86bc7087821c",
-    "yt-D5d2kI5Q6fg",
-    "yt-UQ5OP2BALSM"
+    "art-4504ade57688"
   ],
   "screenshots": [
     {
