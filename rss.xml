@@ -6,7 +6,15 @@
     <description>PGA·LPGA·KPGA·KLPGA 월간 골프 웹진과 TGL·WTGL 데일리 하이라이트</description>
     <language>ko</language>
     <atom:link href="https://crimsontiger84.github.io/golf-monthly-2026/rss.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Fri, 01 Jan 2027 07:00:00 +0900</lastBuildDate>
+    <lastBuildDate>Sat, 02 Jan 2027 07:00:00 +0900</lastBuildDate>
+    <item>
+      <title>뉴욕 vs 더 베이 선발 라인업 확정…이민우·피츠패트릭 1번 홀 격돌 예고</title>
+      <link>https://crimsontiger84.github.io/golf-monthly-2026/a/art-c8ff1d1dff4b.html</link>
+      <guid isPermaLink="false">fairway:tgl:art-c8ff1d1dff4b</guid>
+      <pubDate>Sat, 02 Jan 2027 07:00:00 +0900</pubDate>
+      <category>TGL</category>
+      <description>1월 4일 새해 첫 경기에 나서는 뉴욕과 더 베이의 3인 선발 라인업 및 트리플스 대진이 확정되며 시즌 3 초반 순위 경쟁이 달아오른다.</description>
+    </item>
     <item>
       <title>12억 달러 가치 업고 여는 2027년 TGL…1월 4일 뉴욕·더 베이 새해 첫 출격</title>
       <link>https://crimsontiger84.github.io/golf-monthly-2026/a/art-4504ade57688.html</link>
@@ -238,14 +246,6 @@
       <pubDate>Mon, 07 Dec 2026 14:00:00 +0900</pubDate>
       <category>WTGL</category>
       <description>탈락 벼랑 끝에 몰렸던 애틀랜타가 TGL·WTGL 통틀어 첫 6홀 6언더파 신기록으로 LA를 6-2로 완파하고 4강 진출권 4위로 올라섰다.</description>
-    </item>
-    <item>
-      <title>첫 패배에도 지표는 1위 모터 시티, WTGL 분수령 주간 5대 포인트</title>
-      <link>https://crimsontiger84.github.io/golf-monthly-2026/a/art-4edc1cea1018.html</link>
-      <guid isPermaLink="false">fairway:tgl:art-4edc1cea1018</guid>
-      <pubDate>Thu, 03 Dec 2026 03:00:00 +0900</pubDate>
-      <category>WTGL</category>
-      <description>모터 시티의 4강 선착과 첫 패배, 뉴욕의 2연승 반등, 윤이나의 157.4마일 신기록까지 WTGL 분수령 주간의 5대 포인트를 짚었다.</description>
     </item>
   </channel>
 </rss>

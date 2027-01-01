@@ -1,6 +1,6 @@
 {
-  "updated_at": "2027-01-01T07:05:00+09:00",
-  "total_items": 242,
+  "updated_at": "2027-01-02T07:05:00+09:00",
+  "total_items": 243,
   "months": [
     {
       "month": "2025-12",
@@ -39,7 +39,7 @@
     },
     {
       "month": "2027-01",
-      "count": 1,
+      "count": 2,
       "path": "data/tgl/archive/2027-01.json"
     }
   ]

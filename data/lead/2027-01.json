@@ -1,6 +1,58 @@
 {
  "items": [
   {
+   "id": "lead-2027-01-02",
+   "date": "2027-01-02",
+   "mode": "single",
+   "title": {
+    "ko": "이민우·오베리 vs 파울러·피츠패트릭, TGL 매치 3 선발 확정",
+    "en": "Min Woo Lee and Aberg Face Fowler and Fitzpatrick in TGL Match 3"
+   },
+   "dek": {
+    "ko": "1월 4일 열리는 TGL 매치 3의 뉴욕 골프 클럽과 더 베이 골프 클럽 3인 선발 명단이 확정됐다. 전반 9홀 트리플스 홀별 티샷 대진까지 공개되며 두 팀의 시즌 첫 출격이 임박했다.",
+    "en": "New York Golf Club and The Bay Golf Club finalized their three-player lineups for TGL Match 3 on January 4. The Triples hole-by-hole rotation is also set ahead of both clubs' season debut."
+   },
+   "body": {
+    "ko": "## 매치 3 선발 3인과 트리플스 티샷 순번 공개\n\n한국시간 1월 4일 월요일 오전 3시 플로리다주 소파이센터에서 열리는 TGL 2027 시즌 매치 3의 선발 명단이 확정됐다. 더 베이 골프 클럽은 이민우, 윈덤 클라크, 루드비그 오베리를 선발 3인으로 내세운다. 뉴욕 골프 클럽은 매트 피츠패트릭, 캐머런 영, 리키 파울러로 맞선다. 전반 9홀 트리플스에서는 1·4·7번 홀 이민우 대 피츠패트릭, 2·5·8번 홀 클라크 대 영, 3·6·9번 홀 오베리 대 파울러가 차례로 맞붙은 뒤 후반 6홀 싱글스로 승부를 가른다.\n\n## 5인 로스터 보강과 선두권 합류 경쟁\n\n두 팀 모두 이번 경기가 2027 시즌 첫 경기다. 더 베이는 오프시즌 라이언 폭스와 블레이즈 브라운을 영입해 5인 로스터를 보강했고, 뉴욕은 벤 그리핀과 알렉스 피츠패트릭을 합류시켰다. 현재 7개 팀 순위표에서는 보스턴 커먼을 9-3으로 꺾은 모터 시티 골프 클럽이 승점 2점(9홀 승)으로 1위, 주피터 링크스를 7-5로 제압한 로스앤젤레스 골프 클럽이 승점 2점(7홀 승)으로 2위다. 공동 3위(승점 0)인 뉴욕과 더 베이 중 승리 팀은 곧바로 선두권에 올라선다.\n\n## 1월 첫 주 3연전과 한국 선수 맞대결 일정\n\n매치 3 이후에도 1월 초반 일정이 숨 가쁘게 이어진다. 더 베이는 1월 6일 오전 11시 애틀랜타 드라이브 GC와 맞붙고, 뉴욕은 1월 10일 오전 2시 애틀랜타와 대결한다. 이어 1월 11일 오전 6시에는 김시우의 모터 시티와 타이거 우즈·김주형의 주피터 링크스가 격돌한다.",
+    "en": "## Starting Lineups and Triples Order Set for Match 3\n\nTGL confirmed the starting lineups for Match 3 on Monday, January 4 at 03:00 KST on ESPN at SoFi Center in Florida. The Bay Golf Club will start Min Woo Lee, Wyndham Clark, and Ludvig Aberg. New York Golf Club will answer with Matt Fitzpatrick, Cameron Young, and Rickie Fowler. In the nine-hole Triples session, Lee faces Fitzpatrick on holes 1, 4, and 7, Clark meets Young on holes 2, 5, and 8, and Aberg plays Fowler on holes 3, 6, and 9 before six holes of Singles.\n\n## Reloaded Five-Man Rosters Chase Early Points\n\nBoth teams are making their Season 3 debuts after finishing in the lower half last year. The Bay added Ryan Fox and Blades Brown to its five-man roster, while New York added Ben Griffin and Alex Fitzpatrick. Motor City Golf Club leads the seven-team table with two points and nine holes won after beating Boston 9-3, and Los Angeles Golf Club is second with two points and seven holes won. A win on January 4 puts either New York or The Bay into the top three.\n\n## Packed January Schedule Ahead\n\nThe early-January schedule moves quickly after Match 3. The Bay faces Atlanta Drive GC on January 6 at 11:00 KST, and New York meets Atlanta on January 10 at 02:00 KST. On January 11 at 06:00 KST, Si Woo Kim's Motor City plays Tom Kim and Tiger Woods' Jupiter Links Golf Club."
+   },
+   "points": [
+    {
+     "text": {
+      "ko": "더 베이 이민우·클라크·오베리, 뉴욕 3인방과 격돌",
+      "en": "The Bay starts Lee, Clark, Aberg vs. New York trio"
+     },
+     "ref": "art-c8ff1d1dff4b"
+    },
+    {
+     "text": {
+      "ko": "1·4·7번 홀 이민우·피츠패트릭 등 트리플스 순번 확정",
+      "en": "Triples rotation sets Lee vs. Fitzpatrick on hole 1"
+     },
+     "ref": "art-c8ff1d1dff4b"
+    },
+    {
+     "text": {
+      "ko": "1월 4일 승자 선두권 합류, 11일 김시우·김주형 맞대결",
+      "en": "Jan 4 winner joins top three; Korean clash Jan 11"
+     },
+     "ref": "art-c8ff1d1dff4b"
+    }
+   ],
+   "refs": [
+    "art-c8ff1d1dff4b"
+   ],
+   "image": {
+    "kind": "youtube",
+    "video_id": "OpPRoT3JgcU",
+    "credit": {
+     "ko": "사진: TGL 유튜브",
+     "en": "Photo: TGL on YouTube"
+    }
+   },
+   "published_at": "2027-01-02T07:02:29+09:00"
+  },
+  {
    "id": "lead-2027-01-01",
    "date": "2027-01-01",
    "mode": "single",
